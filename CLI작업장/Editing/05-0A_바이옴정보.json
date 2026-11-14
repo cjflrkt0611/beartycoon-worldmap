@@ -1,0 +1,2950 @@
+{
+ "badlands": {
+  "기온": 2.0,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.0,
+  "풀색": "#90814d",
+  "풀색보정": null,
+  "잎색": "#9e814d",
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#6eb1ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.badlands",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "armadillo",
+    "chicken",
+    "cow",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "bamboo_jungle": {
+  "기온": 0.95,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.9,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#77a8ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.bamboo_jungle",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "panda",
+    "parrot",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "ocelot",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "basalt_deltas": {
+  "기온": 2.0,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.0,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": null,
+  "안개": "#685f70",
+  "물안개": null,
+  "음악": "minecraft:music.nether.basalt_deltas",
+  "몹": {
+   "ambient": [],
+   "axolotls": [],
+   "creature": [
+    "strider"
+   ],
+   "misc": [],
+   "monster": [
+    "ghast",
+    "magma_cube"
+   ],
+   "underground_water_creature": [],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "beach": {
+  "기온": 0.8,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.4,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#78a7ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "turtle"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "birch_forest": {
+  "기온": 0.6,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.6,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7aa5ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.forest",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "cherry_grove": {
+  "기온": 0.5,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": "#b6db61",
+  "풀색보정": null,
+  "잎색": "#b6db61",
+  "마른잎색": null,
+  "물색": "#5db7ef",
+  "하늘": "#7ba4ff",
+  "안개": null,
+  "물안개": "#5db7ef",
+  "음악": "minecraft:music.overworld.cherry_grove",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "pig",
+    "rabbit",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "cold_ocean": {
+  "기온": 0.5,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3d57d6",
+  "하늘": "#7ba4ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.game",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "drowned",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [
+    "cod",
+    "salmon"
+   ],
+   "water_creature": [
+    "nautilus",
+    "squid"
+   ]
+  }
+ },
+ "crimson_forest": {
+  "기온": 2.0,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.0,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": null,
+  "안개": "#330303",
+  "물안개": null,
+  "음악": "minecraft:music.nether.crimson_forest",
+  "몹": {
+   "ambient": [],
+   "axolotls": [],
+   "creature": [
+    "strider"
+   ],
+   "misc": [],
+   "monster": [
+    "hoglin",
+    "piglin",
+    "zombified_piglin"
+   ],
+   "underground_water_creature": [],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "dark_forest": {
+  "기온": 0.7,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": null,
+  "풀색보정": "dark_forest",
+  "잎색": null,
+  "마른잎색": "#7b5334",
+  "물색": "#3f76e4",
+  "하늘": "#79a6ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.forest",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "deep_cold_ocean": {
+  "기온": 0.5,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3d57d6",
+  "하늘": "#7ba4ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.game",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "drowned",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [
+    "cod",
+    "salmon"
+   ],
+   "water_creature": [
+    "nautilus",
+    "squid"
+   ]
+  }
+ },
+ "deep_dark": {
+  "기온": 0.8,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.4,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#78a7ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.deep_dark",
+  "몹": {
+   "ambient": [],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [],
+   "underground_water_creature": [],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "deep_frozen_ocean": {
+  "기온": 0.5,
+  "강수": true,
+  "기온보정": "frozen",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3938c9",
+  "하늘": "#7ba4ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "polar_bear"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "drowned",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [
+    "salmon"
+   ],
+   "water_creature": [
+    "nautilus",
+    "squid"
+   ]
+  }
+ },
+ "deep_lukewarm_ocean": {
+  "기온": 0.5,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#45adf2",
+  "하늘": "#7ba4ff",
+  "안개": null,
+  "물안개": "#041633",
+  "음악": "minecraft:music.game",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "drowned",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [
+    "cod",
+    "pufferfish",
+    "tropical_fish"
+   ],
+   "water_creature": [
+    "dolphin",
+    "nautilus",
+    "squid"
+   ]
+  }
+ },
+ "deep_ocean": {
+  "기온": 0.5,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7ba4ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.game",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "drowned",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [
+    "cod"
+   ],
+   "water_creature": [
+    "dolphin",
+    "nautilus",
+    "squid"
+   ]
+  }
+ },
+ "desert": {
+  "기온": 2.0,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.0,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#6eb1ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.desert",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "camel",
+    "rabbit"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "husk",
+    "parched",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "dripstone_caves": {
+  "기온": 0.8,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.4,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#78a7ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.dripstone_caves",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "drowned",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "end_barrens": {
+  "기온": 0.5,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": null,
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "enderman"
+   ],
+   "underground_water_creature": [],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "end_highlands": {
+  "기온": 0.5,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": null,
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "enderman"
+   ],
+   "underground_water_creature": [],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "end_midlands": {
+  "기온": 0.5,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": null,
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "enderman"
+   ],
+   "underground_water_creature": [],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "eroded_badlands": {
+  "기온": 2.0,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.0,
+  "풀색": "#90814d",
+  "풀색보정": null,
+  "잎색": "#9e814d",
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#6eb1ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.badlands",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "armadillo",
+    "chicken",
+    "cow",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "flower_forest": {
+  "기온": 0.7,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#79a6ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.flower_forest",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "pig",
+    "rabbit",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "forest": {
+  "기온": 0.7,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#79a6ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.forest",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "pig",
+    "sheep",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "frozen_ocean": {
+  "기온": 0.0,
+  "강수": true,
+  "기온보정": "frozen",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3938c9",
+  "하늘": "#7fa1ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "polar_bear"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "drowned",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [
+    "salmon"
+   ],
+   "water_creature": [
+    "nautilus",
+    "squid"
+   ]
+  }
+ },
+ "frozen_peaks": {
+  "기온": -0.7,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.9,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#859dff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.frozen_peaks",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "goat"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "frozen_river": {
+  "기온": 0.0,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3938c9",
+  "하늘": "#7fa1ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.game",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "drowned",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [
+    "salmon"
+   ],
+   "water_creature": [
+    "squid"
+   ]
+  }
+ },
+ "grove": {
+  "기온": -0.2,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#81a0ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.grove",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "fox",
+    "rabbit",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "ice_spikes": {
+  "기온": 0.0,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7fa1ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "polar_bear",
+    "rabbit"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "stray",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "jagged_peaks": {
+  "기온": -0.7,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.9,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#859dff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.jagged_peaks",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "goat"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "jungle": {
+  "기온": 0.95,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.9,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#77a8ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.jungle",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "panda",
+    "parrot",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "ocelot",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "lukewarm_ocean": {
+  "기온": 0.5,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#45adf2",
+  "하늘": "#7ba4ff",
+  "안개": null,
+  "물안개": "#041633",
+  "음악": "minecraft:music.game",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "drowned",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [
+    "cod",
+    "pufferfish",
+    "tropical_fish"
+   ],
+   "water_creature": [
+    "dolphin",
+    "nautilus",
+    "squid"
+   ]
+  }
+ },
+ "lush_caves": {
+  "기온": 0.5,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7ba4ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.lush_caves",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [
+    "axolotl"
+   ],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [
+    "tropical_fish"
+   ],
+   "water_creature": []
+  }
+ },
+ "mangrove_swamp": {
+  "기온": 0.8,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.9,
+  "풀색": null,
+  "풀색보정": "swamp",
+  "잎색": "#8db127",
+  "마른잎색": "#7b5334",
+  "물색": "#3a7a6a",
+  "하늘": "#78a7ff",
+  "안개": "#c0d8ff",
+  "물안개": "#4d7a60",
+  "음악": "minecraft:music.overworld.swamp",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "frog"
+   ],
+   "misc": [],
+   "monster": [
+    "bogged",
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [
+    "tropical_fish"
+   ],
+   "water_creature": []
+  }
+ },
+ "meadow": {
+  "기온": 0.5,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#0e4ecf",
+  "하늘": "#7ba4ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.meadow",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "donkey",
+    "rabbit",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "mushroom_fields": {
+  "기온": 0.9,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 1.0,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#77a8ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "mooshroom"
+   ],
+   "misc": [],
+   "monster": [],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "nether_wastes": {
+  "기온": 2.0,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.0,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": null,
+  "안개": "#330808",
+  "물안개": null,
+  "음악": "minecraft:music.nether.nether_wastes",
+  "몹": {
+   "ambient": [],
+   "axolotls": [],
+   "creature": [
+    "strider"
+   ],
+   "misc": [],
+   "monster": [
+    "enderman",
+    "ghast",
+    "magma_cube",
+    "piglin",
+    "zombified_piglin"
+   ],
+   "underground_water_creature": [],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "ocean": {
+  "기온": 0.5,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7ba4ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.game",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "drowned",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [
+    "cod"
+   ],
+   "water_creature": [
+    "dolphin",
+    "nautilus",
+    "squid"
+   ]
+  }
+ },
+ "old_growth_birch_forest": {
+  "기온": 0.6,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.6,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7aa5ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.forest",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "old_growth_pine_taiga": {
+  "기온": 0.3,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7ca3ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.old_growth_taiga",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "fox",
+    "pig",
+    "rabbit",
+    "sheep",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "old_growth_spruce_taiga": {
+  "기온": 0.25,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7da3ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.old_growth_taiga",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "fox",
+    "pig",
+    "rabbit",
+    "sheep",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "pale_garden": {
+  "기온": 0.7,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": "#778272",
+  "풀색보정": null,
+  "잎색": "#878d76",
+  "마른잎색": "#a0a69c",
+  "물색": "#76889d",
+  "하늘": "#b9b9b9",
+  "안개": "#817770",
+  "물안개": "#556980",
+  "음악": {},
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "plains": {
+  "기온": 0.8,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.4,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#78a7ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "donkey",
+    "horse",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_horse",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "river": {
+  "기온": 0.5,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7ba4ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.game",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "drowned",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [
+    "salmon"
+   ],
+   "water_creature": [
+    "squid"
+   ]
+  }
+ },
+ "savanna": {
+  "기온": 2.0,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.0,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#6eb1ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "armadillo",
+    "chicken",
+    "cow",
+    "donkey",
+    "horse",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_horse",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "savanna_plateau": {
+  "기온": 2.0,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.0,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#6eb1ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "armadillo",
+    "chicken",
+    "cow",
+    "donkey",
+    "horse",
+    "llama",
+    "pig",
+    "sheep",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_horse",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "small_end_islands": {
+  "기온": 0.5,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": null,
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "enderman"
+   ],
+   "underground_water_creature": [],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "snowy_beach": {
+  "기온": 0.05,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.3,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3d57d6",
+  "하늘": "#7fa1ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "snowy_plains": {
+  "기온": 0.0,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7fa1ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "polar_bear",
+    "rabbit"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "stray",
+    "witch",
+    "zombie",
+    "zombie_horse",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "snowy_slopes": {
+  "기온": -0.3,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.9,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#829fff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.snowy_slopes",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "goat",
+    "rabbit"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "snowy_taiga": {
+  "기온": -0.5,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.4,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3d57d6",
+  "하늘": "#839eff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "fox",
+    "pig",
+    "rabbit",
+    "sheep",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "soul_sand_valley": {
+  "기온": 2.0,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.0,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": null,
+  "안개": "#1b4745",
+  "물안개": null,
+  "음악": "minecraft:music.nether.soul_sand_valley",
+  "몹": {
+   "ambient": [],
+   "axolotls": [],
+   "creature": [
+    "strider"
+   ],
+   "misc": [],
+   "monster": [
+    "enderman",
+    "ghast",
+    "skeleton"
+   ],
+   "underground_water_creature": [],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "sparse_jungle": {
+  "기온": 0.95,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#77a8ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.sparse_jungle",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "pig",
+    "sheep",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "stony_peaks": {
+  "기온": 1.0,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.3,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#76a8ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.stony_peaks",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "stony_shore": {
+  "기온": 0.2,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.3,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7da2ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "sulfur_caves": {
+  "기온": 0.8,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.4,
+  "풀색": "#aba64f",
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#34bf89",
+  "하늘": "#78a7ff",
+  "안개": "#8cb831",
+  "물안개": "#17543c",
+  "음악": "minecraft:music.overworld.sulfur_caves",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "cave_spider",
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "sulfur_cube",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "sunflower_plains": {
+  "기온": 0.8,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.4,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#78a7ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "donkey",
+    "horse",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_horse",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "swamp": {
+  "기온": 0.8,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.9,
+  "풀색": null,
+  "풀색보정": "swamp",
+  "잎색": "#6a7039",
+  "마른잎색": "#7b5334",
+  "물색": "#617b64",
+  "하늘": "#78a7ff",
+  "안개": null,
+  "물안개": "#232317",
+  "음악": "minecraft:music.overworld.swamp",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "frog",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "bogged",
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "taiga": {
+  "기온": 0.25,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7da3ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "fox",
+    "pig",
+    "rabbit",
+    "sheep",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "the_end": {
+  "기온": 0.5,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": null,
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "enderman"
+   ],
+   "underground_water_creature": [],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "the_void": {
+  "기온": 0.5,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7ba4ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [],
+   "underground_water_creature": [],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "warm_ocean": {
+  "기온": 0.5,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.5,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#43d5ee",
+  "하늘": "#7ba4ff",
+  "안개": null,
+  "물안개": "#041f33",
+  "음악": "minecraft:music.game",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "drowned",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [
+    "pufferfish",
+    "tropical_fish"
+   ],
+   "water_creature": [
+    "dolphin",
+    "nautilus",
+    "squid"
+   ]
+  }
+ },
+ "warped_forest": {
+  "기온": 2.0,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.0,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": null,
+  "안개": "#1a051a",
+  "물안개": null,
+  "음악": "minecraft:music.nether.warped_forest",
+  "몹": {
+   "ambient": [],
+   "axolotls": [],
+   "creature": [
+    "strider"
+   ],
+   "misc": [],
+   "monster": [
+    "enderman"
+   ],
+   "underground_water_creature": [],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "windswept_forest": {
+  "기온": 0.2,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.3,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7da2ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "llama",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "windswept_gravelly_hills": {
+  "기온": 0.2,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.3,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7da2ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "llama",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "windswept_hills": {
+  "기온": 0.2,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.3,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#7da2ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "llama",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "windswept_savanna": {
+  "기온": 2.0,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.0,
+  "풀색": null,
+  "풀색보정": null,
+  "잎색": null,
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#6eb1ff",
+  "안개": null,
+  "물안개": null,
+  "음악": null,
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "armadillo",
+    "chicken",
+    "cow",
+    "donkey",
+    "horse",
+    "pig",
+    "sheep"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_horse",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "wooded_badlands": {
+  "기온": 2.0,
+  "강수": false,
+  "기온보정": "none",
+  "습도": 0.0,
+  "풀색": "#90814d",
+  "풀색보정": null,
+  "잎색": "#9e814d",
+  "마른잎색": null,
+  "물색": "#3f76e4",
+  "하늘": "#6eb1ff",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.badlands",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "armadillo",
+    "chicken",
+    "cow",
+    "pig",
+    "sheep",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  }
+ },
+ "amber": {
+  "기온": 0.7,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": "#ac9957",
+  "풀색보정": null,
+  "잎색": "#e8ae43",
+  "마른잎색": null,
+  "물색": "#508488",
+  "하늘": "#90accc",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.forest",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "pig",
+    "sheep",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  },
+  "데이터팩": true
+ },
+ "copper": {
+  "기온": 0.7,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": "#a48a4c",
+  "풀색보정": null,
+  "잎색": "#c15d32",
+  "마른잎색": null,
+  "물색": "#508488",
+  "하늘": "#90accc",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.forest",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "pig",
+    "sheep",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  },
+  "데이터팩": true
+ },
+ "maple": {
+  "기온": 0.7,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": "#a68d54",
+  "풀색보정": null,
+  "잎색": "#de792c",
+  "마른잎색": null,
+  "물색": "#508488",
+  "하늘": "#90accc",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.forest",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "pig",
+    "sheep",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  },
+  "데이터팩": true
+ },
+ "old_lakebed": {
+  "기온": 0.7,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": "#bc9c55",
+  "풀색보정": null,
+  "잎색": "#ce9148",
+  "마른잎색": null,
+  "물색": "#508488",
+  "하늘": "#90accc",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.forest",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "pig",
+    "sheep",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  },
+  "데이터팩": true
+ },
+ "olive": {
+  "기온": 0.7,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": "#95975a",
+  "풀색보정": null,
+  "잎색": "#9b993d",
+  "마른잎색": null,
+  "물색": "#508488",
+  "하늘": "#90accc",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.forest",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "pig",
+    "sheep",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  },
+  "데이터팩": true
+ },
+ "russet": {
+  "기온": 0.7,
+  "강수": true,
+  "기온보정": "none",
+  "습도": 0.8,
+  "풀색": "#8d844d",
+  "풀색보정": null,
+  "잎색": "#a54836",
+  "마른잎색": null,
+  "물색": "#508488",
+  "하늘": "#90accc",
+  "안개": null,
+  "물안개": null,
+  "음악": "minecraft:music.overworld.forest",
+  "몹": {
+   "ambient": [
+    "bat"
+   ],
+   "axolotls": [],
+   "creature": [
+    "chicken",
+    "cow",
+    "pig",
+    "sheep",
+    "wolf"
+   ],
+   "misc": [],
+   "monster": [
+    "creeper",
+    "enderman",
+    "skeleton",
+    "slime",
+    "spider",
+    "witch",
+    "zombie",
+    "zombie_villager"
+   ],
+   "underground_water_creature": [
+    "glow_squid"
+   ],
+   "water_ambient": [],
+   "water_creature": []
+  },
+  "데이터팩": true
+ }
+}
