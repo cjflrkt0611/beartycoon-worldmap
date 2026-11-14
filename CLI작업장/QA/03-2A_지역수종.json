@@ -1,0 +1,115 @@
+{
+ "화산": {
+  "그루": 1308,
+  "면적당_천칸": 0.57,
+  "구성": {
+   "spruce_log|spruce_leaves|pale_garden": 1296,
+   "dark_oak_wood|수관없음|pale_garden": 12
+  }
+ },
+ "엘프": {
+  "그루": 3889,
+  "면적당_천칸": 2.34,
+  "구성": {
+   "dark_oak_wood|dark_oak_leaves|forest": 3801,
+   "dark_oak_log|수관없음|forest": 28,
+   "mushroom_stem|red_mushroom_block|forest": 21,
+   "oak_log|oak_leaves|forest": 15,
+   "mushroom_stem|brown_mushroom_block|forest": 11,
+   "birch_log|birch_leaves|forest": 7,
+   "oak_log|dark_oak_leaves|forest": 3,
+   "birch_log|dark_oak_leaves|forest": 1,
+   "dark_oak_wood|수관없음|forest": 1,
+   "dark_oak_wood|birch_leaves|forest": 1
+  }
+ },
+ "황혼": {
+  "그루": 9695,
+  "면적당_천칸": 7.32,
+  "구성": {
+   "oak_log|oak_leaves|maple": 1716,
+   "oak_log|oak_leaves|copper": 1486,
+   "oak_log|oak_leaves|amber": 1125,
+   "oak_log|oak_leaves|russet": 1067,
+   "dark_oak_log|oak_leaves|maple": 658,
+   "oak_log|oak_leaves|olive": 606,
+   "dark_oak_log|oak_leaves|copper": 588,
+   "dark_oak_log|oak_leaves|amber": 420,
+   "dark_oak_log|oak_leaves|russet": 367,
+   "spruce_log|spruce_leaves|taiga": 269,
+   "dark_oak_log|oak_leaves|olive": 209,
+   "spruce_log|spruce_leaves|maple": 179,
+   "spruce_log|spruce_leaves|copper": 164,
+   "spruce_log|spruce_leaves|amber": 133
+  }
+ },
+ "툰드라": {
+  "그루": 618,
+  "면적당_천칸": 0.54,
+  "구성": {
+   "spruce_log|spruce_leaves|snowy_plains": 276,
+   "spruce_log|spruce_leaves|snowy_taiga": 118,
+   "spruce_log|spruce_leaves|taiga": 69,
+   "spruce_log|spruce_leaves|frozen_peaks": 54,
+   "dark_oak_log|수관없음|snowy_plains": 13,
+   "spruce_log|spruce_leaves|windswept_hills": 12,
+   "dark_oak_log|spruce_leaves|snowy_plains": 11,
+   "stripped_spruce_log|수관없음|snowy_plains": 11,
+   "dark_oak_log|수관없음|snowy_taiga": 9,
+   "oak_log|oak_leaves|snowy_taiga": 8,
+   "stripped_spruce_log|spruce_leaves|snowy_plains": 7,
+   "dark_oak_log|spruce_leaves|snowy_taiga": 5,
+   "stripped_spruce_log|수관없음|snowy_taiga": 4,
+   "stripped_spruce_log|spruce_leaves|snowy_taiga": 3
+  }
+ },
+ "바람": {
+  "그루": 1547,
+  "면적당_천칸": 1.59,
+  "구성": {
+   "oak_log|oak_leaves|forest": 1358,
+   "spruce_log|spruce_leaves|windswept_hills": 137,
+   "spruce_log|oak_leaves|windswept_hills": 21,
+   "spruce_log|oak_leaves|forest": 6,
+   "spruce_log|spruce_leaves|snowy_plains": 5,
+   "oak_log|oak_leaves|plains": 5,
+   "spruce_log|spruce_leaves|forest": 4,
+   "spruce_log|spruce_leaves|taiga": 4,
+   "oak_log|oak_leaves|snowy_taiga": 2,
+   "oak_log|oak_leaves|windswept_hills": 2,
+   "spruce_log|oak_leaves|taiga": 1,
+   "spruce_log|oak_leaves|plains": 1,
+   "spruce_log|spruce_leaves|snowy_taiga": 1
+  }
+ },
+ "로비": {
+  "그루": 1660,
+  "면적당_천칸": 1.29,
+  "구성": {
+   "oak_log|oak_leaves|plains": 1620,
+   "birch_log|birch_leaves|plains": 33,
+   "birch_log|oak_leaves|plains": 6,
+   "oak_log|birch_leaves|plains": 1
+  }
+ },
+ "사막": {
+  "그루": 0,
+  "면적당_천칸": 0.0,
+  "구성": {}
+ },
+ "쌍둥이산·늪": {
+  "그루": 907,
+  "면적당_천칸": 0.76,
+  "구성": {
+   "oak_log|oak_leaves|swamp": 408,
+   "oak_log|oak_leaves|windswept_hills": 246,
+   "oak_log|oak_leaves|forest": 229,
+   "birch_log|birch_leaves|swamp": 10,
+   "dark_oak_wood|수관없음|swamp": 8,
+   "dark_oak_wood|oak_leaves|swamp": 3,
+   "cherry_log|cherry_leaves|cherry_grove": 1,
+   "birch_log|birch_leaves|windswept_hills": 1,
+   "oak_log|oak_leaves|plains": 1
+  }
+ }
+}
