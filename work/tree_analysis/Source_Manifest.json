@@ -1,0 +1,91 @@
+{
+  "sources": [
+    {
+      "source": "vegetation-pack-free-sample.zip",
+      "sha256": "d22d9dc84f241cec8571becb56e3d06c382e043aada495838fe920a41ce9859f",
+      "version": {
+        "Snapshot": 0,
+        "Series": "main",
+        "Id": 3700,
+        "Name": "1.20.4"
+      },
+      "data_versions": {
+        "3700": 3223
+      },
+      "chunks": 3223,
+      "counts": {
+        "minecraft:air": 316831879,
+        "minecraft:cyan_terracotta": 200,
+        "minecraft:white_concrete": 885,
+        "minecraft:oak_sign": 6,
+        "minecraft:chest": 1,
+        "minecraft:acacia_leaves": 549,
+        "minecraft:spruce_fence": 262,
+        "minecraft:oak_wood": 10
+      }
+    },
+    {
+      "source": "vegetation-pack-winter-free-sample.zip",
+      "sha256": "db64b2f34eaa63960fabec23d8b674313c1bda31cdf3db071aa0bb5ad4bb43b6",
+      "version": {
+        "Snapshot": 0,
+        "Series": "main",
+        "Id": 3700,
+        "Name": "1.20.4"
+      },
+      "data_versions": {
+        "3700": 6618
+      },
+      "chunks": 6618,
+      "counts": {
+        "minecraft:air": 650574426,
+        "minecraft:cyan_terracotta": 200,
+        "minecraft:white_concrete": 885,
+        "minecraft:oak_sign": 6,
+        "minecraft:chest": 1,
+        "minecraft:spruce_fence": 335,
+        "minecraft:oak_wood": 8,
+        "minecraft:oak_log": 11
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "S01",
+      "unique_coordinates": true,
+      "size_materials_count_match": true,
+      "all_voxels_match_source": true
+    },
+    {
+      "id": "S02",
+      "unique_coordinates": true,
+      "size_materials_count_match": true,
+      "all_voxels_match_source": true
+    },
+    {
+      "id": "S03",
+      "unique_coordinates": true,
+      "size_materials_count_match": true,
+      "all_voxels_match_source": true
+    },
+    {
+      "id": "W01",
+      "unique_coordinates": true,
+      "size_materials_count_match": true,
+      "all_voxels_match_source": true
+    },
+    {
+      "id": "W02",
+      "unique_coordinates": true,
+      "size_materials_count_match": true,
+      "all_voxels_match_source": true
+    },
+    {
+      "id": "W03",
+      "unique_coordinates": true,
+      "size_materials_count_match": true,
+      "all_voxels_match_source": true
+    }
+  ],
+  "validation": "all source woody and leaf blocks accounted for; no world writes; in-game behavior not tested"
+}

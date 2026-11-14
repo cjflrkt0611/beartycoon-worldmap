@@ -85,7 +85,10 @@ g4 = ndi.gaussian_filter(gf, 4.0); gz_, gx_ = np.gradient(g4); slope4 = np.hypot
 drock = ndi.distance_transform_edt(ph != 3).astype(np.float32)
 wetS = wet_src(ph, water, sea)
 dwet = ndi.distance_transform_edt(~wetS).astype(np.float32)
-dmud, imud = ndi.distance_transform_edt(ph != 5, return_indices=True)
+# 진흙 씨앗: 150칸 이상 기존 진흙 덩어리만(작은 점에서 거리로 키우면 원형 덩어리가 생김 — 설계 1차 그림 확인)
+_lab, _n = ndi.label(ph == 5, structure=np.ones((3, 3))); _sz = np.bincount(_lab.ravel()); _sz[0] = 0
+MUDSEED = (_sz >= 150)[_lab]; del _lab
+dmud, imud = ndi.distance_transform_edt(~MUDSEED, return_indices=True)
 hmud = g[imud[0], imud[1]]; del imud
 dpath = ndi.distance_transform_edt(~path).astype(np.float32)
 log('지형장')
@@ -227,8 +230,9 @@ rock_s = 2*np.clip(slope4-0.3, 0, 1.5)+0.6*np.clip(lapF/3, 0, 1)+0.3*np.clip((g3
 apron = (drock <= 4) & (slope3 >= 0.3)
 # 진흙: 기존 진흙 12칸 안, 그 진흙보다 1칸 넘게 높지 않은 낮은 곳, 완만한 곳
 low = g <= hmud+1
-mud_ok = (dmud <= 12) & low & (slope3 < 0.35)
-mud_s = -dmud/12+0.6*np.clip((hmud+1-g)/2, 0, 1)+0.3*NM
+# 거리 상한을 굽은 노이즈로 2–14칸 사이에서 흔든다(윤곽이 씨앗의 평행 띠·원이 되지 않게)
+mud_ok = (dmud <= 2+12*ndtr(1.3*NM)) & low & (slope3 < 0.35)
+mud_s = -0.5*dmud/12+0.6*np.clip((hmud+1-g)/2, 0, 1)+0.7*NM
 WZ = 9*snoise(5.0); WX = 9*snoise(5.0)
 def warp(a, order=1):
     out = np.empty((H, W), np.float32); xs = np.arange(W, dtype=np.float32)
@@ -240,6 +244,7 @@ def warp(a, order=1):
     return out
 pq = np.clip(pc+0.05*NP, 0, 1)
 rock_ok = warp(rock_ok, 0) > 0.5; rock_s = warp(rock_s); mud_s = warp(mud_s); pq = np.clip(warp(pq), 0, 1)
+mud_ok = (warp(mud_ok, 0) > 0.5) & low & (slope3 < 0.35)
 del WZ, WX
 log('비틀기')
 newg = grp0.copy()
@@ -331,7 +336,7 @@ def cleanup(newg, rounds=2):
             r = small[lab] & chg
             newg[r] = grp0[r]
     # 기존 바위·능선·절벽에 닿지 않은 새 암반, 기존 진흙에 닿지 않은 새 진흙은 없앰
-    for k, anchor in ((3, (grp0 == 3) | (lapF > 1.5) | (slope3 >= 0.9)), (5, ndi.binary_dilation(grp0 == 5, iterations=1))):
+    for k, anchor in ((3, (grp0 == 3) | (lapF > 1.5) | (slope3 >= 0.9)), (5, ndi.binary_dilation(MUDSEED, iterations=1))):
         m = (newg == k) & ANY
         lab, n = ndi.label(m, structure=np.ones((3, 3)))
         if n:
@@ -428,7 +433,8 @@ bn = np.array(bnames, dtype=object)
 B4 = bio[2::4, 2::4]; P4 = pc[2::4, 2::4]; T4 = TM[2::4, 2::4]
 N4 = NZ[2::4, 2::4]; NL4 = NL[2::4, 2::4]; NP4 = NP[2::4, 2::4]
 lock4 = (core | (own > 0) | sea | ~AM | B1CHG | chg9)[2::4, 2::4] | ~FADE_OK[2::4, 2::4]
-lock16 = ndi.maximum_filter((core | (own > 0) | sea | ~AM | B1CHG | chg9).astype(np.uint8), size=4)[2::4, 2::4] > 0
+lock16 = (core | (own > 0) | sea | ~AM | B1CHG | chg9).reshape(H//4, 4, W//4, 4).any(axis=(1, 3))
+lock4 |= lock16          # 바다·보존 열이 하나라도 든 4×4칸은 바꾸지 않는다(1차 검수: 바다 걸친 칸 15열)
 cur4 = bn[B4]
 # 활엽 수관(엘프 짙은참나무 포함): 지금 수관 + 새 엘프 축소형 자리 반경 7
 lfB = np.array([('leaves' in n) and ('spruce' not in n) for n in names])
@@ -472,20 +478,33 @@ def biome_plan(shift):
     return BT, BCH
 from b22_접경 import trans_overlap
 BA = {'VE': (('forest', 'windswept_hills', 'plains'), ('pale_garden',)), 'LE': (('plains',), ('forest',)), 'ES': (('forest', 'plains'), ('swamp',)), 'LS': (('forest', 'plains'), ('swamp',))}
-shift = {}; OVL = {}
+shift = {}; OVL = {}; TRIED = []
 dwet_new = ndi.distance_transform_edt(~wet_src(NEWPH, water, sea)).astype(np.float32)
-for rnd in range(6):
+MC_NEW = {t: meas_cls(t, NEWPH, water, sea, dwet_new) for t in TYPES}
+def overlaps(shift):
     BT, BCH = biome_plan(shift)
     bfull = np.where(np.repeat(np.repeat(BCH, 4, 0), 4, 1)[:H, :W], np.repeat(np.repeat(BT, 4, 0), 4, 1)[:H, :W], bn[bio])
-    bad = []
+    o = {}
     for t in TYPES:
         a_, b_ = BA[t]
         bidx = np.where(np.isin(bfull, b_), 1.0, np.where(np.isin(bfull, a_), 0.0, 0.5))
-        OVL[t] = trans_overlap(meas_cls(t, NEWPH, water, sea, dwet_new), bidx, DOM[t] & land)
-        if OVL[t] >= 64 and t in BIO_RULE: bad.append(t)
-    log('전환선 겹침(재질–바이옴)', rnd, OVL, shift)
-    if not bad: break
-    for t in bad: shift[t] = shift.get(t, 0)+(0.05 if t != 'VE' else 0.03)
+        o[t] = trans_overlap(MC_NEW[t], bidx, DOM[t] & land)
+    return o
+OVL = overlaps(shift); TRIED.append((dict(shift), dict(OVL)))
+log('전환선 겹침(재질–바이옴)', OVL)
+# 64 이상이면 그 유형의 바이옴 경계를 양쪽으로 옮겨 보며(재질은 그대로) 64 미만이 되는 가장 작은 이동을 고른다
+for t in [t for t in BIO_RULE if OVL[t] >= 64]:
+    best = (OVL[t], 0.0)
+    for sh in (0.03, -0.03, 0.06, -0.06, 0.09, -0.09, 0.12, -0.12):
+        s2 = dict(shift); s2[t] = sh
+        o = overlaps(s2); TRIED.append((s2, o))
+        log('  이동', t, sh, o[t])
+        if o[t] < best[0]: best = (o[t], sh)
+        if o[t] < 64: break
+    shift[t] = best[1]
+OVL = overlaps(shift)
+BT, BCH = biome_plan(shift)
+log('전환선 겹침 최종', OVL, shift)
 BNAMES = sorted(set(BT[BCH].tolist()))
 BIOT = np.full(B4.shape, -1, np.int16)
 for i, nm in enumerate(BNAMES): BIOT[BCH & (BT == nm)] = i
@@ -533,7 +552,7 @@ for k, nm in ((2, '흙·자갈·습윤토양'), (3, '암반'), (5, '진흙')):
     spots[nm] = int(((sz < 50) & hc)[1:].sum())
 R = dict(출발='Editing/03-2B1보정_저장후판독.npz(지금 작업장)', B1바뀐열=int(B1CHG.sum()), B1바뀐열중_B2도메인=int((B1CHG & ANY).sum()), B1바뀐열_변경예정=int((B1CHG & (CHG | tb | bch_full)).sum()),
          시뮬레이션=SIM, 반점=spots, 새직선_정확16·흔들32=NPAIR, 일차=NPAIR1, 참고_흔들16=NSTRb, 직선되돌림반복=it, 직선형덩어리되돌림=NSTRAIGHT,
-         전환선겹침=OVL, 바이옴경계이동=shift, 바이옴={nm: int((BIOT == i).sum()) for i, nm in enumerate(BNAMES)}, 날씨=WEATHER,
+         전환선겹침=OVL, 바이옴경계이동=shift, 겹침시도=TRIED,바이옴={nm: int((BIOT == i).sum()) for i, nm in enumerate(BNAMES)}, 날씨=WEATHER,
          리전=REGS, 나무교체=len(SWAP)-len(NEW), 새로심음=len(NEW), 바뀌는열=int(CHG.sum()), 덮개지움=int((NEWCOV == 1).sum()),
          바닥블록={KEYS[k]: int((NEWTOP == k).sum()) for k in range(2, len(KEYS)) if (NEWTOP == k).any()})
 (QA/'03-2B2_설계수치.json').write_text(json.dumps(R, ensure_ascii=False, indent=1, default=int), encoding='utf8')
