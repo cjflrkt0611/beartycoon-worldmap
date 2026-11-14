@@ -96,3 +96,21 @@ def tree_cls(t, base, crowned, wet6):
     if t == 'LE':
         return np.where(dark, 3, np.where(oak, 1, np.where(birch | spr, 2, 0))).astype(np.uint8)
     return np.where(dark, 1, np.where(wet6 & (oak | birch), 3, np.where(oak | birch | spr, 2, 0))).astype(np.uint8)
+def trans_overlap(cls, bidx, m):
+    """재질 전환선(측정 분류 1→0, 2→0.5, 3→1 의 σ24블록 평균 0.5 등치선)과 바이옴 경계(같은 방식)가 8블록 안에서 나란한 최장 길이(블록).
+    03-2B1보정_검수.py 전환선 겹침과 같은 계산(4블록 격자)."""
+    sub = (slice(None, None, 4), slice(None, None, 4)); mm = m[sub]
+    fidx = np.where(cls == 1, 0.0, np.where(cls == 2, 0.5, np.where(cls == 3, 1.0, np.nan)))
+    def field(a):
+        a = np.where(mm, a[sub], np.nan); wgt = (~np.isnan(a)).astype(float); a0 = np.nan_to_num(a)
+        num = ndi.gaussian_filter(a0, 6); den = ndi.gaussian_filter(wgt, 6)
+        return np.where(den > 0.05, num/np.maximum(den, 1e-6), np.nan)
+    def contour(f):
+        a = f >= 0.5; v = ~np.isnan(f); e = np.zeros_like(a)
+        e[:-1] |= (a[:-1] != a[1:]) & v[:-1] & v[1:]; e[:, :-1] |= (a[:, :-1] != a[:, 1:]) & v[:, :-1] & v[:, 1:]
+        return e & mm
+    ff = np.where(m, fidx, np.nan); bf = np.where(m, bidx, np.nan)
+    cf, cb = contour(field(ff)), contour(field(bf))
+    near = cf & ndi.binary_dilation(cb, iterations=2); lab, n = ndi.label(near, structure=np.ones((3, 3)))
+    if n == 0: return 0
+    return int((np.bincount(lab.ravel())[1:]*4).max())

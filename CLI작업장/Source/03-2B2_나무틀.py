@@ -1,6 +1,7 @@
 """03-2B2 나무 틀 채취(월드 읽기만): 지역 본체의 실제 나무를 블록 단위로 복사한다(03-2B1_나무틀.py 방식).
-- 엘프소형: 엘프 본체(owner 2), 짙은참나무 줄기(원목 기둥) + 짙은참나무 잎, forest 바이옴. 엘프 나무는 대부분 높이 25–28이라 높이 하위 25% 안에서
-  상·중·하 각 5틀 이상(상자 ±13). 이 월드에서 '소형'은 엘프 본체 나무 중 작은 쪽이라는 뜻이다.
+- 엘프축소: 엘프 본체(owner 2) 나무는 짙은참나무 원목 기둥 + 짙은참나무 잎, 거의 모두 높이 25–28(작은 짙은참나무 0: 엘프 본체의 dark_oak_log 줄기 나무는
+  0그루, 월드 전체 dark_oak_log 2,360그루는 황혼·툰드라 쪽). 그래서 높이 하위 25% 큰 나무 18그루를 채취(상자 ±13)한 뒤 2×2×2 칸 → 1칸으로 줄인
+  '축소형'(03-2A 4.4)을 쓴다. 줄기는 칸 8개 중 2개 이상 원목이면 원목(밑동에서 이어진 것만), 잎은 3개 이상이면 잎.
 - 늪: 쌍둥이산·늪 본체(owner 12), 참나무 줄기·잎, swamp 바이옴, 잎에 붙은 덩굴(vine)까지
 - 화산 가문비는 Editing/03-2B1_나무틀.json '화산'을 그대로 쓴다.
 출력: Editing/03-2B2_나무틀.json
@@ -19,7 +20,6 @@ T = np.load(ED/'03-2A_나무.npz'); own = np.load(ED/'03-2A_측정.npz')['own']
 tx, tz, ty, tlog, tleaf, tbio, th = T['x'], T['z'], T['y'], T['log'], T['leaf'], T['bio'], T['h']
 LN = np.array(names, dtype=object); BN = np.array(bnames, dtype=object)
 KINDS = {
-    '엘프소형': dict(own=2, logs=('dark_oak_log',), tlogs=('dark_oak_log',), leaf='dark_oak_leaves', bio=['forest'], hq=(0.0, 1.0), vine=False, R=8),
     '엘프큰': dict(own=2, logs=('dark_oak_log', 'dark_oak_wood'), tlogs=('dark_oak_wood',), leaf='dark_oak_leaves', bio=['forest'], hq=(0.0, 0.25), vine=False, R=13),
     '늪': dict(own=12, logs=('oak_log', 'oak_wood'), tlogs=('oak_log', 'oak_wood'), leaf='oak_leaves', bio=['swamp'], hq=(0.0, 1.0), vine=True, R=8),
 }
@@ -104,21 +104,22 @@ for kind, c in KINDS.items():
             if got >= 6: break
     found.sort(key=lambda t: t['높이'])
     OUT[kind] = found
+    print(kind, '후보', len(idx), '높이범위', float(lo), float(hi), '시도', tried, '틀', len(found), [(t['높이'], t['반지름'], t['잎'], t['덩굴']) for t in found], flush=True)
 # ---------------- 엘프 축소형: 엘프 큰 나무(높이 25–26)를 1/2로 줄인다(2×2×2 칸 → 1칸) ----------------
-def shrink(t):
+def shrink(t, f=2):
     bl = t['블록']; R = 13
     xs = np.array([b[0] for b in bl]); ys = np.array([b[1] for b in bl]); zs = np.array([b[2] for b in bl])
     base = [(b[0], b[2]) for b in bl if b[1] == 0 and ('_wood' in b[3] or '_log' in b[3])]
     cx = int(np.floor(np.mean([a for a, _ in base]))); cz = int(np.floor(np.mean([b_ for _, b_ in base])))
     cells = {}
     for (x, y, z, k) in bl:
-        key = ((x-cx)//2, y//2, (z-cz)//2)
+        key = ((x-cx)//f, y//f, (z-cz)//f)
         cells.setdefault(key, []).append(k)
     out = []
     logc = {}
     for key, ks in cells.items():
         nlog = sum(1 for k in ks if ('_wood' in k or '_log' in k)); nleaf = sum(1 for k in ks if 'leaves' in k)
-        if nlog >= 2: logc[key] = max(set(k for k in ks if ('_wood' in k or '_log' in k)), key=ks.count)
+        if nlog >= (2 if f == 2 else 3): logc[key] = max(set(k for k in ks if ('_wood' in k or '_log' in k)), key=ks.count)
     # 줄기: 밑동(y=0)에서 이어진 것만
     import itertools
     keep = set(); front = [k for k in logc if k[1] == 0 and abs(k[0]) <= 1 and abs(k[2]) <= 1]
@@ -135,15 +136,15 @@ def shrink(t):
     for key, ks in cells.items():
         if key in keep: continue
         nleaf = sum(1 for k in ks if 'leaves' in k)
-        if nleaf >= 3:
+        if nleaf >= (3 if f == 2 else 9):
             lk = max(set(k for k in ks if 'leaves' in k), key=ks.count)
             if min(abs(key[0]-a)+abs(key[1]-b_)+abs(key[2]-c_) for (a, b_, c_) in keep) <= 5: out.append([key[0], key[1], key[2], lk])
     ext = [max(abs(b[0]), abs(b[2])) for b in out]
     return dict(위치=t['위치'], 원본높이=t['높이'], 높이=max(b[1] for b in out)+1, 반지름=int(max(ext)), 통나무=sum(1 for b in out if 'leaves' not in b[3]),
-                잎=sum(1 for b in out if 'leaves' in b[3]), 덩굴=0, 줄기종류='dark_oak_wood(1/2 축소)', 블록=out)
-sh = [s_ for s_ in (shrink(t) for t in OUT.pop('엘프큰')) if s_ is not None]
+                잎=sum(1 for b in out if 'leaves' in b[3]), 덩굴=0, 줄기종류=f'dark_oak_wood(1/{f} 축소)', 블록=out)
+big = OUT.pop('엘프큰')
+sh = [s_ for s_ in (shrink(t, f) for f in (2, 3) for t in big) if s_ is not None and s_['잎'] >= 30]
 sh.sort(key=lambda t: t['높이'])
 OUT['엘프축소'] = sh
 print('엘프축소', len(sh), [(t['높이'], t['반지름'], t['통나무'], t['잎']) for t in sh])
-    print(kind, '후보', len(idx), '높이범위', float(lo), float(hi), '시도', tried, '틀', len(found), [(t['높이'], t['반지름'], t['잎'], t['덩굴']) for t in found], flush=True)
 (ED/'03-2B2_나무틀.json').write_text(json.dumps(OUT, ensure_ascii=False), encoding='utf8')
