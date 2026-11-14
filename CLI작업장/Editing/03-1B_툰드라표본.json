@@ -1,0 +1,328 @@
+{
+ "설명": "툰드라 본체(owner 4, 보존 마스크 칸 제외) 청크 표본(리전마다 청크 하나 걸러)",
+ "청크": 1371,
+ "겉면열": 344745,
+ "겉면비율": {
+  "snow_block": 71.9,
+  "stone": 9.0,
+  "andesite": 7.95,
+  "grass_block": 6.03,
+  "gravel": 1.44,
+  "coarse_dirt": 1.13,
+  "tuff": 0.91,
+  "packed_ice": 0.86,
+  "dirt_path": 0.44,
+  "ice": 0.32,
+  "stone_bricks": 0.01,
+  "dirt": 0.01,
+  "cracked_stone_bricks": 0.0,
+  "polished_andesite": 0.0,
+  "blue_ice": 0.0,
+  "cobblestone": 0.0
+ },
+ "덮개비율": {
+  "air": 99.04,
+  "snow[1]": 0.44,
+  "short_grass": 0.25,
+  "spruce_leaves": 0.15,
+  "spruce_log": 0.06,
+  "oak_leaves": 0.02,
+  "stripped_spruce_log": 0.02,
+  "dandelion": 0.01,
+  "dark_oak_log": 0.01,
+  "oak_log": 0.0,
+  "fern": 0.0
+ },
+ "바이옴": {
+  "minecraft:snowy_plains": 13333,
+  "minecraft:frozen_peaks": 3160,
+  "minecraft:snowy_taiga": 2568,
+  "minecraft:windswept_hills": 1228,
+  "minecraft:taiga": 1184,
+  "minecraft:frozen_river": 463
+ },
+ "높이대별바이옴": {
+  "100-119": {
+   "minecraft:snowy_plains": 7768,
+   "minecraft:snowy_taiga": 219,
+   "minecraft:windswept_hills": 237,
+   "minecraft:taiga": 59
+  },
+  "120-139": {
+   "minecraft:snowy_plains": 1210,
+   "minecraft:windswept_hills": 28,
+   "minecraft:taiga": 26
+  },
+  "140-159": {
+   "minecraft:snowy_plains": 1778,
+   "minecraft:frozen_peaks": 303,
+   "minecraft:taiga": 27,
+   "minecraft:windswept_hills": 4
+  },
+  "160-179": {
+   "minecraft:frozen_peaks": 1680,
+   "minecraft:snowy_plains": 156,
+   "minecraft:windswept_hills": 24,
+   "minecraft:taiga": 11
+  },
+  "180-199": {
+   "minecraft:frozen_peaks": 771,
+   "minecraft:snowy_plains": 24,
+   "minecraft:windswept_hills": 35,
+   "minecraft:taiga": 27
+  },
+  "200-219": {
+   "minecraft:frozen_peaks": 398
+  },
+  "220-239": {
+   "minecraft:frozen_peaks": 8
+  },
+  "60-79": {
+   "minecraft:snowy_plains": 483,
+   "minecraft:frozen_river": 463,
+   "minecraft:snowy_taiga": 198,
+   "minecraft:taiga": 445,
+   "minecraft:windswept_hills": 131
+  },
+  "80-99": {
+   "minecraft:snowy_plains": 1914,
+   "minecraft:snowy_taiga": 2151,
+   "minecraft:taiga": 589,
+   "minecraft:windswept_hills": 769
+  }
+ },
+ "나무": {
+  "그루": 249,
+  "밀도_그루per1000칸": 0.72,
+  "종류": {
+   "stripped_spruce_log": 35,
+   "spruce_log": 189,
+   "dark_oak_log": 23,
+   "oak_log": 2
+  },
+  "가문비줄기높이_p10_33_50_66_90": [
+   6,
+   8,
+   9,
+   11,
+   13
+  ],
+  "굵은줄기비율": 0.0,
+  "크기경계": [
+   8.0,
+   11.0
+  ]
+ },
+ "틀요약": [
+  {
+   "크기": "작음",
+   "위치": [
+    4455,
+    101,
+    1017
+   ],
+   "줄기": 8,
+   "굵은줄기": false,
+   "높이": 9,
+   "반지름": 4,
+   "통나무": 8,
+   "잎": 93
+  },
+  {
+   "크기": "작음",
+   "위치": [
+    4398,
+    83,
+    1264
+   ],
+   "줄기": 8,
+   "굵은줄기": false,
+   "높이": 8,
+   "반지름": 3,
+   "통나무": 8,
+   "잎": 84
+  },
+  {
+   "크기": "작음",
+   "위치": [
+    3694,
+    87,
+    1175
+   ],
+   "줄기": 7,
+   "굵은줄기": false,
+   "높이": 7,
+   "반지름": 3,
+   "통나무": 7,
+   "잎": 55
+  },
+  {
+   "크기": "작음",
+   "위치": [
+    4387,
+    87,
+    1247
+   ],
+   "줄기": 4,
+   "굵은줄기": false,
+   "높이": 4,
+   "반지름": 2,
+   "통나무": 4,
+   "잎": 23
+  },
+  {
+   "크기": "작음",
+   "위치": [
+    4167,
+    93,
+    1239
+   ],
+   "줄기": 6,
+   "굵은줄기": false,
+   "높이": 6,
+   "반지름": 2,
+   "통나무": 6,
+   "잎": 42
+  },
+  {
+   "크기": "중간",
+   "위치": [
+    4003,
+    104,
+    820
+   ],
+   "줄기": 9,
+   "굵은줄기": false,
+   "높이": 10,
+   "반지름": 5,
+   "통나무": 9,
+   "잎": 181
+  },
+  {
+   "크기": "중간",
+   "위치": [
+    4268,
+    105,
+    738
+   ],
+   "줄기": 11,
+   "굵은줄기": false,
+   "높이": 12,
+   "반지름": 5,
+   "통나무": 11,
+   "잎": 253
+  },
+  {
+   "크기": "중간",
+   "위치": [
+    4096,
+    92,
+    1210
+   ],
+   "줄기": 10,
+   "굵은줄기": false,
+   "높이": 10,
+   "반지름": 3,
+   "통나무": 10,
+   "잎": 117
+  },
+  {
+   "크기": "중간",
+   "위치": [
+    4139,
+    113,
+    1033
+   ],
+   "줄기": 11,
+   "굵은줄기": false,
+   "높이": 12,
+   "반지름": 4,
+   "통나무": 11,
+   "잎": 177
+  },
+  {
+   "크기": "중간",
+   "위치": [
+    3649,
+    85,
+    1143
+   ],
+   "줄기": 10,
+   "굵은줄기": false,
+   "높이": 10,
+   "반지름": 3,
+   "통나무": 10,
+   "잎": 120
+  },
+  {
+   "크기": "큼",
+   "위치": [
+    3914,
+    103,
+    634
+   ],
+   "줄기": 12,
+   "굵은줄기": false,
+   "높이": 13,
+   "반지름": 5,
+   "통나무": 12,
+   "잎": 253
+  },
+  {
+   "크기": "큼",
+   "위치": [
+    4078,
+    109,
+    959
+   ],
+   "줄기": 12,
+   "굵은줄기": false,
+   "높이": 13,
+   "반지름": 5,
+   "통나무": 12,
+   "잎": 253
+  },
+  {
+   "크기": "큼",
+   "위치": [
+    3973,
+    93,
+    1141
+   ],
+   "줄기": 13,
+   "굵은줄기": false,
+   "높이": 14,
+   "반지름": 6,
+   "통나무": 13,
+   "잎": 425
+  },
+  {
+   "크기": "큼",
+   "위치": [
+    3621,
+    96,
+    965
+   ],
+   "줄기": 12,
+   "굵은줄기": false,
+   "높이": 13,
+   "반지름": 5,
+   "통나무": 12,
+   "잎": 253
+  },
+  {
+   "크기": "큼",
+   "위치": [
+    3813,
+    87,
+    1121
+   ],
+   "줄기": 14,
+   "굵은줄기": false,
+   "높이": 15,
+   "반지름": 4,
+   "통나무": 14,
+   "잎": 181
+  }
+ ]
+}

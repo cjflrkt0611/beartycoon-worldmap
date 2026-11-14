@@ -1,0 +1,9 @@
+{
+  "trees": {
+    "planted": 7756,
+    "root_missing": 1
+  },
+  "unsupported_examples": [],
+  "old_wind_approach_path_cells_excluding_shared_final_roads": 16583,
+  "old_path_cells_still_path": 0
+}

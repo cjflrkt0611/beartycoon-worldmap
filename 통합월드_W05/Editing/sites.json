@@ -1,0 +1,24 @@
+{
+  "castle": {
+    "origin_xz": [
+      4200,
+      450
+    ],
+    "baseline_definition": "TN01 성벽 축간 184×107",
+    "before_area": 19688,
+    "reserved_area": 39376,
+    "ratio": 2,
+    "mask": "castle_reserve.npy",
+    "physical_grading": "기존 설원 지반 이용; 추가 건물 없음"
+  },
+  "academy": {
+    "baseline_area": 4171,
+    "reference_expanded_area": 20858,
+    "ratio": 5.000719251977943,
+    "center_xz": [
+      1787,
+      4428
+    ],
+    "status": "기존 확대 지반 활용; 본관과 탑 구성은 미확정 제안이며 시공하지 않음"
+  }
+}

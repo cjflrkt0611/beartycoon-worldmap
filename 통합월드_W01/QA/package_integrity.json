@@ -1,0 +1,20 @@
+{
+  "packages": [
+    {
+      "file": "BearTycoon_W01_Play_6000.zip",
+      "bytes": 120465048,
+      "sha256": "27876e3ace4cb877c98efc05c4cc0f1b6be21eeb7cdc3ede6cee7d7f60d8e030",
+      "files": 158,
+      "crc_all_members": "PASS",
+      "folder_structure": "PASS"
+    },
+    {
+      "file": "BearTycoon_W01_Editing.zip",
+      "bytes": 395943789,
+      "sha256": "558292cfbb7186c957f4ee914bc0b3432205ffbeccaa88246b9d07819e91bf04",
+      "files": 624,
+      "crc_all_members": "PASS",
+      "folder_structure": "PASS"
+    }
+  ]
+}

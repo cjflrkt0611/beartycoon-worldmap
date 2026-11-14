@@ -1,0 +1,1 @@
+The Java harness uses the official Minecraft26.2 server JAR and declared dependency JARs, Java25. It loads settings,76sample chunks and checks serialized block collision shapes at2,891walking samples. No server or graphical client is started. Usage: java -cp <harness-and-Minecraft-classpath> ValidateLoad26 <world-folder> <WorldPainter/collision_samples.csv>.

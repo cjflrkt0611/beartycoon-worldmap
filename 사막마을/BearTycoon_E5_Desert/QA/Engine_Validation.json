@@ -1,0 +1,9 @@
+{
+  "minecraft_version": "26.2",
+  "world_load": true,
+  "chunks": 20736,
+  "collision_samples": 5200,
+  "collision_failures": 0,
+  "full_server_tick_test": false,
+  "manual_client_test": false
+}

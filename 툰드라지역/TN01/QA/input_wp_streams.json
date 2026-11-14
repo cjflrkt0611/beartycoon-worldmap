@@ -1,0 +1,30 @@
+{
+  "v11": {
+    "path": "로비마을\\v11\\WorldPainter\\BearTycoon_A_v11.world",
+    "stream_HEADER": "aced0005",
+    "embedded_ids": [
+      "BearTycoon_A_v11t"
+    ]
+  },
+  "BearTycoon_F6_Alola": {
+    "path": "바다마을\\BearTycoon_F6_Alola\\WorldPainter\\BearTycoon_F6_Alola.world",
+    "stream_HEADER": "aced0005",
+    "embedded_ids": [
+      "BearTycoon_F6_Alolat"
+    ]
+  },
+  "BearTycoon_B3_Wind": {
+    "path": "바람마을\\BearTycoon_B3_Wind\\WorldPainter\\BearTycoon_B3_Wind.world",
+    "stream_HEADER": "aced0005",
+    "embedded_ids": [
+      "BearTycoon_B3_Windt"
+    ]
+  },
+  "BearTycoon_E5_Desert": {
+    "path": "사막마을\\BearTycoon_E5_Desert\\WorldPainter\\BearTycoon_E5_Desert.world",
+    "stream_HEADER": "aced0005",
+    "embedded_ids": [
+      "BearTycoon_E5_Desertt"
+    ]
+  }
+}

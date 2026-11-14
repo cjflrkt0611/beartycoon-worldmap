@@ -1,0 +1,32 @@
+[
+  {
+    "path": "로비마을\\v11\\WorldPainter\\BearTycoon_A_v11.world",
+    "bytes": 361831,
+    "sha256": "1847e19edc16016a126b6a9af31221a21cc72b80d69e73dd4082dd01dba3f227",
+    "status": "gzip complete; Java serialization aced0005"
+  },
+  {
+    "path": "바다마을\\BearTycoon_F6_Alola\\WorldPainter\\BearTycoon_F6_Alola.world",
+    "bytes": 330936,
+    "sha256": "2c0c9de8fec0385530ccdc3a7c6a341ae466401749c4a1d9642cef72c8012366",
+    "status": "gzip complete; Java serialization aced0005"
+  },
+  {
+    "path": "바람마을\\BearTycoon_B3_Wind\\WorldPainter\\BearTycoon_B3_Wind.world",
+    "bytes": 90848,
+    "sha256": "dfb3ce5a932fe9f77eec7d19e359dff1e9d703f071bd6857e6ec97b7b4fab80a",
+    "status": "DAMAGED: Compressed file ended before the end-of-stream marker was reached"
+  },
+  {
+    "path": "사막마을\\BearTycoon_E5_Desert\\WorldPainter\\BearTycoon_E5_Desert.world",
+    "bytes": 774286,
+    "sha256": "1542f16cd9c832c36ff2c1c9762fcae89607a302adf0f4293053433902a7a860",
+    "status": "gzip complete; Java serialization aced0005"
+  },
+  {
+    "path": "툰드라지역\\TN01\\WorldPainter\\BearTycoon_TN01_Tundra.world",
+    "bytes": 411526,
+    "sha256": "8ac0eeac69669680a1bf6058b616ec4993e5bfeaff103c715827c048f5f2c696",
+    "status": "gzip complete; Java serialization aced0005"
+  }
+]

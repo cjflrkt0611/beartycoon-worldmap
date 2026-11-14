@@ -1,0 +1,111 @@
+[
+  {
+    "Name": "minecraft:air"
+  },
+  {
+    "Name": "minecraft:bedrock"
+  },
+  {
+    "Name": "minecraft:deepslate"
+  },
+  {
+    "Name": "minecraft:stone"
+  },
+  {
+    "Name": "minecraft:dirt"
+  },
+  {
+    "Name": "minecraft:grass_block",
+    "Properties": {
+      "snowy": "false"
+    }
+  },
+  {
+    "Name": "minecraft:short_grass"
+  },
+  {
+    "Name": "minecraft:oak_log",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:oak_leaves",
+    "Properties": {
+      "distance": "1",
+      "persistent": "true",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:andesite"
+  },
+  {
+    "Name": "minecraft:coarse_dirt"
+  },
+  {
+    "Name": "minecraft:dirt_path"
+  },
+  {
+    "Name": "minecraft:stone_brick_stairs",
+    "Properties": {
+      "facing": "east",
+      "half": "bottom",
+      "shape": "straight",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:stone_brick_stairs",
+    "Properties": {
+      "facing": "west",
+      "half": "bottom",
+      "shape": "straight",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:stone_brick_stairs",
+    "Properties": {
+      "facing": "south",
+      "half": "bottom",
+      "shape": "straight",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:stone_brick_stairs",
+    "Properties": {
+      "facing": "north",
+      "half": "bottom",
+      "shape": "straight",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:spruce_planks"
+  },
+  {
+    "Name": "minecraft:spruce_slab",
+    "Properties": {
+      "type": "bottom",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:spruce_fence",
+    "Properties": {
+      "east": "true",
+      "west": "true",
+      "north": "true",
+      "south": "true",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:spruce_log",
+    "Properties": {
+      "axis": "x"
+    }
+  }
+]

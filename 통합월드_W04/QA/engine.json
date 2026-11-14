@@ -1,0 +1,8 @@
+{
+  "save": "W04",
+  "version": "26.2",
+  "world_load": true,
+  "collision": "15082 FAILURES 0",
+  "client_walk": false,
+  "live_fluid_ticks": false
+}

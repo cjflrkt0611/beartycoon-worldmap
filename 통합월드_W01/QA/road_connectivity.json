@@ -1,0 +1,273 @@
+{
+  "road_columns": 138358,
+  "test": "8-neighbor geometry connectivity with <=1 block floor step; collision samples separately checked in engine",
+  "routes": [
+    {
+      "route": "로비 서문–엘프 남쪽 통나무 다리",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          2156,
+          3494
+        ],
+        [
+          1389,
+          3320
+        ]
+      ]
+    },
+    {
+      "route": "로비 서문–황혼 기존 길",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          2156,
+          3494
+        ],
+        [
+          2613,
+          1658
+        ]
+      ]
+    },
+    {
+      "route": "로비 북동문–툰드라 남서 접근로",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          3826,
+          2564
+        ],
+        [
+          3700,
+          1293
+        ]
+      ]
+    },
+    {
+      "route": "툰드라–바람 기존 계곡 접근로",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          3700,
+          1293
+        ],
+        [
+          4364,
+          2554
+        ]
+      ]
+    },
+    {
+      "route": "화산 기존 길–엘프 북쪽 통나무 다리",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          1014,
+          1461
+        ],
+        [
+          1560,
+          2720
+        ]
+      ]
+    },
+    {
+      "route": "로비 서문–쌍둥이산 기존 동쪽 진입로",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          2156,
+          3494
+        ],
+        [
+          2010,
+          3951
+        ]
+      ]
+    },
+    {
+      "route": "엘프–쌍둥이산 기존 서쪽 진입로",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          1389,
+          3320
+        ],
+        [
+          1585,
+          3952
+        ]
+      ]
+    },
+    {
+      "route": "중앙 산록–학원 기존 석교 동쪽 길",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          2240,
+          3992
+        ],
+        [
+          1992,
+          4430
+        ]
+      ]
+    },
+    {
+      "route": "로비 북동문–중앙 석교 서안",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          3826,
+          2564
+        ],
+        [
+          3880,
+          2760
+        ]
+      ]
+    },
+    {
+      "route": "중앙 석교–사막 북서 기존 진입로",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          4130,
+          2760
+        ],
+        [
+          4221,
+          2775
+        ]
+      ]
+    },
+    {
+      "route": "중앙 석교 X축",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          3880,
+          2760
+        ],
+        [
+          4130,
+          2760
+        ]
+      ]
+    },
+    {
+      "route": "포니 기존 남서 길–새 상륙점",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          5088,
+          4480
+        ],
+        [
+          5059,
+          4453
+        ]
+      ]
+    },
+    {
+      "route": "멜레멜레 기존 길–새 해안 연결",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          5381,
+          5190
+        ],
+        [
+          5380,
+          5182
+        ]
+      ]
+    },
+    {
+      "route": "아칼라 기존 만 동편 길–상륙점",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          4665,
+          5384
+        ],
+        [
+          4698,
+          5360
+        ]
+      ]
+    },
+    {
+      "route": "버려진 섬 신규 북쪽 상륙로",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          3950,
+          5320
+        ],
+        [
+          3939,
+          5221
+        ]
+      ]
+    },
+    {
+      "route": "학원 안뜰 연결",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          1792,
+          4422
+        ],
+        [
+          1879,
+          4430
+        ]
+      ]
+    },
+    {
+      "route": "학원 안뜰 연결",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          1750,
+          4466
+        ],
+        [
+          1792,
+          4430
+        ]
+      ]
+    },
+    {
+      "route": "학원 안뜰 연결",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          1840,
+          4461
+        ],
+        [
+          1840,
+          4430
+        ]
+      ]
+    },
+    {
+      "route": "로비 서문–남부 항구",
+      "continuous_via_road_mask_max_step_1": true,
+      "endpoints_xz": [
+        [
+          2156,
+          3494
+        ],
+        [
+          3450,
+          4270
+        ]
+      ]
+    }
+  ],
+  "failures": 0
+}

@@ -1,0 +1,712 @@
+{
+  "islands": [
+    {
+      "name": "포니 F7",
+      "center_xz": [
+        4590,
+        4568
+      ],
+      "component": 39,
+      "ground_area": 191248,
+      "separate_from_mainland": true
+    },
+    {
+      "name": "멜레멜레 F7",
+      "center_xz": [
+        4014,
+        4340
+      ],
+      "component": 35,
+      "ground_area": 150935,
+      "separate_from_mainland": true
+    },
+    {
+      "name": "아칼라 F7",
+      "center_xz": [
+        3386,
+        4178
+      ],
+      "component": 34,
+      "ground_area": 138325,
+      "separate_from_mainland": true
+    },
+    {
+      "name": "버려진 섬 F7",
+      "center_xz": [
+        2814,
+        4390
+      ],
+      "component": 36,
+      "ground_area": 139861,
+      "separate_from_mainland": true
+    }
+  ],
+  "four_distinct_land_components": true,
+  "melemele_flower_block_counts": {
+    "sunflower": 16494
+  },
+  "sunflower_lower_halves": 8247,
+  "sunflower_support_or_pair_errors": 0,
+  "visibility_render_distance_chunks": 20,
+  "visibility_method": "保存 상면 높이와 수관의 직선 가림 분석; 복잡한 형상 및 클라이언트 시야 미검증",
+  "visibility_samples": [
+    {
+      "eye_xyz": [
+        3826.5,
+        76.62,
+        2564.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 245.18,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3851.5,
+        75.62,
+        2570.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 221.05,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3877.5,
+        81.62,
+        2556.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 193.66,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3899.5,
+        87.62,
+        2542.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 171.01,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3923.5,
+        85.62,
+        2529.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 147.41,
+      "visible_heightfield": true
+    },
+    {
+      "eye_xyz": [
+        3951.5,
+        80.62,
+        2532.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 119.27,
+      "visible_heightfield": true
+    },
+    {
+      "eye_xyz": [
+        3980.5,
+        74.62,
+        2538.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 90.02,
+      "visible_heightfield": true
+    },
+    {
+      "eye_xyz": [
+        4009.5,
+        73.62,
+        2540.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 61.0,
+      "visible_heightfield": true
+    },
+    {
+      "eye_xyz": [
+        4039.5,
+        73.62,
+        2540.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 31.0,
+      "visible_heightfield": true
+    },
+    {
+      "eye_xyz": [
+        4129.5,
+        73.62,
+        2540.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 59.0,
+      "visible_heightfield": true
+    },
+    {
+      "eye_xyz": [
+        4158.5,
+        73.62,
+        2542.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 88.02,
+      "visible_heightfield": true
+    },
+    {
+      "eye_xyz": [
+        4185.5,
+        77.62,
+        2552.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 115.62,
+      "visible_heightfield": true
+    },
+    {
+      "eye_xyz": [
+        4209.5,
+        80.62,
+        2564.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 141.06,
+      "visible_heightfield": true
+    },
+    {
+      "eye_xyz": [
+        4237.5,
+        81.62,
+        2574.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 170.43,
+      "visible_heightfield": true
+    },
+    {
+      "eye_xyz": [
+        4266.5,
+        83.62,
+        2573.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 198.76,
+      "visible_heightfield": true
+    },
+    {
+      "eye_xyz": [
+        4293.5,
+        82.62,
+        2565.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 224.4,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        4319.5,
+        75.62,
+        2556.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 249.51,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        4348.5,
+        74.62,
+        2554.5
+      ],
+      "target": "북동 강다리",
+      "target_xz": [
+        4070,
+        2540
+      ],
+      "distance": 278.35,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        2924.5,
+        71.62,
+        3761.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 309.56,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        2953.5,
+        69.62,
+        3760.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 280.61,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        2977.5,
+        69.62,
+        3753.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 256.04,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3002.5,
+        69.62,
+        3745.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 230.49,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3026.5,
+        71.62,
+        3734.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 206.04,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3052.5,
+        72.62,
+        3726.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 180.04,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3080.5,
+        72.62,
+        3730.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 152.0,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3104.5,
+        71.62,
+        3738.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 128.25,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3130.5,
+        71.62,
+        3746.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 103.25,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3154.5,
+        72.62,
+        3756.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 82.22,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3182.5,
+        74.62,
+        3763.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 59.91,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3211.5,
+        75.62,
+        3759.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 35.81,
+      "visible_heightfield": true
+    },
+    {
+      "eye_xyz": [
+        3267.5,
+        72.62,
+        3749.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 39.82,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3293.5,
+        71.62,
+        3754.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 65.55,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3320.5,
+        71.62,
+        3762.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 93.64,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3344.5,
+        72.62,
+        3770.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 118.93,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3368.5,
+        69.62,
+        3779.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 144.56,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3393.5,
+        66.62,
+        3789.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 171.47,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3421.5,
+        67.62,
+        3796.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 200.19,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3446.5,
+        69.62,
+        3803.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 226.11,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3134.5,
+        175.62,
+        3436.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 309.9,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3119.5,
+        174.62,
+        3457.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 295.46,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3105.5,
+        172.62,
+        3478.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 282.19,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3091.5,
+        171.62,
+        3500.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 269.78,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3078.5,
+        172.62,
+        3526.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 255.6,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3077.5,
+        174.62,
+        3552.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 236.03,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3083.5,
+        176.62,
+        3578.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 212.85,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3076.5,
+        175.62,
+        3606.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 199.28,
+      "visible_heightfield": false
+    },
+    {
+      "eye_xyz": [
+        3061.5,
+        175.62,
+        3626.5
+      ],
+      "target": "남부 창고터",
+      "target_xz": [
+        3232,
+        3730
+      ],
+      "distance": 200.14,
+      "visible_heightfield": false
+    }
+  ]
+}

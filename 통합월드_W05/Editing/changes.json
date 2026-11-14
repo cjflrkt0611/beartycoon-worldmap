@@ -1,0 +1,135 @@
+[
+  {
+    "name": "화산 회복림",
+    "bbox_xz": [
+      1550,
+      1400,
+      2099,
+      2229
+    ],
+    "columns": 86610,
+    "height_range": [
+      65,
+      113
+    ],
+    "area_before": 86610,
+    "area_after": 86610,
+    "boundary": "Editing/transition_mask.npy nonzero cells",
+    "reason": "지형 흐름에 맞춘 군락형 재질 전이; 수계·길·외벽 제외",
+    "kind": "수정",
+    "elevation_change": 0
+  },
+  {
+    "name": "황혼 한랭림",
+    "bbox_xz": [
+      3000,
+      1050,
+      3669,
+      1509
+    ],
+    "columns": 28189,
+    "height_range": [
+      76,
+      258
+    ],
+    "area_before": 28189,
+    "area_after": 28189,
+    "boundary": "Editing/transition_mask.npy nonzero cells",
+    "reason": "지형 흐름에 맞춘 군락형 재질 전이; 수계·길·외벽 제외",
+    "kind": "수정",
+    "elevation_change": 0
+  },
+  {
+    "name": "툰드라 암릉 고개",
+    "bbox_xz": [
+      4040,
+      1280,
+      4449,
+      1859
+    ],
+    "columns": 63277,
+    "height_range": [
+      68,
+      217
+    ],
+    "area_before": 63277,
+    "area_after": 63277,
+    "boundary": "Editing/transition_mask.npy nonzero cells",
+    "reason": "지형 흐름에 맞춘 군락형 재질 전이; 수계·길·외벽 제외",
+    "kind": "수정",
+    "elevation_change": 0
+  },
+  {
+    "name": "로비 서쪽 산록",
+    "bbox_xz": [
+      1710,
+      2570,
+      2139,
+      3239
+    ],
+    "columns": 24188,
+    "height_range": [
+      65,
+      80
+    ],
+    "area_before": 24188,
+    "area_after": 24188,
+    "boundary": "Editing/transition_mask.npy nonzero cells",
+    "reason": "지형 흐름에 맞춘 군락형 재질 전이; 수계·길·외벽 제외",
+    "kind": "수정",
+    "elevation_change": 0
+  },
+  {
+    "name": "사막 건조 구릉",
+    "bbox_xz": [
+      4110,
+      2540,
+      4549,
+      2819
+    ],
+    "columns": 40292,
+    "height_range": [
+      65,
+      84
+    ],
+    "area_before": 40292,
+    "area_after": 40292,
+    "boundary": "Editing/transition_mask.npy nonzero cells",
+    "reason": "지형 흐름에 맞춘 군락형 재질 전이; 수계·길·외벽 제외",
+    "kind": "수정",
+    "elevation_change": 0
+  },
+  {
+    "name": "엘프 습윤 산록",
+    "bbox_xz": [
+      1050,
+      3430,
+      1479,
+      3989
+    ],
+    "columns": 42841,
+    "height_range": [
+      65,
+      79
+    ],
+    "area_before": 42841,
+    "area_after": 42841,
+    "boundary": "Editing/transition_mask.npy nonzero cells",
+    "reason": "지형 흐름에 맞춘 군락형 재질 전이; 수계·길·외벽 제외",
+    "kind": "수정",
+    "elevation_change": 0
+  },
+  {
+    "name": "멜레멜레 꽃 정리",
+    "bbox_xz": [
+      3707,
+      4066,
+      4289,
+      4589
+    ],
+    "columns": 3,
+    "reason": "해바라기 정원의 타 꽃 3개 제거",
+    "kind": "수정",
+    "elevation_change": 0
+  }
+]

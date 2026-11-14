@@ -1,0 +1,255 @@
+[
+  {
+    "Name": "minecraft:air"
+  },
+  {
+    "Name": "minecraft:bedrock"
+  },
+  {
+    "Name": "minecraft:deepslate"
+  },
+  {
+    "Name": "minecraft:stone"
+  },
+  {
+    "Name": "minecraft:dirt"
+  },
+  {
+    "Name": "minecraft:grass_block",
+    "Properties": {
+      "snowy": "true"
+    }
+  },
+  {
+    "Name": "minecraft:snow",
+    "Properties": {
+      "layers": "1"
+    }
+  },
+  {
+    "Name": "minecraft:spruce_log",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:spruce_leaves",
+    "Properties": {
+      "persistent": "true",
+      "distance": "1",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:oak_leaves",
+    "Properties": {
+      "persistent": "true",
+      "distance": "1",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:oak_log",
+    "Properties": {
+      "axis": "x"
+    }
+  },
+  {
+    "Name": "minecraft:oak_log",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:oak_log",
+    "Properties": {
+      "axis": "z"
+    }
+  },
+  {
+    "Name": "minecraft:dark_oak_log",
+    "Properties": {
+      "axis": "x"
+    }
+  },
+  {
+    "Name": "minecraft:dark_oak_log",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:dark_oak_log",
+    "Properties": {
+      "axis": "z"
+    }
+  },
+  {
+    "Name": "minecraft:grass_block",
+    "Properties": {
+      "snowy": "false"
+    }
+  },
+  {
+    "Name": "minecraft:short_grass"
+  },
+  {
+    "Name": "minecraft:fern"
+  },
+  {
+    "Name": "minecraft:leaf_litter",
+    "Properties": {
+      "facing": "north",
+      "segment_amount": "3"
+    }
+  },
+  {
+    "Name": "minecraft:azure_bluet"
+  },
+  {
+    "Name": "minecraft:andesite"
+  },
+  {
+    "Name": "minecraft:short_dry_grass"
+  },
+  {
+    "Name": "minecraft:tall_dry_grass"
+  },
+  {
+    "Name": "minecraft:tuff"
+  },
+  {
+    "Name": "minecraft:firefly_bush"
+  },
+  {
+    "Name": "minecraft:water",
+    "Properties": {
+      "level": "0"
+    }
+  },
+  {
+    "Name": "minecraft:clay"
+  },
+  {
+    "Name": "minecraft:gravel"
+  },
+  {
+    "Name": "minecraft:sugar_cane",
+    "Properties": {
+      "age": "0"
+    }
+  },
+  {
+    "Name": "minecraft:blackstone"
+  },
+  {
+    "Name": "minecraft:basalt",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:obsidian"
+  },
+  {
+    "Name": "minecraft:stone_bricks"
+  },
+  {
+    "Name": "minecraft:mossy_stone_bricks"
+  },
+  {
+    "Name": "minecraft:spruce_planks"
+  },
+  {
+    "Name": "minecraft:deepslate_tile_slab",
+    "Properties": {
+      "type": "bottom",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:deepslate_tiles"
+  },
+  {
+    "Name": "minecraft:deepslate_tile_stairs",
+    "Properties": {
+      "facing": "east",
+      "half": "bottom",
+      "shape": "straight",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:deepslate_tile_stairs",
+    "Properties": {
+      "facing": "west",
+      "half": "bottom",
+      "shape": "straight",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:dark_oak_slab",
+    "Properties": {
+      "type": "top",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:dirt_path"
+  },
+  {
+    "Name": "minecraft:stripped_spruce_log",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:dark_oak_planks"
+  },
+  {
+    "Name": "minecraft:stone_brick_stairs",
+    "Properties": {
+      "facing": "north",
+      "half": "bottom",
+      "shape": "straight",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:spruce_fence",
+    "Properties": {
+      "waterlogged": "false",
+      "east": "true",
+      "west": "true",
+      "north": "false",
+      "south": "false"
+    }
+  },
+  {
+    "Name": "minecraft:spruce_fence",
+    "Properties": {
+      "waterlogged": "false",
+      "east": "false",
+      "west": "false",
+      "north": "true",
+      "south": "true"
+    }
+  },
+  {
+    "Name": "minecraft:chiseled_stone_bricks"
+  },
+  {
+    "Name": "minecraft:spruce_log",
+    "Properties": {
+      "axis": "x"
+    }
+  },
+  {
+    "Name": "minecraft:lantern",
+    "Properties": {
+      "hanging": "true",
+      "waterlogged": "false"
+    }
+  }
+]

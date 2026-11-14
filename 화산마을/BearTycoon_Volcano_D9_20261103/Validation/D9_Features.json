@@ -1,0 +1,30 @@
+{
+  "systems": [
+    {
+      "id": 1,
+      "crater_to_lava_pool_connected": true,
+      "three_thermal_basins_connected": true,
+      "crater_lava_y": 80,
+      "max_relative_height": 21
+    },
+    {
+      "id": 2,
+      "crater_to_lava_pool_connected": true,
+      "three_thermal_basins_connected": true,
+      "crater_lava_y": 90,
+      "max_relative_height": 27
+    },
+    {
+      "id": 3,
+      "crater_to_lava_pool_connected": true,
+      "three_thermal_basins_connected": true,
+      "crater_lava_y": 80,
+      "max_relative_height": 24
+    }
+  ],
+  "level_caves": 4,
+  "continuous_sulfur_vents": 9,
+  "signal_smoke_vents": 9,
+  "fake_white_smoke_blocks_added": 0,
+  "manual_client_test": false
+}

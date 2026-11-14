@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "center_xz": [
+      1642,
+      1552
+    ],
+    "type": "existing buried rib fossil",
+    "bone_voxels": 39975
+  },
+  {
+    "id": 2,
+    "center_xz": [
+      720,
+      1550
+    ],
+    "length": 142,
+    "orientation_radians": 0.22,
+    "rib_pairs": 9,
+    "bone_voxels": 20015,
+    "buried_voxels": 9971
+  },
+  {
+    "id": 3,
+    "center_xz": [
+      1610,
+      770
+    ],
+    "length": 172,
+    "orientation_radians": -0.85,
+    "rib_pairs": 11,
+    "bone_voxels": 24528,
+    "buried_voxels": 12645
+  },
+  {
+    "id": 4,
+    "center_xz": [
+      650,
+      900
+    ],
+    "length": 126,
+    "orientation_radians": 0.91,
+    "rib_pairs": 8,
+    "bone_voxels": 17694,
+    "buried_voxels": 8806
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "target_percent": [
+    97,
+    2,
+    1
+  ],
+  "actual_percent": [
+    97.00033221076492,
+    1.9997785261567123,
+    0.9998892630783561
+  ],
+  "counts": [
+    1481089,
+    148912,
+    3070,
+    1535
+  ],
+  "nonflat_pairs": 153517,
+  "flat_percent_all": 90.60831784540127,
+  "all_pairs": 1634606,
+  "upper_columns": 818942,
+  "changed_columns": 119208,
+  "max_height_displacement": 4,
+  "road_height_changes": 0,
+  "pond_height_changes": 0,
+  "exterior_height_changes": 0,
+  "optimization_calls": 470,
+  "parameters": [
+    -2.2145291562539153,
+    -2.19902342708681
+  ],
+  "target_game": "26.2",
+  "source_format": "org.pepsoft.anvil.26.1",
+  "client_test": false,
+  "checks": {
+    "missing_chunks": 0,
+    "upper_columns_verified": 818942,
+    "dirt_path_blocks_verified": 1609,
+    "saved_worldpainter_height_error": 0.0
+  }
+}

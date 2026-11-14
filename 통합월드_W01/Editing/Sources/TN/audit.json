@@ -1,0 +1,112 @@
+{
+  "code": "TN",
+  "source": "툰드라지역/TN01/Minecraft/BearTycoon_TN01_Tundra",
+  "canvas_xz": [
+    1280,
+    1024
+  ],
+  "chunks": 5120,
+  "chunk_versions": {
+    "4903": 5120
+  },
+  "level": {
+    "Data": {
+      "difficulty_settings": {
+        "difficulty": "normal",
+        "locked": 0
+      },
+      "BorderCenterZ": 0.0,
+      "hardcore": 0,
+      "BorderSizeLerpTime": 0,
+      "GameType": 1,
+      "BorderCenterX": 0.0,
+      "version": 19133,
+      "BorderSafeZone": 5.0,
+      "BorderWarningBlocks": 5.0,
+      "BorderDamagePerBlock": 0.20000000298023224,
+      "BorderWarningTime": 15.0,
+      "LastPlayed": 1793726917054,
+      "BonusChest": 0,
+      "spawn": {
+        "pos": [
+          307,
+          111,
+          600
+        ],
+        "dimension": "minecraft:overworld",
+        "yaw": -86.0,
+        "pitch": 0.0
+      },
+      "BorderSizeLerpTarget": 60000000.0,
+      "Version": {
+        "Snapshot": 0,
+        "Series": "main",
+        "Id": 4903,
+        "Name": "26.2"
+      },
+      "DayTime": 6000,
+      "LevelName": "BearTycoon_TN01_Tundra",
+      "BorderSize": 60000000.0,
+      "DataVersion": 4903,
+      "allowCommands": 1,
+      "MapHeight": 320
+    }
+  },
+  "ground_y": [
+    62,
+    248
+  ],
+  "top_y": [
+    62,
+    248
+  ],
+  "fluid_y": [
+    61,
+    61
+  ],
+  "block_counts": {
+    "air": 262706521,
+    "bedrock": 1310720,
+    "deepslate": 82575360,
+    "stone": 153223360,
+    "andesite": 1440763,
+    "snow_block": 875909,
+    "spruce_leaves": 121052,
+    "tuff": 126637,
+    "snow": 6265,
+    "spruce_log": 5627,
+    "stripped_spruce_log": 1821,
+    "dark_oak_log": 538,
+    "packed_ice": 27906,
+    "gravel": 33522,
+    "ice": 15365,
+    "water": 73276,
+    "dirt_path": 17804,
+    "dirt": 511064,
+    "stone_bricks": 47992,
+    "polished_andesite": 5364,
+    "cracked_stone_bricks": 7498,
+    "tuff_bricks": 11816,
+    "cobblestone": 4606,
+    "stone_brick_slab": 84,
+    "mossy_stone_bricks": 3946,
+    "coarse_dirt": 23415,
+    "grass_block": 128811,
+    "oak_log": 118,
+    "oak_leaves": 8168,
+    "spruce_stairs": 368,
+    "spruce_planks": 768,
+    "chiseled_stone_bricks": 16
+  },
+  "block_entities": 0,
+  "fluid_ticks": 0,
+  "palette_states": 37,
+  "source_region_sha256": {
+    "r.0.0.mca": "e971d7bafed8dc6e9893b023bfbe00b1ed3d813d5389a3e33b80ed81d4c57c4d",
+    "r.0.1.mca": "fc6da5c9dbe5253f4634a9e70544269396d179798fcc5450b49b04d86e0c4b4b",
+    "r.1.0.mca": "7fbf0464a40ae216e227af9acbdbf3fc18ae009d9bd67bdfb84a2eba3cd1be25",
+    "r.1.1.mca": "f0c75658f5ee476f82a573d548e0ddadb56922144206a08dc32b31886b2f701d",
+    "r.2.0.mca": "633fe0522fb95100b73df9f1721346a71f9bab4a9f473614ad48e6cc81464f47",
+    "r.2.1.mca": "a6c809a2c2f2d9826e01b6ab35bc73595fa3605a67b2a07f7fc2ecced28ab0d4"
+  }
+}

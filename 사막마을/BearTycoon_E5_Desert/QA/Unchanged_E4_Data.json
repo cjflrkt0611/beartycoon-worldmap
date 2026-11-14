@@ -1,0 +1,14 @@
+{
+  "terrain_data.npz": {
+    "sha256": "2c9ac3606083439929933a1a37894d314c068140466c67cd731945c917656fa5",
+    "identical_to_E4": true
+  },
+  "pyramids.json": {
+    "sha256": "d81dcb3c1cc1a2ea113a58b7eca3cea9a17bee39fac56f712b22d48fb63c1590",
+    "identical_to_E4": true
+  },
+  "giant_cacti.json": {
+    "sha256": "b6009080aabb2ab4f2927281aa270c472e1d0294ba52c15a92555aaa366cab83",
+    "identical_to_E4": true
+  }
+}

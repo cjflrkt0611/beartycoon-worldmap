@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(//c/Users/처리/Desktop/베어타이쿤 월드맵/통합월드_W07/**)",
+      "Edit(//c/Users/처리/Desktop/베어타이쿤 월드맵/통합월드_W05/**)",
+      "Edit(//c/Users/처리/Desktop/베어타이쿤 월드맵/제작프롬프트/**)",
+      "Edit(//c/Users/처리/Desktop/베어타이쿤 월드맵/BearTycoon_*.md)",
+      "Bash(attrib:*)",
+      "Bash(icacls:*)",
+      "PowerShell(attrib:*)",
+      "PowerShell(icacls:*)",
+      "PowerShell(Set-ItemProperty:*)",
+      "PowerShell(Set-Acl:*)",
+      "PowerShell(Copy-Item:*)",
+      "PowerShell(Move-Item:*)",
+      "PowerShell(Remove-Item:*)",
+      "PowerShell(robocopy:*)"
+    ]
+  }
+}

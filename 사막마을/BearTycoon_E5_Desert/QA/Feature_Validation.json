@@ -1,0 +1,74 @@
+{
+  "canvas": [
+    2304,
+    2304
+  ],
+  "pyramid_count": 2,
+  "pyramid_linear_ratio": [
+    0.6011904761904762,
+    0.5972222222222222
+  ],
+  "navigation": [
+    {
+      "goal": "P1",
+      "connected": true
+    },
+    {
+      "goal": "P2",
+      "connected": true
+    },
+    {
+      "goal": "ARCH1",
+      "connected": true
+    },
+    {
+      "goal": "ARCH2",
+      "connected": true
+    },
+    {
+      "goal": "FOSSIL_VIEW",
+      "connected": true
+    },
+    {
+      "goal": "FOSSIL2",
+      "connected": true
+    },
+    {
+      "goal": "FOSSIL3",
+      "connected": true
+    },
+    {
+      "goal": "FOSSIL4",
+      "connected": true
+    }
+  ],
+  "arch_checks": [
+    {
+      "id": 1,
+      "all_added_components_grounded_or_wall_attached": true,
+      "under_arch_air_connects_to_sky": true,
+      "walk_goal_xz": [
+        1829,
+        1132
+      ]
+    },
+    {
+      "id": 2,
+      "all_added_components_grounded_or_wall_attached": true,
+      "under_arch_air_connects_to_sky": true,
+      "walk_goal_xz": [
+        1230,
+        1767
+      ]
+    }
+  ],
+  "collision_samples": 5200,
+  "invalid_cacti": [],
+  "mild_step_percent": [
+    97.00310730453162,
+    2.0268458493036166,
+    0.970046846164766
+  ],
+  "mild_steps_above3": 0,
+  "old_small_height_patch_algorithm_removed": true
+}

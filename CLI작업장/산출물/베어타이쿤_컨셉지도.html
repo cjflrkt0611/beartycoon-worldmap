@@ -1,0 +1,273 @@
+<title>베어타이쿤 컨셉 월드맵</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap">
+<style>
+/* 레이아웃: 큰 지도 + 오른쪽 지역 카드(좁으면 아래로). 깊은 바다색 한 가지 톤으로 고정한 게임 지도 화면 */
+:root{
+  --ink:#0c1d29; --ink-2:#13293a; --line:#2a4558;
+  --text:#eef3f0; --muted:#9db3bb; --gold:#e9b949; --gold-soft:#e9b94933;
+  --display:"Jua","Gowun Dodum","Malgun Gothic",sans-serif;
+  --body:"Gowun Dodum","Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+  color-scheme:dark;
+}
+body{background:var(--ink);color:var(--text);font-family:var(--body);font-size:15px;line-height:1.6}
+.page{max-width:1500px;margin:0 auto;padding-block:20px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 24px;margin-bottom:16px}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(28px,4vw,44px);line-height:1.1;margin:0;letter-spacing:.01em;text-wrap:balance}
+h1 span{color:var(--gold)}
+.lede{margin:6px 0 0;color:var(--muted);max-width:62ch}
+.meta{font-size:13px;color:var(--muted);text-align:right}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:20px;align-items:start}
+.mapbox{background:var(--ink-2);border:1px solid var(--line);border-radius:6px;overflow:hidden;min-width:0}
+svg#map{display:block;width:100%;height:auto;max-width:100%}
+.region{cursor:pointer;transition:filter .15s}
+.region:hover{filter:brightness(1.15)}
+.region.sel{stroke:var(--gold);stroke-width:34}
+.rlabel{cursor:pointer}
+.rlabel:focus{outline:none}
+.rlabel:focus-visible text{fill:var(--gold)}
+aside{display:flex;flex-direction:column;gap:14px;min-width:0}
+.card{background:var(--ink-2);border:1px solid var(--line);border-radius:6px;padding:18px 18px 16px}
+.card h2{font-family:var(--display);font-weight:400;font-size:30px;margin:0;line-height:1.15}
+.motif{display:inline-block;margin-top:6px;font-size:13px;color:var(--ink);background:var(--gold);padding:2px 9px;border-radius:3px}
+.card p{margin:12px 0 0}
+.card h3{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:16px 0 6px;font-weight:400}
+.marks{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.marks li{border:1px solid var(--line);padding:2px 9px;border-radius:3px;font-size:13.5px}
+.status{margin-top:14px;font-size:13.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px}
+.picker{display:flex;flex-wrap:wrap;gap:6px}
+.picker button{font:inherit;font-size:13.5px;color:var(--text);background:transparent;border:1px solid var(--line);border-radius:3px;padding:4px 10px;cursor:pointer}
+.picker button:hover{border-color:var(--gold)}
+.picker button[aria-pressed="true"]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.picker button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px;font-size:13px;color:var(--muted)}
+.legend div{display:flex;align-items:center;gap:8px}
+.sw{width:26px;height:0;border-top:4px solid}
+.foot{margin-top:14px;font-size:12.5px;color:var(--muted)}
+@media (max-width:960px){.wrap{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.region{transition:none}}
+</style>
+
+<div class="page">
+  <header>
+    <div>
+      <h1>베어타이쿤 <span>컨셉 월드맵</span></h1>
+      <p class="lede">『야생의 숨결』의 열린 필드를 뼈대로, 『엘든 링』의 길목 보스와 원경 실루엣을 더한 6,000×6,000 생활 RPG 월드. 지역을 누르면 컨셉과 랜드마크가 나옵니다.</p>
+    </div>
+    <div class="meta">설정집 기준 · W07 2단계 3차 완료본<br>북쪽 −Z · 동쪽 +X · 해수면 Y63</div>
+  </header>
+
+  <div class="wrap">
+    <div class="mapbox"><svg id="map" viewBox="0 0 6000 6000" role="img" aria-label="베어타이쿤 월드 컨셉 지도"></svg></div>
+    <aside>
+      <div class="card" id="card" aria-live="polite"></div>
+      <div class="card">
+        <div class="picker" id="picker" role="group" aria-label="지역 선택"></div>
+      </div>
+      <div class="card">
+        <div class="legend">
+          <div><span class="sw" style="border-color:#f3e6c4;border-top-style:dashed"></span>주 동선(개념)</div>
+          <div><span class="sw" style="border-color:#6fb6e0"></span>본류·지류</div>
+          <div><span class="sw" style="border-color:#ffffff99;border-top-style:dotted;border-top-width:6px"></span>북부 설산(예정)</div>
+          <div><span class="sw" style="border-color:#c9a36b"></span>축 정렬 다리</div>
+        </div>
+        <p class="foot">랜드마크 위치는 설정집·W07 기록의 실측 좌표를 따르고, 모양과 크기는 컨셉 표현입니다. 실제 지형은 실측 월드맵을 보세요.</p>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<script>
+(()=>{
+const NS='http://www.w3.org/2000/svg';
+const svg=document.getElementById('map');
+function rng(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function smooth(p){const n=p.length;let d=`M${p[0][0].toFixed(0)} ${p[0][1].toFixed(0)}`;
+  for(let i=0;i<n;i++){const a=p[(i-1+n)%n],b=p[i],c=p[(i+1)%n],e=p[(i+2)%n];
+    d+=` C${(b[0]+(c[0]-a[0])/6).toFixed(0)} ${(b[1]+(c[1]-a[1])/6).toFixed(0)} ${(c[0]-(e[0]-b[0])/6).toFixed(0)} ${(c[1]-(e[1]-b[1])/6).toFixed(0)} ${c[0].toFixed(0)} ${c[1].toFixed(0)}`}
+  return d+'Z'}
+function openPath(p){let d=`M${p[0][0]} ${p[0][1]}`;for(let i=1;i<p.length;i++){const a=p[Math.max(0,i-2)],b=p[i-1],c=p[i],e=p[Math.min(p.length-1,i+1)];
+  d+=` C${(b[0]+(c[0]-a[0])/6).toFixed(0)} ${(b[1]+(c[1]-a[1])/6).toFixed(0)} ${(c[0]-(e[0]-b[0])/6).toFixed(0)} ${(c[1]-(e[1]-b[1])/6).toFixed(0)} ${c[0]} ${c[1]}`}return d}
+function blob(cx,cy,rx,ry,seed,n=16,j=.13){const r=rng(seed),p=[];for(let i=0;i<n;i++){const t=i/n*Math.PI*2,k=1+(r()-.5)*2*j;p.push([cx+Math.cos(t)*rx*k,cy+Math.sin(t)*ry*k])}return smooth(p)}
+
+/* ---------- 데이터 ---------- */
+const COAST=[[300,300],[700,190],[1300,240],[1900,480],[2400,780],[2900,640],[3450,340],[3720,150],[4300,140],[4900,240],[5320,440],[5720,820],[5860,1500],[5900,2400],[5950,3000],[5940,3800],[5800,4230],[5300,4460],[4600,4400],[4200,4120],[3500,4060],[2900,4060],[2620,4300],[2480,4800],[2280,5120],[1900,5320],[1500,5300],[1280,5000],[1080,4500],[700,4000],[310,3200],[240,2400],[190,1600],[160,800]];
+const ISLES=[{x:3076,y:4437,rx:230,ry:200,s:11},{x:3717,y:4431,rx:220,ry:210,s:12},{x:3117,y:5086,rx:270,ry:220,s:13},{x:3822,y:5065,rx:240,ry:200,s:14}];
+const R={
+ lobby:{name:'로비마을',motif:'야생의 숨결 · 시작의 대지',c:'#a8c46a',shape:[3030,3150,620,400,3],lab:[3030,3060],
+  text:'주변보다 약 100블록 높은 잔디 고원 위의 스폰. 외벽과 연못이 있고, 고원 절벽에서 산록 구릉을 지나 열린 초지로 내려가며 월드 전체가 한눈에 들어온다. 모든 주 동선이 로비를 관통한다.',
+  marks:['스폰 고원','외벽','고원 연못','서쪽 주 진입로','북동 보조 진입로'],status:'고원·외벽 평탄화 금지. 입구 앞 급경사만 국소 보정.'},
+ volcano:{name:'화산마을',motif:'데스마운틴',c:'#5d4b47',shape:[1080,1120,860,820,4],lab:[1080,1420],
+  text:'월드 북서쪽을 차지하는 활화산. 분화구에서 용암 폭포와 흐름이 내려오고, 사면 곳곳에 미니화산 3기와 유황온천, 균열, 폐허, 언덕 동굴, 고사목과 버려진 레일이 있다.',
+  marks:['활화산 분화구','용암 폭포','미니화산 3','유황온천 3묶음','언덕 동굴 4','폐레일'],status:'본체·미니화산 형태 확정. 온천은 미니화산에서 떼어 아칼라 3층 호수처럼 계단식 웅덩이로 재구성.'},
+ twilight:{name:'황혼의 숲',motif:'단풍 산 · 운석 낙하',c:'#c96b3c',shape:[2760,1270,640,560,5],lab:[2700,1080],
+  text:'운석이 떨어진 자리에 생긴 단풍 숲. 숲 한가운데 최대 수심 32의 운석호가 있고 물속에 운석이 잠겨 있다. 호숫가 사당과 마른 충돌구 두 곳, 흩어진 운석 잔해가 기원을 말해 준다.',
+  marks:['운석호 (수심 32)','수중 운석','호숫가 사당','마른 충돌구 2','운석 잔해'],status:'독립 수계. 화산·엘프와는 고사목 전이대로 이어진다.'},
+ tundra:{name:'툰드라',motif:'거인의 설원',c:'#e9eff4',shape:[4150,720,640,520,6],lab:[4130,880],
+  text:'설원과 산군, 결빙 협곡과 석교. 북동쪽 안쪽에 일곱 탑의 버려진 성채가 서 있고, 하늘에서 떨어져 땅에 비스듬히 꽂힌 듯한 거대 얼음 칼날 8개가 설원을 가른다. 그중 하나는 강변에서 절벽 위로 걸어 오르는 통로다.',
+  marks:['7탑 성채','거대 얼음 칼날 8','결빙 협곡','석교','북부 산맥 (최고 Y307)'],status:'북부 산맥이 남동쪽으로 바람 NW 고원까지 이어지고, 끝에서 다리로 연결된다.'},
+ wind:{name:'바람마을',motif:'우링위안 · 공기의 사원',c:'#b8b0a0',shape:[5000,1850,640,560,7],lab:[5100,1330],
+  text:'구름 위로 솟은 사암 고원 마을. 중앙 고원(Y242)을 부속 고원 다섯이 둘러싸고, 축에 맞춘 직선 다리 6개가 고원 사이를 잇는다.',
+  marks:['중앙 고원 Y242','NW 고원 Y236','SE 고원 Y224','W 고원 Y218','S 고원 Y212','직선 다리 6'],status:'진입로는 남서(W 고원)와 남동(SE 고원) 두 곳. 절벽 사다리에 휴식참을 엇갈려 둔다.'},
+ elf:{name:'엘프마을',motif:'코로그 숲 · 오래된 고목',c:'#3f6a3b',shape:[960,2850,660,700,8],lab:[900,2700],
+  text:'짙은 참나무 숲 한가운데 아주 오래된 고목이 서 있다. 언덕과 거대 버섯, 쓰러진 통나무 사이로 하나로 모인 호수가 있고, 호수에서 나온 강이 남쪽으로 흐르다 두 갈래로 갈라진다.',
+  marks:['오래된 고목','엘프 호수','거대 버섯','쓰러진 통나무','통나무 다리 2'],status:'고목은 현 상태 유지. 강 분기점은 통나무 다리로 건넌다.'},
+ desert:{name:'사막마을',motif:'악지 협곡 · 피라미드',c:'#e3c587',shape:[4950,3550,820,640,9],lab:[4950,3900],
+  text:'악지(Badlands)처럼 층이 진 테라코타 외벽이 사막을 둥글게 감싼다. 안쪽에는 큰 피라미드와 작은 피라미드, 침식 아치 둘, 모래언덕과 갈비뼈 화석 넷이 흩어져 있다.',
+  marks:['큰 피라미드','작은 피라미드','침식 아치 2','모래언덕 2','갈비뼈 화석 4','북서 진입로'],status:'외벽 바깥 바닥은 단색 테라코타. 사막 입구 진입로는 4단계에서 수정.'},
+ twin:{name:'쌍둥이산',motif:'쌍둥이 산 · 사토리 산',c:'#8d9188',shape:[1790,3790,280,230,10],lab:[1560,3530],
+  text:'두 봉우리 사이 협곡이 엘프마을과 늪지대를 잇는 길목이다. 협곡 한가운데를 넓힌 약 100×100 분지에 산 속 고대 제단 같은 보스 전장이 있고, 바닥의 룬 문양을 물길이 해자처럼 두른다. 동봉 중턱에는 벚꽃 한 그루와 작은 연못이 있다.',
+  marks:['서봉 Y246','동봉 Y235','보스 분지 · 룬 제단','사토리 벚꽃 연못','서봉 동굴 분기'],status:'등반로는 산허리를 감아 평균 1:6 이하로 완화. 분지 출입은 북·남 두 통로뿐.'},
+ swamp:{name:'늪지대 · 마술학원',motif:'엘든 링 · 레아 루카리아',c:'#5c7a5a',shape:[1830,4480,520,430,11],lab:[1830,4840],
+  text:'얕은 늪과 진흙 바닥, 둔덕을 잇는 석교와 오두막, 무너진 폐허. 그 한가운데 수면보다 14블록 높은 100×100 부지에 마술학원이 들어선다.',
+  marks:['마술학원 부지 100×100','석교','폐허','오두막','둔덕 군락'],status:'물:마른 땅 약 45:55, 수심 대부분 1–2. 학원 건물은 아직 없음.'},
+ sea:{name:'바다마을',motif:'알로라',c:'#6fb2c9',shape:null,lab:[3410,4170],
+  text:'네 섬이 둥근 사각형으로 모인 섬 생활권. 섬 사이는 보트로 약 25초이고, 각 섬의 입구는 가운데 해역을 향한다. 가운데 해역은 앞으로 인공 구조물이 들어설 자리로 비워 두었다.',
+  marks:['버려진 섬 · 언덕 3, 폐허','아칼라 · 3층 호수','멜레멜레 · 꽃 화원','포니 · 붉은 협곡','중앙 해역 (예정지)'],status:'포니는 썬·문의 포니섬을 기반으로 협곡 + 잔디 고원으로 리메이크.'},
+ north:{name:'북부 설산',motif:'예정 · 3단계',c:'#ffffff',shape:null,lab:[2300,330],
+  text:'화산 북쪽, 황혼 북쪽, 툰드라, 바람 북부를 하나의 설산 띠로 잇는다. 급절벽 없이 큰 사면으로 완만하게 오르고, 바람 NW 고원과 북쪽 고원이 설산 능선에서 만난다.',
+  marks:['설산 능선','완만한 대사면','NW 고원 연결'],status:'03-1 북부 설산 설계 단계. 아직 월드에 적용되지 않았다.'}
+};
+const ORDER=['lobby','volcano','twilight','tundra','wind','elf','desert','twin','swamp','sea','north'];
+
+/* ---------- 아이콘 (단위 좌표 약 ±60) ---------- */
+const I={
+ volcano:'<path d="M-80 46 L-26 -40 L26 -40 L80 46Z" fill="#33292a"/><path d="M-80 46 L-26 -40 L-6 -40 L-30 46Z" fill="#4a3c3b"/><path d="M-26 -40 L26 -40 L16 -30 L6 -12 L-4 -28 L-16 -32Z" fill="#ff7a1a"/><path d="M4 -30 Q-8 4 10 46" stroke="#ff8f2e" stroke-width="9" fill="none"/><path d="M-14 -34 Q-30 0 -22 46" stroke="#ff5a14" stroke-width="6" fill="none"/><circle cx="-4" cy="-62" r="14" fill="#6b6260" opacity=".8"/><circle cx="14" cy="-80" r="18" fill="#7c7472" opacity=".7"/><circle cx="2" cy="-104" r="22" fill="#8d8583" opacity=".55"/>',
+ mini:'<path d="M-46 30 L-14 -22 L14 -22 L46 30Z" fill="#3b302f"/><path d="M-14 -22 L14 -22 L4 -10 L-6 -18Z" fill="#ff7a1a"/><circle cx="4" cy="-40" r="10" fill="#7c7472" opacity=".7"/>',
+ spring:'<ellipse rx="44" ry="22" fill="#5fd0c4" stroke="#f1e3a3" stroke-width="8"/><path d="M-14 -24 q-8 -14 0 -28 q8 -14 0 -28 M12 -24 q-8 -14 0 -28 q8 -14 0 -28" stroke="#f5f0e0" stroke-width="5" fill="none" opacity=".8"/>',
+ lake:'<ellipse rx="60" ry="40" fill="#3f8fc4" stroke="#bfe3f2" stroke-width="7"/>',
+ meteor:'<ellipse rx="78" ry="54" fill="#2f78b0" stroke="#bfe3f2" stroke-width="8"/><circle cx="6" cy="2" r="18" fill="#3a2f3a"/><circle cx="6" cy="2" r="30" fill="none" stroke="#c9a4ff" stroke-width="5" opacity=".7"/>',
+ shrine:'<rect x="-18" y="-6" width="36" height="34" fill="#7a3b2a"/><path d="M-38 -6 L0 -36 L38 -6Z" fill="#b8452c"/><rect x="-6" y="10" width="12" height="18" fill="#2a1a14"/>',
+ crater:'<ellipse rx="54" ry="32" fill="#7b5a3c"/><ellipse rx="38" ry="20" cy="3" fill="#5a3f28"/>',
+ castle:'<rect x="-56" y="-16" width="112" height="56" fill="#cfd8de"/><rect x="-56" y="-16" width="112" height="56" fill="none" stroke="#5c6b77" stroke-width="5"/>'+[-62,-31,0,31,62].map((x,i)=>`<rect x="${x-10}" y="${-56-(i==2?24:0)}" width="20" height="${96+(i==2?24:0)}" fill="#e6edf1" stroke="#5c6b77" stroke-width="4"/><path d="M${x-14} ${-56-(i==2?24:0)} L${x} ${-80-(i==2?24:0)} L${x+14} ${-56-(i==2?24:0)}Z" fill="#4a6a8a"/>`).join('')+'<rect x="-8" y="16" width="16" height="24" fill="#3d4a55"/>',
+ shard:'<path d="M-14 40 L-4 -78 L18 -70 L22 40Z" fill="#a9dcf5" transform="rotate(28)"/><path d="M-4 -78 L4 40 L22 40 L18 -70Z" fill="#e8f7ff" transform="rotate(28)" opacity=".8"/><ellipse cx="0" cy="44" rx="34" ry="9" fill="#ffffff" opacity=".8"/>',
+ mesa:'<path d="M-62 -10 L-50 46 L50 46 L62 -10Z" fill="#a39783"/><path d="M-62 -10 L-50 46 L-20 46 L-34 -10Z" fill="#8b806e"/><ellipse cy="-10" rx="62" ry="22" fill="#7fa55a"/><ellipse cy="-14" rx="40" ry="12" fill="#93b96a"/>',
+ peak:'<path d="M-60 40 L0 -64 L60 40Z" fill="#7d837c"/><path d="M0 -64 L60 40 L20 40Z" fill="#5f655f"/><path d="M-20 -30 L0 -64 L20 -30 L8 -24 L0 -34 L-10 -22Z" fill="#f4f7f9"/>',
+ tree:'<rect x="-8" y="0" width="16" height="44" fill="#4a3220"/><circle cx="-26" cy="-6" r="30" fill="#2d5a2c"/><circle cx="24" cy="-8" r="30" fill="#2d5a2c"/><circle cy="-40" r="36" fill="#386b34"/><circle cx="-10" cy="-48" r="14" fill="#4f8a45"/>',
+ bigtree:'<path d="M-22 70 Q-10 20 -14 -10 L14 -10 Q10 20 24 70Z" fill="#5a3b22"/><path d="M-22 70 Q-40 74 -52 70 M24 70 Q42 74 54 70" stroke="#5a3b22" stroke-width="10" fill="none"/><circle cx="-50" cy="-26" r="46" fill="#244c26"/><circle cx="48" cy="-30" r="46" fill="#244c26"/><circle cy="-70" r="54" fill="#2f5f2e"/><circle cx="-20" cy="-84" r="20" fill="#4a8442"/><circle cx="30" cy="-46" r="16" fill="#4a8442"/>',
+ mushroom:'<rect x="-9" y="-4" width="18" height="40" fill="#efe6d2"/><path d="M-44 -2 Q0 -60 44 -2Z" fill="#c8402f"/><circle cx="-14" cy="-20" r="6" fill="#fff"/><circle cx="12" cy="-26" r="5" fill="#fff"/>',
+ flag:'<rect x="-4" y="-80" width="8" height="110" fill="#3a2a1c"/><path d="M4 -80 L64 -62 L4 -44Z" fill="#e9b949"/><ellipse cy="30" rx="34" ry="10" fill="#000" opacity=".2"/>',
+ pyramid:'<path d="M-90 50 L0 -70 L90 50Z" fill="#e2bf74"/><path d="M0 -70 L90 50 L20 50Z" fill="#c29a52"/><path d="M-60 10 L60 10 M-30 -30 L30 -30" stroke="#a9843f" stroke-width="4"/>',
+ arch:'<path d="M-56 40 L-56 -10 Q0 -70 56 -10 L56 40 L30 40 L30 0 Q0 -36 -30 0 L-30 40Z" fill="#c4743f"/><path d="M-56 10 L-30 10 M30 10 L56 10" stroke="#9c5530" stroke-width="5"/>',
+ fossil:'<path d="M-40 0 L40 0" stroke="#f3ead2" stroke-width="7"/>'+[-30,-15,0,15,30].map(x=>`<path d="M${x} 0 Q${x-12} -30 ${x+4} -40" stroke="#f3ead2" stroke-width="5" fill="none"/>`).join(''),
+ altar:'<circle r="62" fill="#9aa39a" stroke="#6fb6e0" stroke-width="14"/><circle r="44" fill="none" stroke="#5c645c" stroke-width="5" stroke-dasharray="10 7"/><path d="M0 -26 L0 26 M-22 -12 L0 4 L22 -12" stroke="#5c645c" stroke-width="6" fill="none"/>',
+ cherry:'<rect x="-6" y="0" width="12" height="30" fill="#5a3b22"/><circle cx="-18" cy="-8" r="22" fill="#f2a7c4"/><circle cx="18" cy="-10" r="22" fill="#f2a7c4"/><circle cy="-30" r="26" fill="#f7bfd5"/>',
+ academy:'<path d="M-40 60 L-40 -10 L40 -10 L40 60Z" fill="#6e6688"/><path d="M-16 -10 L-16 -110 L16 -110 L16 -10Z" fill="#857ca3"/><path d="M-24 -110 L0 -170 L24 -110Z" fill="#3d3660"/><path d="M-52 -10 L-40 -36 L40 -36 L52 -10Z" fill="#3d3660"/><circle cy="-130" r="40" fill="#b9a8ff" opacity=".25"/><rect x="-6" y="-90" width="12" height="20" fill="#e9d98a"/>',
+ ruins:'<rect x="-44" y="-30" width="18" height="70" fill="#b7b0a0"/><rect x="-6" y="-6" width="18" height="46" fill="#b7b0a0"/><rect x="30" y="-46" width="18" height="86" fill="#b7b0a0"/><path d="M30 -46 L48 -38 L48 -46Z" fill="#8a8476"/><rect x="-54" y="36" width="112" height="8" fill="#8a8476"/>',
+ terraces:'<path d="M-60 -30 Q-20 -60 40 -40 Q60 -24 30 -12 Q-20 -6 -60 -30Z" fill="#7ac0e6"/><path d="M-50 4 Q0 -18 54 0 Q60 16 20 22 Q-30 26 -50 4Z" fill="#5aa8d8"/><path d="M-40 38 Q10 22 60 38 Q50 54 0 54 Q-40 52 -40 38Z" fill="#3f8fc4"/><path d="M34 -14 L36 2 M2 22 L4 34" stroke="#ffffff" stroke-width="6"/>',
+ canyon:'<path d="M-60 -40 L-20 -10 L-40 20 L10 50 M20 -50 L0 0 L40 30" stroke="#b5502c" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M-60 -40 L-20 -10 L-40 20 L10 50" stroke="#e08a5a" stroke-width="5" fill="none"/>',
+ flowers:[['#f2a7c4',-30,-10],['#e2453c',0,-26],['#b69ae8',26,-6],['#f6d23a',-6,8],['#f2a7c4',30,22],['#e2453c',-30,24],['#f6d23a',12,-46],['#b69ae8',-44,-34]].map(([c,x,y])=>`<circle cx="${x}" cy="${y}" r="13" fill="${c}"/>`).join(''),
+ future:'<circle r="70" fill="none" stroke="#e9b949" stroke-width="7" stroke-dasharray="14 12"/><path d="M0 -24 L0 24 M-24 0 L24 0" stroke="#e9b949" stroke-width="7"/>',
+ bridge:'<rect x="-50" y="-8" width="100" height="16" fill="#c9a36b"/>'
+};
+const MARKS=[
+ // 화산
+ ['volcano','volcano',1080,1150,2.3,'활화산 분화구',0,150],
+ ['mini','volcano',560,720,1.5,'미니화산',0,90],['mini','volcano',1580,760,1.5,'',0,0],['mini','volcano',720,1650,1.5,'',0,0],
+ ['spring','volcano',1460,1520,1.6,'유황온천',0,110],['spring','volcano',1640,1380,1.1,'',0,0],['ruins','volcano',560,1250,1.4,'폐허',0,110],
+ // 황혼
+ ['meteor','twilight',2880,1500,2.2,'운석호',0,170],['shrine','twilight',3050,1430,1.5,'사당',90,10],['crater','twilight',2460,1150,1.6,'충돌구',0,100],['crater','twilight',3150,1080,1.3,'',0,0],
+ ['tree','twilight',2520,1440,1.1,'',0,0],['tree','twilight',2650,1650,1,'',0,0],['tree','twilight',3150,1650,1.1,'',0,0],['tree','twilight',2900,1180,1,'',0,0],
+ // 툰드라
+ ['castle','tundra',4470,590,2,'7탑 성채',0,170],['shard','tundra',4031,600,2.1,'거대 얼음 칼날',0,180],['shard','tundra',3728,355,1.3,'',0,0],['shard','tundra',3855,1008,1.4,'',0,0],['shard','tundra',4203,911,1.3,'',0,0],['shard','tundra',4296,392,1.1,'',0,0],['shard','tundra',4046,1079,1.2,'',0,0],
+ // 바람
+ ['mesa','wind',5044,1791,2.6,'중앙 Y242',0,170],['mesa','wind',4696,1491,1.9,'NW Y236',0,140],['mesa','wind',5420,1480,1.8,'',0,0],['mesa','wind',4489,1941,1.7,'W Y218',0,130],['mesa','wind',5067,2214,1.7,'S Y212',0,130],['mesa','wind',5427,2110,1.8,'SE Y224',0,140],
+ // 엘프
+ ['bigtree','elf',1040,2930,2.4,'오래된 고목',0,230],['lake','elf',1440,3120,2,'엘프 호수',0,130],['mushroom','elf',700,2550,1.6,'거대 버섯',0,110],['mushroom','elf',820,3300,1.2,'',0,0],
+ ['tree','elf',560,2900,1.2,'',0,0],['tree','elf',1300,2620,1.2,'',0,0],['tree','elf',740,3500,1.1,'',0,0],['tree','elf',1240,3420,1.1,'',0,0],['tree','elf',620,2200,1.1,'',0,0],
+ // 로비
+ ['flag','lobby',3000,3200,2.2,'스폰',0,120],['lake','lobby',3350,3215,1,'',0,0],
+ // 사막
+ ['pyramid','desert',4960,3480,2.6,'큰 피라미드',0,190],['pyramid','desert',5250,3420,1.5,'작은 피라미드',0,140],['arch','desert',4480,3330,1.6,'침식 아치',0,110],['arch','desert',5480,3720,1.5,'',0,0],
+ ['fossil','desert',4620,3760,1.5,'갈비뼈 화석',0,80],['fossil','desert',5280,3180,1.3,'',0,0],['fossil','desert',4640,3240,1.2,'',0,0],['fossil','desert',5340,3880,1.2,'',0,0],
+ // 쌍둥이산
+ ['peak','twin',1700,3720,2.1,'서봉 Y246',-170,-40],['peak','twin',1890,3740,1.9,'동봉 Y235',170,-40],['altar','twin',1785,3860,1.2,'보스 제단',0,110],['cherry','twin',1990,3900,1.2,'',0,0],
+ // 늪
+ ['academy','swamp',1800,4440,2,'마술학원',0,160],['ruins','swamp',1520,4300,1.2,'',0,0],['ruins','swamp',2100,4580,1,'',0,0],
+ // 바다
+ ['ruins','sea',3076,4430,1.5,'버려진 섬',0,150],['terraces','sea',3717,4420,1.9,'아칼라',0,150],['canyon','sea',3117,5080,2,'포니',0,170],['flowers','sea',3822,5060,1.7,'멜레멜레',0,150],['future','sea',3410,4700,1.3,'중앙 해역',0,130]
+];
+
+/* ---------- 그리기 ---------- */
+const parts=[];
+parts.push(`<defs>
+ <radialGradient id="ocean" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2a6688"/><stop offset=".7" stop-color="#1b4a68"/><stop offset="1" stop-color="#10324a"/></radialGradient>
+ <filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".0035" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="90"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="2"/><feColorMatrix values="0 0 0 0 .1  0 0 0 0 .08  0 0 0 0 .05  0 0 0 .5 0"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="40"/></filter>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#000" flood-opacity=".35"/></filter>
+</defs>`);
+parts.push('<rect width="6000" height="6000" fill="url(#ocean)"/>');
+// 물결
+const wr=rng(77);let waves='';for(let i=0;i<260;i++){const x=wr()*6000,y=wr()*6000,s=40+wr()*40;waves+=`M${x.toFixed(0)} ${y.toFixed(0)} q${s/2} ${-s/3} ${s} 0 q${s/2} ${s/3} ${s} 0 `}
+parts.push(`<path d="${waves}" stroke="#bfe3f2" stroke-width="8" fill="none" opacity=".18" stroke-linecap="round"/>`);
+// 얕은 바다 + 본토
+const coast=smooth(COAST);
+const isles=ISLES.map(s=>blob(s.x,s.y,s.rx,s.ry,s.s,12,.12));
+parts.push(`<g filter="url(#rough)"><g filter="url(#soft)" opacity=".55" fill="#7cc6dc">${[coast,...isles].map(d=>`<path d="${d}" stroke="#7cc6dc" stroke-width="260"/>`).join('')}</g>
+ ${[coast,...isles].map(d=>`<path d="${d}" fill="#e7d39a" stroke="#e7d39a" stroke-width="50"/>`).join('')}
+ ${[coast,...isles].map(d=>`<path d="${d}" fill="#7fa35a"/>`).join('')}</g>`);
+// 섬 색
+const ISC=['#86a45f','#80b06a','#9a7a4c','#8fb46a'];
+parts.push(`<g filter="url(#rough)">${ISLES.map((s,i)=>`<path d="${blob(s.x,s.y,s.rx*.82,s.ry*.8,s.s+40,12,.15)}" fill="${ISC[i]}" opacity=".9" class="region" data-id="sea"/>`).join('')}</g>`);
+// 북부 설산 (예정)
+parts.push(`<path d="${openPath([[350,330],[1000,250],[1700,420],[2300,640],[2900,520],[3500,330],[3900,250]])}" stroke="#ffffff" stroke-opacity=".28" stroke-width="230" fill="none" stroke-linecap="round" filter="url(#rough)" class="region" data-id="north"/>`);
+parts.push(`<path d="${openPath([[350,330],[1000,250],[1700,420],[2300,640],[2900,520],[3500,330],[3900,250]])}" stroke="#ffffff" stroke-opacity=".75" stroke-width="14" stroke-dasharray="4 36" stroke-linecap="round" fill="none" pointer-events="none"/>`);
+// 지역 덩어리
+parts.push('<g id="regions" filter="url(#rough)">'+ORDER.filter(k=>R[k].shape).map(k=>{const [x,y,rx,ry,s]=R[k].shape;return `<path class="region" data-id="${k}" d="${blob(x,y,rx,ry,s)}" fill="${R[k].c}" opacity=".93"/>`}).join('')+'</g>');
+// 사막 외벽, 늪 물웅덩이, 화산 용암 흐름
+parts.push(`<path d="${blob(4950,3550,780,600,9,16,.1)}" fill="none" stroke="#c4683a" stroke-width="90" filter="url(#rough)" pointer-events="none"/>`);
+const sr=rng(5);let pools='';for(let i=0;i<14;i++){const a=sr()*Math.PI*2,d=sr()*360;pools+=`<path d="${blob(1830+Math.cos(a)*d*1.2,4480+Math.sin(a)*d,60+sr()*90,40+sr()*60,i+90,9,.25)}"/>`}
+parts.push(`<g fill="#4f93b8" opacity=".85" filter="url(#rough)" pointer-events="none">${pools}</g>`);
+parts.push(`<g stroke="#ff7a1a" stroke-width="26" fill="none" stroke-linecap="round" opacity=".85" pointer-events="none" filter="url(#rough)"><path d="M1100 1100 Q1350 1050 1560 1100"/><path d="M1040 1170 Q900 1400 780 1560"/><path d="M1120 1180 Q1250 1450 1400 1700"/></g>`);
+// 강
+const RIV=[[[3780,1760],[3960,2100],[4000,2600],[4070,3100],[4100,3700],[4180,4120]],
+ [[1440,2560],[1450,2900],[1440,3150],[1460,3450]],
+ [[1460,3450],[1650,3650],[1785,3800],[1800,4150]],
+ [[1460,3450],[1250,3900],[1120,4350],[1130,4650]]];
+parts.push(`<g stroke="#6fb6e0" fill="none" stroke-linecap="round" pointer-events="none">${RIV.map((p,i)=>`<path d="${openPath(p)}" stroke-width="${i==0?60:34}"/>`).join('')}</g>`);
+parts.push(`<ellipse cx="3760" cy="1700" rx="120" ry="80" fill="#4f93b8" stroke="#bfe3f2" stroke-width="10" stroke-dasharray="20 14" pointer-events="none"/>`);
+// 툰드라 → 바람 산맥
+const ridge=[[4555,370],[4660,540],[4740,700],[4790,880],[4795,1040],[4775,1150]];
+parts.push(ridge.map(([x,y],i)=>`<g transform="translate(${x} ${y}) scale(${1.2+(i==2?.5:0)})" pointer-events="none">${I.peak}</g>`).join(''));
+parts.push(`<g transform="translate(4752 1305) rotate(90)" pointer-events="none">${I.bridge}</g>`);
+// 바람 다리
+const C=[5044,1791];
+parts.push(`<g stroke="#c9a36b" stroke-width="26" fill="none" pointer-events="none">${[[4696,1491],[5420,1480],[4489,1941],[5067,2214],[5427,2110]].map(([x,y])=>`<path d="M${C[0]} ${C[1]} L${x} ${C[1]} L${x} ${y}"/>`).join('')}</g>`);
+// 주 동선 (개념)
+const ROADS=[[[2316,3423],[2700,3250],[3000,3150],[3400,2900],[3795,2617]],
+ [[2316,3423],[2050,3300],[1950,3150]],[[1950,3150],[1700,2600],[1850,2150],[1950,2050]],[[1950,2050],[1750,1900],[1500,1700]],
+ [[1950,2050],[2400,2050],[2700,2000]],[[2700,2000],[2850,1700]],[[2700,2000],[3200,1800],[3550,1400],[4000,1150],[4300,800]],
+ [[1950,3150],[1600,3400],[1785,3780],[1800,4300]],[[3795,2617],[4000,2620],[4250,2550]],[[4250,2550],[4337,2098]],[[4250,2550],[4250,2950],[4221,2775]],[[4250,2550],[5335,2265]]];
+parts.push(`<g stroke="#f3e6c4" stroke-width="22" stroke-dasharray="50 34" fill="none" stroke-linecap="round" opacity=".9" pointer-events="none">${ROADS.map(p=>`<path d="${openPath(p)}"/>`).join('')}</g>`);
+// 랜드마크
+const ms=MARKS.slice().sort((a,b)=>a[3]-b[3]);
+parts.push('<g filter="url(#shadow)">'+ms.map(([ic,rg,x,y,s])=>`<g transform="translate(${x} ${y}) scale(${s})" class="mk" data-id="${rg}" pointer-events="none">${I[ic]}</g>`).join('')+'</g>');
+const lab=(x,y,t,size,fill='#fffbe8')=>`<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="middle" font-family="Jua, Gowun Dodum, sans-serif" stroke="#14232c" stroke-width="${size/6}" paint-order="stroke" stroke-linejoin="round">${t}</text>`;
+parts.push('<g pointer-events="none">'+MARKS.filter(m=>m[5]).map(([ic,rg,x,y,s,t,dx,dy])=>lab(x+dx,y+dy,t,64)).join('')+'</g>');
+// 지역 이름
+parts.push(ORDER.map(k=>{const [x,y]=R[k].lab;return `<g class="rlabel" data-id="${k}" tabindex="0" role="button" aria-label="${R[k].name}">${lab(x,y,R[k].name,k=='north'?100:150)}${lab(x,y+70,R[k].motif,56,'#e9b949')}</g>`}).join(''));
+// 나침반
+parts.push(`<g transform="translate(5560 5480)" pointer-events="none"><circle r="190" fill="#10324a" opacity=".6" stroke="#e9b949" stroke-width="8"/><path d="M0 -170 L36 0 L0 170 L-36 0Z" fill="#e9b949"/><path d="M0 -170 L36 0 L-36 0Z" fill="#fffbe8"/><path d="M-170 0 L0 -26 L170 0 L0 26Z" fill="#e9b949" opacity=".6"/>${lab(0,-210,'N',90)}</g>`);
+// 축척
+parts.push(`<g transform="translate(300 5700)" pointer-events="none"><rect width="1000" height="34" fill="#fffbe8"/><rect width="500" height="34" fill="#14232c"/><rect width="1000" height="34" fill="none" stroke="#fffbe8" stroke-width="6"/>${lab(500,-30,'1,000블록',70)}</g>`);
+parts.push('<rect width="6000" height="6000" filter="url(#grain)" opacity=".35" pointer-events="none"/>');
+svg.innerHTML=parts.join('');
+
+/* ---------- 상호작용 ---------- */
+const card=document.getElementById('card'),picker=document.getElementById('picker');
+picker.innerHTML=ORDER.map(k=>`<button type="button" id="pick-${k}" data-id="${k}">${R[k].name}</button>`).join('');
+function show(k){const r=R[k];
+  card.innerHTML=`<h2>${r.name}</h2><span class="motif">${r.motif}</span><p>${r.text}</p><h3>랜드마크</h3><ul class="marks">${r.marks.map(m=>`<li>${m}</li>`).join('')}</ul><div class="status">${r.status}</div>`;
+  svg.querySelectorAll('.region').forEach(e=>e.classList.toggle('sel',e.dataset.id===k));
+  picker.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===k));
+  try{localStorage.setItem('bt-region',k)}catch(e){}
+}
+svg.addEventListener('click',e=>{const t=e.target.closest('[data-id]');if(t)show(t.dataset.id)});
+svg.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.dataset.id){e.preventDefault();show(e.target.dataset.id)}});
+picker.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.id)});
+let start='lobby';try{const s=localStorage.getItem('bt-region');if(s&&R[s])start=s}catch(e){}
+show(start);
+})();
+</script>

@@ -1,0 +1,82 @@
+{
+  "chunks": 6144,
+  "compared_blocks": 503316480,
+  "checked_swamp_biome_cells": 5701632,
+  "mud_beds_checked": 443024,
+  "artificial_lily_blocks": 0,
+  "structures": [
+    {
+      "hut": [
+        196,
+        69,
+        988
+      ],
+      "door_clear": true
+    },
+    {
+      "hut": [
+        857,
+        69,
+        923
+      ],
+      "door_clear": true
+    },
+    {
+      "hollow_log": [
+        253,
+        68,
+        605
+      ],
+      "center_clear": true
+    },
+    {
+      "hollow_log": [
+        741,
+        72,
+        561
+      ],
+      "center_clear": true
+    },
+    {
+      "hollow_log": [
+        158,
+        68,
+        777
+      ],
+      "center_clear": true
+    },
+    {
+      "hollow_log": [
+        848,
+        74,
+        1082
+      ],
+      "center_clear": true
+    },
+    {
+      "hollow_log": [
+        373,
+        68,
+        1136
+      ],
+      "center_clear": true
+    },
+    {
+      "hollow_log": [
+        617,
+        69,
+        1051
+      ],
+      "center_clear": true
+    },
+    {
+      "hollow_log": [
+        769,
+        68,
+        715
+      ],
+      "center_clear": true
+    }
+  ],
+  "game_client_tested": false
+}

@@ -1,0 +1,114 @@
+{
+  "code": "TM",
+  "source": "늪지대/BearTycoon_TwinMarsh_03/exports/BearTycoon_TwinMarsh_04",
+  "canvas_xz": [
+    1024,
+    1536
+  ],
+  "chunks": 6144,
+  "chunk_versions": {
+    "4903": 6144
+  },
+  "level": {
+    "Data": {
+      "BorderCenterZ": 0.0,
+      "hardcore": 0,
+      "BorderSizeLerpTime": 0,
+      "GameType": 1,
+      "BorderCenterX": 0.0,
+      "version": 19133,
+      "BorderSafeZone": 5.0,
+      "BorderWarningBlocks": 5.0,
+      "BorderDamagePerBlock": 0.20000000298023224,
+      "BorderWarningTime": 15.0,
+      "LastPlayed": 1793093041593,
+      "spawn": {
+        "pos": [
+          644,
+          138,
+          278
+        ],
+        "dimension": "minecraft:overworld",
+        "yaw": 138.5763397216797,
+        "pitch": -7.0
+      },
+      "BorderSizeLerpTarget": 60000000.0,
+      "Version": {
+        "Snapshot": 0,
+        "Id": 4786,
+        "Name": "WorldPainter"
+      },
+      "LevelName": "BearTycoon - Twin Peaks & Marsh 04",
+      "BorderSize": 60000000.0,
+      "DataVersion": 4786,
+      "allowCommands": 1,
+      "MapHeight": 320,
+      "BonusChest": 0,
+      "difficulty_settings": {
+        "difficulty": "normal",
+        "locked": 0
+      },
+      "initialized": 1,
+      "DayTime": 2000
+    }
+  },
+  "ground_y": [
+    64,
+    246
+  ],
+  "top_y": [
+    65,
+    246
+  ],
+  "fluid_y": [
+    66,
+    137
+  ],
+  "block_counts": {
+    "air": 381923268,
+    "bedrock": 3145728,
+    "deepslate": 98828288,
+    "stone": 91402252,
+    "dirt": 2627597,
+    "grass_block": 868101,
+    "oak_leaves": 368444,
+    "oak_log": 25458,
+    "short_grass": 12205,
+    "andesite": 23310059,
+    "clay": 1742,
+    "water": 832935,
+    "mud": 608728,
+    "lily_pad": 863,
+    "fern": 8475,
+    "dark_oak_wood": 2726,
+    "moss_block": 256,
+    "mossy_cobblestone": 232,
+    "mossy_stone_bricks": 420,
+    "cracked_stone_bricks": 450,
+    "spruce_planks": 720,
+    "glass": 36,
+    "dark_oak_planks": 466,
+    "crafting_table": 2,
+    "hay_block": 2,
+    "glowstone": 2,
+    "pink_petals": 290,
+    "cherry_leaves": 3651,
+    "cherry_log": 122,
+    "dirt_path": 2952,
+    "stone_bricks": 2568,
+    "cobblestone": 738
+  },
+  "block_entities": 0,
+  "fluid_ticks": 0,
+  "palette_states": 34,
+  "source_region_sha256": {
+    "r.0.-1.mca": "43c760af55448d28f4f6a3ea80cc701149ef612a998395f1274723329d54c8d3",
+    "r.0.0.mca": "fd8a3e7004940fc7b0a3792e9fac33cde307284d7e4b6593d79e0878bab8cec9",
+    "r.0.1.mca": "d814532c6a4f0d952533e0a0ea1d4e6439a8ba7a70c9bbc406fef70faa6d4d66",
+    "r.0.2.mca": "bb1314af591d4aa16ca8caf2421a43f98e92e7c03dcc26e2dd01049b367e9151",
+    "r.1.-1.mca": "13de336d16aa24bad69b05f896d9df908db278093b079db296fe77c021f82e0f",
+    "r.1.0.mca": "f8b26b6b9aac6eaeb6c77733563eb66facc7fb91210debd4a31fb563a3a10097",
+    "r.1.1.mca": "76b0250d5e2d0ed487dc2a4920c346eb272753d4f6a4ee540f1461aa8c928959",
+    "r.1.2.mca": "5b03c1f0286e01f63e0e656a6a2728b91d540111ea7ceb77ada619c1f9f591c3"
+  }
+}

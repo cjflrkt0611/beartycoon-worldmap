@@ -1,0 +1,207 @@
+{
+  "unchanged_native_region_hashes": {
+    "A": 16,
+    "B": 16,
+    "C": 9,
+    "D": 16,
+    "E": 25,
+    "F": 9,
+    "T": 9,
+    "TN": 6,
+    "TM": 8
+  },
+  "true_native_cross_checks": [
+    {
+      "code": "D",
+      "name": "화산 D9",
+      "native_xyz": [
+        1016,
+        246,
+        1017
+      ],
+      "native_top": "minecraft:lava",
+      "W03_xyz": [
+        1096,
+        246,
+        1117
+      ],
+      "W03_top": "lava"
+    },
+    {
+      "code": "C",
+      "name": "엘프 C17",
+      "native_xyz": [
+        724,
+        253,
+        791
+      ],
+      "native_top": "minecraft:dark_oak_leaves",
+      "W03_xyz": [
+        1024,
+        253,
+        2891
+      ],
+      "W03_top": "dark_oak_leaves"
+    },
+    {
+      "code": "T",
+      "name": "황혼 T08",
+      "native_xyz": [
+        781,
+        74,
+        570
+      ],
+      "native_top": "minecraft:short_grass",
+      "W03_xyz": [
+        2781,
+        74,
+        1420
+      ],
+      "W03_top": "short_grass"
+    },
+    {
+      "code": "TN",
+      "name": "툰드라 TN01 검토본",
+      "native_xyz": [
+        635,
+        103,
+        510
+      ],
+      "native_top": "minecraft:snow_block",
+      "W03_xyz": [
+        4185,
+        103,
+        780
+      ],
+      "W03_top": "snow_block"
+    },
+    {
+      "code": "B",
+      "name": "바람 B3 검토본",
+      "native_xyz": [
+        854,
+        240,
+        883
+      ],
+      "native_top": "minecraft:grass_block",
+      "W03_xyz": [
+        4958,
+        240,
+        1937
+      ],
+      "W03_top": "grass_block"
+    },
+    {
+      "code": "A",
+      "name": "로비 A v11",
+      "native_xyz": [
+        1027,
+        169,
+        822
+      ],
+      "native_top": "minecraft:grass_block",
+      "W03_xyz": [
+        3003,
+        169,
+        3126
+      ],
+      "W03_top": "grass_block"
+    },
+    {
+      "code": "E",
+      "name": "사막 E5",
+      "native_xyz": [
+        1153,
+        159,
+        1128
+      ],
+      "native_top": "minecraft:smooth_sandstone",
+      "W03_xyz": [
+        4945,
+        135,
+        3446
+      ],
+      "W03_top": "smooth_sandstone"
+    },
+    {
+      "code": "F",
+      "name": "포니 F7",
+      "native_xyz": [
+        443,
+        103,
+        438
+      ],
+      "native_top": "minecraft:light_gray_terracotta",
+      "W03_xyz": [
+        4588,
+        103,
+        4543
+      ],
+      "W03_top": "light_gray_terracotta"
+    },
+    {
+      "code": "F",
+      "name": "멜레멜레 F7",
+      "native_xyz": [
+        960,
+        80,
+        452
+      ],
+      "native_top": "minecraft:dirt_path",
+      "W03_xyz": [
+        3997,
+        80,
+        4262
+      ],
+      "W03_top": "dirt_path"
+    },
+    {
+      "code": "F",
+      "name": "아칼라 F7",
+      "native_xyz": [
+        445,
+        70,
+        1000
+      ],
+      "native_top": "minecraft:grass_block",
+      "W03_xyz": [
+        3394,
+        70,
+        4156
+      ],
+      "W03_top": "grass_block"
+    },
+    {
+      "code": "F",
+      "name": "버려진 섬 F7",
+      "native_xyz": [
+        959,
+        75,
+        1004
+      ],
+      "native_top": "minecraft:grass_block",
+      "W03_xyz": [
+        2786,
+        75,
+        4240
+      ],
+      "W03_top": "grass_block"
+    },
+    {
+      "code": "TM",
+      "name": "쌍둥이산·늪지대 04",
+      "native_xyz": [
+        513,
+        68,
+        519
+      ],
+      "native_top": "minecraft:grass_block",
+      "W03_xyz": [
+        1793,
+        68,
+        4125
+      ],
+      "W03_top": "grass_block"
+    }
+  ]
+}

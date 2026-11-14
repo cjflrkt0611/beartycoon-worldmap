@@ -1,0 +1,166 @@
+{
+  "academy_original": 4171,
+  "academy_new": 20858,
+  "water_before": 492260,
+  "water_after": 443024,
+  "removed_artificial_lily_blocks": 7164,
+  "mud_beds": 443034,
+  "objects": [
+    {
+      "type": "hut",
+      "pos": [
+        196,
+        69,
+        988
+      ]
+    },
+    {
+      "type": "hut",
+      "pos": [
+        857,
+        69,
+        923
+      ]
+    },
+    {
+      "type": "hollow_log",
+      "pos": [
+        253,
+        68,
+        605
+      ],
+      "length": 23,
+      "angle": 0.3
+    },
+    {
+      "type": "hollow_log",
+      "pos": [
+        741,
+        72,
+        561
+      ],
+      "length": 19,
+      "angle": 1.1
+    },
+    {
+      "type": "hollow_log",
+      "pos": [
+        158,
+        68,
+        777
+      ],
+      "length": 24,
+      "angle": -0.65
+    },
+    {
+      "type": "hollow_log",
+      "pos": [
+        848,
+        74,
+        1082
+      ],
+      "length": 22,
+      "angle": 0.8
+    },
+    {
+      "type": "hollow_log",
+      "pos": [
+        373,
+        68,
+        1136
+      ],
+      "length": 25,
+      "angle": -0.3
+    },
+    {
+      "type": "hollow_log",
+      "pos": [
+        617,
+        69,
+        1051
+      ],
+      "length": 20,
+      "angle": 1.8
+    },
+    {
+      "type": "hollow_log",
+      "pos": [
+        769,
+        68,
+        715
+      ],
+      "length": 21,
+      "angle": -1.1
+    },
+    {
+      "type": "ruin",
+      "pos": [
+        248,
+        68,
+        865
+      ]
+    },
+    {
+      "type": "ruin",
+      "pos": [
+        675,
+        67,
+        1001
+      ]
+    },
+    {
+      "type": "ruin",
+      "pos": [
+        439,
+        67,
+        1186
+      ]
+    },
+    {
+      "type": "ruin",
+      "pos": [
+        876,
+        67,
+        456
+      ]
+    },
+    {
+      "type": "ruin",
+      "pos": [
+        104,
+        77,
+        1151
+      ]
+    }
+  ],
+  "climbing_routes": [
+    {
+      "start": [
+        305,
+        69,
+        348
+      ],
+      "end": [
+        410,
+        135,
+        55
+      ],
+      "samples": 309,
+      "max_step": 1
+    },
+    {
+      "start": [
+        730,
+        76,
+        345
+      ],
+      "end": [
+        625,
+        131,
+        75
+      ],
+      "samples": 321,
+      "max_step": 1
+    }
+  ]
+}

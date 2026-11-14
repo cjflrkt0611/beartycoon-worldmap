@@ -1,0 +1,1 @@
+BearTycoon_W05_Play_6000.zip을 풀고 level.dat가 있는 폴더를 Minecraft 26.2 saves에 넣으세요. 제작·검수 보고서에 남은 검수를 명시했습니다.

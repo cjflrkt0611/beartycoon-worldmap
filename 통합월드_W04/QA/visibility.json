@@ -1,0 +1,266 @@
+[
+  {
+    "title": "로비 남사면 · 32청크 시야",
+    "image": "01_로비_남사면.png",
+    "eye_xyz": [
+      3068.5,
+      152.5575,
+      3676.5
+    ],
+    "yaw_java": -10,
+    "pitch_java": 9,
+    "horizontal_fov": 100,
+    "chunks": 32,
+    "radius_blocks": 512,
+    "visible": {
+      "8": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "9": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "10": {
+        "visible_pixels": 20296,
+        "horizontal_pixel_span": 602
+      },
+      "11": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      }
+    },
+    "missing_cache_rays": 0
+  },
+  {
+    "title": "같은 자리에서 본 군도 전체",
+    "image": "02_군도_원경.png",
+    "eye_xyz": [
+      3068.5,
+      152.5575,
+      3676.5
+    ],
+    "yaw_java": -24,
+    "pitch_java": 8,
+    "horizontal_fov": 112,
+    "chunks": 112,
+    "radius_blocks": 1792,
+    "visible": {
+      "8": {
+        "visible_pixels": 1548,
+        "horizontal_pixel_span": 182
+      },
+      "9": {
+        "visible_pixels": 6794,
+        "horizontal_pixel_span": 281
+      },
+      "10": {
+        "visible_pixels": 22869,
+        "horizontal_pixel_span": 433
+      },
+      "11": {
+        "visible_pixels": 25208,
+        "horizontal_pixel_span": 469
+      }
+    },
+    "missing_cache_rays": 0
+  },
+  {
+    "title": "잔교 끝에서 본 아칼라 북쪽 만",
+    "image": "03_남부_잔교.png",
+    "eye_xyz": [
+      3450.5,
+      65.62,
+      3865.5
+    ],
+    "yaw_java": 11,
+    "pitch_java": 2,
+    "horizontal_fov": 85,
+    "chunks": 32,
+    "radius_blocks": 512,
+    "visible": {
+      "8": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "9": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "10": {
+        "visible_pixels": 145169,
+        "horizontal_pixel_span": 1440
+      },
+      "11": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      }
+    },
+    "missing_cache_rays": 0
+  },
+  {
+    "title": "내륙에서 바람마을로 건너는 다리",
+    "image": "04_바람_강다리.png",
+    "eye_xyz": [
+      4007.5,
+      73.62,
+      2540.5
+    ],
+    "yaw_java": -91,
+    "pitch_java": 3,
+    "horizontal_fov": 83,
+    "chunks": 32,
+    "radius_blocks": 512,
+    "visible": {
+      "8": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "9": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "10": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "11": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      }
+    },
+    "missing_cache_rays": 0
+  },
+  {
+    "title": "바람 고원의 서쪽 접근로",
+    "image": "05_바람_고개.png",
+    "eye_xyz": [
+      4325.5,
+      77.5575,
+      1720.5
+    ],
+    "yaw_java": -46,
+    "pitch_java": -6,
+    "horizontal_fov": 82,
+    "chunks": 32,
+    "radius_blocks": 512,
+    "visible": {
+      "8": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "9": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "10": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "11": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      }
+    },
+    "missing_cache_rays": 0
+  },
+  {
+    "title": "석교에서 바라본 학원 터",
+    "image": "06_학원_초지.png",
+    "eye_xyz": [
+      1902.5,
+      83.62,
+      4430.5
+    ],
+    "yaw_java": 93,
+    "pitch_java": 3,
+    "horizontal_fov": 80,
+    "chunks": 24,
+    "radius_blocks": 384,
+    "visible": {
+      "8": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "9": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "10": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "11": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      }
+    },
+    "missing_cache_rays": 0
+  },
+  {
+    "title": "로비 남부 해안길에서 본 두 섬",
+    "image": "07_해안길_군도.png",
+    "eye_xyz": [
+      2899.5,
+      75.5575,
+      3755.5
+    ],
+    "yaw_java": -23,
+    "pitch_java": 2,
+    "horizontal_fov": 108,
+    "chunks": 32,
+    "radius_blocks": 512,
+    "visible": {
+      "8": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "9": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "10": {
+        "visible_pixels": 6420,
+        "horizontal_pixel_span": 416
+      },
+      "11": {
+        "visible_pixels": 12468,
+        "horizontal_pixel_span": 476
+      }
+    },
+    "missing_cache_rays": 0
+  },
+  {
+    "title": "황혼의 숲 북쪽 만과 해안",
+    "image": "08_황혼_북해안.png",
+    "eye_xyz": [
+      2700.5,
+      77.62,
+      845.5
+    ],
+    "yaw_java": 110,
+    "pitch_java": 3,
+    "horizontal_fov": 92,
+    "chunks": 32,
+    "radius_blocks": 512,
+    "visible": {
+      "8": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "9": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "10": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "11": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      }
+    },
+    "missing_cache_rays": 0
+  }
+]

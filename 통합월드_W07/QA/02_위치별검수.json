@@ -1,0 +1,158 @@
+{
+  "academy": {
+    "area": 10000,
+    "bbox_inclusive": [
+      1751,
+      4372,
+      1850,
+      4471
+    ],
+    "ground_y": 81
+  },
+  "west_summit": 81,
+  "east_summit": 81,
+  "arena": {
+    "both_halves_connected": [
+      true,
+      true
+    ],
+    "dry_floor_y": 67,
+    "water_y": 66,
+    "wet_floor_tiles": 0
+  },
+  "boat": [
+    {
+      "islands": [
+        11,
+        10
+      ],
+      "start": [
+        3047,
+        4444
+      ],
+      "end": [
+        3176,
+        4313
+      ],
+      "shore": [
+        [
+          3026,
+          4444
+        ],
+        [
+          3192,
+          4313
+        ]
+      ],
+      "length": 183.85,
+      "sec": 24.98,
+      "depth": 7,
+      "width": 5,
+      "clearance": 5,
+      "readback_min_water_depth": 6,
+      "failed_samples": 0
+    },
+    {
+      "islands": [
+        10,
+        9
+      ],
+      "start": [
+        3662,
+        4436
+      ],
+      "end": [
+        3765,
+        4589
+      ],
+      "shore": [
+        [
+          3646,
+          4436
+        ],
+        [
+          3786,
+          4589
+        ]
+      ],
+      "length": 184.44,
+      "sec": 25.05,
+      "depth": 7,
+      "width": 5,
+      "clearance": 5,
+      "readback_min_water_depth": 7,
+      "failed_samples": 0
+    },
+    {
+      "islands": [
+        9,
+        8
+      ],
+      "start": [
+        4218,
+        4613
+      ],
+      "end": [
+        4307,
+        4774
+      ],
+      "shore": [
+        [
+          4198,
+          4613
+        ],
+        [
+          4327,
+          4774
+        ]
+      ],
+      "length": 183.96,
+      "sec": 25.0,
+      "depth": 7,
+      "width": 5,
+      "clearance": 5,
+      "readback_min_water_depth": 6,
+      "failed_samples": 0
+    }
+  ],
+  "spring_outlet_checks": {
+    "협곡": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "온천1": [
+      0,
+      0,
+      0,
+      16
+    ],
+    "온천2": [
+      0,
+      0,
+      0,
+      26
+    ],
+    "온천3": [
+      0,
+      0,
+      0,
+      22
+    ]
+  },
+  "wind": {
+    "바람W": {
+      "samples": 1241,
+      "enclosed": 27,
+      "gallery": 810,
+      "ratio": 0.0218
+    },
+    "바람S": {
+      "samples": 776,
+      "enclosed": 1,
+      "gallery": 611,
+      "ratio": 0.0013
+    }
+  }
+}

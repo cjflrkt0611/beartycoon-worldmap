@@ -1,0 +1,31 @@
+{
+  "archives": {
+    "BearTycoon_W02_Play_6000.zip": {
+      "sha256": "a89c3786e9b7fc523550e7590352e0f02fc761d8d7867398b31be84591681d4d",
+      "bytes": 125885362
+    },
+    "BearTycoon_W02_Editing.zip": {
+      "sha256": "f9e86ec7ac5fe2e76bf12b6593454d9c31f28659f2f1cfed06415a3a1633b647",
+      "bytes": 184406415
+    }
+  },
+  "crc_errors": 0,
+  "play_region_hash_matches": 144,
+  "reexport_from_extracted_kit": {
+    "identical_redesigned_edit_files": [
+      "bed.npy",
+      "surface.npy",
+      "climate.npy",
+      "zone.npy",
+      "renew.npy",
+      "density.npy",
+      "trail.npy",
+      "trees_w02.npy",
+      "trails.json",
+      "zones.json"
+    ],
+    "identical_regions": 144,
+    "region_hash_errors": [],
+    "level_dat_identical": true
+  }
+}

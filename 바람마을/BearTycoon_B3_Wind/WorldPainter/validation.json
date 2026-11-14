@@ -1,0 +1,53 @@
+{
+  "chunks": 12544,
+  "missing_chunks": 0,
+  "ground_columns_checked": 3211264,
+  "ground_material_errors": 0,
+  "structure_blocks_checked": 145828,
+  "structure_errors": 0,
+  "saved_wp_height_max_error": 0,
+  "summit_connected_components": 6,
+  "summit_step_percent": [
+    97.0013037809648,
+    2.0154280747501083,
+    0.9832681442850935
+  ],
+  "summit_nonflat_pairs": 36816,
+  "routes": {
+    "all_plateaus_reachable": [
+      {
+        "name": "CENTER",
+        "reachable": true
+      },
+      {
+        "name": "NW",
+        "reachable": true
+      },
+      {
+        "name": "NE",
+        "reachable": true
+      },
+      {
+        "name": "WEST",
+        "reachable": true
+      },
+      {
+        "name": "SE",
+        "reachable": true
+      },
+      {
+        "name": "SOUTH",
+        "reachable": true
+      }
+    ],
+    "visited_ground_columns": 525381,
+    "visited_extra_deck_gallery_nodes": 15841,
+    "gallery_route_samples_disconnected": 0
+  },
+  "spawn": [
+    260,
+    73,
+    1500
+  ],
+  "client_walk_test": false
+}

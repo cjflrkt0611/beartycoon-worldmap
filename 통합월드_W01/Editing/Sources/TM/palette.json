@@ -1,0 +1,136 @@
+[
+  {
+    "Name": "minecraft:air"
+  },
+  {
+    "Name": "minecraft:bedrock"
+  },
+  {
+    "Name": "minecraft:deepslate"
+  },
+  {
+    "Name": "minecraft:stone"
+  },
+  {
+    "Name": "minecraft:dirt"
+  },
+  {
+    "Name": "minecraft:grass_block",
+    "Properties": {
+      "snowy": "false"
+    }
+  },
+  {
+    "Name": "minecraft:short_grass"
+  },
+  {
+    "Name": "minecraft:oak_leaves",
+    "Properties": {
+      "distance": "1",
+      "persistent": "true",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:oak_log",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:andesite"
+  },
+  {
+    "Name": "minecraft:clay"
+  },
+  {
+    "Name": "minecraft:water",
+    "Properties": {
+      "level": "0"
+    }
+  },
+  {
+    "Name": "minecraft:mud"
+  },
+  {
+    "Name": "minecraft:lily_pad"
+  },
+  {
+    "Name": "minecraft:green_terracotta"
+  },
+  {
+    "Name": "minecraft:lime_terracotta"
+  },
+  {
+    "Name": "minecraft:fern"
+  },
+  {
+    "Name": "minecraft:dark_oak_wood",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:moss_block"
+  },
+  {
+    "Name": "minecraft:mossy_cobblestone"
+  },
+  {
+    "Name": "minecraft:mossy_stone_bricks"
+  },
+  {
+    "Name": "minecraft:cracked_stone_bricks"
+  },
+  {
+    "Name": "minecraft:spruce_planks"
+  },
+  {
+    "Name": "minecraft:glass"
+  },
+  {
+    "Name": "minecraft:dark_oak_planks"
+  },
+  {
+    "Name": "minecraft:crafting_table"
+  },
+  {
+    "Name": "minecraft:hay_block",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:glowstone"
+  },
+  {
+    "Name": "minecraft:pink_petals",
+    "Properties": {
+      "facing": "north",
+      "flower_amount": "3"
+    }
+  },
+  {
+    "Name": "minecraft:cherry_leaves",
+    "Properties": {
+      "distance": "1",
+      "persistent": "true",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:cherry_log",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:dirt_path"
+  },
+  {
+    "Name": "minecraft:stone_bricks"
+  },
+  {
+    "Name": "minecraft:cobblestone"
+  }
+]

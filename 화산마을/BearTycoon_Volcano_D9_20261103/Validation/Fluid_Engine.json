@@ -1,0 +1,68 @@
+[
+  {
+    "region": 1,
+    "kind": "water",
+    "source_seed_blocks": 22922,
+    "final_source_blocks": 22961,
+    "flowing_blocks": 112,
+    "changed_cells": 151,
+    "engine": "Java26.2 FlowingFluid.getNewLiquid and getSpread via isolated voxel ServerLevel adapter",
+    "full_server_tick": false,
+    "status": "[19:02:19] [main/INFO]: [STDOUT]: FLUID_SOLVE water operations=23442 changes=188 pending=0 peak_queue=22922"
+  },
+  {
+    "region": 1,
+    "kind": "lava",
+    "source_seed_blocks": 3501,
+    "final_source_blocks": 3501,
+    "flowing_blocks": 303,
+    "changed_cells": 303,
+    "engine": "Java26.2 FlowingFluid.getNewLiquid and getSpread via isolated voxel ServerLevel adapter",
+    "full_server_tick": false,
+    "status": "[19:02:25] [main/INFO]: [STDOUT]: FLUID_SOLVE lava operations=4369 changes=340 pending=0 peak_queue=3501"
+  },
+  {
+    "region": 2,
+    "kind": "water",
+    "source_seed_blocks": 23070,
+    "final_source_blocks": 23086,
+    "flowing_blocks": 77,
+    "changed_cells": 93,
+    "engine": "Java26.2 FlowingFluid.getNewLiquid and getSpread via isolated voxel ServerLevel adapter",
+    "full_server_tick": false,
+    "status": "[19:02:31] [main/INFO]: [STDOUT]: FLUID_SOLVE water operations=23339 changes=131 pending=0 peak_queue=23070"
+  },
+  {
+    "region": 2,
+    "kind": "lava",
+    "source_seed_blocks": 5541,
+    "final_source_blocks": 5541,
+    "flowing_blocks": 316,
+    "changed_cells": 316,
+    "engine": "Java26.2 FlowingFluid.getNewLiquid and getSpread via isolated voxel ServerLevel adapter",
+    "full_server_tick": false,
+    "status": "[19:02:37] [main/INFO]: [STDOUT]: FLUID_SOLVE lava operations=6438 changes=345 pending=0 peak_queue=5541"
+  },
+  {
+    "region": 3,
+    "kind": "water",
+    "source_seed_blocks": 23055,
+    "final_source_blocks": 23072,
+    "flowing_blocks": 89,
+    "changed_cells": 106,
+    "engine": "Java26.2 FlowingFluid.getNewLiquid and getSpread via isolated voxel ServerLevel adapter",
+    "full_server_tick": false,
+    "status": "[19:02:43] [main/INFO]: [STDOUT]: FLUID_SOLVE water operations=23349 changes=139 pending=0 peak_queue=23055"
+  },
+  {
+    "region": 3,
+    "kind": "lava",
+    "source_seed_blocks": 4108,
+    "final_source_blocks": 4108,
+    "flowing_blocks": 309,
+    "changed_cells": 309,
+    "engine": "Java26.2 FlowingFluid.getNewLiquid and getSpread via isolated voxel ServerLevel adapter",
+    "full_server_tick": false,
+    "status": "[19:02:48] [main/INFO]: [STDOUT]: FLUID_SOLVE lava operations=4981 changes=362 pending=0 peak_queue=4108"
+  }
+]

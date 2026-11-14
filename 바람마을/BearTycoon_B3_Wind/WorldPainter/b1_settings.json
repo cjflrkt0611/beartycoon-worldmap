@@ -1,0 +1,347 @@
+{
+  "seed": 291001,
+  "canvas": [
+    1792,
+    1792
+  ],
+  "lobby_reference": {
+    "file": "BearTycoon_A_v11_Complete.zip",
+    "summit_definition": "Largest connected ground footprint with Y>=160, including pond footprint; operational comparison boundary, not upper step mask.",
+    "area": 859396
+  },
+  "center_target_area": 214849,
+  "plateaus": [
+    {
+      "id": 1,
+      "name": "CENTER",
+      "center_xz": [
+        935,
+        745
+      ],
+      "rise_target": 170,
+      "summit_columns": 214358,
+      "summit_area_ratio_to_lobby": 0.24942866850671866,
+      "summit_median_y": 242.0
+    },
+    {
+      "id": 2,
+      "name": "NW",
+      "center_xz": [
+        590,
+        435
+      ],
+      "rise_target": 164,
+      "summit_columns": 42970,
+      "summit_area_ratio_to_lobby": 0.05000023272158586,
+      "summit_median_y": 236.0
+    },
+    {
+      "id": 3,
+      "name": "NE",
+      "center_xz": [
+        1310,
+        455
+      ],
+      "rise_target": 158,
+      "summit_columns": 51564,
+      "summit_area_ratio_to_lobby": 0.06000027926590303,
+      "summit_median_y": 230.0
+    },
+    {
+      "id": 4,
+      "name": "WEST",
+      "center_xz": [
+        385,
+        890
+      ],
+      "rise_target": 146,
+      "summit_columns": 77347,
+      "summit_area_ratio_to_lobby": 0.09000158250678383,
+      "summit_median_y": 218.0
+    },
+    {
+      "id": 5,
+      "name": "SE",
+      "center_xz": [
+        1325,
+        1075
+      ],
+      "rise_target": 152,
+      "summit_columns": 68749,
+      "summit_area_ratio_to_lobby": 0.0799968815307495,
+      "summit_median_y": 224.0
+    },
+    {
+      "id": 6,
+      "name": "SOUTH",
+      "center_xz": [
+        965,
+        1180
+      ],
+      "rise_target": 140,
+      "summit_columns": 60137,
+      "summit_area_ratio_to_lobby": 0.06997589004370511,
+      "summit_median_y": 212.0
+    }
+  ],
+  "summit_step_percent": {
+    "1": 96.99728639902615,
+    "2": 2.0009637087570695,
+    "3": 1.0017498922167838,
+    "4": 0.0,
+    "5": 0.0
+  },
+  "nonflat_summit_pairs": 39431,
+  "plots": [
+    {
+      "region": 1,
+      "center_xz": [
+        935,
+        695
+      ],
+      "size_xz": [
+        96,
+        96
+      ],
+      "ground_y": 243,
+      "role": "temple"
+    },
+    {
+      "region": 1,
+      "center_xz": [
+        935,
+        810
+      ],
+      "size_xz": [
+        64,
+        64
+      ],
+      "ground_y": 237,
+      "role": "plaza"
+    },
+    {
+      "region": 1,
+      "center_xz": [
+        815,
+        730
+      ],
+      "size_xz": [
+        40,
+        40
+      ],
+      "ground_y": 241,
+      "role": "residence"
+    },
+    {
+      "region": 1,
+      "center_xz": [
+        1050,
+        755
+      ],
+      "size_xz": [
+        40,
+        40
+      ],
+      "ground_y": 243,
+      "role": "residence"
+    },
+    {
+      "region": 2,
+      "center_xz": [
+        590,
+        435
+      ],
+      "size_xz": [
+        48,
+        48
+      ],
+      "ground_y": 240,
+      "role": "satellite plot"
+    },
+    {
+      "region": 3,
+      "center_xz": [
+        1310,
+        455
+      ],
+      "size_xz": [
+        48,
+        48
+      ],
+      "ground_y": 229,
+      "role": "satellite plot"
+    },
+    {
+      "region": 4,
+      "center_xz": [
+        385,
+        890
+      ],
+      "size_xz": [
+        48,
+        48
+      ],
+      "ground_y": 219,
+      "role": "satellite plot"
+    },
+    {
+      "region": 5,
+      "center_xz": [
+        1325,
+        1075
+      ],
+      "size_xz": [
+        48,
+        48
+      ],
+      "ground_y": 225,
+      "role": "satellite plot"
+    },
+    {
+      "region": 6,
+      "center_xz": [
+        965,
+        1180
+      ],
+      "size_xz": [
+        48,
+        48
+      ],
+      "ground_y": 215,
+      "role": "satellite plot"
+    }
+  ],
+  "bridges": [
+    {
+      "a": 1,
+      "b": 2,
+      "start_xz": [
+        739.37,
+        569.216
+      ],
+      "end_xz": [
+        669.173,
+        506.141
+      ],
+      "start_surface_y": 241,
+      "end_surface_y": 237,
+      "width": 7,
+      "length": 94.37210628909814
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "start_xz": [
+        1140.137,
+        586.361
+      ],
+      "end_xz": [
+        1224.943,
+        520.777
+      ],
+      "start_surface_y": 248,
+      "end_surface_y": 235,
+      "width": 7,
+      "length": 107.20715223258402
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "start_xz": [
+        1096.828,
+        881.931
+      ],
+      "end_xz": [
+        1245.127,
+        1007.415
+      ],
+      "start_surface_y": 244,
+      "end_surface_y": 224,
+      "width": 7,
+      "length": 194.26451424772623
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "start_xz": [
+        949.35,
+        953.069
+      ],
+      "end_xz": [
+        957.335,
+        1068.856
+      ],
+      "start_surface_y": 244,
+      "end_surface_y": 213,
+      "width": 7,
+      "length": 116.06222080678518
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "start_xz": [
+        532.425,
+        562.789
+      ],
+      "end_xz": [
+        434.506,
+        780.12
+      ],
+      "start_surface_y": 240,
+      "end_surface_y": 224,
+      "width": 7,
+      "length": 238.37168284143777
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "start_xz": [
+        1147.522,
+        1126.765
+      ],
+      "end_xz": [
+        1101.171,
+        1140.284
+      ],
+      "start_surface_y": 224,
+      "end_surface_y": 213,
+      "width": 7,
+      "length": 48.282188125417015
+    }
+  ],
+  "main_approach_control_points": [
+    [
+      260.0,
+      1500.0
+    ],
+    [
+      385.0,
+      1390.0
+    ],
+    [
+      540.0,
+      1320.0
+    ],
+    [
+      550.0,
+      1160.0
+    ],
+    [
+      650.0,
+      1060.0
+    ],
+    [
+      710.0,
+      960.0
+    ],
+    [
+      850.0,
+      880.0
+    ]
+  ],
+  "spawn": [
+    260,
+    73,
+    1500
+  ]
+}

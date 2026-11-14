@@ -1,0 +1,165 @@
+[
+  {
+    "Name": "minecraft:air"
+  },
+  {
+    "Name": "minecraft:bedrock"
+  },
+  {
+    "Name": "minecraft:deepslate"
+  },
+  {
+    "Name": "minecraft:stone"
+  },
+  {
+    "Name": "minecraft:dirt"
+  },
+  {
+    "Name": "minecraft:grass_block",
+    "Properties": {
+      "snowy": "false"
+    }
+  },
+  {
+    "Name": "minecraft:andesite"
+  },
+  {
+    "Name": "minecraft:dark_oak_leaves",
+    "Properties": {
+      "distance": "1",
+      "persistent": "true",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:dark_oak_wood",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:dark_oak_log",
+    "Properties": {
+      "axis": "x"
+    }
+  },
+  {
+    "Name": "minecraft:moss_block"
+  },
+  {
+    "Name": "minecraft:cave_vines",
+    "Properties": {
+      "age": "0",
+      "berries": "true"
+    }
+  },
+  {
+    "Name": "minecraft:mushroom_stem"
+  },
+  {
+    "Name": "minecraft:brown_mushroom_block"
+  },
+  {
+    "Name": "minecraft:red_mushroom_block"
+  },
+  {
+    "Name": "minecraft:dark_oak_log",
+    "Properties": {
+      "axis": "z"
+    }
+  },
+  {
+    "Name": "minecraft:vine",
+    "Properties": {
+      "east": "false",
+      "north": "false",
+      "south": "true",
+      "up": "false",
+      "west": "false"
+    }
+  },
+  {
+    "Name": "minecraft:vine",
+    "Properties": {
+      "east": "true",
+      "north": "false",
+      "south": "false",
+      "up": "false",
+      "west": "false"
+    }
+  },
+  {
+    "Name": "minecraft:dark_oak_planks"
+  },
+  {
+    "Name": "minecraft:shroomlight"
+  },
+  {
+    "Name": "minecraft:vine",
+    "Properties": {
+      "east": "false",
+      "north": "false",
+      "south": "false",
+      "up": "false",
+      "west": "true"
+    }
+  },
+  {
+    "Name": "minecraft:mossy_cobblestone"
+  },
+  {
+    "Name": "minecraft:stone_bricks"
+  },
+  {
+    "Name": "minecraft:vine",
+    "Properties": {
+      "east": "false",
+      "north": "true",
+      "south": "false",
+      "up": "false",
+      "west": "false"
+    }
+  },
+  {
+    "Name": "minecraft:water",
+    "Properties": {
+      "level": "0"
+    }
+  },
+  {
+    "Name": "minecraft:water",
+    "Properties": {
+      "level": "1"
+    }
+  },
+  {
+    "Name": "minecraft:water",
+    "Properties": {
+      "level": "2"
+    }
+  },
+  {
+    "Name": "minecraft:water",
+    "Properties": {
+      "level": "3"
+    }
+  },
+  {
+    "Name": "minecraft:water",
+    "Properties": {
+      "level": "4"
+    }
+  },
+  {
+    "Name": "minecraft:water",
+    "Properties": {
+      "level": "5"
+    }
+  },
+  {
+    "Name": "minecraft:water",
+    "Properties": {
+      "level": "8"
+    }
+  }
+]

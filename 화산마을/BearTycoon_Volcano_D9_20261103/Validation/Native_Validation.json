@@ -1,0 +1,8 @@
+{
+  "native_chunks_checked": 15625,
+  "voxel_blocks_compared": 1536000000,
+  "block_errors": 0,
+  "biome_errors": 0,
+  "worldpainter_reexported": false,
+  "manual_client_test": false
+}

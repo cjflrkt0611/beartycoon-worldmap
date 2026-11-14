@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "anchor_xz": [
+      2020,
+      1132
+    ],
+    "outward": [
+      1,
+      0
+    ],
+    "span": 312,
+    "projection": 224,
+    "roof_above_floor": 112,
+    "opening_height": 90,
+    "vent": true
+  },
+  {
+    "id": 2,
+    "anchor_xz": [
+      1230,
+      1920
+    ],
+    "outward": [
+      0,
+      1
+    ],
+    "span": 230,
+    "projection": 180,
+    "roof_above_floor": 83,
+    "opening_height": 65,
+    "vent": true
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "all_plateaus_reachable": [
+    {
+      "name": "CENTER",
+      "reachable": true
+    },
+    {
+      "name": "NW",
+      "reachable": true
+    },
+    {
+      "name": "NE",
+      "reachable": true
+    },
+    {
+      "name": "WEST",
+      "reachable": true
+    },
+    {
+      "name": "SE",
+      "reachable": true
+    },
+    {
+      "name": "SOUTH",
+      "reachable": true
+    }
+  ],
+  "visited_ground_columns": 525381,
+  "visited_extra_deck_gallery_nodes": 15841,
+  "gallery_route_samples_disconnected": 0
+}

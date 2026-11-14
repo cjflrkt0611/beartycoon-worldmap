@@ -1,0 +1,113 @@
+{
+  "ruins": [
+    {
+      "name": "열린 구릉의 폐망루",
+      "W01_upper_structure_blocks": 651,
+      "W02_identical_upper_structure_blocks": 651,
+      "center_xyz": [
+        2210,
+        85,
+        2600
+      ]
+    },
+    {
+      "name": "황혼 남서 숲 예배당 유적",
+      "W01_upper_structure_blocks": 439,
+      "W02_identical_upper_structure_blocks": 439,
+      "center_xyz": [
+        2280,
+        91,
+        2180
+      ]
+    },
+    {
+      "name": "북부 바위 고개 폐역참",
+      "W01_upper_structure_blocks": 131,
+      "W02_identical_upper_structure_blocks": 131,
+      "center_xyz": [
+        3700,
+        85,
+        1550
+      ]
+    },
+    {
+      "name": "강변 하안단구 제분소 터",
+      "W01_upper_structure_blocks": 130,
+      "W02_identical_upper_structure_blocks": 130,
+      "center_xyz": [
+        1240,
+        71,
+        4280
+      ]
+    },
+    {
+      "name": "사막 북서 건조 구릉의 묻힌 관문",
+      "W01_upper_structure_blocks": 225,
+      "W02_identical_upper_structure_blocks": 225,
+      "center_xyz": [
+        4180,
+        68,
+        2730
+      ]
+    },
+    {
+      "name": "남부 소만 폐나루 창고터",
+      "W01_upper_structure_blocks": 76,
+      "W02_identical_upper_structure_blocks": 76,
+      "center_xyz": [
+        3240,
+        78,
+        4260
+      ]
+    }
+  ],
+  "stone_bridge": {
+    "centerline_axis": "X",
+    "xz": [
+      3880,
+      2755,
+      4130,
+      2765
+    ],
+    "deck_y": 81,
+    "clear_walk_width": 9,
+    "missing_floor": 0,
+    "head_obstructions": 0,
+    "over_water_x_columns": 97,
+    "clearance_above_water_range": [
+      11,
+      14
+    ],
+    "north_south_parapet_columns_y82": [
+      223,
+      223
+    ]
+  },
+  "mainland_pier": {
+    "extent_xz": [
+      3446,
+      4270,
+      3454,
+      4360
+    ],
+    "axis": "Z",
+    "floor_y": [
+      75,
+      63
+    ],
+    "maximum_step": 1,
+    "width": 9,
+    "clearance_errors": 0,
+    "water_at_tip_xyz": [
+      3450,
+      62,
+      4361
+    ],
+    "tip_two_source_blocks": true
+  },
+  "elevated_native_fluid_next_to_y62_exterior_preexisting_or_final": 514,
+  "new_elevated_native_fluid_to_exterior_water_neighbors": 0,
+  "original_region_count": 114,
+  "original_region_hash_changes": [],
+  "W01_region_hash_changes": []
+}

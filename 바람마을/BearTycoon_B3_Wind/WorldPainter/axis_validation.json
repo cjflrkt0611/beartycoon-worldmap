@@ -1,0 +1,80 @@
+[
+  {
+    "bridge": 1,
+    "axis": "Z",
+    "start_xz": [
+      671,
+      627
+    ],
+    "end_xz": [
+      671,
+      505
+    ],
+    "diagonal_centerline_steps": 0
+  },
+  {
+    "bridge": 2,
+    "axis": "Z",
+    "start_xz": [
+      1250,
+      676
+    ],
+    "end_xz": [
+      1250,
+      585
+    ],
+    "diagonal_centerline_steps": 0
+  },
+  {
+    "bridge": 3,
+    "axis": "Z",
+    "start_xz": [
+      1174,
+      867
+    ],
+    "end_xz": [
+      1174,
+      1042
+    ],
+    "diagonal_centerline_steps": 0
+  },
+  {
+    "bridge": 4,
+    "axis": "Z",
+    "start_xz": [
+      951,
+      951
+    ],
+    "end_xz": [
+      951,
+      1071
+    ],
+    "diagonal_centerline_steps": 0
+  },
+  {
+    "bridge": 5,
+    "axis": "Z",
+    "start_xz": [
+      532,
+      563
+    ],
+    "end_xz": [
+      532,
+      826
+    ],
+    "diagonal_centerline_steps": 0
+  },
+  {
+    "bridge": 6,
+    "axis": "X",
+    "start_xz": [
+      1147,
+      1122
+    ],
+    "end_xz": [
+      1090,
+      1122
+    ],
+    "diagonal_centerline_steps": 0
+  }
+]

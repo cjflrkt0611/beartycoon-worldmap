@@ -1,0 +1,399 @@
+[
+  {
+    "name": "중앙 저지강 석교",
+    "type": "new bridge",
+    "bbox": [
+      3880,
+      2755,
+      4130,
+      2765
+    ],
+    "deck_y": 81,
+    "axis": "X",
+    "clear_width": 9
+  },
+  {
+    "name": "포니 기존 남서 길–새 상륙점",
+    "local_points_xz": [
+      [
+        316,
+        658
+      ],
+      [
+        303,
+        679
+      ],
+      [
+        289,
+        687
+      ]
+    ],
+    "global_points_xz": [
+      [
+        5088,
+        4480
+      ],
+      [
+        5067,
+        4467
+      ],
+      [
+        5059,
+        4453
+      ]
+    ],
+    "entrance_status": "measured native path plus new coastal extension"
+  },
+  {
+    "name": "멜레멜레 기존 길–새 해안 연결",
+    "local_points_xz": [
+      [
+        944,
+        609
+      ],
+      [
+        943,
+        625
+      ],
+      [
+        944,
+        640
+      ]
+    ],
+    "global_points_xz": [
+      [
+        5376,
+        5190
+      ],
+      [
+        5360,
+        5189
+      ],
+      [
+        5345,
+        5190
+      ]
+    ],
+    "entrance_status": "measured native path plus new coastal extension"
+  },
+  {
+    "name": "아칼라 기존 만 동편 길–상륙점",
+    "local_points_xz": [
+      [
+        589,
+        1206
+      ],
+      [
+        576,
+        1232
+      ],
+      [
+        558,
+        1236
+      ]
+    ],
+    "global_points_xz": [
+      [
+        4658,
+        5374
+      ],
+      [
+        4671,
+        5348
+      ],
+      [
+        4689,
+        5344
+      ]
+    ],
+    "entrance_status": "measured native path plus new coastal extension"
+  },
+  {
+    "name": "버려진 섬 신규 북쪽 상륙로",
+    "local_points_xz": [
+      [
+        971,
+        900
+      ],
+      [
+        955,
+        847
+      ],
+      [
+        960,
+        801
+      ]
+    ],
+    "global_points_xz": [
+      [
+        3950,
+        5320
+      ],
+      [
+        3934,
+        5267
+      ],
+      [
+        3939,
+        5221
+      ]
+    ],
+    "entrance_status": "new proposed landing; no native path found"
+  },
+  {
+    "name": "마술학원 본관 제안",
+    "type": "new proposed academy building",
+    "center": [
+      1792,
+      82,
+      4405
+    ],
+    "size": [
+      65,
+      31,
+      15
+    ]
+  },
+  {
+    "name": "작은 도서관 제안",
+    "type": "new proposed academy building",
+    "center": [
+      1750,
+      82,
+      4480
+    ],
+    "size": [
+      37,
+      25,
+      12
+    ]
+  },
+  {
+    "name": "실습동 제안",
+    "type": "new proposed academy building",
+    "center": [
+      1840,
+      82,
+      4475
+    ],
+    "size": [
+      33,
+      25,
+      11
+    ]
+  },
+  {
+    "name": "04 속 빈 통나무 축 보정",
+    "source_local": [
+      253,
+      68,
+      605
+    ],
+    "global_center": [
+      1533,
+      68,
+      4211
+    ],
+    "length": 23,
+    "old_angle_radians": 0.3,
+    "axis": "x",
+    "reason": "latest global X/Z bridge and log alignment rule"
+  },
+  {
+    "name": "04 속 빈 통나무 축 보정",
+    "source_local": [
+      741,
+      72,
+      561
+    ],
+    "global_center": [
+      2021,
+      72,
+      4167
+    ],
+    "length": 19,
+    "old_angle_radians": 1.1,
+    "axis": "z",
+    "reason": "latest global X/Z bridge and log alignment rule"
+  },
+  {
+    "name": "04 속 빈 통나무 축 보정",
+    "source_local": [
+      158,
+      68,
+      777
+    ],
+    "global_center": [
+      1438,
+      68,
+      4383
+    ],
+    "length": 24,
+    "old_angle_radians": -0.65,
+    "axis": "x",
+    "reason": "latest global X/Z bridge and log alignment rule"
+  },
+  {
+    "name": "04 속 빈 통나무 축 보정",
+    "source_local": [
+      848,
+      74,
+      1082
+    ],
+    "global_center": [
+      2128,
+      74,
+      4688
+    ],
+    "length": 22,
+    "old_angle_radians": 0.8,
+    "axis": "z",
+    "reason": "latest global X/Z bridge and log alignment rule"
+  },
+  {
+    "name": "04 속 빈 통나무 축 보정",
+    "source_local": [
+      373,
+      68,
+      1136
+    ],
+    "global_center": [
+      1653,
+      68,
+      4742
+    ],
+    "length": 25,
+    "old_angle_radians": -0.3,
+    "axis": "x",
+    "reason": "latest global X/Z bridge and log alignment rule"
+  },
+  {
+    "name": "04 속 빈 통나무 축 보정",
+    "source_local": [
+      617,
+      69,
+      1051
+    ],
+    "global_center": [
+      1897,
+      69,
+      4657
+    ],
+    "length": 20,
+    "old_angle_radians": 1.8,
+    "axis": "z",
+    "reason": "latest global X/Z bridge and log alignment rule"
+  },
+  {
+    "name": "04 속 빈 통나무 축 보정",
+    "source_local": [
+      769,
+      68,
+      715
+    ],
+    "global_center": [
+      2049,
+      68,
+      4321
+    ],
+    "length": 21,
+    "old_angle_radians": -1.1,
+    "axis": "z",
+    "reason": "latest global X/Z bridge and log alignment rule"
+  },
+  {
+    "name": "열린 구릉의 폐망루",
+    "center": [
+      2210,
+      85,
+      2600
+    ],
+    "size": [
+      23,
+      21,
+      16
+    ],
+    "type": "new infill ruin; no quests or rewards implemented"
+  },
+  {
+    "name": "황혼 남서 숲 예배당 유적",
+    "center": [
+      2280,
+      91,
+      2180
+    ],
+    "size": [
+      35,
+      49,
+      10
+    ],
+    "type": "new infill ruin; no quests or rewards implemented"
+  },
+  {
+    "name": "북부 바위 고개 폐역참",
+    "center": [
+      3700,
+      85,
+      1550
+    ],
+    "size": [
+      43,
+      29,
+      5
+    ],
+    "type": "new infill ruin; no quests or rewards implemented"
+  },
+  {
+    "name": "강변 하안단구 제분소 터",
+    "center": [
+      1240,
+      71,
+      4280
+    ],
+    "size": [
+      29,
+      23,
+      6
+    ],
+    "type": "new infill ruin; no quests or rewards implemented"
+  },
+  {
+    "name": "사막 북서 건조 구릉의 묻힌 관문",
+    "center": [
+      4180,
+      68,
+      2730
+    ],
+    "size": [
+      35,
+      17,
+      9
+    ],
+    "type": "new infill ruin; no quests or rewards implemented"
+  },
+  {
+    "name": "남부 소만 폐나루 창고터",
+    "center": [
+      3240,
+      78,
+      4260
+    ],
+    "size": [
+      25,
+      19,
+      4
+    ],
+    "type": "new infill ruin; no quests or rewards implemented"
+  },
+  {
+    "name": "내해 접근용 대륙 잔교 제안",
+    "center": [
+      3450,
+      67,
+      4270
+    ],
+    "axis": "Z",
+    "width": 9,
+    "length": 91
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "start": [
+      305,
+      69,
+      348
+    ],
+    "end": [
+      410,
+      135,
+      55
+    ],
+    "reachable_with_one_block_steps": true,
+    "shortest_walk_steps": 398
+  },
+  {
+    "start": [
+      730,
+      76,
+      345
+    ],
+    "end": [
+      625,
+      131,
+      75
+    ],
+    "reachable_with_one_block_steps": true,
+    "shortest_walk_steps": 375
+  }
+]

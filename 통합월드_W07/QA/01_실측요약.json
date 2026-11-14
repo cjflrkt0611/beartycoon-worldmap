@@ -1,0 +1,1979 @@
+{
+ "regions": [
+  {
+   "id": 1,
+   "name": "D 화산",
+   "bbox_xz": [
+    256,
+    227,
+    1940,
+    2010
+   ],
+   "owner_area": 2278095,
+   "land_area": 2179287,
+   "ground_p5": 62,
+   "ground_p50": 66,
+   "ground_p95": 202,
+   "ground_max": 300,
+   "surface_max": 300,
+   "ground_mean": 85.3,
+   "water_levels": [
+    [
+     64,
+     6075
+    ],
+    [
+     67,
+     4906
+    ],
+    [
+     68,
+     3313
+    ],
+    [
+     61,
+     3256
+    ]
+   ],
+   "lava_levels": [
+    [
+     246,
+     11636
+    ],
+    [
+     64,
+     11395
+    ],
+    [
+     62,
+     6954
+    ]
+   ],
+   "road_columns": 28238,
+   "entries": [
+    [
+     1274,
+     64,
+     1935,
+     119
+    ]
+   ],
+   "ground_max_xz": [
+    1053,
+    1204
+   ]
+  },
+  {
+   "id": 2,
+   "name": "C 엘프",
+   "bbox_xz": [
+    354,
+    2146,
+    1698,
+    3635
+   ],
+   "owner_area": 1661375,
+   "land_area": 1609915,
+   "ground_p5": 64,
+   "ground_p50": 71,
+   "ground_p95": 84,
+   "ground_max": 92,
+   "surface_max": 273,
+   "ground_mean": 72.1,
+   "water_levels": [
+    [
+     67,
+     30277
+    ],
+    [
+     75,
+     10204
+    ],
+    [
+     74,
+     1472
+    ],
+    [
+     65,
+     1123
+    ]
+   ],
+   "lava_levels": [],
+   "road_columns": 4647,
+   "entries": [
+    [
+     1347,
+     74,
+     3551,
+     87
+    ],
+    [
+     1634,
+     80,
+     2497,
+     77
+    ],
+    [
+     1615,
+     78,
+     3364,
+     70
+    ]
+   ],
+   "ground_max_xz": [
+    1509,
+    2382
+   ]
+  },
+  {
+   "id": 3,
+   "name": "T 황혼",
+   "bbox_xz": [
+    2066,
+    890,
+    3492,
+    1950
+   ],
+   "owner_area": 1323840,
+   "land_area": 1292531,
+   "ground_p5": 78,
+   "ground_p50": 97,
+   "ground_p95": 176,
+   "ground_max": 259,
+   "surface_max": 272,
+   "ground_mean": 109.9,
+   "water_levels": [
+    [
+     72,
+     31309
+    ]
+   ],
+   "lava_levels": [],
+   "road_columns": 2682,
+   "entries": [
+    [
+     2626,
+     90,
+     1930,
+     89
+    ]
+   ],
+   "ground_max_xz": [
+    3176,
+    1281
+   ]
+  },
+  {
+   "id": 4,
+   "name": "TN 툰드라",
+   "bbox_xz": [
+    3550,
+    270,
+    4825,
+    1293
+   ],
+   "owner_area": 1154877,
+   "land_area": 1154877,
+   "ground_p5": 75,
+   "ground_p50": 111,
+   "ground_p95": 194,
+   "ground_max": 248,
+   "surface_max": 248,
+   "ground_mean": 121.5,
+   "water_levels": [],
+   "lava_levels": [],
+   "road_columns": 17744,
+   "entries": [
+    [
+     4706,
+     69,
+     1295,
+     84
+    ],
+    [
+     3702,
+     85,
+     1293,
+     27
+    ],
+    [
+     4232,
+     74,
+     1292,
+     15
+    ]
+   ],
+   "ground_max_xz": [
+    3725,
+    401
+   ]
+  },
+  {
+   "id": 5,
+   "name": "B 바람",
+   "bbox_xz": [
+    4278,
+    1297,
+    5643,
+    2575
+   ],
+   "owner_area": 975223,
+   "land_area": 975223,
+   "ground_p5": 71,
+   "ground_p50": 209,
+   "ground_p95": 243,
+   "ground_max": 248,
+   "surface_max": 256,
+   "ground_mean": 162.7,
+   "water_levels": [],
+   "lava_levels": [],
+   "road_columns": 47464,
+   "entries": [
+    [
+     4679,
+     68,
+     1308,
+     384
+    ],
+    [
+     4318,
+     74,
+     2069,
+     265
+    ],
+    [
+     4546,
+     73,
+     1534,
+     199
+    ],
+    [
+     4294,
+     72,
+     1803,
+     193
+    ],
+    [
+     4310,
+     72,
+     1766,
+     61
+    ],
+    [
+     4341,
+     72,
+     2554,
+     61
+    ],
+    [
+     4376,
+     75,
+     2530,
+     58
+    ],
+    [
+     4553,
+     71,
+     1493,
+     52
+    ]
+   ],
+   "ground_max_xz": [
+    5253,
+    1638
+   ]
+  },
+  {
+   "id": 6,
+   "name": "A 로비",
+   "bbox_xz": [
+    2128,
+    2536,
+    3874,
+    3714
+   ],
+   "owner_area": 1282910,
+   "land_area": 1281871,
+   "ground_p5": 72,
+   "ground_p50": 169,
+   "ground_p95": 181,
+   "ground_max": 201,
+   "surface_max": 208,
+   "ground_mean": 149.5,
+   "water_levels": [
+    [
+     169,
+     1006
+    ],
+    [
+     168,
+     33
+    ]
+   ],
+   "lava_levels": [],
+   "road_columns": 17635,
+   "entries": [
+    [
+     3875,
+     82,
+     2745,
+     290
+    ],
+    [
+     3850,
+     80,
+     2678,
+     208
+    ],
+    [
+     2192,
+     76,
+     3516,
+     156
+    ],
+    [
+     3845,
+     77,
+     2604,
+     118
+    ],
+    [
+     3804,
+     73,
+     2535,
+     102
+    ],
+    [
+     3842,
+     78,
+     2646,
+     94
+    ],
+    [
+     2126,
+     72,
+     3515,
+     92
+    ],
+    [
+     2156,
+     74,
+     3456,
+     72
+    ]
+   ],
+   "ground_max_xz": [
+    3297,
+    2903
+   ]
+  },
+  {
+   "id": 7,
+   "name": "E 사막",
+   "bbox_xz": [
+    4080,
+    2651,
+    5806,
+    4237
+   ],
+   "owner_area": 1993648,
+   "land_area": 1993648,
+   "ground_p5": 65,
+   "ground_p50": 73,
+   "ground_p95": 140,
+   "ground_max": 164,
+   "surface_max": 176,
+   "ground_mean": 93.1,
+   "water_levels": [],
+   "lava_levels": [],
+   "road_columns": 337,
+   "entries": [
+    [
+     4190,
+     65,
+     2780,
+     72
+    ]
+   ],
+   "ground_max_xz": [
+    5528,
+    3415
+   ]
+  },
+  {
+   "id": 8,
+   "name": "포니",
+   "bbox_xz": [
+    4278,
+    4300,
+    4903,
+    4847
+   ],
+   "owner_area": 275565,
+   "land_area": 191248,
+   "ground_p5": 69,
+   "ground_p50": 91,
+   "ground_p95": 113,
+   "ground_max": 123,
+   "surface_max": 132,
+   "ground_mean": 90.9,
+   "water_levels": [
+    [
+     62,
+     84317
+    ]
+   ],
+   "lava_levels": [],
+   "road_columns": 6549,
+   "entries": [],
+   "ground_max_xz": [
+    4739,
+    4653
+   ]
+  },
+  {
+   "id": 9,
+   "name": "멜레멜레",
+   "bbox_xz": [
+    3707,
+    4066,
+    4289,
+    4589
+   ],
+   "owner_area": 228327,
+   "land_area": 150935,
+   "ground_p5": 67,
+   "ground_p50": 80,
+   "ground_p95": 92,
+   "ground_max": 100,
+   "surface_max": 104,
+   "ground_mean": 80.2,
+   "water_levels": [
+    [
+     62,
+     77392
+    ]
+   ],
+   "lava_levels": [],
+   "road_columns": 3339,
+   "entries": [],
+   "ground_max_xz": [
+    4163,
+    4298
+   ]
+  },
+  {
+   "id": 10,
+   "name": "아칼라",
+   "bbox_xz": [
+    3098,
+    3898,
+    3657,
+    4474
+   ],
+   "owner_area": 248536,
+   "land_area": 119719,
+   "ground_p5": 65,
+   "ground_p50": 77,
+   "ground_p95": 86,
+   "ground_max": 92,
+   "surface_max": 99,
+   "ground_mean": 76.0,
+   "water_levels": [
+    [
+     62,
+     110211
+    ],
+    [
+     85,
+     7322
+    ],
+    [
+     77,
+     7277
+    ],
+    [
+     69,
+     3806
+    ]
+   ],
+   "lava_levels": [],
+   "road_columns": 3491,
+   "entries": [],
+   "ground_max_xz": [
+    3228,
+    4333
+   ]
+  },
+  {
+   "id": 11,
+   "name": "버려진 섬",
+   "bbox_xz": [
+    2542,
+    4109,
+    3063,
+    4656
+   ],
+   "owner_area": 215060,
+   "land_area": 139861,
+   "ground_p5": 66,
+   "ground_p50": 73,
+   "ground_p95": 92,
+   "ground_max": 101,
+   "surface_max": 104,
+   "ground_mean": 75.8,
+   "water_levels": [
+    [
+     62,
+     75199
+    ]
+   ],
+   "lava_levels": [],
+   "road_columns": 1239,
+   "entries": [],
+   "ground_max_xz": [
+    2819,
+    4473
+   ]
+  },
+  {
+   "id": 12,
+   "name": "TM 쌍둥이산·늪",
+   "bbox_xz": [
+    1318,
+    3410,
+    2273,
+    4841
+   ],
+   "owner_area": 1186496,
+   "land_area": 842508,
+   "ground_p5": 66,
+   "ground_p50": 72,
+   "ground_p95": 159,
+   "ground_max": 246,
+   "surface_max": 246,
+   "ground_mean": 82.6,
+   "water_levels": [
+    [
+     66,
+     343225
+    ],
+    [
+     137,
+     763
+    ]
+   ],
+   "lava_levels": [],
+   "road_columns": 11439,
+   "entries": [
+    [
+     2190,
+     76,
+     3518,
+     200
+    ],
+    [
+     1338,
+     72,
+     3960,
+     170
+    ],
+    [
+     1959,
+     72,
+     3439,
+     126
+    ],
+    [
+     2236,
+     70,
+     3964,
+     124
+    ],
+    [
+     2130,
+     73,
+     3513,
+     120
+    ],
+    [
+     2261,
+     72,
+     4428,
+     83
+    ],
+    [
+     2237,
+     67,
+     3992,
+     19
+    ]
+   ],
+   "ground_max_xz": [
+    1749,
+    3775
+   ]
+  }
+ ],
+ "wind": {
+  "threshold": 160,
+  "plateaus": [
+   {
+    "label": 3,
+    "centroid_xz": [
+     5044,
+     1791
+    ],
+    "bbox_xz": [
+     4719,
+     1536,
+     5395,
+     2019
+    ],
+    "area_ge160": 225793,
+    "upper_area": 214199,
+    "top_p95": 245,
+    "top_max": 248,
+    "top_median": 242,
+    "name": "CENTRAL",
+    "min_dist_to_tundra": 324,
+    "min_dist_to_lobby": 1043,
+    "west_edge_x": 4719,
+    "southwest_score": 0
+   },
+   {
+    "label": 4,
+    "centroid_xz": [
+     4489,
+     1941
+    ],
+    "bbox_xz": [
+     4323,
+     1779,
+     4693,
+     2108
+    ],
+    "area_ge160": 81801,
+    "upper_area": 77358,
+    "top_p95": 223,
+    "top_max": 225,
+    "top_median": 218,
+    "name": "W",
+    "bearing_from_central_deg": 255,
+    "min_dist_to_tundra": 504,
+    "min_dist_to_lobby": 701,
+    "west_edge_x": 4323,
+    "southwest_score": -705
+   },
+   {
+    "label": 5,
+    "centroid_xz": [
+     5427,
+     2110
+    ],
+    "bbox_xz": [
+     5238,
+     1970,
+     5598,
+     2240
+    ],
+    "area_ge160": 62506,
+    "upper_area": 56561,
+    "top_p95": 226,
+    "top_max": 228,
+    "top_median": 224,
+    "name": "SE",
+    "bearing_from_central_deg": 130,
+    "min_dist_to_tundra": 959,
+    "min_dist_to_lobby": 1431,
+    "west_edge_x": 5238,
+    "southwest_score": 64
+   },
+   {
+    "label": 2,
+    "centroid_xz": [
+     5414,
+     1510
+    ],
+    "bbox_xz": [
+     5298,
+     1362,
+     5546,
+     1676
+    ],
+    "area_ge160": 55037,
+    "upper_area": 51578,
+    "top_p95": 234,
+    "top_max": 236,
+    "top_median": 230,
+    "name": "NE",
+    "bearing_from_central_deg": 53,
+    "min_dist_to_tundra": 583,
+    "min_dist_to_lobby": 1727,
+    "west_edge_x": 5298,
+    "southwest_score": 651
+   },
+   {
+    "label": 6,
+    "centroid_xz": [
+     5067,
+     2214
+    ],
+    "bbox_xz": [
+     4894,
+     2106,
+     5230,
+     2329
+    ],
+    "area_ge160": 52907,
+    "upper_area": 48312,
+    "top_p95": 215,
+    "top_max": 218,
+    "top_median": 212,
+    "name": "S",
+    "bearing_from_central_deg": 177,
+    "min_dist_to_tundra": 856,
+    "min_dist_to_lobby": 1098,
+    "west_edge_x": 4894,
+    "southwest_score": -400
+   },
+   {
+    "label": 1,
+    "centroid_xz": [
+     4696,
+     1491
+    ],
+    "bbox_xz": [
+     4581,
+     1342,
+     4812,
+     1637
+    ],
+    "area_ge160": 46650,
+    "upper_area": 43002,
+    "top_p95": 240,
+    "top_max": 240,
+    "top_median": 236,
+    "name": "NW",
+    "bearing_from_central_deg": 311,
+    "min_dist_to_tundra": 48,
+    "min_dist_to_lobby": 1192,
+    "west_edge_x": 4581,
+    "southwest_score": -48
+   }
+  ],
+  "bridges": [
+   {
+    "bbox_xz": [
+     4633,
+     1636,
+     4639,
+     1868
+    ],
+    "columns": 1611,
+    "axis": "Z",
+    "length": 233,
+    "width": 7,
+    "deck_y": [
+     210,
+     236
+    ],
+    "below_ground_min": 68
+   },
+   {
+    "bbox_xz": [
+     5275,
+     1956,
+     5281,
+     2080
+    ],
+    "columns": 851,
+    "axis": "Z",
+    "length": 125,
+    "width": 7,
+    "deck_y": [
+     219,
+     234
+    ],
+    "below_ground_min": 73
+   },
+   {
+    "bbox_xz": [
+     5052,
+     2021,
+     5058,
+     2113
+    ],
+    "columns": 646,
+    "axis": "Z",
+    "length": 93,
+    "width": 7,
+    "deck_y": [
+     208,
+     238
+    ],
+    "below_ground_min": 69
+   },
+   {
+    "bbox_xz": [
+     4772,
+     1573,
+     4778,
+     1666
+    ],
+    "columns": 636,
+    "axis": "Z",
+    "length": 94,
+    "width": 7,
+    "deck_y": [
+     232,
+     236
+    ],
+    "below_ground_min": 67
+   },
+   {
+    "bbox_xz": [
+     5351,
+     1651,
+     5357,
+     1713
+    ],
+    "columns": 430,
+    "axis": "Z",
+    "length": 63,
+    "width": 7,
+    "deck_y": [
+     229,
+     242
+    ],
+    "below_ground_min": 74
+   },
+   {
+    "bbox_xz": [
+     5207,
+     2173,
+     5237,
+     2179
+    ],
+    "columns": 204,
+    "axis": "X",
+    "length": 31,
+    "width": 7,
+    "deck_y": [
+     209,
+     219
+    ],
+    "below_ground_min": 87
+   }
+  ]
+ },
+ "islands": {
+  "islands": [
+   {
+    "name": "버려진 섬",
+    "comp": 5,
+    "area": 139861,
+    "bbox_xz": [
+     2608,
+     4168,
+     3020,
+     4613
+    ],
+    "centroid_xz": [
+     2804,
+     4389
+    ],
+    "landing_record_W02": [
+     3939,
+     5221
+    ],
+    "landing_W05": [
+     2803,
+     4181
+    ],
+    "landing_ground": 69,
+    "landing_is_land": true,
+    "ground_max": 101,
+    "landing_to_sea": 11.7,
+    "min_dist_to_mainland": 185.5,
+    "mainland_gap_points": [
+     [
+      2643,
+      4241
+     ],
+     [
+      2470,
+      4174
+     ]
+    ]
+   },
+   {
+    "name": "아칼라",
+    "comp": 3,
+    "area": 119717,
+    "bbox_xz": [
+     3158,
+     3934,
+     3614,
+     4414
+    ],
+    "centroid_xz": [
+     3398,
+     4191
+    ],
+    "landing_record_W02": [
+     4689,
+     5344
+    ],
+    "landing_W05": [
+     3265,
+     3952
+    ],
+    "landing_ground": 59,
+    "landing_is_land": false,
+    "ground_max": 92,
+    "landing_to_sea": 0.0,
+    "min_dist_to_mainland": 112.0,
+    "mainland_gap_points": [
+     [
+      3422,
+      3934
+     ],
+     [
+      3466,
+      3831
+     ]
+    ]
+   },
+   {
+    "name": "멜레멜레",
+    "comp": 4,
+    "area": 150935,
+    "bbox_xz": [
+     3783,
+     4134,
+     4246,
+     4546
+    ],
+    "centroid_xz": [
+     4015,
+     4329
+    ],
+    "landing_record_W02": [
+     5345,
+     5190
+    ],
+    "landing_W05": [
+     3809,
+     4310
+    ],
+    "landing_ground": 52,
+    "landing_is_land": false,
+    "ground_max": 100,
+    "landing_to_sea": 0.0,
+    "min_dist_to_mainland": 96.7,
+    "mainland_gap_points": [
+     [
+      4189,
+      4167
+     ],
+     [
+      4273,
+      4119
+     ]
+    ]
+   },
+   {
+    "name": "포니",
+    "comp": 8,
+    "area": 191248,
+    "bbox_xz": [
+     4321,
+     4343,
+     4860,
+     4793
+    ],
+    "centroid_xz": [
+     4590,
+     4558
+    ],
+    "landing_record_W02": [
+     5059,
+     4453
+    ],
+    "landing_W05": [
+     4339,
+     4421
+    ],
+    "landing_ground": 72,
+    "landing_is_land": true,
+    "ground_max": 123,
+    "landing_to_sea": 12.0,
+    "min_dist_to_mainland": 88.1,
+    "mainland_gap_points": [
+     [
+      4765,
+      4349
+     ],
+     [
+      4804,
+      4270
+     ]
+    ]
+   }
+  ],
+  "pairs": [
+   {
+    "pair": "버려진 섬–아칼라",
+    "min_shore_distance": 202.8,
+    "path_any_water": 548.3,
+    "path_any_water_snap": [
+     11.7,
+     0.0
+    ],
+    "path_rule_w5_d6": 541.6,
+    "path_rule_w5_d6_snap": [
+     29.1,
+     10.3
+    ],
+    "est_time_s_at_8bps": 68.5,
+    "landing_straight": 515.6,
+    "facing_shore_points": [
+     [
+      3014,
+      4430
+     ],
+     [
+      3199,
+      4347
+     ]
+    ],
+    "est_time_s_facing_8bps": 25.3
+   },
+   {
+    "pair": "아칼라–멜레멜레",
+    "min_shore_distance": 174.6,
+    "path_any_water": 749.6,
+    "path_any_water_snap": [
+     0.0,
+     0.0
+    ],
+    "path_rule_w5_d6": 776.6,
+    "path_rule_w5_d6_snap": [
+     10.3,
+     0.0
+    ],
+    "est_time_s_at_8bps": 93.7,
+    "landing_straight": 651.2,
+    "facing_shore_points": [
+     [
+      3613,
+      4269
+     ],
+     [
+      3783,
+      4229
+     ]
+    ],
+    "est_time_s_facing_8bps": 21.8
+   },
+   {
+    "pair": "멜레멜레–포니",
+    "min_shore_distance": 103.8,
+    "path_any_water": 771.8,
+    "path_any_water_snap": [
+     0.0,
+     12.0
+    ],
+    "path_rule_w5_d6": 804.8,
+    "path_rule_w5_d6_snap": [
+     0.0,
+     28.4
+    ],
+    "est_time_s_at_8bps": 96.5,
+    "landing_straight": 541.5,
+    "facing_shore_points": [
+     [
+      4219,
+      4416
+     ],
+     [
+      4321,
+      4435
+     ]
+    ],
+    "est_time_s_facing_8bps": 13.0
+   }
+  ]
+ },
+ "zones": {
+  "zones": [
+   {
+    "id": 1,
+    "name": "W1 화산–엘프",
+    "area": 811195,
+    "bbox_xz": [
+     96,
+     572,
+     2059,
+     2983
+    ],
+    "centroid_xz": [
+     1044,
+     2080
+    ],
+    "land_frac": 0.999,
+    "zone_ground_mean": 77.4,
+    "zone_ground_p5_p95": [
+     64,
+     104
+    ],
+    "settings_bbox": [
+     1450,
+     1700,
+     2229,
+     2419
+    ],
+    "settings_score": 4,
+    "settings_width": "180–220",
+    "max_thickness": 411,
+    "side_a": "D 화산",
+    "side_a_mean": 65.8,
+    "side_a_p50": 65,
+    "side_b": "C 엘프",
+    "side_b_mean": 73.9,
+    "side_b_p50": 73,
+    "dh_mean": 8.1,
+    "height_subscore": 0,
+    "passages_area": 811195,
+    "iou_with_passages": 1.0
+   },
+   {
+    "id": 2,
+    "name": "W2 황혼–툰드라",
+    "area": 422928,
+    "bbox_xz": [
+     2760,
+     228,
+     4035,
+     1891
+    ],
+    "centroid_xz": [
+     3484,
+     1060
+    ],
+    "land_frac": 0.994,
+    "zone_ground_mean": 92.8,
+    "zone_ground_p5_p95": [
+     70,
+     133
+    ],
+    "settings_bbox": [
+     3020,
+     1130,
+     3789,
+     1709
+    ],
+    "settings_score": 5,
+    "settings_width": "280–340",
+    "max_thickness": 354,
+    "side_a": "T 황혼",
+    "side_a_mean": 114.2,
+    "side_a_p50": 103,
+    "side_b": "TN 툰드라",
+    "side_b_mean": 129.6,
+    "side_b_p50": 106,
+    "dh_mean": 15.4,
+    "height_subscore": 0,
+    "passages_area": 422928,
+    "iou_with_passages": 1.0
+   },
+   {
+    "id": 3,
+    "name": "W3 툰드라–바람",
+    "area": 724039,
+    "bbox_xz": [
+     3888,
+     268,
+     5679,
+     1987
+    ],
+    "centroid_xz": [
+     4744,
+     1268
+    ],
+    "land_frac": 1.0,
+    "zone_ground_mean": 82.5,
+    "zone_ground_p5_p95": [
+     68,
+     112
+    ],
+    "settings_bbox": [
+     3900,
+     1290,
+     4499,
+     2209
+    ],
+    "settings_score": 6,
+    "settings_width": "320–380",
+    "max_thickness": 379,
+    "side_a": "TN 툰드라",
+    "side_a_mean": 118.1,
+    "side_a_p50": 112,
+    "side_b": "B 바람",
+    "side_b_mean": 175.5,
+    "side_b_p50": 219,
+    "dh_mean": 57.4,
+    "height_subscore": 1,
+    "passages_area": 724039,
+    "iou_with_passages": 1.0
+   },
+   {
+    "id": 4,
+    "name": "W4 로비–엘프",
+    "area": 279664,
+    "bbox_xz": [
+     1736,
+     2448,
+     2515,
+     3135
+    ],
+    "centroid_xz": [
+     2088,
+     2752
+    ],
+    "land_frac": 1.0,
+    "zone_ground_mean": 70.1,
+    "zone_ground_p5_p95": [
+     63,
+     81
+    ],
+    "settings_bbox": [
+     1630,
+     2390,
+     2299,
+     3369
+    ],
+    "settings_score": 2,
+    "settings_width": "120–160",
+    "max_thickness": 442,
+    "side_a": "A 로비",
+    "side_a_mean": 115.3,
+    "side_a_p50": 98,
+    "side_b": "C 엘프",
+    "side_b_mean": 71.9,
+    "side_b_p50": 72,
+    "dh_mean": -43.4,
+    "height_subscore": 1,
+    "passages_area": 279664,
+    "iou_with_passages": 1.0
+   },
+   {
+    "id": 5,
+    "name": "W5 로비–바람(강 상류)",
+    "area": 193332,
+    "bbox_xz": [
+     3732,
+     1916,
+     4331,
+     2523
+    ],
+    "centroid_xz": [
+     4048,
+     2172
+    ],
+    "land_frac": 0.997,
+    "zone_ground_mean": 79.4,
+    "zone_ground_p5_p95": [
+     64,
+     94
+    ],
+    "settings_bbox": [
+     3740,
+     1920,
+     4320,
+     2520
+    ],
+    "settings_score": 3,
+    "settings_width": "노드형 약 580×600",
+    "max_thickness": 340,
+    "side_a": "A 로비",
+    "side_a_mean": 78.4,
+    "side_a_p50": 77,
+    "side_b": "B 바람",
+    "side_b_mean": 167.4,
+    "side_b_p50": 216,
+    "dh_mean": 89.0,
+    "height_subscore": 2,
+    "passages_area": 223796,
+    "iou_with_passages": 0.864
+   },
+   {
+    "id": 6,
+    "name": "W6 로비–사막",
+    "area": 569935,
+    "bbox_xz": [
+     3168,
+     2428,
+     4827,
+     4251
+    ],
+    "centroid_xz": [
+     3864,
+     3360
+    ],
+    "land_frac": 0.995,
+    "zone_ground_mean": 73.7,
+    "zone_ground_p5_p95": [
+     63,
+     84
+    ],
+    "settings_bbox": [
+     4160,
+     2470,
+     4729,
+     2879
+    ],
+    "settings_score": 4,
+    "settings_width": "200–240",
+    "max_thickness": 401,
+    "side_a": "A 로비",
+    "side_a_mean": 144.5,
+    "side_a_p50": 168,
+    "side_b": "E 사막",
+    "side_b_mean": 108.6,
+    "side_b_p50": 120,
+    "dh_mean": -35.9,
+    "height_subscore": 1,
+    "passages_area": 569823,
+    "iou_with_passages": 1.0
+   },
+   {
+    "id": 7,
+    "name": "W7 엘프–늪",
+    "area": 451675,
+    "bbox_xz": [
+     352,
+     2644,
+     1939,
+     4807
+    ],
+    "centroid_xz": [
+     1256,
+     3788
+    ],
+    "land_frac": 0.989,
+    "zone_ground_mean": 69.2,
+    "zone_ground_p5_p95": [
+     63,
+     77
+    ],
+    "settings_bbox": [
+     1090,
+     3260,
+     1569,
+     3979
+    ],
+    "settings_score": 2,
+    "settings_width": "120–160",
+    "max_thickness": 245,
+    "side_a": "C 엘프",
+    "side_a_mean": 71.9,
+    "side_a_p50": 71,
+    "side_b": "TM 쌍둥이산·늪",
+    "side_b_mean": 76.2,
+    "side_b_p50": 72,
+    "dh_mean": 4.3,
+    "height_subscore": 0,
+    "passages_area": 451675,
+    "iou_with_passages": 1.0
+   },
+   {
+    "id": 8,
+    "name": "W8 바람–사막",
+    "area": 682102,
+    "bbox_xz": [
+     4148,
+     1712,
+     5907,
+     3755
+    ],
+    "centroid_xz": [
+     5088,
+     2556
+    ],
+    "land_frac": 1.0,
+    "zone_ground_mean": 73.2,
+    "zone_ground_p5_p95": [
+     67,
+     81
+    ],
+    "settings_bbox": [
+     4160,
+     1720,
+     5880,
+     3320
+    ],
+    "settings_score": 4,
+    "settings_width": "200–240",
+    "max_thickness": 328,
+    "side_a": "B 바람",
+    "side_a_mean": 157.2,
+    "side_a_p50": 176,
+    "side_b": "E 사막",
+    "side_b_mean": 111.8,
+    "side_b_p50": 125,
+    "dh_mean": -45.4,
+    "height_subscore": 1,
+    "passages_area": 682102,
+    "iou_with_passages": 1.0
+   },
+   {
+    "id": 9,
+    "name": "W9 본토–네 섬",
+    "area": 981504,
+    "bbox_xz": [
+     2124,
+     3444,
+     5551,
+     5199
+    ],
+    "centroid_xz": [
+     3856,
+     4116
+    ],
+    "land_frac": 0.211,
+    "zone_ground_mean": 69.9,
+    "zone_ground_p5_p95": [
+     62,
+     77
+    ],
+    "settings_bbox": [
+     2424,
+     3851,
+     5398,
+     5747
+    ],
+    "settings_score": 3,
+    "settings_width": "육지측 80–140 + 해역",
+    "max_thickness": 423,
+    "side_a": "본토 해안",
+    "side_a_mean": 73.3,
+    "side_b": "네 섬",
+    "side_b_mean": 82.1,
+    "dh_mean": 8.8,
+    "height_subscore": 0,
+    "passages_area": 920375,
+    "iou_with_passages": 0.465
+   },
+   {
+    "id": 10,
+    "name": "W10 늪 남쪽 해안",
+    "area": 1155577,
+    "bbox_xz": [
+     704,
+     4208,
+     2671,
+     5511
+    ],
+    "centroid_xz": [
+     1780,
+     4924
+    ],
+    "land_frac": 0.189,
+    "zone_ground_mean": 67.2,
+    "zone_ground_p5_p95": [
+     63,
+     72
+    ],
+    "settings_bbox": [
+     700,
+     4200,
+     2740,
+     5520
+    ],
+    "settings_score": 3,
+    "settings_width": "160–220",
+    "max_thickness": 416,
+    "side_a": "늪",
+    "side_a_mean": 68.4,
+    "side_b": "바다(수면 Y62)",
+    "side_b_mean": 62.0,
+    "dh_mean": -6.4,
+    "height_subscore": 0,
+    "passages_area": 1176361,
+    "iou_with_passages": 0.982
+   },
+   {
+    "id": 11,
+    "name": "W11 나머지 연결지대",
+    "area": 4646888,
+    "bbox_xz": [
+     100,
+     72,
+     5911,
+     5143
+    ],
+    "centroid_xz": [
+     3040,
+     2156
+    ],
+    "land_frac": 0.992,
+    "zone_ground_mean": 78.0,
+    "zone_ground_p5_p95": [
+     65,
+     103
+    ],
+    "settings_bbox": null,
+    "settings_score": null,
+    "settings_width": "100–160 기본",
+    "max_thickness": 772
+   }
+  ],
+  "w5_node": {
+   "box": [
+    3740,
+    1920,
+    4320,
+    2520
+   ],
+   "non_region_area": 344465,
+   "water_columns": 42404,
+   "ground_mean": 78.4
+  }
+ },
+ "academy_candidates": [
+  {
+   "corner_min_xz": [
+    2282,
+    3956
+   ],
+   "corner_max_xz": [
+    2381,
+    4055
+   ],
+   "center_xz": [
+    2332,
+    4006
+   ],
+   "usable_now": 1.0,
+   "water_frac": 0.0,
+   "ground_mean": 77.2,
+   "ground_min_dry": 74,
+   "ground_max": 79,
+   "proposed_base_y": 77,
+   "cut_blocks": 6516,
+   "fill_blocks_est": 4283,
+   "built_columns": 0,
+   "dist_to_old_academy": 689,
+   "inside_TM_owner": false
+  },
+  {
+   "corner_min_xz": [
+    1751,
+    4372
+   ],
+   "corner_max_xz": [
+    1850,
+    4471
+   ],
+   "center_xz": [
+    1801,
+    4422
+   ],
+   "usable_now": 1.0,
+   "water_frac": 0.0,
+   "ground_mean": 81.3,
+   "ground_min_dry": 78,
+   "ground_max": 84,
+   "proposed_base_y": 81,
+   "cut_blocks": 7084,
+   "fill_blocks_est": 4424,
+   "built_columns": 0,
+   "dist_to_old_academy": 15,
+   "inside_TM_owner": true
+  },
+  {
+   "corner_min_xz": [
+    2290,
+    4056
+   ],
+   "corner_max_xz": [
+    2389,
+    4155
+   ],
+   "center_xz": [
+    2340,
+    4106
+   ],
+   "usable_now": 1.0,
+   "water_frac": 0.0,
+   "ground_mean": 75.4,
+   "ground_min_dry": 72,
+   "ground_max": 78,
+   "proposed_base_y": 76,
+   "cut_blocks": 3660,
+   "fill_blocks_est": 9733,
+   "built_columns": 0,
+   "dist_to_old_academy": 639,
+   "inside_TM_owner": false
+  },
+  {
+   "corner_min_xz": [
+    1879,
+    4173
+   ],
+   "corner_max_xz": [
+    1978,
+    4272
+   ],
+   "center_xz": [
+    1929,
+    4223
+   ],
+   "usable_now": 0.998,
+   "water_frac": 0.0,
+   "ground_mean": 71.9,
+   "ground_min_dry": 68,
+   "ground_max": 75,
+   "proposed_base_y": 72,
+   "cut_blocks": 5194,
+   "fill_blocks_est": 5850,
+   "built_columns": 0,
+   "dist_to_old_academy": 249,
+   "inside_TM_owner": true
+  },
+  {
+   "corner_min_xz": [
+    2164,
+    4738
+   ],
+   "corner_max_xz": [
+    2263,
+    4837
+   ],
+   "center_xz": [
+    2214,
+    4788
+   ],
+   "usable_now": 1.0,
+   "water_frac": 0.0,
+   "ground_mean": 74.8,
+   "ground_min_dry": 70,
+   "ground_max": 78,
+   "proposed_base_y": 75,
+   "cut_blocks": 8524,
+   "fill_blocks_est": 10978,
+   "built_columns": 0,
+   "dist_to_old_academy": 558,
+   "inside_TM_owner": false
+  },
+  {
+   "corner_min_xz": [
+    1848,
+    4054
+   ],
+   "corner_max_xz": [
+    1947,
+    4153
+   ],
+   "center_xz": [
+    1898,
+    4104
+   ],
+   "usable_now": 0.941,
+   "water_frac": 0.0,
+   "ground_mean": 70.1,
+   "ground_min_dry": 67,
+   "ground_max": 74,
+   "proposed_base_y": 70,
+   "cut_blocks": 4755,
+   "fill_blocks_est": 3767,
+   "built_columns": 0,
+   "dist_to_old_academy": 342,
+   "inside_TM_owner": true
+  },
+  {
+   "corner_min_xz": [
+    1923,
+    3951
+   ],
+   "corner_max_xz": [
+    2022,
+    4050
+   ],
+   "center_xz": [
+    1973,
+    4001
+   ],
+   "usable_now": 0.981,
+   "water_frac": 0.0,
+   "ground_mean": 72.3,
+   "ground_min_dry": 68,
+   "ground_max": 78,
+   "proposed_base_y": 72,
+   "cut_blocks": 13012,
+   "fill_blocks_est": 10477,
+   "built_columns": 0,
+   "dist_to_old_academy": 465,
+   "inside_TM_owner": true
+  },
+  {
+   "corner_min_xz": [
+    2300,
+    4156
+   ],
+   "corner_max_xz": [
+    2399,
+    4255
+   ],
+   "center_xz": [
+    2350,
+    4206
+   ],
+   "usable_now": 0.904,
+   "water_frac": 0.0,
+   "ground_mean": 71.2,
+   "ground_min_dry": 67,
+   "ground_max": 77,
+   "proposed_base_y": 71,
+   "cut_blocks": 7711,
+   "fill_blocks_est": 5609,
+   "built_columns": 0,
+   "dist_to_old_academy": 605,
+   "inside_TM_owner": false
+  }
+ ],
+ "volcano": {
+  "cones": [
+   {
+    "peak_xz": [
+     781,
+     438
+    ],
+    "peak_y": 94,
+    "rise": 26,
+    "springs": []
+   },
+   {
+    "peak_xz": [
+     1729,
+     616
+    ],
+    "peak_y": 84,
+    "rise": 23,
+    "springs": [
+     [
+      [
+       1822,
+       699
+      ],
+      64,
+      8244
+     ]
+    ]
+   },
+   {
+    "peak_xz": [
+     476,
+     1120
+    ],
+    "peak_y": 85,
+    "rise": 19,
+    "springs": []
+   },
+   {
+    "peak_xz": [
+     1737,
+     1287
+    ],
+    "peak_y": 90,
+    "rise": 24,
+    "springs": []
+   },
+   {
+    "peak_xz": [
+     323,
+     1391
+    ],
+    "peak_y": 84,
+    "rise": 20,
+    "springs": [
+     [
+      [
+       446,
+       1479
+      ],
+      67,
+      8199
+     ]
+    ]
+   },
+   {
+    "peak_xz": [
+     1665,
+     1692
+    ],
+    "peak_y": 94,
+    "rise": 27,
+    "springs": [
+     [
+      [
+       1791,
+       1779
+      ],
+      71,
+      8234
+     ]
+    ]
+   },
+   {
+    "peak_xz": [
+     1348,
+     1729
+    ],
+    "peak_y": 85,
+    "rise": 21,
+    "springs": []
+   }
+  ],
+  "springs": [
+   {
+    "center_xz": [
+     909,
+     874
+    ],
+    "area": 490,
+    "water_y": 131,
+    "bbox": [
+     898,
+     859,
+     920,
+     887
+    ],
+    "tiers": [
+     [
+      131,
+      490
+     ]
+    ],
+    "depth_p50_max": [
+     3,
+     5
+    ]
+   },
+   {
+    "center_xz": [
+     1822,
+     699
+    ],
+    "area": 8244,
+    "water_y": 64,
+    "bbox": [
+     1739,
+     634,
+     1903,
+     761
+    ],
+    "tiers": [
+     [
+      61,
+      3256
+     ],
+     [
+      62,
+      1019
+     ],
+     [
+      64,
+      2842
+     ],
+     [
+      67,
+      2146
+     ]
+    ],
+    "depth_p50_max": [
+     3,
+     5
+    ]
+   },
+   {
+    "center_xz": [
+     446,
+     1479
+    ],
+    "area": 8199,
+    "water_y": 67,
+    "bbox": [
+     361,
+     1411,
+     530,
+     1546
+    ],
+    "tiers": [
+     [
+      64,
+      3233
+     ],
+     [
+      67,
+      2760
+     ],
+     [
+      70,
+      2143
+     ]
+    ],
+    "depth_p50_max": [
+     3,
+     6
+    ]
+   },
+   {
+    "center_xz": [
+     1791,
+     1779
+    ],
+    "area": 8234,
+    "water_y": 71,
+    "bbox": [
+     1707,
+     1714,
+     1872,
+     1844
+    ],
+    "tiers": [
+     [
+      68,
+      3250
+     ],
+     [
+      71,
+      2849
+     ],
+     [
+      74,
+      2135
+     ]
+    ],
+    "depth_p50_max": [
+     3,
+     5
+    ]
+   }
+  ]
+ },
+ "grid_bounds": [
+  0,
+  667,
+  1333,
+  2000,
+  2667,
+  3333,
+  4000,
+  4667,
+  5333,
+  6000
+ ]
+}

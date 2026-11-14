@@ -1,0 +1,104 @@
+{
+  "code": "C",
+  "source": "엘프마을/BearTycoon_C17_Elf",
+  "canvas_xz": [
+    1440,
+    1536
+  ],
+  "chunks": 8640,
+  "chunk_versions": {
+    "2860": 8640
+  },
+  "level": {
+    "Data": {
+      "difficulty_settings": {
+        "difficulty": "normal",
+        "locked": 0
+      },
+      "BorderCenterZ": 0.0,
+      "hardcore": 0,
+      "BorderSizeLerpTime": 0,
+      "GameType": 1,
+      "BorderCenterX": 0.0,
+      "version": 19133,
+      "BorderSafeZone": 5.0,
+      "BorderWarningBlocks": 5.0,
+      "BorderDamagePerBlock": 0.20000000298023224,
+      "BorderWarningTime": 15.0,
+      "LastPlayed": 1793626615181,
+      "BonusChest": 0,
+      "spawn": {
+        "pos": [
+          716,
+          74,
+          920
+        ],
+        "pitch": 0.0,
+        "dimension": "minecraft:overworld",
+        "yaw": -35.0
+      },
+      "BorderSizeLerpTarget": 60000000.0,
+      "Version": {
+        "Snapshot": 0,
+        "Series": "main",
+        "Id": 4903,
+        "Name": "26.2"
+      },
+      "DayTime": 6000,
+      "LevelName": "BearTycoon_C17_Elf",
+      "BorderSize": 60000000.0,
+      "DataVersion": 4903,
+      "allowCommands": 1,
+      "MapHeight": 320
+    }
+  },
+  "ground_y": [
+    58,
+    92
+  ],
+  "top_y": [
+    61,
+    273
+  ],
+  "fluid_y": [
+    61,
+    78
+  ],
+  "block_counts": {
+    "air": 536712095,
+    "bedrock": 2211840,
+    "deepslate": 139345920,
+    "stone": 121943246,
+    "dirt": 6625875,
+    "grass_block": 2182904,
+    "andesite": 28567923,
+    "dark_oak_leaves": 10557819,
+    "dark_oak_wood": 995655,
+    "dark_oak_log": 13556,
+    "moss_block": 801,
+    "cave_vines": 49,
+    "mushroom_stem": 4185,
+    "brown_mushroom_block": 10278,
+    "red_mushroom_block": 17460,
+    "vine": 228,
+    "dark_oak_planks": 1392,
+    "shroomlight": 8,
+    "mossy_cobblestone": 152,
+    "stone_bricks": 464,
+    "water": 154710
+  },
+  "block_entities": 0,
+  "fluid_ticks": 51545,
+  "palette_states": 31,
+  "source_region_sha256": {
+    "r.0.0.mca": "89b6a5e3954fdeea8ef716eec4fe018ded6c8f0ce681d4d8594e892d4a7e6853",
+    "r.0.1.mca": "0e7d677b02c8f578f9ba3ed392f22400f73801d5393e6855a0cdf051bc93b69b",
+    "r.0.2.mca": "b70666356fa3336ff7cf4e9dc171cc710f4bdbc2f4aa09d7ab78509b73c1d1ea",
+    "r.1.0.mca": "4edec4761ae3278d21a1491adebce92b813924cdaedd57dc1a40b3c9ae4faf81",
+    "r.1.1.mca": "24ab735185c0f28cdf3b75e69be8f5104191e3522c747872098f6f155d65b270",
+    "r.1.2.mca": "1acfad872e02be7e4b6f0f0a984c1c40a5559ccc375329416f347fabe0d9b8d3",
+    "r.2.0.mca": "14f7fe0d4e21989ba65e2430c367c09ff80083208291a656691491c2b877ec70",
+    "r.2.1.mca": "e99d9aec3229b317e3093318bad84052228756065bbaf808286d32960fcbfd0c",
+    "r.2.2.mca": "a49d2ceca6caf6f9b481a3107ff52ea2d9d11a3db3a60dbd032ef9723e79a11d"
+  }
+}

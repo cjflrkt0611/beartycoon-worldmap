@@ -1,0 +1,19 @@
+{
+  "chunks": 12544,
+  "regions": 16,
+  "trees": 10694,
+  "spawn": [
+    260,
+    73,
+    1500
+  ],
+  "chunk_data_version": [
+    3,
+    2860
+  ],
+  "level_data_version": [
+    3,
+    4786
+  ],
+  "game_client_test": false
+}

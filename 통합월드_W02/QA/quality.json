@@ -1,0 +1,603 @@
+{
+  "islands": [
+    {
+      "name": "포니 F7",
+      "component": 88,
+      "nearest_mainland_blocks": 112.79,
+      "native_dry_columns": 191248
+    },
+    {
+      "name": "멜레멜레 F7",
+      "component": 101,
+      "nearest_mainland_blocks": 747.74,
+      "native_dry_columns": 150935
+    },
+    {
+      "name": "아칼라 F7",
+      "component": 107,
+      "nearest_mainland_blocks": 1012.0,
+      "native_dry_columns": 119715
+    },
+    {
+      "name": "버려진 섬 F7",
+      "component": 106,
+      "nearest_mainland_blocks": 917.82,
+      "native_dry_columns": 139861
+    }
+  ],
+  "separate": true,
+  "landing_distance_to_common_boat_water": [
+    [
+      "포니 기존 남서 길–새 상륙점",
+      5059,
+      4453,
+      16.4
+    ],
+    [
+      "멜레멜레 기존 길–새 해안 연결",
+      5380,
+      5182,
+      14.87
+    ],
+    [
+      "아칼라 기존 만 동편 길–상륙점",
+      4698,
+      5360,
+      16.12
+    ],
+    [
+      "버려진 섬 신규 북쪽 상륙로",
+      3939,
+      5221,
+      16.76
+    ]
+  ],
+  "common_boat_area": 10355702,
+  "routes": [
+    {
+      "name": "로비 서문–엘프 남쪽 통나무 다리",
+      "endpoints_xz": [
+        [
+          2156,
+          3494
+        ],
+        [
+          1389,
+          3320
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "로비 서문–황혼 기존 길",
+      "endpoints_xz": [
+        [
+          2156,
+          3494
+        ],
+        [
+          2613,
+          1658
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "로비 북동문–툰드라 남서 접근로",
+      "endpoints_xz": [
+        [
+          3826,
+          2564
+        ],
+        [
+          3700,
+          1293
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "툰드라–바람 기존 계곡 접근로",
+      "endpoints_xz": [
+        [
+          3700,
+          1293
+        ],
+        [
+          4364,
+          2554
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "화산 기존 길–엘프 북쪽 통나무 다리",
+      "endpoints_xz": [
+        [
+          1014,
+          1461
+        ],
+        [
+          1560,
+          2720
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "로비 서문–쌍둥이산 기존 동쪽 진입로",
+      "endpoints_xz": [
+        [
+          2156,
+          3494
+        ],
+        [
+          2010,
+          3951
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "엘프–쌍둥이산 기존 서쪽 진입로",
+      "endpoints_xz": [
+        [
+          1389,
+          3320
+        ],
+        [
+          1585,
+          3952
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "중앙 산록–학원 기존 석교 동쪽 길",
+      "endpoints_xz": [
+        [
+          2240,
+          3992
+        ],
+        [
+          1992,
+          4430
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "로비 북동문–중앙 석교 서안",
+      "endpoints_xz": [
+        [
+          3826,
+          2564
+        ],
+        [
+          3880,
+          2760
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "중앙 석교–사막 북서 기존 진입로",
+      "endpoints_xz": [
+        [
+          4130,
+          2760
+        ],
+        [
+          4221,
+          2775
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "중앙 석교 X축",
+      "endpoints_xz": [
+        [
+          3880,
+          2760
+        ],
+        [
+          4130,
+          2760
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "포니 기존 남서 길–새 상륙점",
+      "endpoints_xz": [
+        [
+          5088,
+          4480
+        ],
+        [
+          5059,
+          4453
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "멜레멜레 기존 길–새 해안 연결",
+      "endpoints_xz": [
+        [
+          5381,
+          5190
+        ],
+        [
+          5380,
+          5182
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "아칼라 기존 만 동편 길–상륙점",
+      "endpoints_xz": [
+        [
+          4665,
+          5384
+        ],
+        [
+          4698,
+          5360
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "버려진 섬 신규 북쪽 상륙로",
+      "endpoints_xz": [
+        [
+          3950,
+          5320
+        ],
+        [
+          3939,
+          5221
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "학원 안뜰 연결",
+      "endpoints_xz": [
+        [
+          1792,
+          4422
+        ],
+        [
+          1879,
+          4430
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "학원 안뜰 연결",
+      "endpoints_xz": [
+        [
+          1750,
+          4466
+        ],
+        [
+          1792,
+          4430
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "학원 안뜰 연결",
+      "endpoints_xz": [
+        [
+          1840,
+          4461
+        ],
+        [
+          1840,
+          4430
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "로비 서문–남부 항구",
+      "endpoints_xz": [
+        [
+          2156,
+          3494
+        ],
+        [
+          3450,
+          4270
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "열린 구릉의 폐망루",
+      "endpoints_xz": [
+        [
+          2210,
+          2589
+        ],
+        [
+          2164,
+          2575
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "황혼 남서 숲 예배당 유적",
+      "endpoints_xz": [
+        [
+          2280,
+          2155
+        ],
+        [
+          2382,
+          2231
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "북부 바위 고개 폐역참",
+      "endpoints_xz": [
+        [
+          3700,
+          1535
+        ],
+        [
+          3632,
+          1529
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "강변 하안단구 제분소 터",
+      "endpoints_xz": [
+        [
+          1240,
+          4268
+        ],
+        [
+          1338,
+          3966
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "사막 북서 건조 구릉의 묻힌 관문",
+      "endpoints_xz": [
+        [
+          4180,
+          2721
+        ],
+        [
+          4158,
+          2756
+        ]
+      ],
+      "continuous": true
+    },
+    {
+      "name": "남부 소만 폐나루 창고터",
+      "endpoints_xz": [
+        [
+          3240,
+          4250
+        ],
+        [
+          3288,
+          4184
+        ]
+      ],
+      "continuous": true
+    }
+  ],
+  "gradient_checks": [
+    {
+      "axis": "Z",
+      "where": "원본 보호 윤곽",
+      "neighbor_pairs": 2,
+      "new_steps_over_3": 0,
+      "largest_new_step": 0,
+      "example_xz": null
+    },
+    {
+      "axis": "Z",
+      "where": "작업 외곽",
+      "neighbor_pairs": 49711,
+      "new_steps_over_3": 0,
+      "largest_new_step": 0,
+      "example_xz": null
+    },
+    {
+      "axis": "Z",
+      "where": "청크 경계",
+      "neighbor_pairs": 907514,
+      "new_steps_over_3": 0,
+      "largest_new_step": 0,
+      "example_xz": null
+    },
+    {
+      "axis": "Z",
+      "where": "접경 내부",
+      "neighbor_pairs": 14545742,
+      "new_steps_over_3": 2,
+      "largest_new_step": 4,
+      "example_xz": [
+        4694,
+        1298
+      ]
+    },
+    {
+      "axis": "X",
+      "where": "원본 보호 윤곽",
+      "neighbor_pairs": 27,
+      "new_steps_over_3": 0,
+      "largest_new_step": 0,
+      "example_xz": null
+    },
+    {
+      "axis": "X",
+      "where": "작업 외곽",
+      "neighbor_pairs": 49076,
+      "new_steps_over_3": 0,
+      "largest_new_step": 0,
+      "example_xz": null
+    },
+    {
+      "axis": "X",
+      "where": "청크 경계",
+      "neighbor_pairs": 908482,
+      "new_steps_over_3": 0,
+      "largest_new_step": 0,
+      "example_xz": null
+    },
+    {
+      "axis": "X",
+      "where": "접경 내부",
+      "neighbor_pairs": 14545960,
+      "new_steps_over_3": 2,
+      "largest_new_step": 4,
+      "example_xz": [
+        2141,
+        3457
+      ]
+    }
+  ],
+  "중앙 본류": [
+    {
+      "planned_xz": [
+        3750,
+        1770
+      ],
+      "nearest_same_sea_at_row": 3750,
+      "y": 62
+    },
+    {
+      "planned_xz": [
+        3832,
+        2050
+      ],
+      "nearest_same_sea_at_row": 3832,
+      "y": 62
+    },
+    {
+      "planned_xz": [
+        4010,
+        2760
+      ],
+      "nearest_same_sea_at_row": 4010,
+      "y": 62
+    },
+    {
+      "planned_xz": [
+        3960,
+        3415
+      ],
+      "nearest_same_sea_at_row": 3960,
+      "y": 62
+    },
+    {
+      "planned_xz": [
+        4100,
+        3810
+      ],
+      "nearest_same_sea_at_row": 4100,
+      "y": 62
+    },
+    {
+      "planned_xz": [
+        4100,
+        4100
+      ],
+      "nearest_same_sea_at_row": 4100,
+      "y": 62
+    }
+  ],
+  "남서 본류": [
+    {
+      "planned_xz": [
+        1150,
+        3640
+      ],
+      "nearest_same_sea_at_row": 1150,
+      "y": 62
+    },
+    {
+      "planned_xz": [
+        1110,
+        3855
+      ],
+      "nearest_same_sea_at_row": 1110,
+      "y": 62
+    },
+    {
+      "planned_xz": [
+        965,
+        4050
+      ],
+      "nearest_same_sea_at_row": 965,
+      "y": 62
+    },
+    {
+      "planned_xz": [
+        1192,
+        4280
+      ],
+      "nearest_same_sea_at_row": 1192,
+      "y": 62
+    },
+    {
+      "planned_xz": [
+        1090,
+        4610
+      ],
+      "nearest_same_sea_at_row": 1090,
+      "y": 62
+    },
+    {
+      "planned_xz": [
+        1378,
+        5150
+      ],
+      "nearest_same_sea_at_row": 1378,
+      "y": 62
+    },
+    {
+      "planned_xz": [
+        1706,
+        5510
+      ],
+      "nearest_same_sea_at_row": 1706,
+      "y": 62
+    },
+    {
+      "planned_xz": [
+        2014,
+        5850
+      ],
+      "nearest_same_sea_at_row": 2014,
+      "y": 62
+    }
+  ],
+  "oxbow": {
+    "center": [
+      755,
+      4400
+    ],
+    "tips_independent_of_ocean": true
+  }
+}

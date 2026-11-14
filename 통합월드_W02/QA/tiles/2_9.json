@@ -1,0 +1,22 @@
+{
+  "chunks": 1024,
+  "changed_chunks": 934,
+  "protected_columns": 23516,
+  "protected_changed_voxels": 0,
+  "protected_changed_biome_cells": 0,
+  "unplanned_changed_columns": 0,
+  "changed_columns": 221445,
+  "changed_blocks": 1573181,
+  "marker_hash_errors": 0,
+  "heightmap_errors": 0,
+  "w01_preview_mismatches": 0,
+  "orphan_fluid": 0,
+  "lava_contacts": 0,
+  "lava_chunk_face_contacts": 0,
+  "sunflower_lower": 0,
+  "sunflower_upper": 0,
+  "sunflower_pair_errors": 0,
+  "sunflower_support_errors": 0,
+  "garden_pairs": 0,
+  "void_columns": 0
+}

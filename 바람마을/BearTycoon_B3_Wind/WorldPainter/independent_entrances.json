@@ -1,0 +1,16 @@
+[
+  {
+    "entrance": "A",
+    "plateau_id": 6,
+    "own_center_reachable_without_any_bridge_or_other_entrance": true,
+    "disconnected_route_samples": 0,
+    "first_disconnected": []
+  },
+  {
+    "entrance": "B",
+    "plateau_id": 5,
+    "own_center_reachable_without_any_bridge_or_other_entrance": true,
+    "disconnected_route_samples": 0,
+    "first_disconnected": []
+  }
+]

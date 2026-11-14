@@ -1,0 +1,23 @@
+{
+  "reason": "curved approach lateral walking space intersects first parapet; landward openings widened",
+  "global_x_ranges": [
+    [
+      3880,
+      3893
+    ],
+    [
+      4117,
+      4130
+    ]
+  ],
+  "global_z": [
+    2755,
+    2765
+  ],
+  "y": [
+    82,
+    83
+  ],
+  "writes": 112,
+  "original_source_affected": false
+}

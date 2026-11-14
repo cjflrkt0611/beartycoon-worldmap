@@ -1,0 +1,42 @@
+{
+  "other_three_island_ground_and_masks_unchanged": true,
+  "pool_depths": [
+    {
+      "tier": 1,
+      "surface_boundary": 86,
+      "water_depth_range": [
+        2,
+        7
+      ],
+      "water_columns": 7216
+    },
+    {
+      "tier": 2,
+      "surface_boundary": 78,
+      "water_depth_range": [
+        2,
+        7
+      ],
+      "water_columns": 7097
+    },
+    {
+      "tier": 3,
+      "surface_boundary": 70,
+      "water_depth_range": [
+        2,
+        5
+      ],
+      "water_columns": 3920
+    }
+  ],
+  "shore_cardinal_edges": {
+    "one_block_above_surface": 1126,
+    "other_heights_at_cascade_junctions_or_paths": 0
+  },
+  "arch_blocks_checked": 7487,
+  "coral_blocks_checked": 8229,
+  "fall_blocks_checked": 115,
+  "reef_pedestal_columns_restored": 22092,
+  "non_uphill_water_connection_from_upper_through_all_pools_to_ocean": true,
+  "client_walk_and_boat_test": false
+}

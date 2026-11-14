@@ -1,0 +1,42 @@
+# 베어타이쿤 월드맵 — 문서·스크립트·보고만 올린다 (월드·백업·큰 중간자료 제외)
+# 방식: 전부 무시한 뒤, 올릴 확장자만 다시 허용한다.
+*
+!*/
+
+# 올리는 것
+!.gitignore
+!.gitattributes
+!*.md
+!*.txt
+!*.py
+!*.ps1
+!*.java
+!*.json
+!*.html
+!.claude/protected.txt
+!.claude/READONLY.example
+# 시안·샘플 이미지(원본 자료, 고정)
+!/*.png
+!/CLI작업장/참고/*.png
+
+# 다시 빼는 것 (월드 데이터·백업·로그·대용량)
+**/Minecraft/**
+**/월드/**
+**/백업/**
+**/Backup*/**
+**/region/**
+**/entities/**
+**/poi/**
+**/playerdata/**
+**/advancements/**
+**/stats/**
+**/datapacks/**
+CLI작업장/로그/*.log
+**/__pycache__/**
+**/.deps/**
+**/site-packages/**
+**/node_modules/**
+**/.venv/**
+**/venv/**
+.claude/settings.local.json
+.claude/READONLY

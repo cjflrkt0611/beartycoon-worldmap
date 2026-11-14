@@ -1,0 +1,106 @@
+[
+  {
+    "island": "버려진 섬",
+    "W03_mainland_water_width": 120.81,
+    "W04_mainland_water_width": 184.23,
+    "ratio": 1.52496,
+    "W03_shore_endpoints": [
+      [
+        2512,
+        4056
+      ],
+      [
+        2627,
+        4097
+      ]
+    ],
+    "W04_shore_endpoints": [
+      [
+        2470,
+        4174
+      ],
+      [
+        2643,
+        4241
+      ]
+    ]
+  },
+  {
+    "island": "아칼라",
+    "W03_mainland_water_width": 75.03,
+    "W04_mainland_water_width": 110.69,
+    "ratio": 1.47528,
+    "W03_shore_endpoints": [
+      [
+        3466,
+        3831
+      ],
+      [
+        3438,
+        3902
+      ]
+    ],
+    "W04_shore_endpoints": [
+      [
+        3466,
+        3831
+      ],
+      [
+        3422,
+        3934
+      ]
+    ]
+  },
+  {
+    "island": "멜레멜레",
+    "W03_mainland_water_width": 65.73,
+    "W04_mainland_water_width": 95.38,
+    "ratio": 1.45109,
+    "W03_shore_endpoints": [
+      [
+        4245,
+        4066
+      ],
+      [
+        4189,
+        4103
+      ]
+    ],
+    "W04_shore_endpoints": [
+      [
+        4273,
+        4119
+      ],
+      [
+        4189,
+        4167
+      ]
+    ]
+  },
+  {
+    "island": "포니",
+    "W03_mainland_water_width": 58.19,
+    "W04_mainland_water_width": 86.76,
+    "ratio": 1.49098,
+    "W03_shore_endpoints": [
+      [
+        4776,
+        4257
+      ],
+      [
+        4756,
+        4313
+      ]
+    ],
+    "W04_shore_endpoints": [
+      [
+        4804,
+        4270
+      ],
+      [
+        4765,
+        4349
+      ]
+    ]
+  }
+]

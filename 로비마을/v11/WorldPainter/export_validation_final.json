@@ -1,0 +1,11 @@
+{
+  "expected_chunks": 14336,
+  "present_chunks": 14336,
+  "missing_count": 0,
+  "missing_chunks": [],
+  "coordinate_mismatches": [],
+  "ground_checks": 256,
+  "ground_mismatches": [],
+  "previous_screenshot_chunk_92_64_present": true,
+  "all_checks_pass": true
+}

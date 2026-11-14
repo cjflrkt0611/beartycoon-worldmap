@@ -1,0 +1,19 @@
+{
+  "dirt_path_blocks_checked": 1609,
+  "mismatches": [],
+  "width_checks_from_game_blocks": {
+    "west_foothill": {
+      "saved_cross_sections": 138,
+      "min": 6,
+      "max": 9,
+      "outside_6_9": 0
+    },
+    "northeast_foothill": {
+      "saved_cross_sections": 71,
+      "min": 6,
+      "max": 9,
+      "outside_6_9": 0
+    }
+  },
+  "all_checks_pass": true
+}

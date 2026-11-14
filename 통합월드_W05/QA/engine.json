@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "W02_level_sha256": "bbff8305adf22b332cebccfdb284048c4c8ee5b7c5c48a704a8e52a5f06f321d",
+  "region_set_sha256": "93fe1cc772a7b7b3c533e706e124e76a6100e1fc1cf1b54a54ee71c1d232617d",
+  "samples": 6491,
+  "client_walk": false,
+  "long_fluid_run": false
+}

@@ -1,0 +1,181 @@
+[
+  {
+    "Name": "minecraft:air"
+  },
+  {
+    "Name": "minecraft:bedrock"
+  },
+  {
+    "Name": "minecraft:deepslate"
+  },
+  {
+    "Name": "minecraft:stone"
+  },
+  {
+    "Name": "minecraft:sand"
+  },
+  {
+    "Name": "minecraft:water"
+  },
+  {
+    "Name": "minecraft:sandstone"
+  },
+  {
+    "Name": "minecraft:terracotta"
+  },
+  {
+    "Name": "minecraft:brown_terracotta"
+  },
+  {
+    "Name": "minecraft:grass_block",
+    "Properties": {
+      "snowy": "false"
+    }
+  },
+  {
+    "Name": "minecraft:short_grass"
+  },
+  {
+    "Name": "minecraft:light_gray_terracotta"
+  },
+  {
+    "Name": "minecraft:jungle_leaves",
+    "Properties": {
+      "distance": "1",
+      "persistent": "true"
+    }
+  },
+  {
+    "Name": "minecraft:jungle_log",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:andesite"
+  },
+  {
+    "Name": "minecraft:dirt_path"
+  },
+  {
+    "Name": "minecraft:bubble_coral_block"
+  },
+  {
+    "Name": "minecraft:horn_coral_block"
+  },
+  {
+    "Name": "minecraft:bubble_coral",
+    "Properties": {
+      "waterlogged": "true"
+    }
+  },
+  {
+    "Name": "minecraft:horn_coral",
+    "Properties": {
+      "waterlogged": "true"
+    }
+  },
+  {
+    "Name": "minecraft:bubble_coral_fan",
+    "Properties": {
+      "waterlogged": "true"
+    }
+  },
+  {
+    "Name": "minecraft:horn_coral_fan",
+    "Properties": {
+      "waterlogged": "true"
+    }
+  },
+  {
+    "Name": "minecraft:seagrass"
+  },
+  {
+    "Name": "minecraft:brain_coral_block"
+  },
+  {
+    "Name": "minecraft:fire_coral_block"
+  },
+  {
+    "Name": "minecraft:brain_coral",
+    "Properties": {
+      "waterlogged": "true"
+    }
+  },
+  {
+    "Name": "minecraft:brain_coral_fan",
+    "Properties": {
+      "waterlogged": "true"
+    }
+  },
+  {
+    "Name": "minecraft:dirt"
+  },
+  {
+    "Name": "minecraft:water",
+    "Properties": {
+      "level": "8"
+    }
+  },
+  {
+    "Name": "minecraft:dandelion"
+  },
+  {
+    "Name": "minecraft:sunflower",
+    "Properties": {
+      "half": "lower"
+    }
+  },
+  {
+    "Name": "minecraft:oxeye_daisy"
+  },
+  {
+    "Name": "minecraft:sunflower",
+    "Properties": {
+      "half": "upper"
+    }
+  },
+  {
+    "Name": "minecraft:cornflower"
+  },
+  {
+    "Name": "minecraft:oak_leaves",
+    "Properties": {
+      "distance": "1",
+      "persistent": "true"
+    }
+  },
+  {
+    "Name": "minecraft:oak_log",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:fire_coral",
+    "Properties": {
+      "waterlogged": "true"
+    }
+  },
+  {
+    "Name": "minecraft:fire_coral_fan",
+    "Properties": {
+      "waterlogged": "true"
+    }
+  },
+  {
+    "Name": "minecraft:tube_coral_block"
+  },
+  {
+    "Name": "minecraft:tube_coral",
+    "Properties": {
+      "waterlogged": "true"
+    }
+  },
+  {
+    "Name": "minecraft:tube_coral_fan",
+    "Properties": {
+      "waterlogged": "true"
+    }
+  }
+]

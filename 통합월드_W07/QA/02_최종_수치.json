@@ -1,0 +1,40 @@
+{
+  "island_components": {
+    "11": {
+      "area": 139861,
+      "touches_other": false,
+      "touches_box": false
+    },
+    "10": {
+      "area": 119717,
+      "touches_other": false,
+      "touches_box": false
+    },
+    "9": {
+      "area": 150935,
+      "touches_other": false,
+      "touches_box": false
+    },
+    "8": {
+      "area": 191248,
+      "touches_other": false,
+      "touches_box": false
+    }
+  },
+  "regions": 31,
+  "chunks": 7133,
+  "blocks": 35317860,
+  "columns": 1509578,
+  "biomes": 4180704,
+  "protected": {
+    "성채": 0,
+    "벚꽃연못": 0,
+    "벚꽃나무": 0,
+    "바람교목재": 0
+  },
+  "original_hashes": 157,
+  "swamp_depth": {
+    "1": 45862,
+    "2": 297460
+  }
+}

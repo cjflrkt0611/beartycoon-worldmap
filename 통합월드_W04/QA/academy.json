@@ -1,0 +1,23 @@
+{
+  "measured_against": "TwinMarsh 04 original region NBT",
+  "buildings": {
+    "본관": {
+      "W02_added_solid_voxels": 14747
+    },
+    "도서관": {
+      "W02_added_solid_voxels": 5946
+    },
+    "실습동": {
+      "W02_added_solid_voxels": 6299
+    },
+    "서탑": {
+      "W02_added_solid_voxels": 5465
+    },
+    "동탑": {
+      "W02_added_solid_voxels": 6250
+    }
+  },
+  "total": {
+    "W02_added_solid_voxels": 38707
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "w1_ground": {
+    "basalt": 5378,
+    "andesite": 462,
+    "tuff": 2328,
+    "dirt": 1565,
+    "grass_block": 9734
+  },
+  "w1_total": 19467,
+  "biome_small_components_before_after": [
+    4236,
+    731
+  ],
+  "biome_surface_cells_changed": 222642,
+  "lobby_exposed_coarse": 0,
+  "exposed_tips_six_transition_masks": 0,
+  "water_on_dried_columns": 0,
+  "elf_branch_connected": true,
+  "akala_three_falls_connected": true,
+  "elf_ids": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "akala_ids": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "poni_lane_columns": 1193,
+  "poni_lane_fail": 0
+}

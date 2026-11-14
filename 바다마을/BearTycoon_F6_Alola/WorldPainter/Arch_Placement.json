@@ -1,0 +1,13 @@
+{
+  "minimum_xyz": [
+    266,
+    82,
+    534
+  ],
+  "center_xz": [
+    309,
+    548
+  ],
+  "schematic": "Poni_Natural_Arch.schem",
+  "note": "Main game world already contains the arch; do not paste twice."
+}

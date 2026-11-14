@@ -1,0 +1,146 @@
+{
+  "로비 북동문–강 다리–바람 계곡": {
+    "centers": 587,
+    "cardinal_positions": 653,
+    "maximum_step": 1,
+    "errors": {},
+    "from_xyz": [
+      3826,
+      74,
+      2564
+    ],
+    "to_xyz": [
+      4364,
+      72,
+      2554
+    ]
+  },
+  "툰드라 남동문–바람 고개–계곡": {
+    "centers": 1648,
+    "cardinal_positions": 1840,
+    "maximum_step": 1,
+    "errors": {},
+    "from_xyz": [
+      4710,
+      69,
+      1293
+    ],
+    "to_xyz": [
+      4364,
+      72,
+      2554
+    ]
+  },
+  "로비 남부–해안 초지–잔교": {
+    "centers": 1160,
+    "cardinal_positions": 1299,
+    "maximum_step": 1,
+    "errors": {},
+    "from_xyz": [
+      2492,
+      80,
+      3748
+    ],
+    "to_xyz": [
+      3450,
+      66,
+      3818
+    ]
+  },
+  "남부 잔교": {
+    "centers": 47,
+    "cardinal_positions": 47,
+    "maximum_step": 1,
+    "errors": {},
+    "from_xyz": [
+      3450,
+      66,
+      3819
+    ],
+    "to_xyz": [
+      3450,
+      63,
+      3865
+    ]
+  },
+  "로비 고원 남쪽 전망길": {
+    "centers": 513,
+    "cardinal_positions": 579,
+    "maximum_step": 1,
+    "errors": {},
+    "from_xyz": [
+      3082,
+      169,
+      3217
+    ],
+    "to_xyz": [
+      3059,
+      173,
+      3628
+    ]
+  },
+  "고원 남사면 전망 굽이": {
+    "centers": 104,
+    "cardinal_positions": 120,
+    "maximum_step": 1,
+    "errors": {},
+    "from_xyz": [
+      3059,
+      173,
+      3628
+    ],
+    "to_xyz": [
+      3066,
+      150,
+      3666
+    ]
+  },
+  "남사면 전망 바위": {
+    "centers": 11,
+    "cardinal_positions": 13,
+    "maximum_step": 0,
+    "errors": {},
+    "from_xyz": [
+      3066,
+      150,
+      3666
+    ],
+    "to_xyz": [
+      3068,
+      150,
+      3676
+    ]
+  },
+  "B3 계곡 A": {
+    "centers": 687,
+    "cardinal_positions": 866,
+    "maximum_step": 1,
+    "errors": {},
+    "from_xyz": [
+      4364,
+      72,
+      2554
+    ],
+    "to_xyz": [
+      4933,
+      69,
+      2258
+    ]
+  },
+  "B3 계곡 B": {
+    "centers": 943,
+    "cardinal_positions": 1091,
+    "maximum_step": 1,
+    "errors": {},
+    "from_xyz": [
+      4654,
+      72,
+      2554
+    ],
+    "to_xyz": [
+      5309,
+      71,
+      2213
+    ]
+  }
+}

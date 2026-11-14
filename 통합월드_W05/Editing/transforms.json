@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "code": "D",
+    "name": "화산 D9",
+    "origin": [
+      80,
+      100
+    ],
+    "s": 1.0,
+    "sy": 1.0,
+    "rot": 0,
+    "global_core_bbox_xz": [
+      256,
+      227,
+      1940,
+      2010
+    ],
+    "core_columns": 2278095,
+    "scale_x": 1.0,
+    "scale_z": 1.0,
+    "scale_y": 1.0,
+    "rotation_clockwise_degrees": 0,
+    "source_canvas": [
+      2000,
+      2000
+    ],
+    "vertical_anchor_y": 62,
+    "W05_translation_from_W01_xz": [
+      0,
+      0
+    ],
+    "W05_bbox_xz": [
+      256,
+      227,
+      1940,
+      2010
+    ]
+  },
+  {
+    "id": 2,
+    "code": "C",
+    "name": "엘프 C17",
+    "origin": [
+      300,
+      2100
+    ],
+    "s": 1.0,
+    "sy": 1.0,
+    "rot": 0,
+    "global_core_bbox_xz": [
+      354,
+      2146,
+      1698,
+      3635
+    ],
+    "core_columns": 1661375,
+    "scale_x": 1.0,
+    "scale_z": 1.0,
+    "scale_y": 1.0,
+    "rotation_clockwise_degrees": 0,
+    "source_canvas": [
+      1440,
+      1536
+    ],
+    "vertical_anchor_y": 62,
+    "W05_translation_from_W01_xz": [
+      0,
+      0
+    ],
+    "W05_bbox_xz": [
+      354,
+      2146,
+      1698,
+      3635
+    ]
+  },
+  {
+    "id": 3,
+    "code": "T",
+    "name": "황혼 T08",
+    "origin": [
+      2000,
+      850
+    ],
+    "s": 1.0,
+    "sy": 1.0,
+    "rot": 0,
+    "global_core_bbox_xz": [
+      2066,
+      890,
+      3492,
+      1950
+    ],
+    "core_columns": 1323840,
+    "scale_x": 1.0,
+    "scale_z": 1.0,
+    "scale_y": 1.0,
+    "rotation_clockwise_degrees": 0,
+    "source_canvas": [
+      1536,
+      1152
+    ],
+    "vertical_anchor_y": 62,
+    "W05_translation_from_W01_xz": [
+      0,
+      0
+    ],
+    "W05_bbox_xz": [
+      2066,
+      890,
+      3492,
+      1950
+    ]
+  },
+  {
+    "id": 4,
+    "code": "TN",
+    "name": "툰드라 TN01 검토본",
+    "origin": [
+      3550,
+      270
+    ],
+    "s": 1.0,
+    "sy": 1.0,
+    "rot": 0,
+    "global_core_bbox_xz": [
+      3550,
+      270,
+      4825,
+      1293
+    ],
+    "core_columns": 1154877,
+    "scale_x": 1.0,
+    "scale_z": 1.0,
+    "scale_y": 1.0,
+    "rotation_clockwise_degrees": 0,
+    "source_canvas": [
+      1280,
+      1024
+    ],
+    "vertical_anchor_y": 62,
+    "W05_translation_from_W01_xz": [
+      0,
+      0
+    ],
+    "W05_bbox_xz": [
+      3550,
+      270,
+      4825,
+      1293
+    ]
+  },
+  {
+    "id": 5,
+    "code": "B",
+    "name": "바람 B3 검토본",
+    "origin": [
+      4104,
+      1054
+    ],
+    "s": 1.0,
+    "sy": 1.0,
+    "rot": 0,
+    "global_core_bbox_xz": [
+      4278,
+      1297,
+      5643,
+      2575
+    ],
+    "core_columns": 975223,
+    "scale_x": 1.0,
+    "scale_z": 1.0,
+    "scale_y": 1.0,
+    "rotation_clockwise_degrees": 0,
+    "source_canvas": [
+      1792,
+      1792
+    ],
+    "vertical_anchor_y": 62,
+    "W05_translation_from_W01_xz": [
+      0,
+      0
+    ],
+    "W05_bbox_xz": [
+      4278,
+      1297,
+      5643,
+      2575
+    ]
+  },
+  {
+    "id": 6,
+    "code": "A",
+    "name": "로비 A v11",
+    "origin": [
+      1976,
+      2304
+    ],
+    "s": 1.0,
+    "sy": 1.0,
+    "rot": 0,
+    "global_core_bbox_xz": [
+      2128,
+      2536,
+      3874,
+      3714
+    ],
+    "core_columns": 1282910,
+    "scale_x": 1.0,
+    "scale_z": 1.0,
+    "scale_y": 1.0,
+    "rotation_clockwise_degrees": 0,
+    "source_canvas": [
+      2048,
+      1792
+    ],
+    "vertical_anchor_y": 62,
+    "W05_translation_from_W01_xz": [
+      0,
+      0
+    ],
+    "W05_bbox_xz": [
+      2128,
+      2536,
+      3874,
+      3714
+    ]
+  },
+  {
+    "id": 7,
+    "code": "E",
+    "name": "사막 E5",
+    "origin": [
+      4080,
+      2600
+    ],
+    "s": 0.75,
+    "sy": 0.75,
+    "rot": 0,
+    "global_core_bbox_xz": [
+      4080,
+      2651,
+      5806,
+      4237
+    ],
+    "core_columns": 1993648,
+    "scale_x": 0.75,
+    "scale_z": 0.75,
+    "scale_y": 0.75,
+    "rotation_clockwise_degrees": 0,
+    "source_canvas": [
+      2304,
+      2304
+    ],
+    "vertical_anchor_y": 62,
+    "W05_translation_from_W01_xz": [
+      0,
+      0
+    ],
+    "W05_bbox_xz": [
+      4080,
+      2651,
+      5806,
+      4237
+    ]
+  },
+  {
+    "id": 8,
+    "code": "F",
+    "name": "포니 F7",
+    "anchor": [
+      436,
+      436
+    ],
+    "center": [
+      5310,
+      4600
+    ],
+    "s": 1.0,
+    "sy": 1.0,
+    "rot": 1,
+    "island": 1,
+    "global_core_bbox_xz": [
+      4998,
+      4332,
+      5623,
+      4879
+    ],
+    "core_columns": 275565,
+    "scale_x": 1.0,
+    "scale_z": 1.0,
+    "scale_y": 1.0,
+    "rotation_clockwise_degrees": 90,
+    "source_canvas": [
+      1536,
+      1536
+    ],
+    "vertical_anchor_y": 62,
+    "W05_translation_from_W01_xz": [
+      -720,
+      -32
+    ],
+    "W05_bbox_xz": [
+      4278,
+      4300,
+      4903,
+      4847
+    ]
+  },
+  {
+    "id": 9,
+    "code": "F",
+    "name": "멜레멜레 F7",
+    "anchor": [
+      974,
+      435
+    ],
+    "center": [
+      5550,
+      5220
+    ],
+    "s": 1.0,
+    "sy": 1.0,
+    "rot": 1,
+    "island": 2,
+    "global_core_bbox_xz": [
+      5243,
+      4946,
+      5825,
+      5469
+    ],
+    "core_columns": 228327,
+    "scale_x": 1.0,
+    "scale_z": 1.0,
+    "scale_y": 1.0,
+    "rotation_clockwise_degrees": 90,
+    "source_canvas": [
+      1536,
+      1536
+    ],
+    "vertical_anchor_y": 62,
+    "W05_translation_from_W01_xz": [
+      -1536,
+      -880
+    ],
+    "W05_bbox_xz": [
+      3707,
+      4066,
+      4289,
+      4589
+    ]
+  },
+  {
+    "id": 10,
+    "code": "F",
+    "name": "아칼라 F7",
+    "anchor": [
+      437,
+      1010
+    ],
+    "center": [
+      4810,
+      5570
+    ],
+    "s": 1.0,
+    "sy": 1.0,
+    "rot": 2,
+    "island": 3,
+    "global_core_bbox_xz": [
+      4522,
+      5290,
+      5081,
+      5866
+    ],
+    "core_columns": 248536,
+    "scale_x": 1.0,
+    "scale_z": 1.0,
+    "scale_y": 1.0,
+    "rotation_clockwise_degrees": 180,
+    "source_canvas": [
+      1536,
+      1536
+    ],
+    "vertical_anchor_y": 62,
+    "W05_translation_from_W01_xz": [
+      -1424,
+      -1392
+    ],
+    "W05_bbox_xz": [
+      3098,
+      3898,
+      3657,
+      4474
+    ]
+  },
+  {
+    "id": 11,
+    "code": "F",
+    "name": "버려진 섬 F7",
+    "anchor": [
+      971,
+      1010
+    ],
+    "center": [
+      3950,
+      5430
+    ],
+    "s": 1.0,
+    "sy": 1.0,
+    "rot": 0,
+    "island": 4,
+    "global_core_bbox_xz": [
+      3678,
+      5149,
+      4199,
+      5696
+    ],
+    "core_columns": 215060,
+    "scale_x": 1.0,
+    "scale_z": 1.0,
+    "scale_y": 1.0,
+    "rotation_clockwise_degrees": 0,
+    "source_canvas": [
+      1536,
+      1536
+    ],
+    "vertical_anchor_y": 62,
+    "W05_translation_from_W01_xz": [
+      -1136,
+      -1040
+    ],
+    "W05_bbox_xz": [
+      2542,
+      4109,
+      3063,
+      4656
+    ]
+  },
+  {
+    "id": 12,
+    "code": "TM",
+    "name": "쌍둥이산·늪지대 04",
+    "origin": [
+      1280,
+      3350
+    ],
+    "s": 1.0,
+    "sy": 1.0,
+    "rot": 0,
+    "local_cache_offset": [
+      0,
+      -256
+    ],
+    "global_core_bbox_xz": [
+      1318,
+      3410,
+      2273,
+      4841
+    ],
+    "core_columns": 1186496,
+    "scale_x": 1.0,
+    "scale_z": 1.0,
+    "scale_y": 1.0,
+    "rotation_clockwise_degrees": 0,
+    "source_canvas": [
+      1024,
+      1536
+    ],
+    "vertical_anchor_y": 62,
+    "W05_translation_from_W01_xz": [
+      0,
+      0
+    ],
+    "W05_bbox_xz": [
+      1318,
+      3410,
+      2273,
+      4841
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "world_load_pass": true,
+  "exact_border_pass": true,
+  "results": [
+    "[17:57:02] [main/INFO]: [STDOUT]: CHUNK_CODEC_PASS 156",
+    "[17:57:02] [main/INFO]: [STDOUT]: HEIGHT_FIELDS 39936 FAILURES 0",
+    "[17:57:02] [main/INFO]: [STDOUT]: COLLISION_SHAPE_CHECK 6491 FAILURES 0"
+  ],
+  "client_walk": false,
+  "long_fluid_ticks": false
+}

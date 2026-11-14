@@ -1,0 +1,444 @@
+{
+  "BearTycoon_A_v11": {
+    "path": "로비마을\\v11\\Minecraft\\BearTycoon_A_v11",
+    "level_name": "BearTycoon_A_v11",
+    "level_DV": 3837,
+    "sample_chunk_DV": 2860,
+    "regions": 16,
+    "chunks": 14336,
+    "canvas": [
+      [
+        0,
+        0
+      ],
+      [
+        2047,
+        1791
+      ]
+    ],
+    "probes": [
+      {
+        "x": 180,
+        "y": 76,
+        "z": 1190,
+        "surface": "dirt_path",
+        "above": "air",
+        "biome": "minecraft:plains",
+        "chunkDV": 2860
+      },
+      {
+        "x": 182,
+        "y": 76,
+        "z": 1189,
+        "surface": "dirt_path",
+        "above": "air",
+        "biome": "minecraft:plains",
+        "chunkDV": 2860
+      },
+      {
+        "x": 1098,
+        "y": 169,
+        "z": 910,
+        "surface": "dirt_path",
+        "above": "air",
+        "biome": "minecraft:plains",
+        "chunkDV": 2860
+      },
+      {
+        "x": 1100,
+        "y": 169,
+        "z": 910,
+        "surface": "dirt_path",
+        "above": "air",
+        "biome": "minecraft:plains",
+        "chunkDV": 2860
+      },
+      {
+        "x": 1850,
+        "y": 74,
+        "z": 260,
+        "surface": "dirt_path",
+        "above": "air",
+        "biome": "minecraft:plains",
+        "chunkDV": 2860
+      },
+      {
+        "x": 1849,
+        "y": 74,
+        "z": 262,
+        "surface": "dirt_path",
+        "above": "air",
+        "biome": "minecraft:plains",
+        "chunkDV": 2860
+      },
+      {
+        "x": 1472,
+        "y": 175,
+        "z": 639,
+        "surface": "dirt_path",
+        "above": "air",
+        "biome": "minecraft:plains",
+        "chunkDV": 2860
+      },
+      {
+        "x": 1470,
+        "y": 175,
+        "z": 640,
+        "surface": "dirt_path",
+        "above": "air",
+        "biome": "minecraft:plains",
+        "chunkDV": 2860
+      }
+    ]
+  },
+  "BearTycoon_F6_Alola": {
+    "path": "바다마을\\BearTycoon_F6_Alola\\Minecraft\\BearTycoon_F6_Alola",
+    "level_name": "BearTycoon_F6_Alola",
+    "level_DV": 4786,
+    "sample_chunk_DV": 2860,
+    "regions": 9,
+    "chunks": 9216,
+    "canvas": [
+      [
+        0,
+        0
+      ],
+      [
+        1535,
+        1535
+      ]
+    ],
+    "probes": []
+  },
+  "BearTycoon_B3_Wind": {
+    "path": "바람마을\\BearTycoon_B3_Wind\\Minecraft\\BearTycoon_B3_Wind",
+    "level_name": "BearTycoon_B3_Wind",
+    "level_DV": 4903,
+    "sample_chunk_DV": 2860,
+    "regions": 16,
+    "chunks": 12544,
+    "canvas": [
+      [
+        0,
+        0
+      ],
+      [
+        1791,
+        1791
+      ]
+    ],
+    "probes": [
+      {
+        "x": 829,
+        "y": 69,
+        "z": 1204,
+        "surface": "andesite",
+        "above": "air",
+        "biome": "minecraft:forest",
+        "chunkDV": 2860
+      },
+      {
+        "x": 959,
+        "y": 214,
+        "z": 1213,
+        "surface": "stone",
+        "above": "air",
+        "biome": "minecraft:forest",
+        "chunkDV": 2860
+      },
+      {
+        "x": 1205,
+        "y": 71,
+        "z": 1159,
+        "surface": "andesite",
+        "above": "air",
+        "biome": "minecraft:forest",
+        "chunkDV": 2860
+      },
+      {
+        "x": 1333,
+        "y": 224,
+        "z": 1121,
+        "surface": "stone",
+        "above": "air",
+        "biome": "minecraft:forest",
+        "chunkDV": 2860
+      },
+      {
+        "x": 935,
+        "y": 243,
+        "z": 745,
+        "surface": "dirt_path",
+        "above": "air",
+        "biome": "minecraft:forest",
+        "chunkDV": 2860
+      },
+      {
+        "x": 0,
+        "y": 69,
+        "z": 160,
+        "surface": "grass_block",
+        "above": "air",
+        "biome": "minecraft:forest",
+        "chunkDV": 2860
+      },
+      {
+        "x": 64,
+        "y": 72,
+        "z": 192,
+        "surface": "grass_block",
+        "above": "air",
+        "biome": "minecraft:forest",
+        "chunkDV": 2860
+      },
+      {
+        "x": 260,
+        "y": 72,
+        "z": 1500,
+        "surface": "dirt_path",
+        "above": "air",
+        "biome": "minecraft:forest",
+        "chunkDV": 2860
+      }
+    ]
+  },
+  "BearTycoon_E5_Desert": {
+    "path": "사막마을\\BearTycoon_E5_Desert\\Minecraft\\BearTycoon_E5_Desert",
+    "level_name": "BearTycoon_E5_Desert",
+    "level_DV": 4786,
+    "sample_chunk_DV": 2860,
+    "regions": 25,
+    "chunks": 20736,
+    "canvas": [
+      [
+        0,
+        0
+      ],
+      [
+        2303,
+        2303
+      ]
+    ],
+    "probes": []
+  },
+  "BearTycoon_C17_Elf": {
+    "path": "엘프마을\\BearTycoon_C17_Elf",
+    "level_name": "BearTycoon_C17_Elf",
+    "level_DV": 4903,
+    "sample_chunk_DV": 2860,
+    "regions": 9,
+    "chunks": 8640,
+    "canvas": [
+      [
+        0,
+        0
+      ],
+      [
+        1439,
+        1535
+      ]
+    ],
+    "probes": []
+  },
+  "BearTycoon_D9_Volcano": {
+    "path": "화산마을\\BearTycoon_Volcano_D9_20261103\\BearTycoon_D9_Volcano",
+    "level_name": "BearTycoon_D9_Volcano",
+    "level_DV": 4903,
+    "sample_chunk_DV": 2860,
+    "regions": 16,
+    "chunks": 15625,
+    "canvas": [
+      [
+        0,
+        0
+      ],
+      [
+        1999,
+        1999
+      ]
+    ],
+    "probes": []
+  },
+  "BearTycoon_T08_Twilight": {
+    "path": "황혼의 숲\\BearTycoon_T08_Twilight",
+    "level_name": "BearTycoon · T08 Twilight Forest",
+    "level_DV": 4903,
+    "sample_chunk_DV": 4903,
+    "regions": 9,
+    "chunks": 6912,
+    "canvas": [
+      [
+        0,
+        0
+      ],
+      [
+        1535,
+        1151
+      ]
+    ],
+    "probes": [
+      {
+        "x": 768,
+        "y": 74,
+        "z": 0,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 768,
+        "y": 82,
+        "z": 31,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 768,
+        "y": 88,
+        "z": 80,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 1024,
+        "y": 84,
+        "z": 0,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 1024,
+        "y": 84,
+        "z": 31,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 1024,
+        "y": 81,
+        "z": 80,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 1280,
+        "y": 85,
+        "z": 0,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 1280,
+        "y": 80,
+        "z": 31,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 1280,
+        "y": 77,
+        "z": 80,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 1440,
+        "y": 75,
+        "z": 0,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 1440,
+        "y": 76,
+        "z": 31,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 1440,
+        "y": 82,
+        "z": 80,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 1520,
+        "y": 84,
+        "z": 0,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 1520,
+        "y": 82,
+        "z": 31,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 1520,
+        "y": 82,
+        "z": 80,
+        "surface": "grass_block",
+        "above": "snow",
+        "biome": "minecraft:snowy_plains",
+        "chunkDV": 4903
+      },
+      {
+        "x": 747,
+        "y": 87,
+        "z": 660,
+        "surface": "deepslate_tile_slab",
+        "above": "air",
+        "biome": "beartycoon:old_lakebed",
+        "chunkDV": 4903
+      },
+      {
+        "x": 880,
+        "y": 69,
+        "z": 624,
+        "surface": "obsidian",
+        "above": "water",
+        "biome": "beartycoon:old_lakebed",
+        "chunkDV": 4903
+      },
+      {
+        "x": 728,
+        "y": 73,
+        "z": 703,
+        "surface": "grass_block",
+        "above": "air",
+        "biome": "beartycoon:old_lakebed",
+        "chunkDV": 4903
+      }
+    ]
+  }
+}

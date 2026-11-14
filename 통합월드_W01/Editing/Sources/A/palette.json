@@ -1,0 +1,355 @@
+[
+  {
+    "Name": "minecraft:air"
+  },
+  {
+    "Name": "minecraft:bedrock"
+  },
+  {
+    "Properties": {
+      "axis": "y"
+    },
+    "Name": "minecraft:deepslate"
+  },
+  {
+    "Name": "minecraft:deepslate_redstone_ore"
+  },
+  {
+    "Name": "minecraft:deepslate_iron_ore"
+  },
+  {
+    "Name": "minecraft:deepslate_lapis_ore"
+  },
+  {
+    "Properties": {
+      "level": "0"
+    },
+    "Name": "minecraft:water"
+  },
+  {
+    "Name": "minecraft:gravel"
+  },
+  {
+    "Properties": {
+      "level": "0"
+    },
+    "Name": "minecraft:lava"
+  },
+  {
+    "Properties": {
+      "axis": "x"
+    },
+    "Name": "minecraft:deepslate"
+  },
+  {
+    "Name": "minecraft:deepslate_diamond_ore"
+  },
+  {
+    "Properties": {
+      "axis": "z"
+    },
+    "Name": "minecraft:deepslate"
+  },
+  {
+    "Name": "minecraft:deepslate_gold_ore"
+  },
+  {
+    "Name": "minecraft:tuff"
+  },
+  {
+    "Name": "minecraft:stone"
+  },
+  {
+    "Name": "minecraft:granite"
+  },
+  {
+    "Properties": {
+      "lit": "false"
+    },
+    "Name": "minecraft:redstone_ore"
+  },
+  {
+    "Name": "minecraft:iron_ore"
+  },
+  {
+    "Name": "minecraft:coal_ore"
+  },
+  {
+    "Name": "minecraft:copper_ore"
+  },
+  {
+    "Name": "minecraft:diamond_ore"
+  },
+  {
+    "Name": "minecraft:lapis_ore"
+  },
+  {
+    "Name": "minecraft:diorite"
+  },
+  {
+    "Name": "minecraft:gold_ore"
+  },
+  {
+    "Name": "minecraft:dirt"
+  },
+  {
+    "Name": "minecraft:andesite"
+  },
+  {
+    "Properties": {
+      "snowy": "false"
+    },
+    "Name": "minecraft:grass_block"
+  },
+  {
+    "Name": "minecraft:fern"
+  },
+  {
+    "Name": "minecraft:grass"
+  },
+  {
+    "Properties": {
+      "half": "lower"
+    },
+    "Name": "minecraft:tall_grass"
+  },
+  {
+    "Properties": {
+      "half": "upper"
+    },
+    "Name": "minecraft:tall_grass"
+  },
+  {
+    "Properties": {
+      "half": "lower"
+    },
+    "Name": "minecraft:large_fern"
+  },
+  {
+    "Properties": {
+      "half": "upper"
+    },
+    "Name": "minecraft:large_fern"
+  },
+  {
+    "Name": "minecraft:emerald_ore"
+  },
+  {
+    "Name": "minecraft:deepslate"
+  },
+  {
+    "Name": "minecraft:dandelion"
+  },
+  {
+    "Name": "minecraft:poppy"
+  },
+  {
+    "Name": "minecraft:oxeye_daisy"
+  },
+  {
+    "Name": "minecraft:azure_bluet"
+  },
+  {
+    "Name": "minecraft:red_tulip"
+  },
+  {
+    "Name": "minecraft:orange_tulip"
+  },
+  {
+    "Name": "minecraft:white_tulip"
+  },
+  {
+    "Properties": {
+      "half": "lower"
+    },
+    "Name": "minecraft:sunflower"
+  },
+  {
+    "Properties": {
+      "half": "upper"
+    },
+    "Name": "minecraft:sunflower"
+  },
+  {
+    "Properties": {
+      "half": "lower"
+    },
+    "Name": "minecraft:peony"
+  },
+  {
+    "Properties": {
+      "half": "lower"
+    },
+    "Name": "minecraft:rose_bush"
+  },
+  {
+    "Properties": {
+      "half": "upper"
+    },
+    "Name": "minecraft:peony"
+  },
+  {
+    "Properties": {
+      "half": "upper"
+    },
+    "Name": "minecraft:rose_bush"
+  },
+  {
+    "Name": "minecraft:allium"
+  },
+  {
+    "Name": "minecraft:blue_orchid"
+  },
+  {
+    "Properties": {
+      "half": "lower"
+    },
+    "Name": "minecraft:lilac"
+  },
+  {
+    "Properties": {
+      "half": "upper"
+    },
+    "Name": "minecraft:lilac"
+  },
+  {
+    "Name": "minecraft:pink_tulip"
+  },
+  {
+    "Name": "minecraft:dirt_path"
+  },
+  {
+    "Properties": {
+      "distance": "3",
+      "persistent": "false"
+    },
+    "Name": "minecraft:oak_leaves"
+  },
+  {
+    "Properties": {
+      "distance": "2",
+      "persistent": "false"
+    },
+    "Name": "minecraft:oak_leaves"
+  },
+  {
+    "Properties": {
+      "distance": "4",
+      "persistent": "false"
+    },
+    "Name": "minecraft:oak_leaves"
+  },
+  {
+    "Properties": {
+      "distance": "1",
+      "persistent": "false"
+    },
+    "Name": "minecraft:oak_leaves"
+  },
+  {
+    "Properties": {
+      "distance": "7",
+      "persistent": "false"
+    },
+    "Name": "minecraft:oak_leaves"
+  },
+  {
+    "Properties": {
+      "axis": "y"
+    },
+    "Name": "minecraft:oak_log"
+  },
+  {
+    "Properties": {
+      "axis": "y"
+    },
+    "Name": "minecraft:birch_log"
+  },
+  {
+    "Properties": {
+      "axis": "y"
+    },
+    "Name": "minecraft:oak_wood"
+  },
+  {
+    "Properties": {
+      "distance": "2",
+      "persistent": "false"
+    },
+    "Name": "minecraft:birch_leaves"
+  },
+  {
+    "Properties": {
+      "distance": "1",
+      "persistent": "false"
+    },
+    "Name": "minecraft:birch_leaves"
+  },
+  {
+    "Properties": {
+      "distance": "3",
+      "persistent": "false"
+    },
+    "Name": "minecraft:birch_leaves"
+  },
+  {
+    "Properties": {
+      "axis": "y"
+    },
+    "Name": "minecraft:birch_wood"
+  },
+  {
+    "Properties": {
+      "distance": "5",
+      "persistent": "false"
+    },
+    "Name": "minecraft:oak_leaves"
+  },
+  {
+    "Properties": {
+      "distance": "4",
+      "persistent": "false"
+    },
+    "Name": "minecraft:birch_leaves"
+  },
+  {
+    "Name": "minecraft:oak_leaves",
+    "Properties": {
+      "distance": "1",
+      "persistent": "true"
+    }
+  },
+  {
+    "Name": "minecraft:brown_mushroom"
+  },
+  {
+    "Properties": {
+      "distance": "6",
+      "persistent": "false"
+    },
+    "Name": "minecraft:oak_leaves"
+  },
+  {
+    "Properties": {
+      "distance": "7",
+      "persistent": "false"
+    },
+    "Name": "minecraft:birch_leaves"
+  },
+  {
+    "Properties": {
+      "distance": "5",
+      "persistent": "false"
+    },
+    "Name": "minecraft:birch_leaves"
+  },
+  {
+    "Name": "minecraft:water"
+  },
+  {
+    "Properties": {
+      "facing": "north"
+    },
+    "Name": "minecraft:chest"
+  }
+]

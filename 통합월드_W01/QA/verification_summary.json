@@ -1,0 +1,39 @@
+{
+  "release": "W01",
+  "design_blocks": [
+    6000,
+    6000
+  ],
+  "global_bounds_xz": [
+    0,
+    5999,
+    0,
+    5999
+  ],
+  "north": "-Z",
+  "readback": {
+    "chunks": 140625,
+    "scene_hash_mismatch": 0,
+    "protected_columns_compared": 12781502,
+    "protected_voxel_mismatch": 0,
+    "sunflower_lower": 8281,
+    "sunflower_upper": 8281,
+    "sunflower_bad_pairs": 0,
+    "sunflower_bad_support": 0,
+    "source_fluid_over_air": 0,
+    "water_lava_face_contacts": 0,
+    "heightmap_mismatch": 0,
+    "examples": []
+  },
+  "engine_version": "26.2",
+  "engine_exit_code": 0,
+  "engine_collision_samples": 11027,
+  "engine_collision_failures": 0,
+  "graphical_client_test": "NOT RUN",
+  "long_running_fluid_test": "NOT RUN",
+  "manual_visual_traversal": "NOT RUN",
+  "original_source_region_changes": 0,
+  "editor_format": "full 3D NumPy volumes, palettes, biome volumes and deterministic postprocessing; no merged WorldPainter .world",
+  "B3_TN01_final_user_approval": "not asserted",
+  "academy_buildings": "proposal, not recorded as final approval"
+}

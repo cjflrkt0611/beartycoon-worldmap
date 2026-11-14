@@ -1,0 +1,62 @@
+[
+  {
+    "Name": "minecraft:air"
+  },
+  {
+    "Name": "minecraft:terracotta"
+  },
+  {
+    "Name": "minecraft:bedrock"
+  },
+  {
+    "Name": "minecraft:sand"
+  },
+  {
+    "Name": "minecraft:orange_terracotta"
+  },
+  {
+    "Name": "minecraft:brown_terracotta"
+  },
+  {
+    "Name": "minecraft:red_terracotta"
+  },
+  {
+    "Name": "minecraft:green_terracotta"
+  },
+  {
+    "Name": "minecraft:green_concrete"
+  },
+  {
+    "Name": "minecraft:cactus",
+    "Properties": {
+      "age": "0"
+    }
+  },
+  {
+    "Name": "minecraft:bone_block",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:sandstone"
+  },
+  {
+    "Name": "minecraft:smooth_sandstone"
+  },
+  {
+    "Name": "minecraft:cut_sandstone"
+  },
+  {
+    "Name": "minecraft:bone_block",
+    "Properties": {
+      "axis": "x"
+    }
+  },
+  {
+    "Name": "minecraft:bone_block",
+    "Properties": {
+      "axis": "z"
+    }
+  }
+]

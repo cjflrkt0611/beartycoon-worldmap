@@ -1,0 +1,25 @@
+{
+  "source": "F6",
+  "output": "F7 Sunflowers (local layout unchanged)",
+  "arc_layout_selected": "B semicircle, global placement pending",
+  "garden_mask": "islands == 2 AND flowers",
+  "replaced_plants": 8247,
+  "original_flowers": {
+    "minecraft:dandelion": 6992,
+    "minecraft:oxeye_daisy": 1004,
+    "minecraft:cornflower": 251
+  },
+  "sunflower_lower": 8247,
+  "sunflower_upper": 8247,
+  "changed_regions": 4,
+  "changed_chunks": 329,
+  "unchanged_chunk_records": 8887,
+  "all_chunks_readback": 9216,
+  "unexpected_block_or_nbt_changes": 0,
+  "non_region_files_unchanged": true,
+  "heightmaps_empty_preserved": true,
+  "game_client_run": false,
+  "long_tick_test": false,
+  "note": "LevelName remains F6 to preserve level.dat. F7 is the enclosing directory name.",
+  "leaf_blocks_trimmed_for_upper_half": 15
+}

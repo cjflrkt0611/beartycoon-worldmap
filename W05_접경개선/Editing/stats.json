@@ -1,0 +1,13 @@
+{
+  "trees": {
+    "spruce": 7512,
+    "oak": 15756,
+    "birch": 4632,
+    "pale_oak": 20,
+    "swamp_oak": 2220
+  },
+  "tips": 205,
+  "biome_cells": 209055,
+  "water_columns": 5766,
+  "poni_land": 191248
+}

@@ -1,0 +1,16 @@
+{
+  "chunks": 140625,
+  "height_errors": 0,
+  "zero_height_columns": 0,
+  "changed_chunks": 46861,
+  "different_blocks": 246543557,
+  "different_columns": 10323516,
+  "new_unsupported_water": 0,
+  "island_copied_columns": 718131,
+  "outlet_changed_voxels": 1406,
+  "island_new_vegetation": 105619,
+  "island_voxel_errors": 0,
+  "academy_columns": 41010,
+  "academy_extra_masonry": 0,
+  "outlet_verified_columns": 210
+}

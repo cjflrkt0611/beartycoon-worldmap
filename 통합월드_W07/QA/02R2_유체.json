@@ -1,0 +1,184 @@
+{
+ "보스분지·쌍둥이산": {
+  "before": {
+   "water": 29563,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  },
+  "after": {
+   "water": 29563,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  }
+ },
+ "온천 신설1": {
+  "before": {
+   "water": 0,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  },
+  "after": {
+   "water": 4501,
+   "lava": 0,
+   "leak_faces": 27,
+   "water_lava16": 0
+  }
+ },
+ "온천 신설2": {
+  "before": {
+   "water": 0,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  },
+  "after": {
+   "water": 4019,
+   "lava": 0,
+   "leak_faces": 29,
+   "water_lava16": 0
+  }
+ },
+ "온천 신설3": {
+  "before": {
+   "water": 0,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  },
+  "after": {
+   "water": 4127,
+   "lava": 0,
+   "leak_faces": 34,
+   "water_lava16": 0
+  }
+ },
+ "온천 철거1": {
+  "before": {
+   "water": 22455,
+   "lava": 114,
+   "leak_faces": 24,
+   "water_lava16": 0
+  },
+  "after": {
+   "water": 5199,
+   "lava": 111,
+   "leak_faces": 0,
+   "water_lava16": 0
+  }
+ },
+ "온천 철거2": {
+  "before": {
+   "water": 16845,
+   "lava": 724,
+   "leak_faces": 32,
+   "water_lava16": 0
+  },
+  "after": {
+   "water": 0,
+   "lava": 720,
+   "leak_faces": 0,
+   "water_lava16": 0
+  }
+ },
+ "온천 철거3": {
+  "before": {
+   "water": 16243,
+   "lava": 919,
+   "leak_faces": 37,
+   "water_lava16": 0
+  },
+  "after": {
+   "water": 0,
+   "lava": 903,
+   "leak_faces": 0,
+   "water_lava16": 0
+  }
+ },
+ "거대언덕": {
+  "before": {
+   "water": 0,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  },
+  "after": {
+   "water": 0,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  }
+ },
+ "얼음칼날 통로": {
+  "before": {
+   "water": 11990,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  },
+  "after": {
+   "water": 11990,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  }
+ },
+ "섬8": {
+  "before": {
+   "water": 3648716,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  },
+  "after": {
+   "water": 4013483,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  }
+ },
+ "섬9": {
+  "before": {
+   "water": 4231244,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  },
+  "after": {
+   "water": 4154793,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  }
+ },
+ "섬10": {
+  "before": {
+   "water": 4609242,
+   "lava": 0,
+   "leak_faces": 315,
+   "water_lava16": 0
+  },
+  "after": {
+   "water": 4599460,
+   "lava": 0,
+   "leak_faces": 315,
+   "water_lava16": 0
+  }
+ },
+ "섬11": {
+  "before": {
+   "water": 3752919,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  },
+  "after": {
+   "water": 3750076,
+   "lava": 0,
+   "leak_faces": 0,
+   "water_lava16": 0
+  }
+ }
+}

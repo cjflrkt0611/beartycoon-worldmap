@@ -1,0 +1,132 @@
+{
+  "code": "T",
+  "source": "황혼의 숲/BearTycoon_T08_Twilight",
+  "canvas_xz": [
+    1536,
+    1152
+  ],
+  "chunks": 6912,
+  "chunk_versions": {
+    "4903": 6912
+  },
+  "level": {
+    "Data": {
+      "BorderCenterZ": 0.0,
+      "hardcore": 0,
+      "BorderSizeLerpTime": 0,
+      "GameType": 1,
+      "BorderCenterX": 0.0,
+      "version": 19133,
+      "BorderSafeZone": 5.0,
+      "BorderWarningBlocks": 5.0,
+      "BorderDamagePerBlock": 0.20000000298023224,
+      "BorderWarningTime": 15.0,
+      "LastPlayed": 1793684148000,
+      "spawn": {
+        "pos": [
+          728,
+          74,
+          703
+        ],
+        "dimension": "minecraft:overworld",
+        "yaw": -156.0,
+        "pitch": 0.0
+      },
+      "BorderSizeLerpTarget": 60000000.0,
+      "Version": {
+        "Snapshot": 0,
+        "Id": 4903,
+        "Name": "26.2"
+      },
+      "LevelName": "BearTycoon · T08 Twilight Forest",
+      "BorderSize": 60000000.0,
+      "DataVersion": 4903,
+      "allowCommands": 1,
+      "MapHeight": 320,
+      "BonusChest": 0,
+      "difficulty_settings": {
+        "difficulty": "normal",
+        "locked": 0
+      },
+      "DataPacks": {
+        "Enabled": [
+          "vanilla",
+          "file/twilight_autumn"
+        ],
+        "Disabled": []
+      },
+      "DayTime": 11500,
+      "Time": 11500
+    }
+  },
+  "ground_y": [
+    40,
+    259
+  ],
+  "top_y": [
+    51,
+    272
+  ],
+  "fluid_y": [
+    72,
+    72
+  ],
+  "block_counts": {
+    "air": 376954250,
+    "bedrock": 1769472,
+    "deepslate": 111479987,
+    "stone": 176058246,
+    "dirt": 4878791,
+    "grass_block": 1598623,
+    "snow": 237995,
+    "spruce_log": 27436,
+    "spruce_leaves": 421341,
+    "oak_leaves": 4554628,
+    "oak_log": 371034,
+    "dark_oak_log": 143195,
+    "short_grass": 116424,
+    "fern": 26091,
+    "leaf_litter": 78196,
+    "azure_bluet": 5210,
+    "andesite": 277618,
+    "short_dry_grass": 5421,
+    "tall_dry_grass": 1960,
+    "tuff": 22347,
+    "firefly_bush": 43,
+    "water": 404638,
+    "clay": 24895,
+    "gravel": 2179,
+    "sugar_cane": 174,
+    "blackstone": 13399,
+    "basalt": 1002,
+    "obsidian": 334,
+    "stone_bricks": 122,
+    "mossy_stone_bricks": 26,
+    "spruce_planks": 195,
+    "deepslate_tile_slab": 117,
+    "deepslate_tiles": 13,
+    "deepslate_tile_stairs": 78,
+    "dark_oak_slab": 74,
+    "dirt_path": 1624,
+    "stripped_spruce_log": 24,
+    "dark_oak_planks": 12,
+    "stone_brick_stairs": 10,
+    "spruce_fence": 20,
+    "chiseled_stone_bricks": 1,
+    "lantern": 3
+  },
+  "block_entities": 0,
+  "fluid_ticks": 0,
+  "palette_states": 50,
+  "source_region_sha256": {
+    "r.0.0.mca": "cfd5b7748bf1c760a8a9a92570bfb4f2a9a64d2330a872dfe84416a2d404089c",
+    "r.0.1.mca": "b589054e2d21ea4b53463ef29e4e8c3542c70cbddb7d03611de0ae93d32b4ea8",
+    "r.0.2.mca": "94bf30899bea4954781bc9fb0b913b2e3b9d3757aec0cb90b2c82f8c1843ca3c",
+    "r.1.0.mca": "eef75773079721671cc712e3863d466835d292342c1e6947d7300bba85a49df3",
+    "r.1.1.mca": "e054966a77451edaa72c9e7326accbcfe1a52f5e2dbe3ed3942e1ac2dc1b6ff0",
+    "r.1.2.mca": "9322bc60ead975b86a233fea9c27ac8a31670dc9278d493c935d580d7e75f226",
+    "r.2.0.mca": "7b092fbd4cc39993c9bba868c963f9f51c4e48ad674acad56f53c458d870533b",
+    "r.2.1.mca": "2cb48cc5d8e76155531395689272cba40afacd5147d1e78fdce471137362b82b",
+    "r.2.2.mca": "b5f0a258d8b5ac6f4b9f0ef6cf2c17b32074fd02c41c0a6e2928bca23f1bd88a"
+  }
+}

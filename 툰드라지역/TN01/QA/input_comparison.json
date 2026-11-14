@@ -1,0 +1,71 @@
+{
+  "B3": {
+    "wp_gzip_status": "Compressed file ended before the end-of-stream marker was reached",
+    "historical_height_readback_vs_array_mismatches": 0,
+    "runtime_matches_current_wp": "unknown"
+  },
+  "E5": {
+    "runtime_ground_samples": [
+      {
+        "x": 256,
+        "y": 66,
+        "z": 256,
+        "surface": "sand",
+        "above": "air",
+        "biome": "minecraft:desert",
+        "chunkDV": 2860
+      },
+      {
+        "x": 512,
+        "y": 70,
+        "z": 512,
+        "surface": "sand",
+        "above": "air",
+        "biome": "minecraft:desert",
+        "chunkDV": 2860
+      },
+      {
+        "x": 900,
+        "y": 69,
+        "z": 900,
+        "surface": "sand",
+        "above": "air",
+        "biome": "minecraft:desert",
+        "chunkDV": 2860
+      }
+    ],
+    "wp_probe_log": "wp_E5.log"
+  },
+  "F6": {
+    "runtime_ground_samples": [
+      {
+        "x": 256,
+        "y": 88,
+        "z": 256,
+        "surface": "grass_block",
+        "above": "air",
+        "biome": "minecraft:sparse_jungle",
+        "chunkDV": 2860
+      },
+      {
+        "x": 512,
+        "y": 108,
+        "z": 512,
+        "surface": "grass_block",
+        "above": "air",
+        "biome": "minecraft:sparse_jungle",
+        "chunkDV": 2860
+      },
+      {
+        "x": 900,
+        "y": 87,
+        "z": 900,
+        "surface": "grass_block",
+        "above": "air",
+        "biome": "minecraft:sparse_jungle",
+        "chunkDV": 2860
+      }
+    ],
+    "wp_probe_log": "wp_originals.log"
+  }
+}

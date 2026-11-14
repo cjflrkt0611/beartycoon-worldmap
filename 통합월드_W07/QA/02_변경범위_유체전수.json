@@ -1,0 +1,10 @@
+{
+  "sample_chunks": 7219,
+  "counts": {
+    "W05_air_below": 0,
+    "W07_air_below": 0,
+    "W05_water_lava_faces": 0,
+    "W07_water_lava_faces": 0
+  },
+  "flagged": {}
+}

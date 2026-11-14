@@ -1,0 +1,11 @@
+{
+  "present_chunks": 140625,
+  "expected_chunks": 140625,
+  "design_bounds_xz": [
+    0,
+    0,
+    5999,
+    5999
+  ],
+  "current_edited_chunks_decoded": 3847
+}

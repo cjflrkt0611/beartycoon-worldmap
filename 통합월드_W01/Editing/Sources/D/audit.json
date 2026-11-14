@@ -1,0 +1,106 @@
+{
+  "code": "D",
+  "source": "화산마을/BearTycoon_Volcano_D9_20261103/BearTycoon_D9_Volcano",
+  "canvas_xz": [
+    2000,
+    2000
+  ],
+  "chunks": 15625,
+  "chunk_versions": {
+    "2860": 15625
+  },
+  "level": {
+    "Data": {
+      "difficulty_settings": {
+        "difficulty": "normal",
+        "locked": 0
+      },
+      "BorderCenterZ": 0.0,
+      "hardcore": 0,
+      "BorderSizeLerpTime": 0,
+      "GameType": 1,
+      "BorderCenterX": 0.0,
+      "version": 19133,
+      "BorderSafeZone": 5.0,
+      "BorderWarningBlocks": 5.0,
+      "BorderDamagePerBlock": 0.20000000298023224,
+      "BorderWarningTime": 15.0,
+      "LastPlayed": 1793626624008,
+      "BonusChest": 0,
+      "spawn": {
+        "pos": [
+          1221,
+          73,
+          1341
+        ],
+        "pitch": 0.0,
+        "dimension": "minecraft:overworld",
+        "yaw": -35.0
+      },
+      "BorderSizeLerpTarget": 60000000.0,
+      "Version": {
+        "Snapshot": 0,
+        "Series": "main",
+        "Id": 4903,
+        "Name": "26.2"
+      },
+      "DayTime": 6000,
+      "LevelName": "BearTycoon_D9_Volcano",
+      "BorderSize": 60000000.0,
+      "DataVersion": 4903,
+      "allowCommands": 1,
+      "MapHeight": 320
+    }
+  },
+  "ground_y": [
+    50,
+    300
+  ],
+  "top_y": [
+    53,
+    300
+  ],
+  "fluid_y": [
+    54,
+    246
+  ],
+  "block_counts": {
+    "air": 968938522,
+    "stone": 517005626,
+    "bedrock": 4000000,
+    "smooth_basalt": 20607727,
+    "basalt": 15833122,
+    "blackstone": 9236538,
+    "iron_bars": 512,
+    "dark_oak_slab": 320,
+    "lava": 272503,
+    "campfire": 9,
+    "hay_block": 9,
+    "water": 73453,
+    "sulfur": 4784,
+    "potent_sulfur": 9,
+    "dark_oak_wood": 4707,
+    "dirt_path": 22159
+  },
+  "block_entities": 9,
+  "fluid_ticks": 238877,
+  "palette_states": 29,
+  "source_region_sha256": {
+    "r.0.0.mca": "cda4ecf4cddf3b21c254c00e3b5bf426317e7ba5c41587dcad1e11110e1ca124",
+    "r.0.1.mca": "863a00f4d5794d3e255838d05d2ceecdfee087c44eba06ae5b9a6f08a49e62d5",
+    "r.0.2.mca": "11553c47d0b94265927ffdbc80d086ebdf901f71e57e68a24eef7fd2e3afae8e",
+    "r.0.3.mca": "475f17229c1f2107e86b0dfb581a785a1113917f91ef378209d879d0966c2657",
+    "r.1.0.mca": "b4c13b5747271d1bfc68f07251d923323eac35e4dc8f7797b2fa70ef7c7ded57",
+    "r.1.1.mca": "0de26b441f5fb536da74bdb0ef4f6f0e5cf394f269c209de45e81fd5d062fdc7",
+    "r.1.2.mca": "f6a084254f5a83d712ccf457eec6608738c099471477cd636be0c68d6fbdcced",
+    "r.1.3.mca": "0b5717697bd2dc4cedbf916d56a892b0512ea572db12fe5efdfd55506b1b3461",
+    "r.2.0.mca": "cd2ffb1e5293458dedcfb27ad0b3f1139b1ee840b7ae600f67f8bf2dfe777c74",
+    "r.2.1.mca": "9e43343478f2c3bd0816ee2e18d761e6444d4b60ad7edf718e6e2db8b8fc61ed",
+    "r.2.2.mca": "4ce1f835b6dc415dde019913d916b3591293a8da57ea66bbf2e2660351a058bf",
+    "r.2.3.mca": "1141944b88651eb6c8cceee721535c7d64d07200ff03a22cf38b313ca243d90b",
+    "r.3.0.mca": "df93c9f6dde25d19421ac73e8c06194f029b36c7ae056fd8eb83dd73e98476f7",
+    "r.3.1.mca": "43c3f91ce75bc75b757b6d10bee41b9ee465de90e048f6e9d41f7d0fbfeca65b",
+    "r.3.2.mca": "4c98ca1acd35dcc08c3a0eb6eb4435717696707ef789aec3594850627883a7d0",
+    "r.3.3.mca": "09b192d5dabf05c9c4958c79ec48ec8896a30d8bf683978d6c8e3de4beb75b02"
+  }
+}

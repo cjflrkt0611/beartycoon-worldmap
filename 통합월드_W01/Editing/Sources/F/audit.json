@@ -1,0 +1,117 @@
+{
+  "code": "F",
+  "source": "바다마을/BearTycoon_F7_Sunflowers/Minecraft/BearTycoon_F7_Sunflowers",
+  "canvas_xz": [
+    1536,
+    1536
+  ],
+  "chunks": 9216,
+  "chunk_versions": {
+    "2860": 9216
+  },
+  "level": {
+    "Data": {
+      "BorderCenterZ": 0.0,
+      "hardcore": 0,
+      "BorderSizeLerpTime": 0,
+      "GameType": 1,
+      "BorderCenterX": 0.0,
+      "version": 19133,
+      "BorderSafeZone": 5.0,
+      "BorderWarningBlocks": 5.0,
+      "BorderDamagePerBlock": 0.20000000298023224,
+      "BorderWarningTime": 15.0,
+      "LastPlayed": 1793093041593,
+      "spawn": {
+        "pos": [
+          895,
+          86,
+          410
+        ],
+        "dimension": "minecraft:overworld",
+        "yaw": 0.0,
+        "pitch": 0.0
+      },
+      "BorderSizeLerpTarget": 60000000.0,
+      "Version": {
+        "Snapshot": 0,
+        "Id": 4786,
+        "Name": "WorldPainter"
+      },
+      "LevelName": "BearTycoon_F6_Alola",
+      "BorderSize": 60000000.0,
+      "DataVersion": 4786,
+      "allowCommands": 1,
+      "MapHeight": 320,
+      "BonusChest": 0,
+      "difficulty_settings": {
+        "difficulty": "normal",
+        "locked": 0
+      }
+    }
+  },
+  "ground_y": [
+    42,
+    123
+  ],
+  "top_y": [
+    62,
+    132
+  ],
+  "fluid_y": [
+    62,
+    85
+  ],
+  "block_counts": {
+    "air": 594029206,
+    "bedrock": 2359296,
+    "deepslate": 148635648,
+    "stone": 121083895,
+    "sand": 1809166,
+    "water": 30339069,
+    "sandstone": 5434966,
+    "terracotta": 395504,
+    "brown_terracotta": 149292,
+    "grass_block": 448558,
+    "short_grass": 19552,
+    "light_gray_terracotta": 70225,
+    "jungle_leaves": 45768,
+    "jungle_log": 1820,
+    "andesite": 3334,
+    "dirt_path": 12104,
+    "bubble_coral_block": 1453,
+    "horn_coral_block": 1533,
+    "bubble_coral": 230,
+    "horn_coral": 266,
+    "bubble_coral_fan": 204,
+    "horn_coral_fan": 198,
+    "seagrass": 591,
+    "brain_coral_block": 1347,
+    "fire_coral_block": 670,
+    "brain_coral": 242,
+    "brain_coral_fan": 160,
+    "dirt": 1076343,
+    "sunflower": 16494,
+    "oak_leaves": 30295,
+    "oak_log": 900,
+    "fire_coral": 112,
+    "fire_coral_fan": 61,
+    "tube_coral_block": 918,
+    "tube_coral": 150,
+    "tube_coral_fan": 94
+  },
+  "block_entities": 0,
+  "fluid_ticks": 115,
+  "palette_states": 41,
+  "source_region_sha256": {
+    "r.0.0.mca": "27f6c3619624288c70360813d595426a5ee8630ac245c5005bce9fb39a3091ab",
+    "r.0.1.mca": "549ed23def0554a99dbe0956144f3f0c60a40086e5907e0dee638bd74062d68b",
+    "r.0.2.mca": "05c49a5bada2b9e58116f5765619fdd69a08595ad33e0246ab10f93a84a3e7c3",
+    "r.1.0.mca": "bc35429eb2d48667b9781dc3e8fda990b97b5873e4301474b0c0fcf306a31711",
+    "r.1.1.mca": "b16c919e14935ce049156ba0bbadddc2221511d7b21fa98b5d4259bba61e7a26",
+    "r.1.2.mca": "15829e806180813146d636481a9faaba79f5842f55a2aa4edc032c880aedb5f4",
+    "r.2.0.mca": "5179d39dd0070c3c18b8818abc0ac5aa8d56c69734faa3bc3834f4b14392defd",
+    "r.2.1.mca": "2e57c39bd4fead856581f8a808a17ec88fbd1bd1272ab5877705bea1a557bf0d",
+    "r.2.2.mca": "783dc73e6edd9e624b2bc6b8105e2f63fe81db7e1faa1bb6e87e4a809957c40d"
+  }
+}

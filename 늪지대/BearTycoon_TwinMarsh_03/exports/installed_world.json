@@ -1,0 +1,56 @@
+{
+  "target": "C:\\Users\\\ucc98\ub9ac\\AppData\\Roaming\\.minecraft\\saves\\BearTycoon_TwinMarsh_03",
+  "backup": "C:\\Users\\\ucc98\ub9ac\\Downloads\\BearTycoon_TwinMarsh_03\\backups\\installed_world_20261103T163657Z",
+  "regions": [
+    {
+      "region": "r.0.-1.mca",
+      "updated_chunks": 512,
+      "preserved_other_chunks": 157,
+      "sha256": "50bc8743d18a959896f9e6750d545ab96b454b654acb80685cd933e4bee42ab0"
+    },
+    {
+      "region": "r.0.0.mca",
+      "updated_chunks": 1024,
+      "preserved_other_chunks": 0,
+      "sha256": "fd8a3e7004940fc7b0a3792e9fac33cde307284d7e4b6593d79e0878bab8cec9"
+    },
+    {
+      "region": "r.0.1.mca",
+      "updated_chunks": 1024,
+      "preserved_other_chunks": 0,
+      "sha256": "d814532c6a4f0d952533e0a0ea1d4e6439a8ba7a70c9bbc406fef70faa6d4d66"
+    },
+    {
+      "region": "r.0.2.mca",
+      "updated_chunks": 512,
+      "preserved_other_chunks": 36,
+      "sha256": "2258ada48d2f89863c882377421a113661b869d587064c254a852dd7a41fd6e0"
+    },
+    {
+      "region": "r.1.-1.mca",
+      "updated_chunks": 512,
+      "preserved_other_chunks": 160,
+      "sha256": "5fa65e714435f9f7af883c03020a9653b692487f7bbb62141a72f8d74c1b998b"
+    },
+    {
+      "region": "r.1.0.mca",
+      "updated_chunks": 1024,
+      "preserved_other_chunks": 0,
+      "sha256": "f8b26b6b9aac6eaeb6c77733563eb66facc7fb91210debd4a31fb563a3a10097"
+    },
+    {
+      "region": "r.1.1.mca",
+      "updated_chunks": 1024,
+      "preserved_other_chunks": 0,
+      "sha256": "76b0250d5e2d0ed487dc2a4920c346eb272753d4f6a4ee540f1461aa8c928959"
+    },
+    {
+      "region": "r.1.2.mca",
+      "updated_chunks": 512,
+      "preserved_other_chunks": 36,
+      "sha256": "582fcfb040a3b2c7b450e9f956445a20b2f86a46cc9b35b251b5d876d74072a9"
+    }
+  ],
+  "updated_chunks": 6144,
+  "player_and_level_files_modified": false
+}

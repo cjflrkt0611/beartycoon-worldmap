@@ -1,0 +1,87 @@
+[
+  {
+    "Name": "minecraft:air"
+  },
+  {
+    "Name": "minecraft:stone_bricks"
+  },
+  {
+    "Name": "minecraft:mossy_stone_bricks"
+  },
+  {
+    "Name": "minecraft:dark_oak_planks"
+  },
+  {
+    "Name": "minecraft:dark_oak_log",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:dark_prismarine"
+  },
+  {
+    "Name": "minecraft:light_blue_stained_glass"
+  },
+  {
+    "Name": "minecraft:stone_brick_slab",
+    "Properties": {
+      "type": "bottom",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:dark_oak_fence",
+    "Properties": {
+      "north": "true",
+      "south": "true",
+      "east": "false",
+      "west": "false",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:dark_oak_wood",
+    "Properties": {
+      "axis": "x"
+    }
+  },
+  {
+    "Name": "minecraft:dark_oak_wood",
+    "Properties": {
+      "axis": "z"
+    }
+  },
+  {
+    "Name": "minecraft:fern"
+  },
+  {
+    "Name": "minecraft:grass_block",
+    "Properties": {
+      "snowy": "false"
+    }
+  },
+  {
+    "Name": "minecraft:dirt"
+  },
+  {
+    "Name": "minecraft:oak_leaves",
+    "Properties": {
+      "distance": "1",
+      "persistent": "true",
+      "waterlogged": "false"
+    }
+  },
+  {
+    "Name": "minecraft:mud"
+  },
+  {
+    "Name": "minecraft:oak_log",
+    "Properties": {
+      "axis": "y"
+    }
+  },
+  {
+    "Name": "minecraft:obsidian"
+  }
+]

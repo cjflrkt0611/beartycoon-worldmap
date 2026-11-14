@@ -1,0 +1,212 @@
+{
+  "draft": "E5",
+  "canvas": [
+    2304,
+    2304
+  ],
+  "biome": "minecraft:desert",
+  "spawn": [
+    188,
+    66,
+    233
+  ],
+  "horizontal_scale_from_E3": 1.5,
+  "vertical_scale": 1,
+  "dunes": [
+    {
+      "center_xz": [
+        712,
+        1200
+      ],
+      "height_above_base": 28
+    },
+    {
+      "center_xz": [
+        1268,
+        690
+      ],
+      "height_above_base": 34
+    }
+  ],
+  "pyramids": [
+    {
+      "id": 1,
+      "center_xz": [
+        1185,
+        1192
+      ],
+      "base_width": 336,
+      "height": 144,
+      "base_y": 70,
+      "peak_y": 214,
+      "entrance_xz": [
+        1197,
+        1368
+      ],
+      "tier_risers": [
+        4,
+        6,
+        3,
+        7,
+        5,
+        4,
+        6,
+        3,
+        4,
+        6,
+        3,
+        7,
+        5,
+        4,
+        6,
+        3,
+        4,
+        6,
+        3,
+        7,
+        5,
+        4,
+        6,
+        3,
+        4,
+        6,
+        3,
+        7,
+        5,
+        4,
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "center_xz": [
+        1521,
+        1132
+      ],
+      "base_width": 202,
+      "height": 86,
+      "base_y": 73,
+      "peak_y": 159,
+      "entrance_xz": [
+        1514,
+        1241
+      ],
+      "tier_risers": [
+        4,
+        6,
+        3,
+        7,
+        5,
+        4,
+        6,
+        3,
+        4,
+        6,
+        3,
+        7,
+        5,
+        4,
+        6,
+        3,
+        4,
+        6
+      ]
+    }
+  ],
+  "arches": [
+    {
+      "id": 1,
+      "anchor_xz": [
+        2020,
+        1132
+      ],
+      "outward": [
+        1,
+        0
+      ],
+      "span": 312,
+      "projection": 224,
+      "roof_above_floor": 112,
+      "opening_height": 90,
+      "vent": true
+    },
+    {
+      "id": 2,
+      "anchor_xz": [
+        1230,
+        1920
+      ],
+      "outward": [
+        0,
+        1
+      ],
+      "span": 230,
+      "projection": 180,
+      "roof_above_floor": 83,
+      "opening_height": 65,
+      "vent": true
+    }
+  ],
+  "mild_steps_percent": [
+    97.00220889870621,
+    2.0274534553486907,
+    0.970337645945093
+  ],
+  "contour_terrace_zone_area_percent": [
+    2.2619033463050773,
+    5.7489822396977095
+  ],
+  "removed_local_plus_height_patches": true,
+  "ordinary_cactus_count": 90,
+  "manual_client_test": false,
+  "fossil_count": 4,
+  "fossils": [
+    {
+      "id": 1,
+      "center_xz": [
+        1642,
+        1552
+      ],
+      "type": "existing buried rib fossil",
+      "bone_voxels": 39975
+    },
+    {
+      "id": 2,
+      "center_xz": [
+        720,
+        1550
+      ],
+      "length": 142,
+      "orientation_radians": 0.22,
+      "rib_pairs": 9,
+      "bone_voxels": 20015,
+      "buried_voxels": 9971
+    },
+    {
+      "id": 3,
+      "center_xz": [
+        1610,
+        770
+      ],
+      "length": 172,
+      "orientation_radians": -0.85,
+      "rib_pairs": 11,
+      "bone_voxels": 24528,
+      "buried_voxels": 12645
+    },
+    {
+      "id": 4,
+      "center_xz": [
+        650,
+        900
+      ],
+      "length": 126,
+      "orientation_radians": 0.91,
+      "rib_pairs": 8,
+      "bone_voxels": 17694,
+      "buried_voxels": 8806
+    }
+  ],
+  "legacy_wall_overhangs": 0,
+  "arch_shape": "asymmetric multi-scale erosion of outer walls, shoulders, portals and skylights"
+}

@@ -1,0 +1,1083 @@
+[
+  {
+    "code": "A",
+    "source": "로비마을/v11/Minecraft/BearTycoon_A_v11",
+    "canvas_xz": [
+      2048,
+      1792
+    ],
+    "chunks": 14336,
+    "chunk_versions": {
+      "2860": 14336
+    },
+    "level": {
+      "Data": {
+        "BorderCenterZ": 0.0,
+        "Difficulty": 2,
+        "BorderSizeLerpTime": 0,
+        "GameType": 1,
+        "BorderCenterX": 0.0,
+        "BorderWarningBlocks": 5.0,
+        "BorderDamagePerBlock": 0.20000000298023224,
+        "WorldGenSettings": {
+          "seed": 27594263,
+          "generate_features": 1,
+          "dimensions": {
+            "minecraft:overworld": {
+              "generator": {
+                "settings": "minecraft:large_biomes",
+                "seed": 27594263,
+                "biome_source": {
+                  "preset": "minecraft:overworld",
+                  "type": "minecraft:multi_noise"
+                },
+                "type": "minecraft:noise"
+              },
+              "type": "minecraft:overworld"
+            },
+            "minecraft:the_nether": {
+              "generator": {
+                "settings": "minecraft:nether",
+                "seed": 27594263,
+                "biome_source": {
+                  "preset": "minecraft:nether",
+                  "type": "minecraft:multi_noise"
+                },
+                "type": "minecraft:noise"
+              },
+              "type": "minecraft:the_nether"
+            },
+            "minecraft:the_end": {
+              "generator": {
+                "settings": "minecraft:end",
+                "seed": 27594263,
+                "biome_source": {
+                  "seed": 27594263,
+                  "type": "minecraft:the_end"
+                },
+                "type": "minecraft:noise"
+              },
+              "type": "minecraft:the_end"
+            }
+          }
+        },
+        "BorderSizeLerpTarget": 60000000.0,
+        "Version": {
+          "Snapshot": 0,
+          "Id": 3837,
+          "Name": "WorldPainter"
+        },
+        "allowCommands": 1,
+        "SpawnDimension": "minecraft:overworld",
+        "Player": {
+          "SpawnY": 171,
+          "SpawnZ": 920,
+          "Pos": [
+            1100.5,
+            171.0,
+            920.5
+          ],
+          "SpawnX": 1100,
+          "SpawnForced": 1
+        },
+        "SpawnY": 171,
+        "SpawnZ": 920,
+        "hardcore": 0,
+        "SpawnX": 1100,
+        "version": 19133,
+        "BorderSafeZone": 5.0,
+        "BorderWarningTime": 15.0,
+        "LastPlayed": 1793001554462,
+        "LevelName": "BearTycoon_A_v11",
+        "BorderSize": 60000000.0,
+        "DataVersion": 3837,
+        "MapHeight": 320
+      }
+    },
+    "ground_y": [
+      72,
+      201
+    ],
+    "top_y": [
+      72,
+      208
+    ],
+    "fluid_y": [
+      -63,
+      188
+    ],
+    "block_counts": {
+      "air": 806321596,
+      "bedrock": 3670016,
+      "deepslate": 212503810,
+      "deepslate_redstone_ore": 1018142,
+      "deepslate_iron_ore": 651430,
+      "deepslate_lapis_ore": 114647,
+      "water": 193262,
+      "gravel": 9679489,
+      "lava": 379445,
+      "deepslate_diamond_ore": 94468,
+      "deepslate_gold_ore": 121767,
+      "tuff": 6287174,
+      "stone": 316801686,
+      "granite": 7126245,
+      "redstone_ore": 324285,
+      "iron_ore": 819299,
+      "coal_ore": 1212534,
+      "copper_ore": 751465,
+      "diamond_ore": 24041,
+      "lapis_ore": 56185,
+      "diorite": 6927226,
+      "gold_ore": 66257,
+      "dirt": 23213007,
+      "andesite": 6813383,
+      "grass_block": 3594925,
+      "fern": 46626,
+      "grass": 166900,
+      "tall_grass": 129594,
+      "large_fern": 43540,
+      "emerald_ore": 17544,
+      "dandelion": 331,
+      "poppy": 346,
+      "oxeye_daisy": 186,
+      "azure_bluet": 129,
+      "red_tulip": 195,
+      "orange_tulip": 169,
+      "white_tulip": 180,
+      "sunflower": 376,
+      "peony": 326,
+      "rose_bush": 292,
+      "allium": 159,
+      "blue_orchid": 181,
+      "lilac": 366,
+      "pink_tulip": 175,
+      "dirt_path": 12228,
+      "oak_leaves": 90665,
+      "oak_log": 8261,
+      "birch_log": 81,
+      "oak_wood": 200,
+      "birch_leaves": 1280,
+      "birch_wood": 28,
+      "brown_mushroom": 2
+    },
+    "block_entities": 0,
+    "fluid_ticks": 1608,
+    "palette_states": 75,
+    "source_region_sha256": {
+      "r.0.0.mca": "fc7476bdbe5f0ba2c3c3275541c36fddc964f98d31e587ee6997213127ad7988",
+      "r.0.1.mca": "c7b402dc231ebe887f3cc4917ebf007e7e699075b188c783ef1e14374ddfede2",
+      "r.0.2.mca": "a941dde56c0cc822c36f7cafedc71c2821e00c09afa47583a817f9f7ea6b3156",
+      "r.0.3.mca": "0bbc39d01bec866713a6e5df4a32fdbe5f928b0036b514af8e54eece83c05287",
+      "r.1.0.mca": "d7971b834a3d57cd5df910852a3f6ca8e819477eb5a0e7b08e643b92e4aed1ee",
+      "r.1.1.mca": "c9b589bd91d9532c456509b4c2fa4427613229a2cf75851913ae612dd6eb66df",
+      "r.1.2.mca": "0ed00934c37fecafb1028f2bbe0fe199f2924d7dc7a9367a0facd8c15aa06d08",
+      "r.1.3.mca": "7f636d7752117b09ce9b6afcc55ec67f3c7ca0fb6dadd76d98b0ee0a81f36ab8",
+      "r.2.0.mca": "2fb673ab3f270936f77baf9697ae41a73d1751dcd365e13940d797526a4e1989",
+      "r.2.1.mca": "8561c2b143cd0e365484a412088d93aecbddd2a216c9d41bc0578db65ab30304",
+      "r.2.2.mca": "32af488640d4615812da3b6079cd924486f150661e0c8398213dc15161e0879d",
+      "r.2.3.mca": "df259e4ac4a3ec08793cb1e00158b736ad3b866f6b99ec25c33b3a963d435fcb",
+      "r.3.0.mca": "b191cd07fffa1fdfa4d27bd94fe9e5b490cbacabb8da58801e76bbd354ebc99a",
+      "r.3.1.mca": "26846f1286036324ee6f05d5f57b6a03ee8e1d5587f1566f795886b8dcb1e810",
+      "r.3.2.mca": "11be64e050feac893d9a5e5b2c0bdfd3a306d5b22ab19c43f183ea81e2ba3427",
+      "r.3.3.mca": "3762c962696c3ab75f4120a476cb79ed2d94228521d4385255951f69d55a8699"
+    }
+  },
+  {
+    "code": "B",
+    "source": "바람마을/BearTycoon_B3_Wind/Minecraft/BearTycoon_B3_Wind",
+    "canvas_xz": [
+      1792,
+      1792
+    ],
+    "chunks": 12544,
+    "chunk_versions": {
+      "2860": 12544
+    },
+    "level": {
+      "Data": {
+        "difficulty_settings": {
+          "difficulty": "normal",
+          "locked": 0
+        },
+        "BorderCenterZ": 0.0,
+        "hardcore": 0,
+        "BorderSizeLerpTime": 0,
+        "GameType": 1,
+        "BorderCenterX": 0.0,
+        "version": 19133,
+        "BorderSafeZone": 5.0,
+        "BorderWarningBlocks": 5.0,
+        "BorderDamagePerBlock": 0.20000000298023224,
+        "BorderWarningTime": 15.0,
+        "LastPlayed": 1793267799929,
+        "BonusChest": 0,
+        "spawn": {
+          "pos": [
+            260,
+            73,
+            1500
+          ],
+          "pitch": -10.0,
+          "dimension": "minecraft:overworld",
+          "yaw": -35.0
+        },
+        "BorderSizeLerpTarget": 60000000.0,
+        "Version": {
+          "Snapshot": 0,
+          "Series": "main",
+          "Id": 4903,
+          "Name": "26.2"
+        },
+        "DayTime": 6000,
+        "LevelName": "BearTycoon_B3_Wind",
+        "BorderSize": 60000000.0,
+        "DataVersion": 4903,
+        "allowCommands": 1,
+        "MapHeight": 320
+      }
+    },
+    "ground_y": [
+      66,
+      248
+    ],
+    "top_y": [
+      66,
+      256
+    ],
+    "fluid_y": null,
+    "block_counts": {
+      "air": 702530480,
+      "bedrock": 3211264,
+      "deepslate": 202309632,
+      "stone": 256007669,
+      "dirt": 9106136,
+      "grass_block": 2968229,
+      "short_grass": 146495,
+      "oak_log": 69510,
+      "oak_leaves": 1990449,
+      "andesite": 54702876,
+      "coarse_dirt": 22663,
+      "dirt_path": 45641,
+      "stone_brick_stairs": 4862,
+      "spruce_planks": 3087,
+      "spruce_slab": 2751,
+      "spruce_fence": 3302,
+      "spruce_log": 330
+    },
+    "block_entities": 0,
+    "fluid_ticks": 0,
+    "palette_states": 20,
+    "source_region_sha256": {
+      "r.0.0.mca": "6a47e7ef8bb5362fe8d44da2164c907619cf9cf062d432f3d2ed8f8f7196ffde",
+      "r.0.1.mca": "403eaa2fa85c25f6bb863bfe567d69afb9e62a1d88061130ddc712f55f12a7df",
+      "r.0.2.mca": "dba84efa81cfb2cc3a691e8b3d24ddbdbb8769d519a9e4988bd84cd070fed9a5",
+      "r.0.3.mca": "56d3dfd7bd17c166e9d7b73d904a662505898b76339eea8ee106d6a516d9d32d",
+      "r.1.0.mca": "feef3b88ad4aaee747057bec043cf8c30775d0b4d071abec7350afc1a19082d4",
+      "r.1.1.mca": "a2399d2c15f3902be9332fffb10e07eebee43bc04795e6bb34a628a160b1f2b1",
+      "r.1.2.mca": "24fb3b541244e1237abcd41521c373b2155fa612833a1011f9ef94f5957d5311",
+      "r.1.3.mca": "0c07f7d9f2952a7a549adcfa0915a9a5580adb934b304b0d2485ec6c53a59a5f",
+      "r.2.0.mca": "a0bccf410ddfd4f7ac33e4f18c83371b47a1a55b6f6ea4f49b4acaef05dc2f25",
+      "r.2.1.mca": "b77f856569af010a694136d2455a3ba5e57e34587bc2bcd192fd9fe9af708301",
+      "r.2.2.mca": "76339e8af3487e7271745a710156e6bb68caaaea0eb1998e85df84760b8aace3",
+      "r.2.3.mca": "d27c44dfe187b9ff1a0d3a595d9040ca37b49971ad0bcfa965a30bb1f44d406b",
+      "r.3.0.mca": "663ada4dd05201604335fee824c0d09808c949eedc94a83b136e3790d28d9cb5",
+      "r.3.1.mca": "270c3407ce6217499793eb7f205ad31592317c92e86678df692dd34012d91220",
+      "r.3.2.mca": "a1d3f04812e5508b388f3f70f91888087bf8df0e7007543faf0ba117cd899963",
+      "r.3.3.mca": "5b225247e4e171c2c11499d65fd09a86095977b7a0de5ba0a8576578c5e04009"
+    }
+  },
+  {
+    "code": "C",
+    "source": "엘프마을/BearTycoon_C17_Elf",
+    "canvas_xz": [
+      1440,
+      1536
+    ],
+    "chunks": 8640,
+    "chunk_versions": {
+      "2860": 8640
+    },
+    "level": {
+      "Data": {
+        "difficulty_settings": {
+          "difficulty": "normal",
+          "locked": 0
+        },
+        "BorderCenterZ": 0.0,
+        "hardcore": 0,
+        "BorderSizeLerpTime": 0,
+        "GameType": 1,
+        "BorderCenterX": 0.0,
+        "version": 19133,
+        "BorderSafeZone": 5.0,
+        "BorderWarningBlocks": 5.0,
+        "BorderDamagePerBlock": 0.20000000298023224,
+        "BorderWarningTime": 15.0,
+        "LastPlayed": 1793626615181,
+        "BonusChest": 0,
+        "spawn": {
+          "pos": [
+            716,
+            74,
+            920
+          ],
+          "pitch": 0.0,
+          "dimension": "minecraft:overworld",
+          "yaw": -35.0
+        },
+        "BorderSizeLerpTarget": 60000000.0,
+        "Version": {
+          "Snapshot": 0,
+          "Series": "main",
+          "Id": 4903,
+          "Name": "26.2"
+        },
+        "DayTime": 6000,
+        "LevelName": "BearTycoon_C17_Elf",
+        "BorderSize": 60000000.0,
+        "DataVersion": 4903,
+        "allowCommands": 1,
+        "MapHeight": 320
+      }
+    },
+    "ground_y": [
+      58,
+      92
+    ],
+    "top_y": [
+      61,
+      273
+    ],
+    "fluid_y": [
+      61,
+      78
+    ],
+    "block_counts": {
+      "air": 536712095,
+      "bedrock": 2211840,
+      "deepslate": 139345920,
+      "stone": 121943246,
+      "dirt": 6625875,
+      "grass_block": 2182904,
+      "andesite": 28567923,
+      "dark_oak_leaves": 10557819,
+      "dark_oak_wood": 995655,
+      "dark_oak_log": 13556,
+      "moss_block": 801,
+      "cave_vines": 49,
+      "mushroom_stem": 4185,
+      "brown_mushroom_block": 10278,
+      "red_mushroom_block": 17460,
+      "vine": 228,
+      "dark_oak_planks": 1392,
+      "shroomlight": 8,
+      "mossy_cobblestone": 152,
+      "stone_bricks": 464,
+      "water": 154710
+    },
+    "block_entities": 0,
+    "fluid_ticks": 51545,
+    "palette_states": 31,
+    "source_region_sha256": {
+      "r.0.0.mca": "89b6a5e3954fdeea8ef716eec4fe018ded6c8f0ce681d4d8594e892d4a7e6853",
+      "r.0.1.mca": "0e7d677b02c8f578f9ba3ed392f22400f73801d5393e6855a0cdf051bc93b69b",
+      "r.0.2.mca": "b70666356fa3336ff7cf4e9dc171cc710f4bdbc2f4aa09d7ab78509b73c1d1ea",
+      "r.1.0.mca": "4edec4761ae3278d21a1491adebce92b813924cdaedd57dc1a40b3c9ae4faf81",
+      "r.1.1.mca": "24ab735185c0f28cdf3b75e69be8f5104191e3522c747872098f6f155d65b270",
+      "r.1.2.mca": "1acfad872e02be7e4b6f0f0a984c1c40a5559ccc375329416f347fabe0d9b8d3",
+      "r.2.0.mca": "14f7fe0d4e21989ba65e2430c367c09ff80083208291a656691491c2b877ec70",
+      "r.2.1.mca": "e99d9aec3229b317e3093318bad84052228756065bbaf808286d32960fcbfd0c",
+      "r.2.2.mca": "a49d2ceca6caf6f9b481a3107ff52ea2d9d11a3db3a60dbd032ef9723e79a11d"
+    }
+  },
+  {
+    "code": "D",
+    "source": "화산마을/BearTycoon_Volcano_D9_20261103/BearTycoon_D9_Volcano",
+    "canvas_xz": [
+      2000,
+      2000
+    ],
+    "chunks": 15625,
+    "chunk_versions": {
+      "2860": 15625
+    },
+    "level": {
+      "Data": {
+        "difficulty_settings": {
+          "difficulty": "normal",
+          "locked": 0
+        },
+        "BorderCenterZ": 0.0,
+        "hardcore": 0,
+        "BorderSizeLerpTime": 0,
+        "GameType": 1,
+        "BorderCenterX": 0.0,
+        "version": 19133,
+        "BorderSafeZone": 5.0,
+        "BorderWarningBlocks": 5.0,
+        "BorderDamagePerBlock": 0.20000000298023224,
+        "BorderWarningTime": 15.0,
+        "LastPlayed": 1793626624008,
+        "BonusChest": 0,
+        "spawn": {
+          "pos": [
+            1221,
+            73,
+            1341
+          ],
+          "pitch": 0.0,
+          "dimension": "minecraft:overworld",
+          "yaw": -35.0
+        },
+        "BorderSizeLerpTarget": 60000000.0,
+        "Version": {
+          "Snapshot": 0,
+          "Series": "main",
+          "Id": 4903,
+          "Name": "26.2"
+        },
+        "DayTime": 6000,
+        "LevelName": "BearTycoon_D9_Volcano",
+        "BorderSize": 60000000.0,
+        "DataVersion": 4903,
+        "allowCommands": 1,
+        "MapHeight": 320
+      }
+    },
+    "ground_y": [
+      50,
+      300
+    ],
+    "top_y": [
+      53,
+      300
+    ],
+    "fluid_y": [
+      54,
+      246
+    ],
+    "block_counts": {
+      "air": 968938522,
+      "stone": 517005626,
+      "bedrock": 4000000,
+      "smooth_basalt": 20607727,
+      "basalt": 15833122,
+      "blackstone": 9236538,
+      "iron_bars": 512,
+      "dark_oak_slab": 320,
+      "lava": 272503,
+      "campfire": 9,
+      "hay_block": 9,
+      "water": 73453,
+      "sulfur": 4784,
+      "potent_sulfur": 9,
+      "dark_oak_wood": 4707,
+      "dirt_path": 22159
+    },
+    "block_entities": 9,
+    "fluid_ticks": 238877,
+    "palette_states": 29,
+    "source_region_sha256": {
+      "r.0.0.mca": "cda4ecf4cddf3b21c254c00e3b5bf426317e7ba5c41587dcad1e11110e1ca124",
+      "r.0.1.mca": "863a00f4d5794d3e255838d05d2ceecdfee087c44eba06ae5b9a6f08a49e62d5",
+      "r.0.2.mca": "11553c47d0b94265927ffdbc80d086ebdf901f71e57e68a24eef7fd2e3afae8e",
+      "r.0.3.mca": "475f17229c1f2107e86b0dfb581a785a1113917f91ef378209d879d0966c2657",
+      "r.1.0.mca": "b4c13b5747271d1bfc68f07251d923323eac35e4dc8f7797b2fa70ef7c7ded57",
+      "r.1.1.mca": "0de26b441f5fb536da74bdb0ef4f6f0e5cf394f269c209de45e81fd5d062fdc7",
+      "r.1.2.mca": "f6a084254f5a83d712ccf457eec6608738c099471477cd636be0c68d6fbdcced",
+      "r.1.3.mca": "0b5717697bd2dc4cedbf916d56a892b0512ea572db12fe5efdfd55506b1b3461",
+      "r.2.0.mca": "cd2ffb1e5293458dedcfb27ad0b3f1139b1ee840b7ae600f67f8bf2dfe777c74",
+      "r.2.1.mca": "9e43343478f2c3bd0816ee2e18d761e6444d4b60ad7edf718e6e2db8b8fc61ed",
+      "r.2.2.mca": "4ce1f835b6dc415dde019913d916b3591293a8da57ea66bbf2e2660351a058bf",
+      "r.2.3.mca": "1141944b88651eb6c8cceee721535c7d64d07200ff03a22cf38b313ca243d90b",
+      "r.3.0.mca": "df93c9f6dde25d19421ac73e8c06194f029b36c7ae056fd8eb83dd73e98476f7",
+      "r.3.1.mca": "43c3f91ce75bc75b757b6d10bee41b9ee465de90e048f6e9d41f7d0fbfeca65b",
+      "r.3.2.mca": "4c98ca1acd35dcc08c3a0eb6eb4435717696707ef789aec3594850627883a7d0",
+      "r.3.3.mca": "09b192d5dabf05c9c4958c79ec48ec8896a30d8bf683978d6c8e3de4beb75b02"
+    }
+  },
+  {
+    "code": "E",
+    "source": "사막마을/BearTycoon_E5_Desert/Minecraft/BearTycoon_E5_Desert",
+    "canvas_xz": [
+      2304,
+      2304
+    ],
+    "chunks": 20736,
+    "chunk_versions": {
+      "2860": 20736
+    },
+    "level": {
+      "Data": {
+        "BorderCenterZ": 0.0,
+        "hardcore": 0,
+        "BorderSizeLerpTime": 0,
+        "GameType": 1,
+        "BorderCenterX": 0.0,
+        "version": 19133,
+        "BorderSafeZone": 5.0,
+        "BorderWarningBlocks": 5.0,
+        "BorderDamagePerBlock": 0.20000000298023224,
+        "BorderWarningTime": 15.0,
+        "LastPlayed": 1793093041593,
+        "spawn": {
+          "pos": [
+            188,
+            66,
+            233
+          ],
+          "dimension": "minecraft:overworld",
+          "yaw": -45.0,
+          "pitch": 0.0
+        },
+        "BorderSizeLerpTarget": 60000000.0,
+        "Version": {
+          "Snapshot": 0,
+          "Id": 4786,
+          "Name": "WorldPainter"
+        },
+        "LevelName": "BearTycoon_E5_Desert",
+        "BorderSize": 60000000.0,
+        "DataVersion": 4786,
+        "allowCommands": 1,
+        "MapHeight": 320,
+        "BonusChest": 0,
+        "difficulty_settings": {
+          "difficulty": "normal",
+          "locked": 0
+        },
+        "DayTime": 6000
+      }
+    },
+    "ground_y": [
+      50,
+      198
+    ],
+    "top_y": [
+      63,
+      214
+    ],
+    "fluid_y": null,
+    "block_counts": {
+      "air": 1198098611,
+      "terracotta": 742134475,
+      "bedrock": 5308416,
+      "sand": 45088034,
+      "orange_terracotta": 12007555,
+      "brown_terracotta": 5793798,
+      "red_terracotta": 2842416,
+      "green_terracotta": 7559,
+      "green_concrete": 4473,
+      "cactus": 270,
+      "bone_block": 102212,
+      "sandstone": 20862255,
+      "smooth_sandstone": 4958646,
+      "cut_sandstone": 1223024
+    },
+    "block_entities": 0,
+    "fluid_ticks": 0,
+    "palette_states": 16,
+    "source_region_sha256": {
+      "r.0.0.mca": "e7c3a09eb14974ca46662565676604a7f0a3af89b3beb8168c701260975384f3",
+      "r.0.1.mca": "c0ddcc0a7ca6a9bc213efffc8b09cdf9a658b1bd709b6f8552684aac015ce879",
+      "r.0.2.mca": "2c2ac257a704495a7a02de901f73269b6ebfb8db3d5c6ee3cc7e268f572b7950",
+      "r.0.3.mca": "bacfce4014a5dc581913054d60124c92d457de775e7440d5a93d1ec89a7ae096",
+      "r.0.4.mca": "2aa8f43bc57d53030474fb6cfcf37c38a9f68f2b926290eb19e8db9577c55790",
+      "r.1.0.mca": "f9ee09127d6289c65de58fdc9a3c34d8b1d9fae1f2ebb2d459a6323b4006eccb",
+      "r.1.1.mca": "6a4022ab141c33fd5186ac0d32c6ad3d3e7cfea2b6afe4f5ad3f6b6a41abc5b7",
+      "r.1.2.mca": "a8b904dbe91a4459ac3edfdf8666f8abf24f947175562c9808f2f49e1454302d",
+      "r.1.3.mca": "b20bd2056e7a3315ba208b318502485fa9bfb9f35f4b999ee0fd5d4a679439c8",
+      "r.1.4.mca": "e3c3a98769de2ddd5e8ff14fb50440bdf2be35cecfcdbe5d712eddd4d266ccd9",
+      "r.2.0.mca": "686914e9ba42b22d8507b51ae8482596eae68ba6560ca4a2bf42683322109b2d",
+      "r.2.1.mca": "406a6c4ccf38ae482845cd988a29ca17d19d4f8c4247e3f50ffaf92ccfa450f0",
+      "r.2.2.mca": "7cba569d571992686aae402432706ad437869553f926ca3e1daec6a7b4037c70",
+      "r.2.3.mca": "9d782ab2d704185124a9126c45b7fa731afd3f2a54e3550c64d422b412fb43c7",
+      "r.2.4.mca": "0c650c354db766905a9a10d161fb503e73db9b5139aeb2d5ed68e5c21e13cc60",
+      "r.3.0.mca": "46174e880a0dedf8ff2360df0335c5dec52fd58c3e8dd57783d63bf2b127dae2",
+      "r.3.1.mca": "eb5d5231760eb56bababab1a61634148c45bd77427d6c281bad66b67d55788b7",
+      "r.3.2.mca": "96c3e58da1ec4383966706635a4189e5c01559043b847a4752da70da9ae4d973",
+      "r.3.3.mca": "202e10ec13efcca2ac0ed1468719a5f1c6d54e4899ceb80a6d5582e7f0d6b9c0",
+      "r.3.4.mca": "94a05d52fc5fde306bcca8d71ca4d0936e5d5110a9df11028eefb22b182fbe52",
+      "r.4.0.mca": "ec761ffccc82bba54a9ac9af11a1ea956f9fe05b255efacd986b595b83fa0b19",
+      "r.4.1.mca": "91dab4a74bf12d3ce190ccd2fdab3f4d452e42d3ff21dc63f5d49e1fccf1b962",
+      "r.4.2.mca": "910b5caa7b2b65bdbe2ddd01032cdd174ae0be6494ecb1037dabf95ef08b4184",
+      "r.4.3.mca": "dedf34a6971a844faad27660140eb76e6281a300e8c1681e61426b40bc95d173",
+      "r.4.4.mca": "e32a8d16d1ac34c5a7ea57d4ae39b0495643a4a1d461d4793a1683fa09333222"
+    }
+  },
+  {
+    "code": "F",
+    "source": "바다마을/BearTycoon_F7_Sunflowers/Minecraft/BearTycoon_F7_Sunflowers",
+    "canvas_xz": [
+      1536,
+      1536
+    ],
+    "chunks": 9216,
+    "chunk_versions": {
+      "2860": 9216
+    },
+    "level": {
+      "Data": {
+        "BorderCenterZ": 0.0,
+        "hardcore": 0,
+        "BorderSizeLerpTime": 0,
+        "GameType": 1,
+        "BorderCenterX": 0.0,
+        "version": 19133,
+        "BorderSafeZone": 5.0,
+        "BorderWarningBlocks": 5.0,
+        "BorderDamagePerBlock": 0.20000000298023224,
+        "BorderWarningTime": 15.0,
+        "LastPlayed": 1793093041593,
+        "spawn": {
+          "pos": [
+            895,
+            86,
+            410
+          ],
+          "dimension": "minecraft:overworld",
+          "yaw": 0.0,
+          "pitch": 0.0
+        },
+        "BorderSizeLerpTarget": 60000000.0,
+        "Version": {
+          "Snapshot": 0,
+          "Id": 4786,
+          "Name": "WorldPainter"
+        },
+        "LevelName": "BearTycoon_F6_Alola",
+        "BorderSize": 60000000.0,
+        "DataVersion": 4786,
+        "allowCommands": 1,
+        "MapHeight": 320,
+        "BonusChest": 0,
+        "difficulty_settings": {
+          "difficulty": "normal",
+          "locked": 0
+        }
+      }
+    },
+    "ground_y": [
+      42,
+      123
+    ],
+    "top_y": [
+      62,
+      132
+    ],
+    "fluid_y": [
+      62,
+      85
+    ],
+    "block_counts": {
+      "air": 594029206,
+      "bedrock": 2359296,
+      "deepslate": 148635648,
+      "stone": 121083895,
+      "sand": 1809166,
+      "water": 30339069,
+      "sandstone": 5434966,
+      "terracotta": 395504,
+      "brown_terracotta": 149292,
+      "grass_block": 448558,
+      "short_grass": 19552,
+      "light_gray_terracotta": 70225,
+      "jungle_leaves": 45768,
+      "jungle_log": 1820,
+      "andesite": 3334,
+      "dirt_path": 12104,
+      "bubble_coral_block": 1453,
+      "horn_coral_block": 1533,
+      "bubble_coral": 230,
+      "horn_coral": 266,
+      "bubble_coral_fan": 204,
+      "horn_coral_fan": 198,
+      "seagrass": 591,
+      "brain_coral_block": 1347,
+      "fire_coral_block": 670,
+      "brain_coral": 242,
+      "brain_coral_fan": 160,
+      "dirt": 1076343,
+      "sunflower": 16494,
+      "oak_leaves": 30295,
+      "oak_log": 900,
+      "fire_coral": 112,
+      "fire_coral_fan": 61,
+      "tube_coral_block": 918,
+      "tube_coral": 150,
+      "tube_coral_fan": 94
+    },
+    "block_entities": 0,
+    "fluid_ticks": 115,
+    "palette_states": 41,
+    "source_region_sha256": {
+      "r.0.0.mca": "27f6c3619624288c70360813d595426a5ee8630ac245c5005bce9fb39a3091ab",
+      "r.0.1.mca": "549ed23def0554a99dbe0956144f3f0c60a40086e5907e0dee638bd74062d68b",
+      "r.0.2.mca": "05c49a5bada2b9e58116f5765619fdd69a08595ad33e0246ab10f93a84a3e7c3",
+      "r.1.0.mca": "bc35429eb2d48667b9781dc3e8fda990b97b5873e4301474b0c0fcf306a31711",
+      "r.1.1.mca": "b16c919e14935ce049156ba0bbadddc2221511d7b21fa98b5d4259bba61e7a26",
+      "r.1.2.mca": "15829e806180813146d636481a9faaba79f5842f55a2aa4edc032c880aedb5f4",
+      "r.2.0.mca": "5179d39dd0070c3c18b8818abc0ac5aa8d56c69734faa3bc3834f4b14392defd",
+      "r.2.1.mca": "2e57c39bd4fead856581f8a808a17ec88fbd1bd1272ab5877705bea1a557bf0d",
+      "r.2.2.mca": "783dc73e6edd9e624b2bc6b8105e2f63fe81db7e1faa1bb6e87e4a809957c40d"
+    }
+  },
+  {
+    "code": "T",
+    "source": "황혼의 숲/BearTycoon_T08_Twilight",
+    "canvas_xz": [
+      1536,
+      1152
+    ],
+    "chunks": 6912,
+    "chunk_versions": {
+      "4903": 6912
+    },
+    "level": {
+      "Data": {
+        "BorderCenterZ": 0.0,
+        "hardcore": 0,
+        "BorderSizeLerpTime": 0,
+        "GameType": 1,
+        "BorderCenterX": 0.0,
+        "version": 19133,
+        "BorderSafeZone": 5.0,
+        "BorderWarningBlocks": 5.0,
+        "BorderDamagePerBlock": 0.20000000298023224,
+        "BorderWarningTime": 15.0,
+        "LastPlayed": 1793684148000,
+        "spawn": {
+          "pos": [
+            728,
+            74,
+            703
+          ],
+          "dimension": "minecraft:overworld",
+          "yaw": -156.0,
+          "pitch": 0.0
+        },
+        "BorderSizeLerpTarget": 60000000.0,
+        "Version": {
+          "Snapshot": 0,
+          "Id": 4903,
+          "Name": "26.2"
+        },
+        "LevelName": "BearTycoon · T08 Twilight Forest",
+        "BorderSize": 60000000.0,
+        "DataVersion": 4903,
+        "allowCommands": 1,
+        "MapHeight": 320,
+        "BonusChest": 0,
+        "difficulty_settings": {
+          "difficulty": "normal",
+          "locked": 0
+        },
+        "DataPacks": {
+          "Enabled": [
+            "vanilla",
+            "file/twilight_autumn"
+          ],
+          "Disabled": []
+        },
+        "DayTime": 11500,
+        "Time": 11500
+      }
+    },
+    "ground_y": [
+      40,
+      259
+    ],
+    "top_y": [
+      51,
+      272
+    ],
+    "fluid_y": [
+      72,
+      72
+    ],
+    "block_counts": {
+      "air": 376954250,
+      "bedrock": 1769472,
+      "deepslate": 111479987,
+      "stone": 176058246,
+      "dirt": 4878791,
+      "grass_block": 1598623,
+      "snow": 237995,
+      "spruce_log": 27436,
+      "spruce_leaves": 421341,
+      "oak_leaves": 4554628,
+      "oak_log": 371034,
+      "dark_oak_log": 143195,
+      "short_grass": 116424,
+      "fern": 26091,
+      "leaf_litter": 78196,
+      "azure_bluet": 5210,
+      "andesite": 277618,
+      "short_dry_grass": 5421,
+      "tall_dry_grass": 1960,
+      "tuff": 22347,
+      "firefly_bush": 43,
+      "water": 404638,
+      "clay": 24895,
+      "gravel": 2179,
+      "sugar_cane": 174,
+      "blackstone": 13399,
+      "basalt": 1002,
+      "obsidian": 334,
+      "stone_bricks": 122,
+      "mossy_stone_bricks": 26,
+      "spruce_planks": 195,
+      "deepslate_tile_slab": 117,
+      "deepslate_tiles": 13,
+      "deepslate_tile_stairs": 78,
+      "dark_oak_slab": 74,
+      "dirt_path": 1624,
+      "stripped_spruce_log": 24,
+      "dark_oak_planks": 12,
+      "stone_brick_stairs": 10,
+      "spruce_fence": 20,
+      "chiseled_stone_bricks": 1,
+      "lantern": 3
+    },
+    "block_entities": 0,
+    "fluid_ticks": 0,
+    "palette_states": 50,
+    "source_region_sha256": {
+      "r.0.0.mca": "cfd5b7748bf1c760a8a9a92570bfb4f2a9a64d2330a872dfe84416a2d404089c",
+      "r.0.1.mca": "b589054e2d21ea4b53463ef29e4e8c3542c70cbddb7d03611de0ae93d32b4ea8",
+      "r.0.2.mca": "94bf30899bea4954781bc9fb0b913b2e3b9d3757aec0cb90b2c82f8c1843ca3c",
+      "r.1.0.mca": "eef75773079721671cc712e3863d466835d292342c1e6947d7300bba85a49df3",
+      "r.1.1.mca": "e054966a77451edaa72c9e7326accbcfe1a52f5e2dbe3ed3942e1ac2dc1b6ff0",
+      "r.1.2.mca": "9322bc60ead975b86a233fea9c27ac8a31670dc9278d493c935d580d7e75f226",
+      "r.2.0.mca": "7b092fbd4cc39993c9bba868c963f9f51c4e48ad674acad56f53c458d870533b",
+      "r.2.1.mca": "2cb48cc5d8e76155531395689272cba40afacd5147d1e78fdce471137362b82b",
+      "r.2.2.mca": "b5f0a258d8b5ac6f4b9f0ef6cf2c17b32074fd02c41c0a6e2928bca23f1bd88a"
+    }
+  },
+  {
+    "code": "TN",
+    "source": "툰드라지역/TN01/Minecraft/BearTycoon_TN01_Tundra",
+    "canvas_xz": [
+      1280,
+      1024
+    ],
+    "chunks": 5120,
+    "chunk_versions": {
+      "4903": 5120
+    },
+    "level": {
+      "Data": {
+        "difficulty_settings": {
+          "difficulty": "normal",
+          "locked": 0
+        },
+        "BorderCenterZ": 0.0,
+        "hardcore": 0,
+        "BorderSizeLerpTime": 0,
+        "GameType": 1,
+        "BorderCenterX": 0.0,
+        "version": 19133,
+        "BorderSafeZone": 5.0,
+        "BorderWarningBlocks": 5.0,
+        "BorderDamagePerBlock": 0.20000000298023224,
+        "BorderWarningTime": 15.0,
+        "LastPlayed": 1793726917054,
+        "BonusChest": 0,
+        "spawn": {
+          "pos": [
+            307,
+            111,
+            600
+          ],
+          "dimension": "minecraft:overworld",
+          "yaw": -86.0,
+          "pitch": 0.0
+        },
+        "BorderSizeLerpTarget": 60000000.0,
+        "Version": {
+          "Snapshot": 0,
+          "Series": "main",
+          "Id": 4903,
+          "Name": "26.2"
+        },
+        "DayTime": 6000,
+        "LevelName": "BearTycoon_TN01_Tundra",
+        "BorderSize": 60000000.0,
+        "DataVersion": 4903,
+        "allowCommands": 1,
+        "MapHeight": 320
+      }
+    },
+    "ground_y": [
+      62,
+      248
+    ],
+    "top_y": [
+      62,
+      248
+    ],
+    "fluid_y": [
+      61,
+      61
+    ],
+    "block_counts": {
+      "air": 262706521,
+      "bedrock": 1310720,
+      "deepslate": 82575360,
+      "stone": 153223360,
+      "andesite": 1440763,
+      "snow_block": 875909,
+      "spruce_leaves": 121052,
+      "tuff": 126637,
+      "snow": 6265,
+      "spruce_log": 5627,
+      "stripped_spruce_log": 1821,
+      "dark_oak_log": 538,
+      "packed_ice": 27906,
+      "gravel": 33522,
+      "ice": 15365,
+      "water": 73276,
+      "dirt_path": 17804,
+      "dirt": 511064,
+      "stone_bricks": 47992,
+      "polished_andesite": 5364,
+      "cracked_stone_bricks": 7498,
+      "tuff_bricks": 11816,
+      "cobblestone": 4606,
+      "stone_brick_slab": 84,
+      "mossy_stone_bricks": 3946,
+      "coarse_dirt": 23415,
+      "grass_block": 128811,
+      "oak_log": 118,
+      "oak_leaves": 8168,
+      "spruce_stairs": 368,
+      "spruce_planks": 768,
+      "chiseled_stone_bricks": 16
+    },
+    "block_entities": 0,
+    "fluid_ticks": 0,
+    "palette_states": 37,
+    "source_region_sha256": {
+      "r.0.0.mca": "e971d7bafed8dc6e9893b023bfbe00b1ed3d813d5389a3e33b80ed81d4c57c4d",
+      "r.0.1.mca": "fc6da5c9dbe5253f4634a9e70544269396d179798fcc5450b49b04d86e0c4b4b",
+      "r.1.0.mca": "7fbf0464a40ae216e227af9acbdbf3fc18ae009d9bd67bdfb84a2eba3cd1be25",
+      "r.1.1.mca": "f0c75658f5ee476f82a573d548e0ddadb56922144206a08dc32b31886b2f701d",
+      "r.2.0.mca": "633fe0522fb95100b73df9f1721346a71f9bab4a9f473614ad48e6cc81464f47",
+      "r.2.1.mca": "a6c809a2c2f2d9826e01b6ab35bc73595fa3605a67b2a07f7fc2ecced28ab0d4"
+    }
+  },
+  {
+    "code": "TM",
+    "source": "늪지대/BearTycoon_TwinMarsh_03/exports/BearTycoon_TwinMarsh_04",
+    "canvas_xz": [
+      1024,
+      1536
+    ],
+    "chunks": 6144,
+    "chunk_versions": {
+      "4903": 6144
+    },
+    "level": {
+      "Data": {
+        "BorderCenterZ": 0.0,
+        "hardcore": 0,
+        "BorderSizeLerpTime": 0,
+        "GameType": 1,
+        "BorderCenterX": 0.0,
+        "version": 19133,
+        "BorderSafeZone": 5.0,
+        "BorderWarningBlocks": 5.0,
+        "BorderDamagePerBlock": 0.20000000298023224,
+        "BorderWarningTime": 15.0,
+        "LastPlayed": 1793093041593,
+        "spawn": {
+          "pos": [
+            644,
+            138,
+            278
+          ],
+          "dimension": "minecraft:overworld",
+          "yaw": 138.5763397216797,
+          "pitch": -7.0
+        },
+        "BorderSizeLerpTarget": 60000000.0,
+        "Version": {
+          "Snapshot": 0,
+          "Id": 4786,
+          "Name": "WorldPainter"
+        },
+        "LevelName": "BearTycoon - Twin Peaks & Marsh 04",
+        "BorderSize": 60000000.0,
+        "DataVersion": 4786,
+        "allowCommands": 1,
+        "MapHeight": 320,
+        "BonusChest": 0,
+        "difficulty_settings": {
+          "difficulty": "normal",
+          "locked": 0
+        },
+        "initialized": 1,
+        "DayTime": 2000
+      }
+    },
+    "ground_y": [
+      64,
+      246
+    ],
+    "top_y": [
+      65,
+      246
+    ],
+    "fluid_y": [
+      66,
+      137
+    ],
+    "block_counts": {
+      "air": 381923268,
+      "bedrock": 3145728,
+      "deepslate": 98828288,
+      "stone": 91402252,
+      "dirt": 2627597,
+      "grass_block": 868101,
+      "oak_leaves": 368444,
+      "oak_log": 25458,
+      "short_grass": 12205,
+      "andesite": 23310059,
+      "clay": 1742,
+      "water": 832935,
+      "mud": 608728,
+      "lily_pad": 863,
+      "fern": 8475,
+      "dark_oak_wood": 2726,
+      "moss_block": 256,
+      "mossy_cobblestone": 232,
+      "mossy_stone_bricks": 420,
+      "cracked_stone_bricks": 450,
+      "spruce_planks": 720,
+      "glass": 36,
+      "dark_oak_planks": 466,
+      "crafting_table": 2,
+      "hay_block": 2,
+      "glowstone": 2,
+      "pink_petals": 290,
+      "cherry_leaves": 3651,
+      "cherry_log": 122,
+      "dirt_path": 2952,
+      "stone_bricks": 2568,
+      "cobblestone": 738
+    },
+    "block_entities": 0,
+    "fluid_ticks": 0,
+    "palette_states": 34,
+    "source_region_sha256": {
+      "r.0.-1.mca": "43c760af55448d28f4f6a3ea80cc701149ef612a998395f1274723329d54c8d3",
+      "r.0.0.mca": "fd8a3e7004940fc7b0a3792e9fac33cde307284d7e4b6593d79e0878bab8cec9",
+      "r.0.1.mca": "d814532c6a4f0d952533e0a0ea1d4e6439a8ba7a70c9bbc406fef70faa6d4d66",
+      "r.0.2.mca": "bb1314af591d4aa16ca8caf2421a43f98e92e7c03dcc26e2dd01049b367e9151",
+      "r.1.-1.mca": "13de336d16aa24bad69b05f896d9df908db278093b079db296fe77c021f82e0f",
+      "r.1.0.mca": "f8b26b6b9aac6eaeb6c77733563eb66facc7fb91210debd4a31fb563a3a10097",
+      "r.1.1.mca": "76b0250d5e2d0ed487dc2a4920c346eb272753d4f6a4ee540f1461aa8c928959",
+      "r.1.2.mca": "5b03c1f0286e01f63e0e656a6a2728b91d540111ea7ceb77ada619c1f9f591c3"
+    }
+  }
+]

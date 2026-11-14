@@ -1,0 +1,45 @@
+{
+  "chunks_checked": 9216,
+  "missing_chunks": 0,
+  "ground_columns_checked": 2359296,
+  "ground_material_errors": 0,
+  "water_surface_columns_checked": 1757537,
+  "water_surface_errors": 0,
+  "dirt_path_errors": 0,
+  "worldpainter_saved_height_max_error": 0.0,
+  "island_components": 4,
+  "path_checks": [
+    {
+      "island": 1,
+      "components": 1,
+      "ground_columns": 5733,
+      "max_adjacent_height_delta": 1
+    },
+    {
+      "island": 2,
+      "components": 1,
+      "ground_columns": 3260,
+      "max_adjacent_height_delta": 1
+    },
+    {
+      "island": 3,
+      "components": 1,
+      "ground_columns": 3111,
+      "max_adjacent_height_delta": 1
+    }
+  ],
+  "actual_flower_blocks": {
+    "minecraft:dandelion": 6992,
+    "minecraft:oxeye_daisy": 1004,
+    "minecraft:cornflower": 251
+  },
+  "spawn": [
+    895,
+    86,
+    410
+  ],
+  "coral_and_seagrass_blocks": 8229,
+  "poni_plain_dirt_and_coarse_dirt_blocks": 0,
+  "client26_2_load_and_walk_test": false,
+  "note": "Data/structure tests do not replace an in-game visual and movement check; WP platform26.1 writes schema accepted for game upgrade, no fake version-ID bump."
+}

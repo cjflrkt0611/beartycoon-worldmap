@@ -1,0 +1,188 @@
+{
+  "design_xz_bounds": [
+    0,
+    5999,
+    0,
+    5999
+  ],
+  "stored_chunk_bounds": [
+    0,
+    374,
+    0,
+    374
+  ],
+  "chunks_expected": 140625,
+  "continent_dry_columns": 23849591,
+  "islands": [
+    {
+      "name": "포니 F7",
+      "dry_component_id": 89,
+      "dry_columns": 191248,
+      "largest_component_fraction": 1.0,
+      "native_dry_bbox_xz": [
+        5041,
+        4375,
+        5580,
+        4825
+      ],
+      "nearest_mainland_dry_distance_blocks": 112.79184367674819,
+      "rotation_degrees": 90,
+      "center_xz": [
+        5310,
+        4600
+      ]
+    },
+    {
+      "name": "멜레멜레 F7",
+      "dry_component_id": 102,
+      "dry_columns": 150935,
+      "largest_component_fraction": 1.0,
+      "native_dry_bbox_xz": [
+        5319,
+        5014,
+        5782,
+        5426
+      ],
+      "nearest_mainland_dry_distance_blocks": 747.7439401292397,
+      "rotation_degrees": 90,
+      "center_xz": [
+        5550,
+        5220
+      ]
+    },
+    {
+      "name": "아칼라 F7",
+      "dry_component_id": 104,
+      "dry_columns": 119715,
+      "largest_component_fraction": 1.0,
+      "native_dry_bbox_xz": [
+        4582,
+        5326,
+        5038,
+        5806
+      ],
+      "nearest_mainland_dry_distance_blocks": 1012.0044466305471,
+      "rotation_degrees": 180,
+      "center_xz": [
+        4810,
+        5570
+      ]
+    },
+    {
+      "name": "버려진 섬 F7",
+      "dry_component_id": 103,
+      "dry_columns": 139861,
+      "largest_component_fraction": 1.0,
+      "native_dry_bbox_xz": [
+        3744,
+        5208,
+        4156,
+        5653
+      ],
+      "nearest_mainland_dry_distance_blocks": 956.5605051432973,
+      "rotation_degrees": 0,
+      "center_xz": [
+        3950,
+        5430
+      ]
+    }
+  ],
+  "source_feature_coverage": {
+    "B3_structure_writes_outside_protection": 0,
+    "B3_gallery_surfaces_outside_protection": 0,
+    "C17_horizontal_wood_columns_outside_protection": 0
+  },
+  "four_islands_separate_from_each_other_and_continent": true,
+  "boat_safe_open_sea_columns": 10569370,
+  "boat_test": "2-block water depth, 2-block air headroom, eroded 2 blocks on each shore; static geometry, not client navigation",
+  "landings": [
+    {
+      "route": "포니 기존 남서 길–새 상륙점",
+      "actual_road_end_xz": [
+        5059,
+        4453
+      ],
+      "nearest_safe_boat_xz": [
+        5046,
+        4443
+      ],
+      "distance_to_safe_boat_water": 16.401219466856727,
+      "same_open_sea_component": true
+    },
+    {
+      "route": "멜레멜레 기존 길–새 해안 연결",
+      "actual_road_end_xz": [
+        5380,
+        5182
+      ],
+      "nearest_safe_boat_xz": [
+        5366,
+        5187
+      ],
+      "distance_to_safe_boat_water": 14.866068747318506,
+      "same_open_sea_component": true
+    },
+    {
+      "route": "아칼라 기존 만 동편 길–상륙점",
+      "actual_road_end_xz": [
+        4698,
+        5360
+      ],
+      "nearest_safe_boat_xz": [
+        4690,
+        5346
+      ],
+      "distance_to_safe_boat_water": 16.1245154965971,
+      "same_open_sea_component": true
+    },
+    {
+      "route": "버려진 섬 신규 북쪽 상륙로",
+      "actual_road_end_xz": [
+        3939,
+        5221
+      ],
+      "nearest_safe_boat_xz": [
+        3944,
+        5205
+      ],
+      "distance_to_safe_boat_water": 16.76305461424021,
+      "same_open_sea_component": true
+    }
+  ],
+  "island_arc_geometry": {
+    "fitted_center_xz": [
+      4676.732246623973,
+      4962.050475164457
+    ],
+    "radii_blocks": [
+      729.4577397167909,
+      910.5682437079037,
+      622.3848639207548,
+      864.3590203595597
+    ],
+    "ordered_centers_p_m_a_abandoned": [
+      [
+        5310,
+        4600
+      ],
+      [
+        5550,
+        5220
+      ],
+      [
+        4810,
+        5570
+      ],
+      [
+        3950,
+        5430
+      ]
+    ],
+    "angular_span_degrees": 176.97951939327191,
+    "concave_side": "northwest, towards mainland",
+    "Akala_open_bay_heading": "north after 180-degree rotation"
+  },
+  "F7_garden_sunflower_plants": 8247,
+  "F7_native_original_plants": 8247,
+  "other_sunflowers_in_imported_lobby": 34
+}

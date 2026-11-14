@@ -1,0 +1,101 @@
+{
+  "errors": {
+    "biome_cells": 0,
+    "ground_surface": 0,
+    "missing_ice": 0,
+    "water_extent": 0,
+    "overlay_states": 0,
+    "ordinary_shore_y": 0,
+    "route_center": 0,
+    "bridge_deck": 0
+  },
+  "measurements": {
+    "water_sources": 73276,
+    "chunks": 5120
+  },
+  "min_max_ground_y": [
+    51,
+    248
+  ],
+  "max_built_y": 248,
+  "ice_columns": 16991,
+  "shore_columns": 1009,
+  "road_connected_columns": 19179,
+  "centerline_failures": {
+    "west": 0,
+    "castle": 0,
+    "wind": 0,
+    "lobby": 0
+  },
+  "endpoints_xyz_surfaceY": {
+    "west0": [
+      150,
+      85,
+      1023,
+      true
+    ],
+    "west-1": [
+      335,
+      110,
+      596,
+      true
+    ],
+    "castle0": [
+      459,
+      110,
+      596,
+      true
+    ],
+    "castle-1": [
+      876,
+      139,
+      337,
+      true
+    ],
+    "wind0": [
+      1160,
+      69,
+      1023,
+      true
+    ],
+    "wind-1": [
+      745,
+      116,
+      512,
+      true
+    ],
+    "lobby0": [
+      682,
+      74,
+      1023,
+      true
+    ],
+    "lobby-1": [
+      929,
+      91,
+      795,
+      true
+    ]
+  },
+  "route_width_perpendicular_sample_including_intersections": {
+    "west": [
+      7,
+      10
+    ],
+    "castle": [
+      7,
+      17
+    ],
+    "wind": [
+      7,
+      9
+    ],
+    "lobby": [
+      7,
+      9
+    ]
+  },
+  "collision_samples": 3715,
+  "n_biome_cells": 7864320,
+  "client_playtest": false
+}

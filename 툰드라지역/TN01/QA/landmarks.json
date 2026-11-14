@@ -1,0 +1,89 @@
+{
+  "features": [
+    {
+      "name": "bridge",
+      "ends_xz": [
+        [
+          335,
+          596
+        ],
+        [
+          459,
+          596
+        ]
+      ],
+      "deck_y": 110,
+      "clear_deck_width": 11
+    },
+    {
+      "name": "tower",
+      "center": [
+        783,
+        276
+      ],
+      "radius": 10,
+      "crown_y": 189
+    },
+    {
+      "name": "tower",
+      "center": [
+        967,
+        292
+      ],
+      "radius": 11,
+      "crown_y": 185
+    },
+    {
+      "name": "tower",
+      "center": [
+        783,
+        376
+      ],
+      "radius": 7,
+      "crown_y": 165
+    },
+    {
+      "name": "tower",
+      "center": [
+        966,
+        378
+      ],
+      "radius": 8,
+      "crown_y": 167
+    },
+    {
+      "name": "tower",
+      "center": [
+        862,
+        383
+      ],
+      "radius": 6,
+      "crown_y": 163
+    },
+    {
+      "name": "tower",
+      "center": [
+        890,
+        383
+      ],
+      "radius": 6,
+      "crown_y": 162
+    },
+    {
+      "name": "tower",
+      "center": [
+        829,
+        280
+      ],
+      "radius": 7,
+      "crown_y": 168
+    }
+  ],
+  "trees": {
+    "spruce": 515,
+    "bare": 99,
+    "edge_mixed": 51
+  },
+  "erratic_placements": 1124,
+  "overlay_cells": 239239
+}

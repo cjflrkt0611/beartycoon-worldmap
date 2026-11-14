@@ -1,0 +1,35 @@
+{
+  "fossil_count": 4,
+  "existing_fossil_unchanged": true,
+  "legacy_wall_overhang_sparse_blocks_remaining": 0,
+  "fossils": [
+    {
+      "id": 1,
+      "six_face_connected_components": 1,
+      "bone_voxels": 39975,
+      "buried_voxels": 20952,
+      "buried_percent": 52.412757973733584
+    },
+    {
+      "id": 2,
+      "six_face_connected_components": 1,
+      "bone_voxels": 20015,
+      "buried_voxels": 9971,
+      "buried_percent": 49.817636772420684
+    },
+    {
+      "id": 3,
+      "six_face_connected_components": 1,
+      "bone_voxels": 24528,
+      "buried_voxels": 12645,
+      "buried_percent": 51.553326810176124
+    },
+    {
+      "id": 4,
+      "six_face_connected_components": 1,
+      "bone_voxels": 17694,
+      "buried_voxels": 8806,
+      "buried_percent": 49.76828303379677
+    }
+  ]
+}

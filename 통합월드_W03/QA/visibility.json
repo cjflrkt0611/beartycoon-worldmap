@@ -1,0 +1,200 @@
+[
+  {
+    "title": "로비 남사면에서 본 두 섬",
+    "image": "01_로비_남사면.png",
+    "eye_xyz": [
+      3068.5,
+      152.5575,
+      3676.5
+    ],
+    "yaw_java": -10,
+    "pitch_java": 9,
+    "horizontal_fov": 100,
+    "chunks": 32,
+    "radius_blocks": 512,
+    "visible": {
+      "8": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "9": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "10": {
+        "visible_pixels": 26450,
+        "horizontal_pixel_span": 674
+      },
+      "11": {
+        "visible_pixels": 26293,
+        "horizontal_pixel_span": 468
+      }
+    },
+    "missing_cache_rays": 0
+  },
+  {
+    "title": "같은 자리에서 본 군도 전체",
+    "image": "02_군도_원경.png",
+    "eye_xyz": [
+      3068.5,
+      152.5575,
+      3676.5
+    ],
+    "yaw_java": -24,
+    "pitch_java": 8,
+    "horizontal_fov": 112,
+    "chunks": 112,
+    "radius_blocks": 1792,
+    "visible": {
+      "8": {
+        "visible_pixels": 1618,
+        "horizontal_pixel_span": 191
+      },
+      "9": {
+        "visible_pixels": 8048,
+        "horizontal_pixel_span": 306
+      },
+      "10": {
+        "visible_pixels": 25887,
+        "horizontal_pixel_span": 463
+      },
+      "11": {
+        "visible_pixels": 35128,
+        "horizontal_pixel_span": 447
+      }
+    },
+    "missing_cache_rays": 0
+  },
+  {
+    "title": "잔교 끝에서 본 아칼라 북쪽 만",
+    "image": "03_남부_잔교.png",
+    "eye_xyz": [
+      3450.5,
+      65.62,
+      3865.5
+    ],
+    "yaw_java": 11,
+    "pitch_java": 2,
+    "horizontal_fov": 85,
+    "chunks": 32,
+    "radius_blocks": 512,
+    "visible": {
+      "8": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "9": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "10": {
+        "visible_pixels": 167750,
+        "horizontal_pixel_span": 1440
+      },
+      "11": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      }
+    },
+    "missing_cache_rays": 0
+  },
+  {
+    "title": "내륙에서 바람마을로 건너는 다리",
+    "image": "04_바람_강다리.png",
+    "eye_xyz": [
+      4007.5,
+      73.62,
+      2540.5
+    ],
+    "yaw_java": -91,
+    "pitch_java": 3,
+    "horizontal_fov": 83,
+    "chunks": 32,
+    "radius_blocks": 512,
+    "visible": {
+      "8": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "9": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "10": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "11": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      }
+    },
+    "missing_cache_rays": 0
+  },
+  {
+    "title": "바람 고원의 서쪽 접근로",
+    "image": "05_바람_고개.png",
+    "eye_xyz": [
+      4325.5,
+      77.5575,
+      1720.5
+    ],
+    "yaw_java": -46,
+    "pitch_java": -6,
+    "horizontal_fov": 82,
+    "chunks": 32,
+    "radius_blocks": 512,
+    "visible": {
+      "8": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "9": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "10": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "11": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      }
+    },
+    "missing_cache_rays": 0
+  },
+  {
+    "title": "석교에서 바라본 학원 터",
+    "image": "06_학원_초지.png",
+    "eye_xyz": [
+      1902.5,
+      83.62,
+      4430.5
+    ],
+    "yaw_java": 93,
+    "pitch_java": 3,
+    "horizontal_fov": 80,
+    "chunks": 24,
+    "radius_blocks": 384,
+    "visible": {
+      "8": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "9": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "10": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      },
+      "11": {
+        "visible_pixels": 0,
+        "horizontal_pixel_span": 0
+      }
+    },
+    "missing_cache_rays": 0
+  }
+]

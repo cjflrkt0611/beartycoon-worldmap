@@ -1,0 +1,8 @@
+{
+  "minecraft": "26.2",
+  "world_loader": "PASS",
+  "chunk_codec_samples": 76,
+  "collision_shape_samples": 2891,
+  "collision_shape_failures": 0,
+  "client_walk_test": false
+}

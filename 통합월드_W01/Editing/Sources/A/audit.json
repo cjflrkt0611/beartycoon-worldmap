@@ -1,0 +1,183 @@
+{
+  "code": "A",
+  "source": "로비마을/v11/Minecraft/BearTycoon_A_v11",
+  "canvas_xz": [
+    2048,
+    1792
+  ],
+  "chunks": 14336,
+  "chunk_versions": {
+    "2860": 14336
+  },
+  "level": {
+    "Data": {
+      "BorderCenterZ": 0.0,
+      "Difficulty": 2,
+      "BorderSizeLerpTime": 0,
+      "GameType": 1,
+      "BorderCenterX": 0.0,
+      "BorderWarningBlocks": 5.0,
+      "BorderDamagePerBlock": 0.20000000298023224,
+      "WorldGenSettings": {
+        "seed": 27594263,
+        "generate_features": 1,
+        "dimensions": {
+          "minecraft:overworld": {
+            "generator": {
+              "settings": "minecraft:large_biomes",
+              "seed": 27594263,
+              "biome_source": {
+                "preset": "minecraft:overworld",
+                "type": "minecraft:multi_noise"
+              },
+              "type": "minecraft:noise"
+            },
+            "type": "minecraft:overworld"
+          },
+          "minecraft:the_nether": {
+            "generator": {
+              "settings": "minecraft:nether",
+              "seed": 27594263,
+              "biome_source": {
+                "preset": "minecraft:nether",
+                "type": "minecraft:multi_noise"
+              },
+              "type": "minecraft:noise"
+            },
+            "type": "minecraft:the_nether"
+          },
+          "minecraft:the_end": {
+            "generator": {
+              "settings": "minecraft:end",
+              "seed": 27594263,
+              "biome_source": {
+                "seed": 27594263,
+                "type": "minecraft:the_end"
+              },
+              "type": "minecraft:noise"
+            },
+            "type": "minecraft:the_end"
+          }
+        }
+      },
+      "BorderSizeLerpTarget": 60000000.0,
+      "Version": {
+        "Snapshot": 0,
+        "Id": 3837,
+        "Name": "WorldPainter"
+      },
+      "allowCommands": 1,
+      "SpawnDimension": "minecraft:overworld",
+      "Player": {
+        "SpawnY": 171,
+        "SpawnZ": 920,
+        "Pos": [
+          1100.5,
+          171.0,
+          920.5
+        ],
+        "SpawnX": 1100,
+        "SpawnForced": 1
+      },
+      "SpawnY": 171,
+      "SpawnZ": 920,
+      "hardcore": 0,
+      "SpawnX": 1100,
+      "version": 19133,
+      "BorderSafeZone": 5.0,
+      "BorderWarningTime": 15.0,
+      "LastPlayed": 1793001554462,
+      "LevelName": "BearTycoon_A_v11",
+      "BorderSize": 60000000.0,
+      "DataVersion": 3837,
+      "MapHeight": 320
+    }
+  },
+  "ground_y": [
+    72,
+    201
+  ],
+  "top_y": [
+    72,
+    208
+  ],
+  "fluid_y": [
+    -63,
+    188
+  ],
+  "block_counts": {
+    "air": 806321596,
+    "bedrock": 3670016,
+    "deepslate": 212503810,
+    "deepslate_redstone_ore": 1018142,
+    "deepslate_iron_ore": 651430,
+    "deepslate_lapis_ore": 114647,
+    "water": 193262,
+    "gravel": 9679489,
+    "lava": 379445,
+    "deepslate_diamond_ore": 94468,
+    "deepslate_gold_ore": 121767,
+    "tuff": 6287174,
+    "stone": 316801686,
+    "granite": 7126245,
+    "redstone_ore": 324285,
+    "iron_ore": 819299,
+    "coal_ore": 1212534,
+    "copper_ore": 751465,
+    "diamond_ore": 24041,
+    "lapis_ore": 56185,
+    "diorite": 6927226,
+    "gold_ore": 66257,
+    "dirt": 23213007,
+    "andesite": 6813383,
+    "grass_block": 3594925,
+    "fern": 46626,
+    "grass": 166900,
+    "tall_grass": 129594,
+    "large_fern": 43540,
+    "emerald_ore": 17544,
+    "dandelion": 331,
+    "poppy": 346,
+    "oxeye_daisy": 186,
+    "azure_bluet": 129,
+    "red_tulip": 195,
+    "orange_tulip": 169,
+    "white_tulip": 180,
+    "sunflower": 376,
+    "peony": 326,
+    "rose_bush": 292,
+    "allium": 159,
+    "blue_orchid": 181,
+    "lilac": 366,
+    "pink_tulip": 175,
+    "dirt_path": 12228,
+    "oak_leaves": 90665,
+    "oak_log": 8261,
+    "birch_log": 81,
+    "oak_wood": 200,
+    "birch_leaves": 1280,
+    "birch_wood": 28,
+    "brown_mushroom": 2
+  },
+  "block_entities": 0,
+  "fluid_ticks": 1608,
+  "palette_states": 75,
+  "source_region_sha256": {
+    "r.0.0.mca": "fc7476bdbe5f0ba2c3c3275541c36fddc964f98d31e587ee6997213127ad7988",
+    "r.0.1.mca": "c7b402dc231ebe887f3cc4917ebf007e7e699075b188c783ef1e14374ddfede2",
+    "r.0.2.mca": "a941dde56c0cc822c36f7cafedc71c2821e00c09afa47583a817f9f7ea6b3156",
+    "r.0.3.mca": "0bbc39d01bec866713a6e5df4a32fdbe5f928b0036b514af8e54eece83c05287",
+    "r.1.0.mca": "d7971b834a3d57cd5df910852a3f6ca8e819477eb5a0e7b08e643b92e4aed1ee",
+    "r.1.1.mca": "c9b589bd91d9532c456509b4c2fa4427613229a2cf75851913ae612dd6eb66df",
+    "r.1.2.mca": "0ed00934c37fecafb1028f2bbe0fe199f2924d7dc7a9367a0facd8c15aa06d08",
+    "r.1.3.mca": "7f636d7752117b09ce9b6afcc55ec67f3c7ca0fb6dadd76d98b0ee0a81f36ab8",
+    "r.2.0.mca": "2fb673ab3f270936f77baf9697ae41a73d1751dcd365e13940d797526a4e1989",
+    "r.2.1.mca": "8561c2b143cd0e365484a412088d93aecbddd2a216c9d41bc0578db65ab30304",
+    "r.2.2.mca": "32af488640d4615812da3b6079cd924486f150661e0c8398213dc15161e0879d",
+    "r.2.3.mca": "df259e4ac4a3ec08793cb1e00158b736ad3b866f6b99ec25c33b3a963d435fcb",
+    "r.3.0.mca": "b191cd07fffa1fdfa4d27bd94fe9e5b490cbacabb8da58801e76bbd354ebc99a",
+    "r.3.1.mca": "26846f1286036324ee6f05d5f57b6a03ee8e1d5587f1566f795886b8dcb1e810",
+    "r.3.2.mca": "11be64e050feac893d9a5e5b2c0bdfd3a306d5b22ab19c43f183ea81e2ba3427",
+    "r.3.3.mca": "3762c962696c3ab75f4120a476cb79ed2d94228521d4385255951f69d55a8699"
+  }
+}
