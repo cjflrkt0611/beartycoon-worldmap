@@ -100,7 +100,7 @@ def main():
     # 월드 범위 → 리전
     jobs_ws = [('ws', rx, rz) for rx in range(OX//512, (OX+N-1)//512+1) for rz in range(OZ//512, (OZ+N-1)//512+1)]
     jobs_b3 = [('b3', rx, rz) for rx in range(4) for rz in range(4)]
-    big = {w: {k: None for k in ()} for w in ('ws', 'b3')}
+    R0 = {'ws': (OX//512, OZ//512), 'b3': (0, 0)}
     def canvas(fill, dt): return np.full((3072, 3072), fill, dt)
     A = {}
     names = {'ws': {'air': 0}, 'b3': {'air': 0}}

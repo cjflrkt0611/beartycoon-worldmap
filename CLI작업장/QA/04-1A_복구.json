@@ -1,0 +1,255 @@
+{
+ "entrances": {
+  "E1": {
+   "name": "남서 사다리 진입로 (고원① 남서면): 협곡 홈 + 사다리 Y77–219 + 휴식참 12",
+   "method": "B3 되돌림(홈 메움, 사다리·휴식참·울타리 제거). 입구 앞 흙길 (4337,2098)–(4419,2096)은 접경 길 끝으로 남기고 고원① 동굴 입구 쪽으로 다시 잇는 위치만 기록",
+   "terrain_cols": 149,
+   "raise_blocks": 1341,
+   "lower_blocks": 837,
+   "max_change": 104,
+   "gallery_fill_blocks": 0,
+   "art": {
+    "total": 239,
+    "ladder": 153,
+    "plank_slab": 58,
+    "fence": 28,
+    "stonebrick": 0,
+    "y": [
+     77,
+     219
+    ]
+   },
+   "regions": [
+    "r.8.4.mca"
+   ],
+   "note": "",
+   "box": [
+    4405,
+    2062,
+    4436,
+    2100
+   ]
+  },
+  "E2": {
+   "name": "남동 사다리 진입로 (고원② 남면): 사다리 Y81–225 + 휴식참 13",
+   "method": "블록 제거(사다리·휴식참·울타리). 사다리가 붙은 절벽은 W07에서 이미 B1 높이로 메운 자연 절벽이라 지형은 그대로",
+   "terrain_cols": 5,
+   "raise_blocks": 0,
+   "lower_blocks": 16,
+   "max_change": 12,
+   "gallery_fill_blocks": 0,
+   "art": {
+    "total": 275,
+    "ladder": 158,
+    "plank_slab": 78,
+    "fence": 39,
+    "stonebrick": 0,
+    "y": [
+     81,
+     225
+    ]
+   },
+   "regions": [
+    "r.10.4.mca"
+   ],
+   "note": "고원② 동굴 입구를 이 자리 동쪽 (5404,2238) 둘레로 낸다",
+   "box": [
+    5340,
+    2244,
+    5362,
+    2262
+   ]
+  },
+  "E3": {
+   "name": "NW 다리 (03-1 패드 Z1262 → NW 고원 북끝, X4752 Z1270–1349, 상판 Y234–237)",
+   "method": "다리 상판·난간 블록만 제거(지형 변경 0). 03-1 끝 패드(Y236)와 산맥길은 03-1 결과라 그대로 둠(패드 끝은 전망 턱이 됨). NW 고원 북끝 착지 자리는 난간 없는 절벽 끝이 되므로 B에서 끝 1–2칸만 자연 암반 턱으로 다듬음",
+   "terrain_cols": 0,
+   "raise_blocks": 0,
+   "lower_blocks": 0,
+   "max_change": 0,
+   "gallery_fill_blocks": 0,
+   "art": {
+    "total": 720,
+    "ladder": 0,
+    "plank_slab": 560,
+    "fence": 160,
+    "stonebrick": 0,
+    "y": [
+     234,
+     237
+    ]
+   },
+   "regions": [
+    "r.9.2.mca"
+   ],
+   "note": "11/14 폐기 결정(설산–바람 연결 없음)과 결정 6(진입용 다리 삭제)에 따름",
+   "box": [
+    4744,
+    1265,
+    4760,
+    1352
+   ]
+  },
+  "E4": {
+   "name": "옛 진입 A 잔재 (S 고원 남면): 깎인 나선 턱·석재 계단·울타리·속 굴",
+   "method": "B1(진입로 공사 전) 고원 몸체 높이로 메움 → 남면 절벽이 다른 면처럼 이어짐. 속 굴 메움. 저지 쪽은 지금 산록 유지",
+   "terrain_cols": 12959,
+   "raise_blocks": 1045892,
+   "lower_blocks": 81,
+   "max_change": 139,
+   "gallery_fill_blocks": 17319,
+   "art": {
+    "total": 634,
+    "ladder": 0,
+    "plank_slab": 0,
+    "fence": 268,
+    "stonebrick": 366,
+    "y": [
+     72,
+     215
+    ]
+   },
+   "regions": [
+    "r.10.4.mca",
+    "r.9.4.mca"
+   ],
+   "note": "",
+   "box": [
+    4893,
+    2236,
+    5205,
+    2398
+   ]
+  },
+  "E5": {
+   "name": "옛 진입 B 잔재 (고원② 남동부): 덜 메운 턱(Y105–114)·정상 구멍(최대 129칸)·석재 계단·속 굴",
+   "method": "B1 고원 몸체 높이로 메움(남동 모서리 낮은 턱 포함), 속 굴 메움. 고원② 동굴은 메운 뒤의 암반에 판다",
+   "terrain_cols": 3576,
+   "raise_blocks": 325486,
+   "lower_blocks": 78,
+   "max_change": 145,
+   "gallery_fill_blocks": 14420,
+   "art": {
+    "total": 355,
+    "ladder": 0,
+    "plank_slab": 0,
+    "fence": 0,
+    "stonebrick": 355,
+    "y": [
+     71,
+     225
+    ]
+   },
+   "regions": [
+    "r.10.4.mca"
+   ],
+   "note": "",
+   "box": [
+    5268,
+    2108,
+    5592,
+    2292
+   ]
+  },
+  "E6": {
+   "name": "W 고원(고원①) 서벽 옛 02R 다리 접속부: 서벽 홈(최대 29칸) + 석재 계단 + Y200–218로 내려가는 흙길",
+   "method": "B3 되돌림. 정상 흙길은 끝을 정상 안쪽에서 자연스럽게 끝냄",
+   "terrain_cols": 154,
+   "raise_blocks": 2515,
+   "lower_blocks": 10,
+   "max_change": 29,
+   "gallery_fill_blocks": 0,
+   "art": {
+    "total": 104,
+    "ladder": 0,
+    "plank_slab": 0,
+    "fence": 0,
+    "stonebrick": 104,
+    "y": [
+     187,
+     218
+    ]
+   },
+   "regions": [
+    "r.8.3.mca"
+   ],
+   "note": "",
+   "box": [
+    4335,
+    1866,
+    4440,
+    1950
+   ]
+  }
+ },
+ "deck_gaps": [
+  {
+   "box": [
+    4633,
+    1869,
+    4639,
+    1872
+   ],
+   "cols": 15,
+   "deck_y": [
+    215,
+    216
+   ],
+   "now_y": [
+    161,
+    197
+   ],
+   "regions": [
+    "r.9.3.mca"
+   ]
+  },
+  {
+   "box": [
+    5201,
+    2173,
+    5206,
+    2179
+   ],
+   "cols": 24,
+   "deck_y": [
+    209,
+    210
+   ],
+   "now_y": [
+    161,
+    198
+   ],
+   "regions": [
+    "r.10.4.mca"
+   ]
+  }
+ ],
+ "total_terrain_cols": 16882,
+ "total_raise": 1376263,
+ "total_lower": 1022,
+ "regions": [
+  "r.10.4.mca",
+  "r.8.3.mca",
+  "r.8.4.mca",
+  "r.9.2.mca",
+  "r.9.3.mca",
+  "r.9.4.mca"
+ ],
+ "summit_area_ge200": {
+  "S": {
+   "now": 50033,
+   "after": 60622,
+   "b1": 60415
+  },
+  "SE": {
+   "now": 67897,
+   "after": 70282,
+   "b1": 69951
+  },
+  "W": {
+   "now": 78334,
+   "after": 78414,
+   "b1": 78161
+  }
+ }
+}
