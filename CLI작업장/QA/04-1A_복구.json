@@ -4,6 +4,7 @@
    "name": "남서 사다리 진입로 (고원① 남서면): 협곡 홈 + 사다리 Y77–219 + 휴식참 12",
    "method": "B3 되돌림(홈 메움, 사다리·휴식참·울타리 제거). 입구 앞 흙길 (4337,2098)–(4419,2096)은 접경 길 끝으로 남기고 고원① 동굴 입구 쪽으로 다시 잇는 위치만 기록",
    "terrain_cols": 149,
+   "art_top_cols": 0,
    "raise_blocks": 1341,
    "lower_blocks": 837,
    "max_change": 104,
@@ -34,9 +35,10 @@
    "name": "남동 사다리 진입로 (고원② 남면): 사다리 Y81–225 + 휴식참 13",
    "method": "블록 제거(사다리·휴식참·울타리). 사다리가 붙은 절벽은 W07에서 이미 B1 높이로 메운 자연 절벽이라 지형은 그대로",
    "terrain_cols": 5,
+   "art_top_cols": 6,
    "raise_blocks": 0,
    "lower_blocks": 16,
-   "max_change": 12,
+   "max_change": 145,
    "gallery_fill_blocks": 0,
    "art": {
     "total": 275,
@@ -64,9 +66,10 @@
    "name": "NW 다리 (03-1 패드 Z1262 → NW 고원 북끝, X4752 Z1270–1349, 상판 Y234–237)",
    "method": "다리 상판·난간 블록만 제거(지형 변경 0). 03-1 끝 패드(Y236)와 산맥길은 03-1 결과라 그대로 둠(패드 끝은 전망 턱이 됨). NW 고원 북끝 착지 자리는 난간 없는 절벽 끝이 되므로 B에서 끝 1–2칸만 자연 암반 턱으로 다듬음",
    "terrain_cols": 0,
+   "art_top_cols": 548,
    "raise_blocks": 0,
    "lower_blocks": 0,
-   "max_change": 0,
+   "max_change": 138,
    "gallery_fill_blocks": 0,
    "art": {
     "total": 720,
@@ -94,6 +97,7 @@
    "name": "옛 진입 A 잔재 (S 고원 남면): 깎인 나선 턱·석재 계단·울타리·속 굴",
    "method": "B1(진입로 공사 전) 고원 몸체 높이로 메움 → 남면 절벽이 다른 면처럼 이어짐. 속 굴 메움. 저지 쪽은 지금 산록 유지",
    "terrain_cols": 12959,
+   "art_top_cols": 0,
    "raise_blocks": 1045892,
    "lower_blocks": 81,
    "max_change": 139,
@@ -125,6 +129,7 @@
    "name": "옛 진입 B 잔재 (고원② 남동부): 덜 메운 턱(Y105–114)·정상 구멍(최대 129칸)·석재 계단·속 굴",
    "method": "B1 고원 몸체 높이로 메움(남동 모서리 낮은 턱 포함), 속 굴 메움. 고원② 동굴은 메운 뒤의 암반에 판다",
    "terrain_cols": 3576,
+   "art_top_cols": 0,
    "raise_blocks": 325486,
    "lower_blocks": 78,
    "max_change": 145,
@@ -155,6 +160,7 @@
    "name": "W 고원(고원①) 서벽 옛 02R 다리 접속부: 서벽 홈(최대 29칸) + 석재 계단 + Y200–218로 내려가는 흙길",
    "method": "B3 되돌림. 정상 흙길은 끝을 정상 안쪽에서 자연스럽게 끝냄",
    "terrain_cols": 154,
+   "art_top_cols": 0,
    "raise_blocks": 2515,
    "lower_blocks": 10,
    "max_change": 29,
@@ -224,9 +230,9 @@
    ]
   }
  ],
- "total_terrain_cols": 16882,
+ "total_terrain_cols": 17436,
  "total_raise": 1376263,
- "total_lower": 1022,
+ "total_lower": 49213,
  "regions": [
   "r.10.4.mca",
   "r.8.3.mca",
@@ -243,7 +249,7 @@
   },
   "SE": {
    "now": 67897,
-   "after": 70282,
+   "after": 70276,
    "b1": 69951
   },
   "W": {

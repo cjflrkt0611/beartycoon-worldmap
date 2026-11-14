@@ -46,13 +46,18 @@ def main():
         return dict(total=int(len(q)), ladder=int(bc[1]), plank_slab=int(bc[2]), fence=int(bc[3]), stonebrick=int(bc[4]), y=[int(q[:, 1].min()), int(q[:, 1].max())] if len(q) else None)
     cut = np.abs(b3-b1) >= 2
     target = g.copy(); E = {}
+    cave_lo = D['ws_cave_lo'].astype(int); art_hi = D['ws_art_hi'].astype(int)
     def add(key, name, m_terrain, tgt, m_art, m_cave=None, method='', note=''):
+        # 인공 블록이 맨 위인 열(휴식참·다리 상판): 블록을 걷으면 그 아래 바닥(가장 낮은 빈칸 바로 아래)이 드러남
+        top_art = m_art & ~bridge & (art_hi >= g) & (cave_lo > -64) & ~m_terrain
+        tgt = tgt.copy(); tgt[top_art] = cave_lo[top_art]-1
+        m_terrain = m_terrain | top_art
         dm = m_terrain & (tgt != g)
         target[dm] = tgt[dm]
         cv = 0
         if m_cave is not None:
             cv = int(cave[m_cave].sum())
-        E[key] = dict(name=name, method=method, terrain_cols=int(dm.sum()), raise_blocks=int(np.clip(tgt-g, 0, None)[dm].sum()), lower_blocks=int(np.clip(g-tgt, 0, None)[dm].sum()),
+        E[key] = dict(name=name, method=method, terrain_cols=int((dm & ~top_art).sum()), art_top_cols=int(top_art.sum()), raise_blocks=int(np.clip(tgt-g, 0, None)[dm & ~top_art].sum()), lower_blocks=int(np.clip(g-tgt, 0, None)[dm & ~top_art].sum()),
                       max_change=int(np.abs(tgt-g)[dm].max()) if dm.any() else 0, gallery_fill_blocks=cv, art=art_in(m_art), regions=regions_of(dm | m_art & pm), note=note,
                       box=[int(np.nonzero(m_art | dm)[1].min()+OX), int(np.nonzero(m_art | dm)[0].min()+OZ), int(np.nonzero(m_art | dm)[1].max()+OX), int(np.nonzero(m_art | dm)[0].max()+OZ)])
         return dm
