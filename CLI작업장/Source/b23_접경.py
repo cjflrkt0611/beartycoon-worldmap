@@ -84,8 +84,9 @@ def zone_table(t, cls, dom, p, den, T=None):
     return out
 def tree_base(lognames):
     return np.array([l.replace('stripped_', '').split('_log')[0].split('_wood')[0] for l in lognames], dtype=object)
-def trans_overlap(cls, bidx, m):
-    """재질 전환선(σ24 평균 0.5 등치선)과 바이옴 경계가 8블록 안에서 나란한 최장 길이(블록). b22_접경.trans_overlap 과 같은 계산."""
+def trans_overlap(cls, bidx, m, loc=False):
+    """재질 전환선(σ24 평균 0.5 등치선)과 바이옴 경계가 8블록 안에서 나란한 최장 길이(블록). b22_접경.trans_overlap 과 같은 계산.
+    loc=True 면 (길이, 최장 조각 중심 x, z, 64 이상 조각 수)"""
     sub = (slice(None, None, 4), slice(None, None, 4)); mm = m[sub]
     fidx = np.where(cls == 1, 0.0, np.where(cls == 2, 0.5, np.where(cls == 3, 1.0, np.nan)))
     def field(a):
@@ -99,8 +100,11 @@ def trans_overlap(cls, bidx, m):
     ff = np.where(m, fidx, np.nan); bf = np.where(m, bidx, np.nan)
     cf, cb = contour(field(ff)), contour(field(bf))
     near = cf & ndi.binary_dilation(cb, iterations=2); lab, n = ndi.label(near, structure=np.ones((3, 3)))
-    if n == 0: return 0
-    return int((np.bincount(lab.ravel())[1:]*4).max())
+    if n == 0: return (0, -1, -1, 0) if loc else 0
+    sz = np.bincount(lab.ravel())[1:]*4
+    if not loc: return int(sz.max())
+    k = int(np.argmax(sz))+1; zz, xx = np.nonzero(lab == k)
+    return (int(sz.max()), int(xx.mean()*4), int(zz.mean()*4), int((sz >= 64).sum()))
 WIND_OX, WIND_OZ, WIND_N = 4104, 1054, 1792
 def wind_entry_lock(ED, H=6000, W=6000, R=16):
     """바람 진입로와 공사 흔적(04-1A: E1–E6 범위 상자, 복구 바뀌는 열, 인공 블록, 다리 끊김, 동굴 입구 M1·M2, R12 협곡 길 끝) + 둘레 R칸.

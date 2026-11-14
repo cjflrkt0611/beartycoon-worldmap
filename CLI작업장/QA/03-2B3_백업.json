@@ -1,0 +1,149 @@
+{
+ "작업장144리전_목록과같음": true,
+ "백업": {
+  "r.4.4.mca": [
+   "복사",
+   "e437c3e29f7517f937d04b7354fd25bebf04697eea007d00983e165426d17917"
+  ],
+  "r.4.5.mca": [
+   "복사",
+   "700a83614b17417cd7f1ee1c36626357169ac1a567b39f90d29d8422c2ad4080"
+  ],
+  "r.5.3.mca": [
+   "복사",
+   "fc638905edef7ca198dd9b5352777443cfa29e1d103d679131ff79ab6074ac23"
+  ],
+  "r.5.4.mca": [
+   "복사",
+   "94ed8a7ddfb1a74b65840cad0e633eeaadd3d1c636be7fbef56902414eab5fa5"
+  ],
+  "r.5.5.mca": [
+   "복사",
+   "c22412fe5f7e29880a0996d876cf9edbe864b0a23f53166bf0c9f08d8e14ba30"
+  ],
+  "r.6.3.mca": [
+   "복사",
+   "af4fe8f1e63443bdd31611f7c9a5cb2d32c22b46341e0e5c78a5f67ee8abe90a"
+  ],
+  "r.6.4.mca": [
+   "복사",
+   "45d1054ef849e4ca918a7de5db7bc02bcfa8834867334e9572f8627fe3ecc26d"
+  ],
+  "r.6.5.mca": [
+   "복사",
+   "4119ea0539f316bd212260768cc2c046072505efc5401358931ef1d5f26d375f"
+  ],
+  "r.6.6.mca": [
+   "복사",
+   "427372e3a57494a18b34c146bdcb1766d30d5b64fca6013077efa5162deef91e"
+  ],
+  "r.6.7.mca": [
+   "복사",
+   "ca1ad30c6d6399c2f9ae5f9f2112efebe7035756b6c016e2fe9969c508a07fe3"
+  ],
+  "r.7.3.mca": [
+   "복사",
+   "fddfb5353839b5993c52658f85ad4a2828ee431e7811c1c55cb19f7add05d6a4"
+  ],
+  "r.7.4.mca": [
+   "복사",
+   "05cd103625f0a048e7945bd758c5b62847032c9be8e04f95fd072fb00c17753d"
+  ],
+  "r.7.5.mca": [
+   "복사",
+   "d84f1e92093d18125b80f57d18bcbfc668d36fb7aa11cd55086fe1d7dbc8cf3d"
+  ],
+  "r.7.6.mca": [
+   "복사",
+   "636fd81fa99e57ae0e84768a0041beb64656aa2c9c2183a5799255e12f8b99ee"
+  ],
+  "r.7.7.mca": [
+   "복사",
+   "9c5628cc69eb4b0995874e41bdfd21662f57766869374c3751fe8d96f1acce27"
+  ],
+  "r.8.4.mca": [
+   "복사",
+   "84d74bb779b528b0e67e634fb10279c4dbc6c39dec373dd43a04c5652b6fb6a7"
+  ],
+  "r.8.5.mca": [
+   "복사",
+   "47b0d218a00fcd56d3766e12a7e04719743aad6c949f51aef1bdd97c32573d31"
+  ],
+  "r.8.6.mca": [
+   "복사",
+   "2ebfc61b4bb7679f08505316dbeccb27aac4af35c5e00f111e84fb0f068b761d"
+  ],
+  "r.8.7.mca": [
+   "복사",
+   "be9b62c7e089a0a3b1a20142d9cab7660c654f113fc19ac4e05d22bdccb70ded"
+  ],
+  "r.8.8.mca": [
+   "복사",
+   "9aa6452b6597982b3c96a9c9467f77a38f7b0fa316640ace01bb325ec8d6413e"
+  ],
+  "r.9.3.mca": [
+   "복사",
+   "8e41b41aa96a1a252c841e733056b5f2b349ae5c44425cd2abc5eb11cc385f29"
+  ],
+  "r.9.4.mca": [
+   "복사",
+   "788c895c1ae06455af31dd92ceb7c9b69bd2b5fe76f51a89d72ac1f66f5addee"
+  ],
+  "r.9.5.mca": [
+   "복사",
+   "6e681c3845e7f3d7cbc2028ebee5f3612c4db3fbeafe9928403876a1f84ccd96"
+  ],
+  "r.9.8.mca": [
+   "복사",
+   "c969df62c74f41ee538880ccccdbd52910f30697f89f9e6421d97e835600e0e5"
+  ],
+  "r.10.3.mca": [
+   "복사",
+   "e39fe27cdf73d8f101278cd9ebcc0a8f9f5ed8dd041826ba248c3e237c70d339"
+  ],
+  "r.10.4.mca": [
+   "복사",
+   "b5a7b6299440f5192a6ecd48cd1193f6f948aeb2178bad1a7d127dfb20f9959b"
+  ],
+  "r.10.5.mca": [
+   "복사",
+   "11fde83f97d930d25276359a9b4c8f90072f7d3bc66683e77617e74a4cf28085"
+  ],
+  "r.10.6.mca": [
+   "복사",
+   "7130d09970700a8d18b5ce5ba2b08561c9bf8834de15a14591a7002a4377ae54"
+  ],
+  "r.10.7.mca": [
+   "복사",
+   "b434548e8d660bf0f8d6e2c393bdf27693e0d526236410615501438e1e636a0d"
+  ],
+  "r.10.8.mca": [
+   "복사",
+   "4cc3978b1aaf85b95bbf6861a3fe63ec60798f28a783cdeff6b9d997442950fe"
+  ],
+  "r.11.3.mca": [
+   "복사",
+   "d9e82f1d8928776f424c5fd25c5165d9d7e9042b12b8c3f65809645f35ba7375"
+  ],
+  "r.11.4.mca": [
+   "복사",
+   "4cfe5b14d1079ec1ebf91f9fbf4a00c7f8bd1981cda312e22aa2791e805d9f2c"
+  ],
+  "r.11.5.mca": [
+   "복사",
+   "455287423a5d3467a222a973657136bfab52739c858d8673ee3a7f04815d264f"
+  ],
+  "r.11.6.mca": [
+   "복사",
+   "21ee73b58c876ee378c8793c34d01ea7d9f3134e93dd8d9fc5888d77d09f59b0"
+  ],
+  "r.11.7.mca": [
+   "복사",
+   "a13f279afb411b2cb4d75e8b6b9851658a1cc3eae4d41951a81b14529bb98122"
+  ],
+  "r.11.8.mca": [
+   "복사",
+   "c892543a988db310a576677e0a31c4ec311d8d92315cda92ffdcb85f98a39487"
+  ]
+ }
+}
