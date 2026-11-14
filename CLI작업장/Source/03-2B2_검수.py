@@ -272,6 +272,17 @@ hasnew = np.bincount(lab.ravel(), weights=newp[2::4, 2::4].ravel()) > 0
 R['창백한정원'] = dict(전_열=int(paleA.sum()), 후_열=int(paleB.sum()), 새로바뀐열=int(newp.sum()), 새열중_p066미만=int((newp & (pc < 0.66)).sum()), 새열중_p070미만=int((newp & (pc < 0.70)).sum()),
                      새열중_활엽수관8칸안=int((newp & (dcan <= 8)).sum()), 새열중_활엽잎최상단=int((newp & canB).sum()), 섬28미만_새것포함=int((isl & hasnew)[1:].sum()))
 log('창백한정원', R['창백한정원'])
+# 바이옴 반점: 도메인 안 4×4칸 바이옴 덩어리 중 48칸(≈28×28블록) 미만이면서 이번에 바뀐 칸이 든 것
+b4 = bioB[2::4, 2::4]; d4 = dBio[2::4, 2::4]; a4 = ANY[2::4, 2::4]
+nis = 0; isl_list = []
+for bv in np.unique(b4[a4]):
+    lab, n = ndi.label((b4 == bv) & a4); sz = np.bincount(lab.ravel()); hc = np.bincount(lab.ravel(), weights=d4.ravel()) > 0
+    k = np.nonzero((sz < 48) & hc)[0]; k = k[k > 0]
+    nis += len(k)
+    for kk in k[:10]:
+        zz, xx = np.nonzero(lab == kk); isl_list.append([bnames[bv], int(sz[kk]), int(xx.mean()*4), int(zz.mean()*4)])
+R['바이옴반점_48칸미만_바뀐칸포함'] = dict(개수=nis, 예=isl_list[:20])
+log('바이옴 반점', nis)
 # ---------------- 바닥–바이옴 날씨 ----------------
 SNOWYB = ['snowy_plains', 'snowy_taiga', 'frozen_peaks', 'snowy_slopes', 'frozen_river', 'ice_spikes', 'grove', 'jagged_peaks', 'snowy_beach', 'frozen_ocean']
 snowfloor = phB == 4; coldB = np.isin(bn[bioB], SNOWYB)

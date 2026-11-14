@@ -373,6 +373,21 @@ def straight_revert(newg):
 NSTRAIGHT = straight_revert(newg)
 newg = cleanup(newg)
 log('직선형 덩어리 되돌림', NSTRAIGHT)
+# 사면을 따라 구불구불하게 이어진 가는 새 암반 띠(평균 폭 2·넓이/둘레 < 12, 1차 타일 X1390–1450 Z2040–2170): 등고선 띠로 보이므로 되돌림
+def worm_revert(newg):
+    nrev = 0
+    m = (newg == 3) & (grp0 != 3) & ANY
+    lab, n = ndi.label(m, structure=np.ones((3, 3)))
+    for i, s in enumerate(ndi.find_objects(lab)):
+        mm = lab[s] == i+1; a = int(mm.sum())
+        if a < 150: continue
+        per = int((mm & ~ndi.binary_erosion(mm)).sum())
+        if 2*a/max(per, 1) < 12:
+            sub = newg[s]; sub[mm] = grp0[s][mm]; nrev += a
+    return nrev
+NWORM = worm_revert(newg)
+newg = cleanup(newg)
+log('가는 암반 띠 되돌림', NWORM)
 # ---------------- 직선 재질 경계 검사(수관 걷은 지면) ----------------
 from b21보정_직선 import fill_under, straight_new
 unknownA = trunk | ((gid == NI['dirt']) & ndi.binary_dilation(trunk, iterations=1))
@@ -451,7 +466,7 @@ def biome_plan(shift):
     q4 = P4+0.04*NP4
     m = (T4 == 1) & (q4 > BIO_RULE['VE'][1]+shift.get('VE', 0)) & F4 & np.isin(cur4, ('forest', 'windswept_hills', 'plains'))
     BT[m] = 'pale_garden'
-    q4b = P4+0.06*N4+0.07*NL4
+    q4b = P4+0.04*NP4+0.07*NL4          # 큰 매끄러운 노이즈만(σ6 잔노이즈는 4×4칸 반점을 만듦 — 1차 타일 W4·W7)
     m = T4 == 2
     th_ = BIO_RULE['LE'][1]+shift.get('LE', 0)
     BT[m & (q4b >= th_) & np.isin(cur4, ('plains',))] = 'forest'
@@ -470,6 +485,22 @@ def biome_plan(shift):
         BCH &= ~isl[lab]
     lab, n = ndi.label(BCH); sz = np.bincount(lab.ravel()); smallb = sz < 4; smallb[0] = False
     BCH &= ~smallb[lab]
+    # 반점 정리: 바뀌는 칸 덩어리(같은 새 바이옴)가 48칸(≈28×28블록) 미만이면 바꾸지 않고, 결과 바이옴의 48칸 미만 구멍·섬(도메인 안)은 둘레 바이옴으로 메운다
+    for _ in range(2):
+        for bv in np.unique(BT[BCH]):
+            lab, n = ndi.label(BCH & (BT == bv)); sz = np.bincount(lab.ravel()); sm = sz < 48; sm[0] = False
+            BCH &= ~sm[lab]
+        FB = np.where(BCH, BT, cur4)
+        for bv in ('forest', 'plains', 'swamp', 'pale_garden'):
+            other = (FB != bv) & (T4 > 0)
+            lab, n = ndi.label(other); sz = np.bincount(lab.ravel())
+            edge_ = np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1], lab[ndi.binary_dilation(T4 == 0) & (T4 > 0)]]))
+            hole = (sz < 48); hole[0] = False; hole[edge_] = False
+            hm = hole[lab] & ~lock4 & (T4 > 0) & (T4 <= 3) & ndi.binary_dilation(FB == bv, iterations=1)     # W11 로비–늪(LS)은 바이옴 그대로
+            hm &= np.isin(cur4, ('forest', 'plains', 'swamp', 'windswept_hills')) | (cur4 == bv)
+            if bv == 'pale_garden': hm &= F4 & (T4 == 1)
+            if bv == 'swamp': hm &= T4 >= 3
+            BT[hm] = bv; BCH |= hm & (cur4 != bv); BCH &= ~(hm & (cur4 == bv))
     # 창백한 정원 28×28 미만 섬(기존 포함 전체 덩어리 기준) 없앰
     FB = np.where(BCH, BT, cur4)
     pal = (FB == 'pale_garden') & (T4 == 1)
@@ -551,7 +582,7 @@ for k, nm in ((2, '흙·자갈·습윤토양'), (3, '암반'), (5, '진흙')):
     sz = np.bincount(lab.ravel()); hc = np.bincount(lab.ravel(), weights=CHG.ravel()) > 0
     spots[nm] = int(((sz < 50) & hc)[1:].sum())
 R = dict(출발='Editing/03-2B1보정_저장후판독.npz(지금 작업장)', B1바뀐열=int(B1CHG.sum()), B1바뀐열중_B2도메인=int((B1CHG & ANY).sum()), B1바뀐열_변경예정=int((B1CHG & (CHG | tb | bch_full)).sum()),
-         시뮬레이션=SIM, 반점=spots, 새직선_정확16·흔들32=NPAIR, 일차=NPAIR1, 참고_흔들16=NSTRb, 직선되돌림반복=it, 직선형덩어리되돌림=NSTRAIGHT,
+         시뮬레이션=SIM, 반점=spots, 새직선_정확16·흔들32=NPAIR, 일차=NPAIR1, 참고_흔들16=NSTRb, 직선되돌림반복=it, 직선형덩어리되돌림=NSTRAIGHT, 가는암반띠되돌림=NWORM,
          전환선겹침=OVL, 바이옴경계이동=shift, 겹침시도=TRIED,바이옴={nm: int((BIOT == i).sum()) for i, nm in enumerate(BNAMES)}, 날씨=WEATHER,
          리전=REGS, 나무교체=len(SWAP)-len(NEW), 새로심음=len(NEW), 바뀌는열=int(CHG.sum()), 덮개지움=int((NEWCOV == 1).sum()),
          바닥블록={KEYS[k]: int((NEWTOP == k).sum()) for k in range(2, len(KEYS)) if (NEWTOP == k).any()})
