@@ -1,0 +1,40 @@
+{
+ "표본청크_바뀐것": 1613,
+ "팔레트상태": 77,
+ "보행표본": 2000,
+ "종료코드": 0,
+ "로그_모르는레지스트리키": 0,
+ "로그_ERROR줄": 0,
+ "바이옴이름_새로생긴것": [
+  "minecraft:badlands",
+  "minecraft:dark_forest",
+  "minecraft:flower_forest",
+  "minecraft:savanna",
+  "minecraft:snowy_slopes",
+  "minecraft:sunflower_plains"
+ ],
+ "바이옴이름_후": [
+  "beartycoon:amber",
+  "beartycoon:copper",
+  "beartycoon:maple",
+  "beartycoon:olive",
+  "beartycoon:russet",
+  "minecraft:badlands",
+  "minecraft:dark_forest",
+  "minecraft:desert",
+  "minecraft:flower_forest",
+  "minecraft:forest",
+  "minecraft:frozen_river",
+  "minecraft:ocean",
+  "minecraft:pale_garden",
+  "minecraft:plains",
+  "minecraft:savanna",
+  "minecraft:snowy_plains",
+  "minecraft:snowy_slopes",
+  "minecraft:snowy_taiga",
+  "minecraft:sunflower_plains",
+  "minecraft:swamp",
+  "minecraft:taiga",
+  "minecraft:windswept_hills"
+ ]
+}

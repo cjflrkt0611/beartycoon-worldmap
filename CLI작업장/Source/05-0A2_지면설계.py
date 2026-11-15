@@ -17,6 +17,7 @@ from scipy import ndimage as ndi
 from scipy.special import expit, ndtr
 from b50_공통 import *
 import b50_검사 as K
+import b5a2_측정 as MS
 from b23_접경 import wind_entry_lock
 t0 = time.time()
 def log(*a): print(f'[{time.time()-t0:5.0f}s]', *a, flush=True)
@@ -64,13 +65,13 @@ PL = {'P': dict(t=0.53, grass=[('short_grass', .49), ('tall_grass', .41), ('fern
       'F': dict(t=0.53, grass=[('short_grass', .50), ('fern', .28), ('tall_grass', .10), ('bush', .07), ('large_fern', .05)], pa=0.04, pd=0.42,
                 fl=['lily_of_the_valley', 'dandelion', 'poppy']),
       'D': dict(t=0.64, grass=[('fern', .40), ('large_fern', .15), ('short_grass', .25), ('bush', .20)], pa=0.0, pd=0, fl=[]),
-      'FF': dict(t=0.68, grass=[('short_grass', .60), ('fern', .15), ('tall_grass', .15), ('bush', .10)], pa=0.55, pd=0.60,
+      'FF': dict(t=0.68, grass=[('short_grass', .60), ('fern', .15), ('tall_grass', .15), ('bush', .10)], pa=0.65, pd=0.75,
                  fl=['allium', 'azure_bluet', 'oxeye_daisy', 'cornflower', 'lily_of_the_valley', 'red_tulip', 'orange_tulip', 'white_tulip', 'pink_tulip', 'pink_petals']),
       'T': dict(t=0.53, grass=[('fern', .42), ('large_fern', .18), ('short_grass', .25), ('sweet_berry_bush', .15)], pa=0.0, pd=0, fl=[]),
       'C': dict(t=0.28, grass=[('short_grass', .65), ('fern', .30), ('bush', .05)], pa=0.0, pd=0, fl=[]),
       'Y': dict(t=0.50, grass=[('short_dry_grass', .50), ('tall_dry_grass', .32), ('short_grass', .07), ('dead_bush', .06), ('bush', .05)], pa=0.0, pd=0, fl=[]),
       'S': dict(t=0.35, grass=[('short_grass', .40), ('fern', .40), ('bush', .20)], pa=0.06, pd=0.45, fl=['blue_orchid'])}
-ZBOOST = {'①': 0.09, '②': 0.03, '④': 0.08}     # 맨 잔디를 05-0A의 절반 아래로 맞추려고 더한 덮개(구역별)
+ZBOOST = {'①': 0.09, '②': 0.06, '④': 0.15}     # 맨 잔디를 05-0A의 절반 아래로 맞추려고 더한 덮개(구역별)
 DOUBLE = {'tall_grass', 'large_fern', 'sunflower', 'lilac', 'peony', 'rose_bush', 'tall_dry_grass'}
 DOUBLE.discard('tall_dry_grass')      # 26.2 tall_dry_grass 는 한 칸 블록
 def flow_acc(h):
@@ -113,6 +114,8 @@ for zname, (zx, zz) in ZONES.items():
     water = FL > G; land = (G > -64) & ~water
     dW = ndi.distance_transform_edt(~water)
     nearw = dW <= 12
+    rbw = RMAP[sl]; rbd_ = np.zeros((hh, ww), bool); rbd_[:, 1:] |= rbw[:, 1:] != rbw[:, :-1]; rbd_[1:, :] |= rbw[1:, :] != rbw[:-1, :]
+    REFS = {'해안·물가': dW, '지역경계': ndi.distance_transform_edt(~rbd_) if rbd_.any() else np.full((hh, ww), 1e9)}
     path = NN[GI] == 'dirt_path'
     snowc = np.isin(NN[GI], ['snow_block', 'powder_snow']) | (NN[CV] == 'snow')
     trunk = LOGN[CV]
@@ -127,7 +130,7 @@ for zname, (zx, zz) in ZONES.items():
     ar_h = np.arange(hh)[:, None] + np.zeros((1, ww)); ar_w = np.arange(ww)[None, :] + np.zeros((hh, 1))
     dbox = np.minimum.reduce([ar_h-MG, MG+ZS-1-ar_h, ar_w-MG, MG+ZS-1-ar_w])
     dforb = ndi.distance_transform_edt(AL[sl])
-    zf = np.minimum(dbox + 8 + 11*NW, dforb - 14 - 10*NW2)
+    zf = np.minimum(dbox + 8 + 11*NW, dforb - 4 - 9*np.abs(NW2))
     ZM = zf > 0
     FADE = np.clip(zf/12, 0, 1).astype(np.float32)
     EDIT = ZM & ~lock & ~softlock
@@ -187,7 +190,27 @@ for zname, (zx, zz) in ZONES.items():
         sav = isG & (dS/45.0 + 0.8*NwB < 1.1)
         lab_, n_ = ndi.label(sav); sz_ = np.bincount(lab_.ravel()); keep = sz_ >= 49; keep[0] = False; sav = keep[lab_]
         lab_, n_ = ndi.label(isG & ~sav); sz_ = np.bincount(lab_.ravel()); small = sz_ < 49; small[0] = False; sav |= small[lab_] & isG
-        bc[isG] = bix('plains'); bc[sav] = bix('savanna'); touched = isG
+        bc[isG] = bix('plains'); bc[sav] = bix('savanna'); touched = isG.copy()
+        # badlands: 테라코타 비율(σ12) + 굽은 노이즈(외벽 띠를 그대로 따라가지 않게), 사막 지역 안 desert·badlands 칸만
+        terrB = ndi.gaussian_filter(np.char.endswith(NN[GI].astype(str), 'terracotta').astype(np.float32), 12.0)[2::4, 2::4][:hb0, :wb0]
+        NwB2 = warp_noise((hb0, wb0), 6.0, 8.0, rng)
+        isD = extZ & np.isin(BNO[bc], ['desert', 'badlands']) & (R7[2::4, 2::4][:hb0, :wb0])
+        bad_ = isD & (terrB + 0.38*NwB2 > 0.45)
+        lab_, n_ = ndi.label(bad_); sz_ = np.bincount(lab_.ravel()); keep = sz_ >= 49; keep[0] = False; bad_ = keep[lab_]
+        lab_, n_ = ndi.label(isD & ~bad_); sz_ = np.bincount(lab_.ravel()); small = sz_ < 49; small[0] = False; bad_ |= small[lab_] & isD
+        # 바이옴 동심 띠 검사(블록 단위): 걸리면 그 둘레 칸의 badlands 를 빼고 다시 섬 정리
+        cur_w = BCUR[cz0:cz0+hb0, cx0:cx0+wb0]
+        def blk(c): return np.repeat(np.repeat(c, 4, 0), 4, 1)[z0 % 4: z0 % 4 + hh, x0 % 4: x0 % 4 + ww]
+        for itb in range(5):
+            tmp = bc.copy(); tmp[isD] = bix('desert'); tmp[bad_] = bix('badlands')
+            hcb, hmb = MS.concentric(blk(np.where(touched | isD, cur_w, cur_w)), blk(np.where(isD, tmp, cur_w)), land, REFS, masks=True)
+            if not hcb: break
+            hp_ = np.zeros((hb0*4, wb0*4), bool); hp_[z0 % 4:z0 % 4+hh, x0 % 4:x0 % 4+ww] = hmb
+            nearc = ndi.binary_dilation(hp_.reshape(hb0, 4, wb0, 4).any((1, 3)), iterations=3)
+            bad_ &= ~nearc
+            lab_, n_ = ndi.label(bad_); sz_ = np.bincount(lab_.ravel()); keep = sz_ >= 49; keep[0] = False; bad_ = keep[lab_]
+            log(zname, 'badlands 동심 띠 고침', itb, [(h['거리'], h['길이']) for h in hcb])
+        bc[isD] = bix('desert'); bc[bad_] = bix('badlands'); touched |= isD
         over = dict(savanna칸=int(sav.sum()), plains칸=int((isG & ~sav).sum()))
     BNO = np.array(BNAMES, dtype=object)
     bb = np.repeat(np.repeat(bc, 4, 0), 4, 1)[z0 % 4: z0 % 4 + hh, x0 % 4: x0 % 4 + ww]
@@ -205,7 +228,8 @@ for zname, (zx, zz) in ZONES.items():
     if npp:
         szp = np.bincount(labp.ravel()); inX = np.bincount(labp.ravel(), weights=(EXT & softp).ravel().astype(float))
         inZ = np.bincount(labp.ravel(), weights=(ZM & softp).ravel().astype(float))
-        ok = (inX >= 0.85*szp) & (inZ >= 0.2*szp) & (szp <= 12000); ok[0] = False
+        inB = np.bincount(labp.ravel(), weights=(BOX & softp).ravel().astype(float))
+        ok = (inX >= 0.85*szp) & ((inZ >= 0.2*szp) | (inB >= 0.5*szp)) & (szp <= 12000); ok[0] = False
         reset = ok[labp] & softp & EXT
     # 잔디 위 흙·자갈·모래 덩어리(크기 무관): 둘레 대부분이 잔디이고 지형 이유(경사≥0.3·능선·물가 12칸·낙석)가 거의 없으면 잔디로
     cliff = slope >= 1.4
@@ -228,7 +252,8 @@ for zname, (zx, zz) in ZONES.items():
         ex = np.bincount(lab.ravel(), weights=(EXT & spk).ravel().astype(float), minlength=n+1)
         tz = np.bincount(lab.ravel(), weights=(ZM & spk).ravel().astype(float), minlength=n+1)
         tw = np.bincount(lab.ravel(), weights=(nearw & spk).ravel().astype(float), minlength=n+1)
-        okj = (rg >= 0.6*np.maximum(rt, 1)) & (rs < 0.3*sz) & (ex >= 0.9*sz) & (tz > 0) & (tw == 0); okj[0] = False
+        tb = np.bincount(lab.ravel(), weights=(BOX & spk).ravel().astype(float), minlength=n+1)
+        okj = (rg >= 0.6*np.maximum(rt, 1)) & (rs < 0.3*sz) & (ex >= 0.9*sz) & ((tz > 0) | (tb > 0)) & (tw == 0); okj[0] = False
         small_sp = okj[lab] & spk & EXT
         sp_list = [int(sz[j]) for j in np.nonzero(okj)[0]]
     # 모래·자갈 밭의 가는 잔재(폭<4, 열기 반지름 3으로 떨어지는 부분, 둘레 절반 이상 잔디, 지형 이유 적음)
@@ -245,6 +270,20 @@ for zname, (zx, zz) in ZONES.items():
             if grassish[rr].mean() >= 0.5 and reason[m_].mean() < 0.3 and (EXT[m_]).mean() >= 0.9 and (ZM[m_]).any() and not (nearw & m_).any():
                 thin_rm |= m_ & EXT; thin_list.append(int(szt[j]))
     small_sp |= thin_rm
+    # 사막 외벽(테라코타) 발치 낙석 앞치마: 폭이 굽게 바뀜(1–12칸). 앞치마에 닿은 흙·자갈·모래 잔재(B3 모래 가장자리)는 앞치마 밖 부분을 잔디로, 앞치마 안 잔디는 자갈·거친 흙
+    isTer = np.char.endswith(NN[GI].astype(str), 'terracotta') & land
+    rim_fill = np.zeros((hh, ww), bool); rim_clean = np.zeros((hh, ww), bool)
+    if isTer.sum() > 500:
+        dT = ndi.distance_transform_edt(~isTer)
+        apw = np.clip(5 + 5*warp_noise((hh, ww), 10.0, 12.0, rng), 1, 12)
+        rz_ = ~R7 & land & AL[sl] & ~nearw & ~hardlk & ~ndi.binary_dilation(path, iterations=2) & COVG[CV] & (ZM | BOX)
+        loose_r = np.isin(NN[GI], ['sand', 'red_sand', 'gravel', 'coarse_dirt', 'dirt']) & ~R7 & land
+        labr, nr_ = ndi.label(loose_r, structure=np.ones((3, 3)))
+        if nr_:
+            mind = ndi.minimum(dT, labr, np.arange(nr_+1)); att = np.asarray(mind) <= apw.mean() + 3; att[0] = False
+            rim_clean = att[labr] & loose_r & rz_ & (dT > apw) & (slope < 0.6)
+        # (앞치마 채움은 외벽과 나란한 띠가 되어 검사에서 전부 되돌려짐 → 쓰지 않음, 잔재 정리만)
+        small_sp |= rim_clean
     # ---- 1 지형 재질 ----
     cls = np.zeros((hh, ww), np.uint8)   # 0 잔디 1 돌 2 안산암 3 거친 흙 4 자갈 5 조약돌 6 이끼 7 진흙 8 포드졸 9 테라코타 10 뿌리 흙
     steep = (slope + 0.18*N16) >= 1.0
@@ -258,6 +297,8 @@ for zname, (zx, zz) in ZONES.items():
         tal = (dcl > 0) & (dcl <= tl) & (drop >= 3) & (slope < 1.0) & (cls == 0)
         tm = np.where(dcl < 0.35*tl + 0.8*N16b, 5, np.where(dcl < 0.7*tl, 4, 3))
         cls[tal] = tm[tal]
+    if rim_fill.any():
+        cls[rim_fill] = np.where(dT[rim_fill] <= 0.55*apw[rim_fill], 4, 3)
     wetm = (wet + 0.15*N16 > 0.55) & (cls == 0)
     cls[wetm & (grp == 'S')] = 7
     # ---- 2 숲 바닥(σ7 수관 장) ----
@@ -274,11 +315,13 @@ for zname, (zx, zz) in ZONES.items():
     # 재질 종류: 매끄러운 노이즈 argmax(덩어리 안에서 섞임)
     Fm = np.stack([noise((hh, ww), 6.0, rng) for _ in range(4)])     # 0 포드졸 1 거친 흙 2 뿌리 흙 3 이끼
     wts = {'F': [0.30, 0.35, 0.20, 0.15], 'FF': [0.25, 0.35, 0.25, 0.15], 'D': [0.35, 0.15, 0.15, 0.35], 'T': [0.70, 0.25, 0.05, 0.0], 'C': [0.6, 0.4, 0, 0]}
-    sc = np.full((4, hh, ww), -9, np.float32)
+    # 바이옴 묶음별 비율을 σ12로 흐려 섞음(재질 종류가 바이옴 경계를 따라 칼같이 바뀌지 않게)
+    Wm = np.zeros((4, hh, ww), np.float32)
     for gk, wv in wts.items():
-        m_ = grp == gk
-        for i in range(4):
-            if wv[i] > 0: sc[i][m_] = Fm[i][m_] + 2.2*np.log(wv[i]) + (1.2*wet[m_] if i == 3 else 0) + (1.0*cdcS[m_] if i == 0 else 0)
+        m_ = (grp == gk).astype(np.float32)
+        for i in range(4): Wm[i] += m_*wv[i]
+    Wm = np.stack([ndi.gaussian_filter(Wm[i], 12.0) for i in range(4)])
+    sc = Fm + 2.2*np.log(Wm + 1e-3) + np.stack([1.0*cdcS, np.zeros_like(wet), np.zeros_like(wet), 1.2*wet])
     fk = np.argmax(sc, 0)
     FLOORMAT = [8, 3, 10, 6]
     for i in range(4): cls[floor & (fk == i)] = FLOORMAT[i]
@@ -320,6 +363,12 @@ for zname, (zx, zz) in ZONES.items():
         n0, n1, lst, lk = K.lines_all(ph_after, msk & ZM, c0=ph_before)
         if n0 + n1:
             bad |= ndi.binary_dilation(lk, iterations=2) & chg
+        # 동심 띠(지역 경계·물가 거리 등고선과 ±2칸 64칸↑ 나란한 새 경계) → 그 가장자리 둘레를 되돌려 나란함을 깸
+        ca_ = ph_before.astype(np.int32) + 20*(NN[GI] == 'rooted_dirt'); cb_ = ph_after.astype(np.int32) + 20*(after_name == 'rooted_dirt')
+        hc, hmask = MS.concentric(ca_, cb_, msk, REFS, masks=True)
+        if hc:
+            bad |= ndi.binary_dilation(hmask, iterations=5) & (chg | (ca_ != cb_))
+            log(zname, '동심 띠 되돌림', it, [(h['기준'], h['거리'], h['길이']) for h in hc])
         if not bad.any(): break
         cls[bad] = 0
         undo_reset = bad & (cls == 0) & (reset | small_sp) & (it >= 2)
@@ -452,7 +501,7 @@ for zname, (zx, zz) in ZONES.items():
     grp = grpL[bbf]; bnameb = np.array(BNL, dtype=object)[bbf]
     # ---- 3 낙엽 깔개·이끼 깔개 ----
     on_soil = np.isin(after_name, ['grass_block', 'podzol', 'coarse_dirt', 'moss_block', 'rooted_dirt'])
-    can_plant = EDIT & on_soil & (NN[CV] == 'air') & ~steep & (newtop_name != 'air')
+    can_plant = EDIT & on_soil & (NN[CV] == 'air') & ~steep & (newtop_name != 'air') & ~R7     # 사막 지역 안은 심지 않음
     u = rng.random((hh, ww)); u2 = rng.random((hh, ww))
     Nl = noise((hh, ww), 5.0, rng)
     p_lit = np.clip((broadS - 0.12)*2.6, 0, 0.93)*np.clip(0.8 + 0.25*Nl, 0.4, 1.1)*FADE
@@ -480,6 +529,11 @@ for zname, (zx, zz) in ZONES.items():
         for j in range(1, n_+1):
             if dia[j] < 30 or dia[j] > 150: continue
             m_ = lab_ == j
+            if (ndi.binary_fill_holes(m_).sum() - sz_[j]) > 0.05*sz_[j]: continue     # 나무 덩어리 등을 둘러싼 고리 모양 꽃밭은 버림
+            zz_, xx_ = np.nonzero(m_); ev = np.linalg.eigvalsh(np.cov(np.stack([zz_, xx_]).astype(float)))
+            if np.sqrt(ev[1]/max(ev[0], 1e-6)) > 2.5: continue                          # 길쭉한 띠·초승달 모양 꽃밭은 버림
+            bd_ = m_ & ~ndi.binary_erosion(m_)
+            if (bd_ & (FADE < 0.8)).sum() > 0.25*bd_.sum(): continue                    # 둘레의 1/4 넘게가 구역 가장자리에서 잘린 꽃밭(곧은 변)은 버림
             pid = len(patches)+1; patch_lab[m_] = pid
             k1 = rng.integers(len(p['fl'])); k2 = (k1 + 1 + rng.integers(max(len(p['fl'])-1, 1))) % len(p['fl'])
             if zname.startswith('①') and gk == 'P' and (bnameb[m_] == 'sunflower_plains').mean() > 0.5: sp = ['sunflower', p['fl'][k1]]
@@ -555,7 +609,7 @@ for zname, (zx, zz) in ZONES.items():
     OUT[zname] = dict(x0=x0, z0=z0, NT=NT, NC=NC, NU=NU, BIO=bio_t, ZM=ZM, E=E, lock=lock, PATCH=patch_lab)
     mats = {MATN[k]: int(((after_name == MATN[k]) & (NT >= 0)).sum()) for k in MATN}
     NUM[zname] = dict(바닥바뀐칸=int((NT >= 0).sum()), 청소칸=int(((reset | small_sp) & (newtop_name == 'grass_block')).sum()), 반점청소덩어리=len(sp_list), 반점청소크기=sorted(sp_list)[-10:],
-                     가는잔재정리=thin_list, 재질=mats, 숲바닥칸=int((floor_fin & (NT >= 0)).sum()), 숲바닥문턱=thrQ, 덮개바뀐칸=int((NC >= 0).sum()),
+                     가는잔재정리=thin_list, 외벽앞치마=dict(채움=int((rim_fill & (cls > 0)).sum()), 잔재정리=int((rim_clean & small_sp).sum())),재질=mats, 숲바닥칸=int((floor_fin & (NT >= 0)).sum()), 숲바닥문턱=thrQ, 덮개바뀐칸=int((NC >= 0).sum()),
                      덮개종류={k: int(v) for k, v in zip(*np.unique(np.where(np.char.startswith(newcov[newcov != ''].astype(str), 'leaf_litter'), 'leaf_litter', newcov[newcov != ''].astype(str)), return_counts=True))},
                      바이옴바꿀칸=int((bio_t >= 0).sum()), 바이옴덮어쓰기=over, 녹인눈층=melt_n, 바이옴=sorted({BNL[v] for v in np.unique(bio_t[bio_t >= 0])}),
                      꽃밭=dict(수=len(patches), 목록=patches[:12]), 풀배율=gsc, 예상덮개=exp_cov, 예상맨잔디=exp_bare, 맨잔디자리=exp_bare_by,구역칸=int(ZM.sum()), 고칠수있는칸=int(E.sum()))

@@ -63,7 +63,7 @@ for zn, zi in J['구역'].items():
     sl = (slice(z-M, z+s+M), slice(x-M, x+s+M))
     ga = A['g'][sl]; pa = phys_map(A['gid'][sl].astype(int), A['cov'][sl].astype(int), na); pb = phys_map(B['gid'][sl].astype(int), B['cov'][sl].astype(int), nb)
     land = (ga > -64) & (A['fl'][sl] <= ga); path = NA[A['gid'][sl]] == 'dirt_path'
-    wsl = water[sl]; dW = ndi.distance_transform_edt(~wsl)
+    wsl = water[sl]; dW = ndi.distance_transform_edt(~wsl) if wsl.any() else np.full(wsl.shape, 1e9)     # 창 안에 물이 없으면 거리 무한(창 가장자리 거리로 잘못 잡히지 않게)
     m = land & ~path & (pa > 0)
     chg = (pa != pb) & m
     r = {}
@@ -132,7 +132,7 @@ for zn, zi in J['구역'].items():
     canS = ndi.gaussian_filter(canB.astype(np.float32), 7.0) > 0.12
     loose = np.isin(gb_, ['dirt', 'coarse_dirt', 'gravel', 'sand', 'red_sand', 'rooted_dirt']) & land
     covB = NB[B['cov'][sl]]
-    logcov = ndi.binary_dilation(np.array([('_log' in c_ or '_wood' in c_) for c_ in covB.ravel()]).reshape(covB.shape), iterations=1)     # 쓰러진 통나무 밑
+    logcov = ndi.binary_dilation(np.array([('_log' in c_ or '_wood' in c_ or c_ in ('cactus', 'mushroom_stem', 'sugar_cane')) for c_ in covB.ravel()]).reshape(covB.shape), iterations=1)     # 쓰러진 통나무·선인장·버섯 밑
     terr8 = ndi.distance_transform_edt(~np.char.endswith(gb_.astype(str), 'terracotta')) <= 8     # 사막 외벽 발치
     lab, nl = ndi.label(loose); spots = []
     grassB = (gb_ == 'grass_block')

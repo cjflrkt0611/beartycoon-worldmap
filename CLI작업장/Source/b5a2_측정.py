@@ -12,14 +12,14 @@ PLANTS = set(sum((list(v) for k, v in PLANT_GROUPS.items() if k not in ('눈층'
 FLOWERS = set(PLANT_GROUPS['꽃']) | {'wildflowers', 'pink_petals'}
 TALL = {'tall_grass', 'large_fern', 'tall_dry_grass', 'sunflower', 'lilac', 'peony', 'rose_bush'}
 FLOOR = {'podzol', 'coarse_dirt', 'rooted_dirt', 'moss_block'}
-def concentric(ca, cb, m, refs, L=64, tol=2, dmin=2, dmax=120):
+def concentric(ca, cb, m, refs, L=64, tol=2, dmin=2, dmax=120, masks=False):
     """동심 띠 검사: 새로 생긴(또는 바뀐) 재질·바이옴 경계 칸이 기준 거리장(지역 경계·해안선 거리) 등고선과 ±tol 안에서 L칸 이상 이어지면 실패.
     ca, cb: 전·후 분류(블록 단위), m: 검사 칸, refs: {이름: 거리장}. 반환 [{기준, 거리, 칸, x, z}]"""
     ex = np.zeros(cb.shape, bool)
     dxa = (cb[:, 1:] != cb[:, :-1]) & m[:, 1:] & m[:, :-1]; dza = (cb[1:, :] != cb[:-1, :]) & m[1:, :] & m[:-1, :]
     nwx = dxa & ((ca[:, 1:] != cb[:, 1:]) | (ca[:, :-1] != cb[:, :-1])); nwz = dza & ((ca[1:, :] != cb[1:, :]) | (ca[:-1, :] != cb[:-1, :]))
     ex[:, 1:] |= nwx; ex[:, :-1] |= nwx; ex[1:, :] |= nwz; ex[:-1, :] |= nwz
-    hits = []
+    hits = []; hm = np.zeros(cb.shape, bool)
     for rn, d in refs.items():
         for k in range(dmin+tol, dmax, 2):
             band = ex & (np.abs(d - k) <= tol)
@@ -32,7 +32,8 @@ def concentric(ca, cb, m, refs, L=64, tol=2, dmin=2, dmax=120):
                 ext = np.hypot(zz.max()-zz.min(), xx.max()-xx.min())
                 if ext >= L*0.8:
                     hits.append(dict(기준=rn, 거리=k, 칸=int(cnt[j]), 길이=round(float(ext)), x=int(xx.mean()), z=int(zz.mean())))
-    return hits
+                    if masks: hm |= (lab == j) & band
+    return (hits, hm) if masks else hits
 def measure(S, names, bnames, box):
     x, z, s = box; sl = (slice(z, z+s), slice(x, x+s))
     NN = np.array(names, dtype=object); BN = np.array(bnames, dtype=object)

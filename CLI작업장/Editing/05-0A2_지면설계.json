@@ -5,59 +5,43 @@
   "minecraft:moss_block",
   "minecraft:podzol[snowy=false]",
   "minecraft:rooted_dirt",
+  "minecraft:leaf_litter[facing=east,segment_amount=3]",
+  "minecraft:leaf_litter[facing=west,segment_amount=3]",
+  "minecraft:leaf_litter[facing=west,segment_amount=2]",
+  "minecraft:bush",
   "minecraft:leaf_litter[facing=south,segment_amount=3]",
-  "minecraft:leaf_litter[facing=north,segment_amount=3]",
-  "minecraft:leaf_litter[facing=south,segment_amount=2]",
+  "minecraft:leaf_litter[facing=north,segment_amount=4]",
+  "minecraft:fern",
   "minecraft:tall_grass[half=upper]",
   "minecraft:tall_grass[half=lower]",
-  "minecraft:leaf_litter[facing=west,segment_amount=4]",
-  "minecraft:fern",
-  "minecraft:short_grass",
-  "minecraft:bush",
+  "minecraft:leaf_litter[facing=north,segment_amount=3]",
   "minecraft:leaf_litter[facing=south,segment_amount=4]",
-  "minecraft:leaf_litter[facing=west,segment_amount=3]",
   "minecraft:leaf_litter[facing=east,segment_amount=4]",
-  "minecraft:leaf_litter[facing=north,segment_amount=4]",
-  "minecraft:leaf_litter[facing=east,segment_amount=3]",
+  "minecraft:leaf_litter[facing=west,segment_amount=4]",
+  "minecraft:short_grass",
   "minecraft:large_fern[half=upper]",
   "minecraft:large_fern[half=lower]",
-  "minecraft:leaf_litter[facing=west,segment_amount=2]",
   "minecraft:leaf_litter[facing=east,segment_amount=2]",
+  "minecraft:leaf_litter[facing=south,segment_amount=2]",
   "minecraft:leaf_litter[facing=north,segment_amount=2]",
+  "minecraft:leaf_litter[facing=north,segment_amount=1]",
+  "minecraft:leaf_litter[facing=west,segment_amount=1]",
   "minecraft:leaf_litter[facing=east,segment_amount=1]",
   "minecraft:leaf_litter[facing=south,segment_amount=1]",
-  "minecraft:leaf_litter[facing=west,segment_amount=1]",
-  "minecraft:leaf_litter[facing=north,segment_amount=1]",
+  "minecraft:oxeye_daisy",
   "minecraft:sunflower[half=upper]",
   "minecraft:sunflower[half=lower]",
-  "minecraft:oxeye_daisy",
   "minecraft:dandelion",
   "minecraft:azure_bluet",
-  "minecraft:poppy",
-  "minecraft:wildflowers[facing=east,flower_amount=2]",
-  "minecraft:wildflowers[facing=north,flower_amount=3]",
-  "minecraft:wildflowers[facing=north,flower_amount=2]",
-  "minecraft:wildflowers[facing=south,flower_amount=3]",
-  "minecraft:wildflowers[facing=east,flower_amount=1]",
-  "minecraft:wildflowers[facing=west,flower_amount=2]",
-  "minecraft:wildflowers[facing=west,flower_amount=1]",
-  "minecraft:wildflowers[facing=south,flower_amount=4]",
-  "minecraft:wildflowers[facing=south,flower_amount=2]",
-  "minecraft:wildflowers[facing=south,flower_amount=1]",
-  "minecraft:wildflowers[facing=west,flower_amount=4]",
-  "minecraft:wildflowers[facing=west,flower_amount=3]",
-  "minecraft:wildflowers[facing=north,flower_amount=4]",
-  "minecraft:wildflowers[facing=east,flower_amount=3]",
-  "minecraft:wildflowers[facing=east,flower_amount=4]",
-  "minecraft:wildflowers[facing=north,flower_amount=1]",
   "minecraft:moss_carpet",
-  "minecraft:cornflower",
   "minecraft:orange_tulip",
+  "minecraft:cornflower",
   "minecraft:sweet_berry_bush[age=2]",
   "minecraft:terracotta",
-  "minecraft:short_dry_grass",
   "minecraft:tall_dry_grass",
-  "minecraft:dead_bush"
+  "minecraft:dead_bush",
+  "minecraft:short_dry_grass",
+  "minecraft:poppy"
  ],
  "BIONAMES": [
   "?",
@@ -136,41 +120,43 @@
  },
  "수치": {
   "①평지초원": {
-   "바닥바뀐칸": 28030,
+   "바닥바뀐칸": 28037,
    "청소칸": 20241,
    "반점청소덩어리": 1,
    "반점청소크기": [
     291
    ],
    "가는잔재정리": [],
+   "외벽앞치마": {
+    "채움": 0,
+    "잔재정리": 0
+   },
    "재질": {
     "stone": 0,
     "andesite": 0,
-    "coarse_dirt": 3206,
+    "coarse_dirt": 3201,
     "gravel": 0,
     "cobblestone": 0,
-    "moss_block": 107,
+    "moss_block": 108,
     "mud": 0,
-    "podzol": 3378,
+    "podzol": 3380,
     "terracotta": 0,
-    "rooted_dirt": 1098
+    "rooted_dirt": 1107
    },
-   "숲바닥칸": 7789,
+   "숲바닥칸": 7796,
    "숲바닥문턱": 0.34413883090019226,
-   "덮개바뀐칸": 41030,
+   "덮개바뀐칸": 41023,
    "덮개종류": {
-    "azure_bluet": 277,
-    "bush": 1750,
-    "dandelion": 167,
-    "fern": 3996,
-    "large_fern": 607,
+    "azure_bluet": 523,
+    "bush": 1763,
+    "dandelion": 339,
+    "fern": 4235,
+    "large_fern": 585,
     "leaf_litter": 8028,
-    "oxeye_daisy": 151,
-    "poppy": 620,
-    "short_grass": 15188,
-    "sunflower": 1104,
-    "tall_grass": 8626,
-    "wildflowers": 516
+    "oxeye_daisy": 283,
+    "short_grass": 15457,
+    "sunflower": 745,
+    "tall_grass": 9065
    },
    "바이옴바꿀칸": 3284,
    "바이옴덮어쓰기": {
@@ -190,48 +176,26 @@
     "sunflower_plains"
    ],
    "꽃밭": {
-    "수": 4,
+    "수": 2,
     "목록": [
      {
       "id": 1,
       "묶음": "P",
-      "지름": 37,
-      "종류": [
-       "sunflower",
-       "oxeye_daisy"
-      ],
-      "x": 1945,
-      "z": 2561
-     },
-     {
-      "id": 2,
-      "묶음": "P",
       "지름": 54,
       "종류": [
        "sunflower",
-       "azure_bluet"
+       "oxeye_daisy"
       ],
       "x": 1879,
       "z": 2732
      },
      {
-      "id": 3,
-      "묶음": "P",
-      "지름": 36,
-      "종류": [
-       "poppy",
-       "dandelion"
-      ],
-      "x": 1800,
-      "z": 2733
-     },
-     {
-      "id": 4,
+      "id": 2,
       "묶음": "P",
       "지름": 51,
       "종류": [
-       "wildflowers",
-       "poppy"
+       "azure_bluet",
+       "dandelion"
       ],
       "x": 1809,
       "z": 2776
@@ -241,11 +205,11 @@
    "풀배율": {
     "P": {
      "칸": 34068,
-     "있던것": 4069,
-     "필요": 17053,
-     "심을수있는칸": 29545,
-     "배율": 0.835,
-     "최대도달": 0.941
+     "있던것": 3168,
+     "필요": 17954,
+     "심을수있는칸": 30446,
+     "배율": 0.853,
+     "최대도달": 0.94
     },
     "F": {
      "칸": 31196,
@@ -257,9 +221,9 @@
     }
    },
    "예상덮개": 59.4,
-   "예상맨잔디": 24209,
+   "예상맨잔디": 24215,
    "맨잔디자리": {
-    "편집가능": 23278,
+    "편집가능": 23284,
     "물가12": 0,
     "물가여유": 0,
     "길": 0,
@@ -271,36 +235,40 @@
    "고칠수있는칸": 73890
   },
   "②숲가장자리": {
-   "바닥바뀐칸": 26454,
+   "바닥바뀐칸": 25993,
    "청소칸": 13551,
    "반점청소덩어리": 0,
    "반점청소크기": [],
    "가는잔재정리": [],
+   "외벽앞치마": {
+    "채움": 0,
+    "잔재정리": 0
+   },
    "재질": {
     "stone": 0,
     "andesite": 0,
-    "coarse_dirt": 660,
+    "coarse_dirt": 889,
     "gravel": 0,
     "cobblestone": 0,
-    "moss_block": 6117,
+    "moss_block": 5471,
     "mud": 0,
-    "podzol": 5907,
+    "podzol": 5770,
     "terracotta": 0,
-    "rooted_dirt": 219
+    "rooted_dirt": 312
    },
-   "숲바닥칸": 12903,
+   "숲바닥칸": 12442,
    "숲바닥문턱": 0.6233403086662292,
-   "덮개바뀐칸": 36899,
+   "덮개바뀐칸": 37900,
    "덮개종류": {
-    "bush": 1190,
-    "cornflower": 313,
-    "fern": 2655,
-    "large_fern": 580,
+    "bush": 1295,
+    "cornflower": 147,
+    "fern": 2922,
+    "large_fern": 637,
     "leaf_litter": 23894,
-    "moss_carpet": 1187,
-    "orange_tulip": 426,
-    "short_grass": 5211,
-    "tall_grass": 1443
+    "moss_carpet": 1146,
+    "orange_tulip": 542,
+    "short_grass": 5733,
+    "tall_grass": 1584
    },
    "바이옴바꿀칸": 3899,
    "바이옴덮어쓰기": {
@@ -325,13 +293,13 @@
      {
       "id": 1,
       "묶음": "FF",
-      "지름": 46,
+      "지름": 44,
       "종류": [
        "orange_tulip",
        "cornflower"
       ],
-      "x": 1035,
-      "z": 2338
+      "x": 940,
+      "z": 2343
      }
     ]
    },
@@ -339,32 +307,32 @@
     "F": {
      "칸": 30242,
      "있던것": 7638,
-     "필요": 9297,
+     "필요": 10204,
      "심을수있는칸": 20871,
-     "배율": 0.429,
+     "배율": 0.471,
      "최대도달": 0.906
     },
     "D": {
      "칸": 29460,
-     "있던것": 17374,
-     "필요": 1480,
-     "심을수있는칸": 11300,
-     "배율": 0.131,
+     "있던것": 17336,
+     "필요": 1518,
+     "심을수있는칸": 11338,
+     "배율": 0.134,
      "최대도달": 0.951
     },
     "FF": {
      "칸": 4612,
-     "있던것": 739,
-     "필요": 2397,
-     "심을수있는칸": 3851,
-     "배율": 0.909,
+     "있던것": 689,
+     "필요": 2447,
+     "심을수있는칸": 3901,
+     "배율": 0.774,
      "최대도달": 0.952
     }
    },
-   "예상덮개": 56.0,
-   "예상맨잔디": 24287,
+   "예상덮개": 57.4,
+   "예상맨잔디": 23453,
    "맨잔디자리": {
-    "편집가능": 22974,
+    "편집가능": 22140,
     "물가12": 0,
     "물가여유": 0,
     "길": 0,
@@ -376,7 +344,7 @@
    "고칠수있는칸": 69780
   },
   "③추운사면": {
-   "바닥바뀐칸": 10566,
+   "바닥바뀐칸": 10657,
    "청소칸": 175,
    "반점청소덩어리": 0,
    "반점청소크기": [],
@@ -385,27 +353,31 @@
     10,
     29
    ],
+   "외벽앞치마": {
+    "채움": 0,
+    "잔재정리": 0
+   },
    "재질": {
     "stone": 0,
     "andesite": 0,
-    "coarse_dirt": 376,
+    "coarse_dirt": 404,
     "gravel": 0,
     "cobblestone": 0,
     "moss_block": 0,
     "mud": 0,
-    "podzol": 10010,
+    "podzol": 10073,
     "terracotta": 0,
     "rooted_dirt": 0
    },
-   "숲바닥칸": 10386,
+   "숲바닥칸": 10477,
    "숲바닥문턱": 0.21751941740512848,
-   "덮개바뀐칸": 23611,
+   "덮개바뀐칸": 23663,
    "덮개종류": {
-    "bush": 765,
-    "fern": 6673,
+    "bush": 794,
+    "fern": 6777,
     "large_fern": 1437,
     "leaf_litter": 1826,
-    "short_grass": 10755,
+    "short_grass": 10674,
     "sweet_berry_bush": 1406,
     "tall_grass": 749
    },
@@ -454,31 +426,31 @@
      "칸": 33585,
      "있던것": 757,
      "필요": 8646,
-     "심을수있는칸": 15658,
-     "배율": 0.835,
-     "최대도달": 0.462
+     "심을수있는칸": 16075,
+     "배율": 0.803,
+     "최대도달": 0.472
     }
    },
    "예상덮개": 35.2,
-   "예상맨잔디": 13704,
+   "예상맨잔디": 13693,
    "맨잔디자리": {
-    "편집가능": 10940,
+    "편집가능": 11346,
     "물가12": 0,
     "물가여유": 0,
     "길": 0,
     "경사": 78,
-    "구역밖": 3101,
+    "구역밖": 2684,
     "그밖잠금": 3514
    },
-   "구역칸": 70134,
-   "고칠수있는칸": 43052
+   "구역칸": 70383,
+   "고칠수있는칸": 43510
   },
   "④건조": {
-   "바닥바뀐칸": 1712,
-   "청소칸": 1707,
-   "반점청소덩어리": 14,
+   "바닥바뀐칸": 7688,
+   "청소칸": 7682,
+   "반점청소덩어리": 13,
    "반점청소크기": [
-    7,
+    4,
     12,
     14,
     16,
@@ -498,6 +470,10 @@
     22,
     21
    ],
+   "외벽앞치마": {
+    "채움": 0,
+    "잔재정리": 6505
+   },
    "재질": {
     "stone": 0,
     "andesite": 0,
@@ -508,25 +484,25 @@
     "mud": 0,
     "podzol": 0,
     "terracotta": 5,
-    "rooted_dirt": 0
+    "rooted_dirt": 1
    },
-   "숲바닥칸": 0,
-   "숲바닥문턱": 0.20321416854858398,
-   "덮개바뀐칸": 16179,
+   "숲바닥칸": 1,
+   "숲바닥문턱": 0.18785825371742249,
+   "덮개바뀐칸": 19337,
    "덮개종류": {
-    "bush": 742,
-    "cornflower": 680,
-    "dandelion": 724,
-    "dead_bush": 289,
-    "fern": 546,
-    "large_fern": 14,
-    "leaf_litter": 15,
-    "short_dry_grass": 2579,
-    "short_grass": 4883,
-    "tall_dry_grass": 1514,
-    "tall_grass": 4193
+    "bush": 946,
+    "dead_bush": 390,
+    "fern": 664,
+    "large_fern": 1,
+    "leaf_litter": 30,
+    "oxeye_daisy": 38,
+    "poppy": 545,
+    "short_dry_grass": 3492,
+    "short_grass": 6695,
+    "tall_dry_grass": 2043,
+    "tall_grass": 4493
    },
-   "바이옴바꿀칸": 3361,
+   "바이옴바꿀칸": 4113,
    "바이옴덮어쓰기": {
     "savanna칸": 777,
     "plains칸": 1458
@@ -538,71 +514,60 @@
     "savanna"
    ],
    "꽃밭": {
-    "수": 2,
+    "수": 1,
     "목록": [
      {
       "id": 1,
       "묶음": "P",
-      "지름": 32,
+      "지름": 38,
       "종류": [
-       "dandelion",
-       "cornflower"
+       "poppy",
+       "oxeye_daisy"
       ],
-      "x": 4986,
-      "z": 2585
-     },
-     {
-      "id": 2,
-      "묶음": "P",
-      "지름": 58,
-      "종류": [
-       "cornflower",
-       "dandelion"
-      ],
-      "x": 5032,
-      "z": 2636
+      "x": 5000,
+      "z": 2597
      }
     ]
    },
    "풀배율": {
     "P": {
      "칸": 19083,
-     "있던것": 2093,
-     "필요": 9547,
-     "심을수있는칸": 13969,
-     "배율": 0.841,
-     "최대도달": 0.794
+     "있던것": 1284,
+     "필요": 11692,
+     "심을수있는칸": 16240,
+     "배율": 1.048,
+     "최대도달": 0.864
     },
     "F": {
      "칸": 2633,
-     "있던것": 131,
-     "필요": 1475,
-     "심을수있는칸": 61,
+     "있던것": 134,
+     "필요": 1656,
+     "심을수있는칸": 174,
      "배율": 50.0,
-     "최대도달": 0.069
+     "최대도달": 0.099
     },
     "Y": {
-     "칸": 8092,
-     "있던것": 198,
-     "필요": 4495,
-     "심을수있는칸": 7478,
-     "배율": 0.845,
-     "최대도달": 0.894
+     "칸": 10350,
+     "있던것": 222,
+     "필요": 6505,
+     "심을수있는칸": 7535,
+     "배율": 2.464,
+     "최대도달": 0.71
     }
    },
-   "예상덮개": 25.2,
-   "예상맨잔디": 9212,
+   "예상덮개": 30.5,
+   "예상맨잔디": 8932,
    "맨잔디자리": {
-    "편집가능": 5200,
+    "편집가능": 5539,
     "물가12": 0,
     "물가여유": 838,
     "길": 0,
     "경사": 0,
-    "구역밖": 3572,
+    "구역밖": 2629,
     "그밖잠금": 1431
    },
-   "구역칸": 69308,
-   "고칠수있는칸": 24705
+   "구역칸": 70596,
+   "고칠수있는칸": 25745
   }
  }
 }
