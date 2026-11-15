@@ -1,0 +1,445 @@
+{
+ "KEYS": [
+  "minecraft:stone",
+  "minecraft:gravel",
+  "minecraft:grass_block[snowy=false]",
+  "minecraft:coarse_dirt",
+  "minecraft:andesite",
+  "minecraft:tuff",
+  "minecraft:air",
+  "minecraft:leaf_litter[facing=north,segment_amount=1]",
+  "minecraft:leaf_litter[facing=east,segment_amount=1]",
+  "minecraft:leaf_litter[facing=south,segment_amount=1]",
+  "minecraft:leaf_litter[facing=west,segment_amount=1]",
+  "minecraft:leaf_litter[facing=north,segment_amount=2]",
+  "minecraft:leaf_litter[facing=east,segment_amount=2]",
+  "minecraft:leaf_litter[facing=south,segment_amount=2]",
+  "minecraft:leaf_litter[facing=west,segment_amount=2]",
+  "minecraft:leaf_litter[facing=north,segment_amount=3]",
+  "minecraft:leaf_litter[facing=east,segment_amount=3]",
+  "minecraft:leaf_litter[facing=south,segment_amount=3]",
+  "minecraft:leaf_litter[facing=west,segment_amount=3]",
+  "minecraft:leaf_litter[facing=north,segment_amount=4]",
+  "minecraft:leaf_litter[facing=east,segment_amount=4]",
+  "minecraft:leaf_litter[facing=south,segment_amount=4]",
+  "minecraft:leaf_litter[facing=west,segment_amount=4]",
+  "minecraft:moss_carpet",
+  "minecraft:dandelion",
+  "minecraft:lily_of_the_valley",
+  "minecraft:oxeye_daisy",
+  "minecraft:poppy",
+  "minecraft:short_grass",
+  "minecraft:tall_grass[half=lower]",
+  "minecraft:tall_grass[half=upper]",
+  "minecraft:fern",
+  "minecraft:bush",
+  "minecraft:large_fern[half=lower]",
+  "minecraft:large_fern[half=upper]",
+  "minecraft:firefly_bush"
+ ],
+ "BIONAMES": [
+  "?",
+  "ocean",
+  "windswept_hills",
+  "pale_garden",
+  "forest",
+  "plains",
+  "taiga",
+  "olive",
+  "snowy_plains",
+  "frozen_peaks",
+  "snowy_taiga",
+  "copper",
+  "amber",
+  "russet",
+  "maple",
+  "frozen_river",
+  "old_lakebed",
+  "desert",
+  "swamp",
+  "beach",
+  "cherry_grove",
+  "warm_ocean",
+  "sparse_jungle",
+  "sunflower_plains",
+  "snowy_slopes",
+  "dark_forest",
+  "flower_forest",
+  "savanna",
+  "badlands",
+  "meadow",
+  "stony_peaks",
+  "old_growth_spruce_taiga",
+  "old_growth_pine_taiga",
+  "grove"
+ ],
+ "눈바이옴": [
+  "windswept_hills",
+  "taiga",
+  "snowy_plains",
+  "frozen_peaks",
+  "snowy_taiga",
+  "frozen_river",
+  "snowy_slopes"
+ ],
+ "창": {
+  "x0": 1456,
+  "z0": 3504,
+  "x1": 2640,
+  "z1": 4176
+ },
+ "리전": [
+  "r.3.7",
+  "r.4.7"
+ ],
+ "바이옴": {
+  "판채움": {
+   "meadow": 1665,
+   "forest": 2115,
+   "plains": 32
+  },
+  "판가장자리_다시그음": {
+   "띠칸": 5417,
+   "바뀐칸": 636
+  },
+  "날씨고침칸": 0,
+  "곧은경계굽힘": [
+   {
+    "반복": 0,
+    "정확16": 0,
+    "칸32": 1,
+    "고칠수있는것": 15
+   },
+   {
+    "반복": 1,
+    "정확16": 0,
+    "칸32": 0,
+    "고칠수있는것": 0
+   }
+  ],
+  "동심띠고침": [
+   {
+    "반복": 0,
+    "수": 2,
+    "위치": [
+     [
+      "해안·물가",
+      36,
+      71,
+      2159,
+      3926
+     ],
+     [
+      "지역경계",
+      104,
+      57,
+      2137,
+      3862
+     ]
+    ]
+   },
+   {
+    "반복": 1,
+    "수": 0,
+    "위치": []
+   }
+  ],
+  "섬정리": 0,
+  "곧은경계굽힘_2": [
+   {
+    "반복": 0,
+    "정확16": 0,
+    "칸32": 0,
+    "고칠수있는것": 0
+   }
+  ],
+  "동심띠_최종": [],
+  "날씨고침칸_2": 0,
+  "섬정리_2": 0,
+  "눈바이옴_강제": 0,
+  "남긴눈바이옴_허용안": 0,
+  "남긴눈바이옴_창전체": 0,
+  "곧은경계_창전체": {
+   "전": [
+    4,
+    3
+   ],
+   "후": [
+    1,
+    1
+   ],
+   "후목록": [
+    {
+     "축": "세로",
+     "길이": 26,
+     "x": 2228,
+     "z": 3976,
+     "x1": 2232,
+     "z1": 4080
+    },
+    {
+     "축": "세로",
+     "길이": 38,
+     "x": 2228,
+     "z": 3976,
+     "x1": 2236,
+     "z1": 4128
+    }
+   ],
+   "전목록": [
+    {
+     "축": "세로",
+     "길이": 16,
+     "x": 2240,
+     "z": 3792,
+     "x1": 2244,
+     "z1": 3856
+    },
+    {
+     "축": "세로",
+     "길이": 30,
+     "x": 2228,
+     "z": 3960,
+     "x1": 2232,
+     "z1": 4080
+    },
+    {
+     "축": "가로",
+     "길이": 50,
+     "x": 2032,
+     "z": 3664,
+     "x1": 2232,
+     "z1": 3668
+    },
+    {
+     "축": "가로",
+     "길이": 53,
+     "x": 2024,
+     "z": 3952,
+     "x1": 2236,
+     "z1": 3956
+    },
+    {
+     "축": "세로",
+     "길이": 108,
+     "x": 2228,
+     "z": 3696,
+     "x1": 2244,
+     "z1": 4128
+    },
+    {
+     "축": "가로",
+     "길이": 53,
+     "x": 2020,
+     "z": 3660,
+     "x1": 2232,
+     "z1": 3672
+    },
+    {
+     "축": "가로",
+     "길이": 61,
+     "x": 1992,
+     "z": 3948,
+     "x1": 2236,
+     "z1": 3960
+    }
+   ]
+  },
+  "바꿀칸": 4002,
+  "바꿀칸_B1칸바이옴만": 142,
+  "판_구성": {
+   "전": {
+    "windswept_hills": 3762
+   },
+   "후": {
+    "forest": 1995,
+    "meadow": 1466,
+    "swamp": 237,
+    "plains": 64
+   }
+  },
+  "바꾼칸_구성": {
+   "전": {
+    "windswept_hills": 3812,
+    "forest": 124,
+    "swamp": 56,
+    "plains": 10
+   },
+   "후": {
+    "forest": 2005,
+    "meadow": 1557,
+    "swamp": 237,
+    "plains": 203
+   }
+  }
+ },
+ "지면": {
+  "검사": [
+   {
+    "반복": 0,
+    "점섞임": 11,
+    "곧은경계": [
+     0,
+     0
+    ],
+    "곧은경계위치": [],
+    "도형": 0,
+    "등고선띠": 0,
+    "동심띠": [],
+    "되돌림": 11
+   },
+   {
+    "반복": 1,
+    "점섞임": 0,
+    "곧은경계": [
+     0,
+     0
+    ],
+    "곧은경계위치": [],
+    "도형": 0,
+    "등고선띠": 0,
+    "동심띠": [],
+    "되돌림": 0
+   }
+  ],
+  "바닥바뀐칸": 1310,
+  "청소칸": 611,
+  "새바닥종류": {
+   "stone": 177,
+   "gravel": 130,
+   "grass_block": 600,
+   "coarse_dirt": 45,
+   "andesite": 304,
+   "tuff": 54
+  },
+  "덮개바뀐칸": 46908,
+  "덮개종류": {
+   "air": 15,
+   "leaf_litter": 3010,
+   "moss_carpet": 41,
+   "dandelion": 351,
+   "lily_of_the_valley": 127,
+   "oxeye_daisy": 757,
+   "poppy": 337,
+   "short_grass": 15124,
+   "tall_grass": 7451,
+   "fern": 6799,
+   "bush": 2257,
+   "large_fern": 1397,
+   "firefly_bush": 9
+  },
+  "세재질_전": {
+   "andesite": {
+    "칸": 304,
+    "평지비율": 0.141,
+    "평지600덩어리": 0,
+    "평지최대": 2
+   },
+   "podzol": {
+    "칸": 0,
+    "평지비율": 0.0,
+    "평지600덩어리": 0,
+    "평지최대": 0
+   },
+   "coarse_dirt": {
+    "칸": 0,
+    "평지비율": 0.0,
+    "평지600덩어리": 0,
+    "평지최대": 0
+   }
+  },
+  "세재질_후": {
+   "andesite": {
+    "칸": 391,
+    "평지비율": 0.0,
+    "평지600덩어리": 0,
+    "평지최대": 0
+   },
+   "podzol": {
+    "칸": 0,
+    "평지비율": 0.0,
+    "평지600덩어리": 0,
+    "평지최대": 0
+   },
+   "coarse_dirt": {
+    "칸": 45,
+    "평지비율": 0.133,
+    "평지600덩어리": 0,
+    "평지최대": 2
+   }
+  },
+  "꽃밭": [
+   {
+    "id": 1,
+    "묶음": "M",
+    "지름": 67,
+    "종류": [
+     "oxeye_daisy",
+     "dandelion"
+    ],
+    "x": 2058,
+    "z": 3794
+   },
+   {
+    "id": 2,
+    "묶음": "M",
+    "지름": 37,
+    "종류": [
+     "poppy",
+     "oxeye_daisy"
+    ],
+    "x": 2043,
+    "z": 3910
+   },
+   {
+    "id": 3,
+    "묶음": "F",
+    "지름": 32,
+    "종류": [
+     "lily_of_the_valley",
+     "poppy"
+    ],
+    "x": 2160,
+    "z": 3631
+   }
+  ],
+  "풀배율": {
+   "P": {
+    "칸": 5186,
+    "있던것": 502,
+    "필요": 2609,
+    "심을수있는칸": 4684,
+    "배율": 1.055
+   },
+   "M": {
+    "칸": 21391,
+    "있던것": 4853,
+    "필요": 10120,
+    "심을수있는칸": 16538,
+    "배율": 0.649
+   },
+   "F": {
+    "칸": 59065,
+    "있던것": 11024,
+    "필요": 21461,
+    "심을수있는칸": 48022,
+    "배율": 0.525
+   },
+   "S": {
+    "칸": 6471,
+    "있던것": 929,
+    "필요": 1982,
+    "심을수있는칸": 5542,
+    "배율": 0.661
+   }
+  },
+  "묶음칸": 105884,
+  "편집가능칸": 93280,
+  "층1": {
+   "바위": 958,
+   "능선": 38,
+   "낙석": 42
+  },
+  "엄격": false
+ }
+}

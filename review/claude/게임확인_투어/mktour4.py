@@ -14,6 +14,9 @@ P = [
  ('r9', '황1', 1820, 72, 1905, 107, 10, '화산–황혼 계단 줄무늬 자리', '주황 줄무늬가 사라졌는지', 0, 0),
  ('r10', '황2', 1900, 70, 1350, 90, 10, '화산 동쪽 연결지대', '주황 판·흰 점이 걷힌 풀밭, 단풍 쪽으로 바뀌는 곳(동쪽 끝은 다음 묶음)', 0, 0),
  ('r11', '남1', 760, 69, 2090, 180, 10, '엘프 숲과 이어지는 남쪽 경계', '확정된 B1 숲 바닥과 이음매 없이 이어지는지', 0, 0),
+ ('r12', '산5', 2221, 115, 3767, 81, 10, '쌍둥이산 동쪽 하늘 (눈 오던 자리)', '[비 켜기]를 누르고 이 높이에서 눈 대신 비가 오는지. 아래 숲·초원 풀색', 1, 0),
+ ('r13', '산6', 2150, 76, 3640, 346, 10, '옛 눈 판 위쪽 변 자리', '예전 네모 판의 곧은 변이 풀색 경계로 보이지 않는지', 0, 0),
+ ('r14', '산7', 2040, 140, 3850, 90, 10, '옛 눈 판 위에서', '초원(연두)·숲(초록) 경계가 굽어 있는지, 서쪽 확정 구역과 이어지는지', 0, 0),
 ]
 ALL = list(range(len(P))); STAR = [i for i, p in enumerate(P) if p[9]]
 NS = 'bt_tour'
@@ -29,7 +32,7 @@ J = lambda o: json.dumps(o, ensure_ascii=False)
 def btn(label, val, color, hover):
     return {'text': f'[{label}]', 'color': color, 'bold': True, 'click_event': {'action': 'run_command', 'command': f'/trigger bt_t set {val}'}, 'hover_event': {'action': 'show_text', 'value': hover}}
 SP = {'text': ' '}
-MENU = J([{'text': '\n━━ 확인 투어 4 (05-0B2 화산·북서 해안) ━━\n', 'color': 'gold', 'bold': True},
+MENU = J([{'text': '\n━━ 확인 투어 4 (05-0B2 화산·북서 해안 + 쌍둥이산 동쪽 눈) ━━\n', 'color': 'gold', 'bold': True},
           btn(f'★ {len(STAR)}곳만', 11, 'yellow', '결정이 필요한 곳만 (약 10분)'), SP,
           btn(f'전체 {len(ALL)}곳', 10, 'aqua', '모든 확인 지점 (약 20분)'), SP,
           btn('이어서', 5, 'green', '마지막으로 보던 곳으로'), SP, btn('결과 보기', 6, 'gray', '좋음/별로 개수'),
@@ -77,7 +80,7 @@ for i, (pid, num, x, y, z, yaw, pitch, title, desc, star, surv) in enumerate(P):
     tp = f'tp @s {x} {y} {z}' + (f' {yaw} {pitch}' if yaw is not None else '')
     extra = []
     if surv: extra += [btn('서바이벌로', 7, 'red', '낙하 피해 확인용'), SP]
-    if pid in ('r3', 'r5'): extra += [btn('비 켜기', 9, 'blue', '/weather rain'), SP, btn('비 끄기', 12, 'gray', '/weather clear'), SP]
+    if pid in ('r3', 'r5', 'r12'): extra += [btn('비 켜기', 9, 'blue', '/weather rain'), SP, btn('비 끄기', 12, 'gray', '/weather clear'), SP]
     lines = [f'scoreboard players set @s bt_c {i + 1}', tp,
              'title @s times 5 60 15', 'title @s title ' + J({'text': m, 'color': 'gold' if star else 'white', 'bold': True}),
              'title @s subtitle ' + J({'text': title, 'color': 'yellow'}),
