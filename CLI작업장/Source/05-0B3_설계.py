@@ -151,7 +151,8 @@ for tag in ('05-0A2', '05-0A3'):
 FORB = ~ALLOW & ~DONE
 NW2 = noise((HH, WW), 18.0, rng)
 dforb = ndi.distance_transform_edt(~FORB)
-zf = dforb - (6 + 12*np.exp(0.8*NW2))
+# 여유 폭 8–44블록 + 짧은 노이즈(B1·B2 식 6+12·exp 는 노이즈가 낮은 구간에서 6칸 바닥에 붙어 곧게 이어짐 — 1차 실행 X3568에서 확인)
+zf = dforb - np.maximum(6, 8 + 36*ndtr(1.4*NW2) + 4*noise((HH, WW), 3.0, rng))
 ZM = (zf > 0) & ALLOW
 FADE = np.clip(zf/12, 0, 1).astype(np.float32)
 hardlk = E16 | core | struct6 | LMK
@@ -309,6 +310,11 @@ log('눈·높이눈', BIONUM['눈'], BIONUM['추운바이옴_3D전'], BIONUM['�
 # 4) 곧은 경계 굽히기(기존 다각형 변 포함, 물 바이옴과 맞닿은 해안선은 뺌) + 05-0B1b 짧은 곧은 경계 3곳 + 섬 정리
 CHB = CH.copy()
 CHX = ALc & ~keepb & (zfc > 0) & (ndi.distance_transform_edt(ALc) > 2)
+# 05-0B1b 칠한 칸 가장자리(바이옴만): B1b 여유 폭이 바닥에 붙어 곧은 끝(예 X2088–2152 Z3588)이 생긴 곳을 굽힐 수 있게
+B1BEDGE = (B1BR47 | ALLOW).reshape(HC, 4, WC, 4).any((1, 3)) & B1BR47.reshape(HC, 4, WC, 4).any((1, 3)) & REG3.reshape(HC, 4, WC, 4).all((1, 3)) & ~ALc \
+          & (ndi.distance_transform_edt(~ALc) <= 6) & ~keepb & landc      # B1b 묶음 칸(잠금 칸·허용 칸과 섞인 4칸 칸 포함, 바이옴만)
+CHX |= B1BEDGE
+MARGX = ALc & ~keepb & landc          # 여유 띠 안 작은 섬도 둘레 바이옴으로(바이옴만)
 def fin_of(T): return np.where(CHB, T, cur)
 watc = np.isin(cur, WATI) | ~landc
 OLDW = ndi.binary_dilation(watc, iterations=2)
@@ -338,7 +344,7 @@ def islands_fix(T, it=30):
                 if not len(vals): continue
                 Ts = T[s]
                 if not chb[cm].all():
-                    if CHX[s][cm].all():
+                    if (CHX[s] | MARGX[s])[cm].all():
                         chb[cm] = True; Ts[cm] = np.bincount(vals).argmax(); n_ += 1; continue
                     rr = ndi.binary_dilation(cm, iterations=6) & ~cm & chb & (Ts != cur[s]) & ~(np.isin(cur[s], CL) & ~snowcell[s])    # 추운 옛 바이옴으로는 되돌리지 않음
                     if rr.any(): Ts[rr] = cur[s][rr]; n_ += 1
@@ -347,26 +353,28 @@ def islands_fix(T, it=30):
         nfix += n_
         if n_ == 0: break
     return nfix
-def smooth_assign(band, amp=0.35, sig=2.5):
+def smooth_assign(band, amp=0.35, sig=2.5, warp=False):
     fin = fin_of(T); ks = np.unique(fin[band])
     if len(ks) < 2: return
-    F = np.stack([ndi.gaussian_filter((fin == k).astype(np.float32), sig) + amp*cnoise(3.0) for k in ks])
+    F = np.stack([ndi.gaussian_filter((fin == k).astype(np.float32), sig) + amp*(cwarp(2.5, 3.0) if warp else cnoise(3.0)) for k in ks])
     T[band] = ks[np.argmax(F, 0)][band]
     # 눈 칸은 눈 바이옴, 눈 없는 칸은 추운 바이옴 금지
     m2 = snowcell & band & (WL[T, np.clip(gmx+1, -64, 320)+64] != 2); T[m2] = snowy_for(m2)[m2]
 def bend(maxit):
-  BEND = []; prev = None
+  BEND = []; prev = None; nst = 0
   for it in range(maxit):
     fin = fin_of(T)
-    n0, l0, k0 = K.biome_lines(fin, ALc, 16, 0)
-    n1, l1, k1 = K.biome_lines(fin, ALc, 32, 1)
+    n0, l0, k0 = K.biome_lines(fin, ALc | B1BEDGE, 16, 0)       # 허용 칸과 05-0B1b 칸 사이 선도 잡도록(4차 실행에서 확인)
+    n1, l1, k1 = K.biome_lines(fin, ALc | B1BEDGE, 32, 1)
     kk = (k0 | k1) & ndi.binary_dilation(CHB | CHX, iterations=2) & ~OLDW
     BEND.append(dict(반복=it, 정확16=n0, 칸32=n1, 고칠수있는것=int(kk.sum())))
-    if not kk.any() or prev == (n0, n1, int(kk.sum())): break
-    prev = (n0, n1, int(kk.sum()))
+    if not kk.any(): break
+    stuck = prev == (n0, n1, int(kk.sum())); prev = (n0, n1, int(kk.sum()))
+    nst = nst + 1 if stuck else 0
+    if nst > 3: break
     band = ndi.binary_dilation(kk, iterations=5) & (CHB | CHX)
     T[band & ~CHB] = cur[band & ~CHB]; np.logical_or(CHB, band, out=CHB)
-    smooth_assign(band)
+    smooth_assign(band, amp=0.35 + 0.2*nst, warp=nst > 0)        # 같은 선이 남으면 더 센 비틀린 노이즈로(큰 단일 바이옴 사이 선은 약한 노이즈로 안 굽음)
     islands_fix(T)
   return BEND
 # 05-0B1b 짧은 곧은 경계(바이옴만, 블록 그대로): 05-0B1b 칠한 칸도 바이옴만 고칠 수 있게
@@ -415,11 +423,36 @@ for rep in range(4):
     nc_ = cold_fix(T, CHB); ni_ = islands_fix(T)
     BIONUM[f'마무리_{rep}'] = dict(높이눈=nc_, 섬=ni_)
     if nc_ == 0 and ni_ == 0: break
+# 작은 눈 바이옴 섬(눈 칸 묶음이 4칸 칸 49개 미만): 편집 칸 눈층을 녹여 둘레 바이옴으로(8차 검수 새 섬 323 중 눈 바이옴 약 190)
+SNI = {}
+for rep in range(3):
+    lab_sn, nsn = ndi.label(snowcell & ALc); szn = np.bincount(lab_sn.ravel()); szn[0] = 0
+    small_sc = (szn < 49)[lab_sn] & snowcell & CHB
+    smb = np.repeat(np.repeat(small_sc, 4, 0), 4, 1) & snow_left & EDIT & (CV0 == NI['snow'])
+    if not smb.any(): break
+    melt |= smb; snow_left &= ~smb
+    snowcell = snowcells(snow_left)
+    nc_ = cold_fix(T, CHB); ni_ = islands_fix(T)
+    SNI[rep] = dict(녹인블록=int(smb.sum()), 높이눈=nc_, 섬=ni_)
+BIONUM['작은눈섬_녹임'] = SNI
+# 눈밭 안 작은 구멍(눈 바닥 없는 4칸 칸이 눈 바이옴으로 둘러싸임): 편집 칸 흙 위에 눈층을 덮어 둘레 눈밭과 이음
+CL = coldlist()
+gap = np.isin(T, CL) & ~snowcell & CHB & landc
+labg, ngp = ndi.label(gap); szg = np.bincount(labg.ravel()); szg[0] = 0
+ringsnow = ndi.binary_dilation(snowcell, iterations=2)
+gap &= (szg < 49)[labg] & ringsnow
+gapb = np.repeat(np.repeat(gap, 4, 0), 4, 1)
+ADDSNOW = gapb & EDIT & (CV0 == AIRI) & isn(GI, ['grass_block', 'podzol', 'dirt', 'coarse_dirt', 'stone', 'gravel']) & ~trunk
+snowcell |= ADDSNOW.reshape(HC, 4, WC, 4).any((1, 3))
+BIONUM['눈구멍_눈층덮음'] = dict(칸4=int(gap.sum()), 블록=int(ADDSNOW.sum()))
 hc_, _ = MS.concentric(blk4(cur), blk4(fin_of(T)), land, REFB, masks=True); BIONUM['동심띠_최종'] = [(h['기준'], h['거리'], h['길이'], h['x']+WX0, h['z']+WZ0) for h in hc_]
 fin = fin_of(T)
 # 높이 눈: 3차원 추운 칸(눈 바닥 없음) 중 바이옴이 그대로인 칸도 다시 씀(기둥 전체를 따뜻한 바이옴으로)
 CL = coldlist()
 rewrite = cold3 & CHB & ~snowcell & ~np.isin(fin, CL) & (fin == cur)
+CHF = CHB & ~ALc                  # 허용 밖(05-0B1b 칸) 바이옴만 바꾸는 칸: 짧은 곧은 경계 3곳 띠 + 가장자리 굽힘
+assert not (CHF & ~(FBAND | B1BEDGE)).any()
+BALc = ALc | CHF
 BIO = np.where(CHB & ((fin != cur) | rewrite) & BALc, fin, -1).astype(np.int32)
 BIONUM['3D추운칸_다시씀'] = int(rewrite.sum())
 n0, l0, _ = K.biome_lines(fin, ALc, 16, 0); n1, l1, _ = K.biome_lines(fin, ALc, 32, 1)
@@ -709,6 +742,8 @@ for a, b in (('tall_grass', 'short_grass'), ('large_fern', 'fern'), ('sunflower'
     if a in CI and b in CI: newcov[(newcov == CI[a]) & blocked_up] = CI[b]
     elif a in CI: newcov[(newcov == CI[a]) & blocked_up] = cid(b)
 newcov[melt & (newcov == 0)] = 1
+newcov[ADDSNOW] = cid('snow')            # 눈밭 구멍 눈층
+snowcov = snowcov | ADDSNOW
 log('식물', json.dumps(gscl, ensure_ascii=False))
 # ---------------- 키 ----------------
 KEYS = []; KI = {}
@@ -716,7 +751,8 @@ def key(s):
     if s not in KI: KI[s] = len(KEYS); KEYS.append(s)
     return KI[s]
 force_nt = melt & isn(GI, ['grass_block', 'podzol', 'mycelium']) & (top == GI)
-chg_top = ((top != GI) | force_nt) & EDIT
+force_sn = ADDSNOW & isn(top, ['grass_block', 'podzol'])
+chg_top = ((top != GI) | force_nt | force_sn) & EDIT
 NT = np.full((HH, WW), -1, np.int32); NC = NT.copy(); NU = NT.copy()
 SKEY = {'grass_block': 'minecraft:grass_block[snowy=false]', 'podzol': 'minecraft:podzol[snowy=false]', 'mycelium': 'minecraft:mycelium[snowy=false]'}
 for t_ in np.unique(top[chg_top]):
