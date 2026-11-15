@@ -1,0 +1,73 @@
+{
+ "리전": {
+  "r.1.4.mca": {
+   "지금": "8de46a34d5400f9d617608fdae8ccee23c15b9e91b7caca947b69e4dd82e10ed",
+   "목록": "8de46a34d5400f9d617608fdae8ccee23c15b9e91b7caca947b69e4dd82e10ed",
+   "같음": true
+  },
+  "r.2.4.mca": {
+   "지금": "bd4aa1ab580fc40ccd359a77bdad4526cebc17997ab5143cf6dd4f33fcbf4a7b",
+   "목록": "bd4aa1ab580fc40ccd359a77bdad4526cebc17997ab5143cf6dd4f33fcbf4a7b",
+   "같음": true
+  },
+  "r.3.4.mca": {
+   "지금": "7efa9647d23f509ed10eec984077489c39dad4c161056d9736150aff42b4eeca",
+   "목록": "7efa9647d23f509ed10eec984077489c39dad4c161056d9736150aff42b4eeca",
+   "같음": true
+  },
+  "r.3.5.mca": {
+   "지금": "1ab6c5034287d75d0c272033c2a320c4d96d46fe01d2a70b947afc951c55df65",
+   "목록": "1ab6c5034287d75d0c272033c2a320c4d96d46fe01d2a70b947afc951c55df65",
+   "같음": true
+  },
+  "r.7.2.mca": {
+   "지금": "2bd6310882ff75a47f9b06c70881e2deee61f09af74abc6dd94050892380addf",
+   "목록": "2bd6310882ff75a47f9b06c70881e2deee61f09af74abc6dd94050892380addf",
+   "같음": true
+  },
+  "r.7.3.mca": {
+   "지금": "18fcc6fa39802957cacada7001a869037f9f8b117465bf7ddb40db12fb2cc79f",
+   "목록": "18fcc6fa39802957cacada7001a869037f9f8b117465bf7ddb40db12fb2cc79f",
+   "같음": true
+  },
+  "r.8.3.mca": {
+   "지금": "5b712241cc62b46f6bef2cda83b5c229ccb38ecc67625e4dbca370d7d96e24c4",
+   "목록": "5b712241cc62b46f6bef2cda83b5c229ccb38ecc67625e4dbca370d7d96e24c4",
+   "같음": true
+  },
+  "r.9.5.mca": {
+   "지금": "48a2cdccd89b9b1cbad5bd5ebf36e99f8bf79fd9c51fa18f04eb7bbe8925bfe7",
+   "목록": "48a2cdccd89b9b1cbad5bd5ebf36e99f8bf79fd9c51fa18f04eb7bbe8925bfe7",
+   "같음": true
+  },
+  "r.10.5.mca": {
+   "지금": "d02d9370069cdd954ecfae1d558c9eac34d7627c939ba3c710a30cf2f618d1e4",
+   "목록": "d02d9370069cdd954ecfae1d558c9eac34d7627c939ba3c710a30cf2f618d1e4",
+   "같음": true
+  },
+  "r.8.2.mca": {
+   "지금": "190294909ed440084849d4e40835bac48defa3d951afc54f38fe5a96bff21c36",
+   "목록": "190294909ed440084849d4e40835bac48defa3d951afc54f38fe5a96bff21c36",
+   "같음": true
+  },
+  "r.9.3.mca": {
+   "지금": "04d0bdbde0d36890d0fc08c3789cd57cfba35527a0e4eabc5488be2fdffa0c6e",
+   "목록": "a6d1f0154c0eb5f7e82f5643dbc3f687141e859d067d1251aea9e197470854ac",
+   "같음": false
+  }
+ },
+ "백업": {
+  "r.3.4.mca": true,
+  "r.3.5.mca": true,
+  "r.1.4.mca": true,
+  "r.2.4.mca": true,
+  "r.7.2.mca": true,
+  "r.8.2.mca": true,
+  "r.7.3.mca": true,
+  "r.8.3.mca": true,
+  "r.9.5.mca": true,
+  "r.10.5.mca": true
+ },
+ "통과": true,
+ "복사": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\백업\\05-0A결과"
+}
