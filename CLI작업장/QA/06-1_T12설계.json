@@ -1,0 +1,353 @@
+{
+ "설명": "높이눈칸 = 눈 바닥 없는 4칸 칸 중 지면 층 위(지면 최고+8 위) 어디든 기온 0.3 이하 바이옴이 있는 칸. 지면층추운칸 = 지면 층(지면 −4 ~ +8)에 추운 바이옴이 있는 칸(windswept·taiga 는 지면 Y112 아래라 비, 그대로 둠)",
+ "합계": {
+  "높이눈칸_전": 52222,
+  "높이눈칸_후": 0,
+  "지면층추운칸_전": 52391,
+  "지면층추운칸_후": 52358,
+  "snowy_slopes지면칸": 33,
+  "바뀐층칸": 3040501,
+  "바뀐4칸기둥": 52222,
+  "지면층최고Y_바뀐기둥_중앙값": 68
+ },
+ "리전": {
+  "r.0.0": {
+   "높이눈칸_전": 1152,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 1152,
+   "지면층추운칸_후": 1152,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 68851,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 68851
+   },
+   "바뀐바이옴_후": {
+    "minecraft:ocean": 39396,
+    "minecraft:forest": 20408,
+    "minecraft:plains": 3187,
+    "minecraft:pale_garden": 5860
+   }
+  },
+  "r.0.1": {
+   "높이눈칸_전": 6493,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 6493,
+   "지면층추운칸_후": 6492,
+   "snowy_slopes지면칸": 1,
+   "바뀐층칸": 383798,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 383737,
+    "minecraft:snowy_slopes": 61
+   },
+   "바뀐바이옴_후": {
+    "minecraft:ocean": 143490,
+    "minecraft:forest": 6874,
+    "minecraft:plains": 40107,
+    "minecraft:pale_garden": 193327
+   }
+  },
+  "r.0.2": {
+   "높이눈칸_전": 3530,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 3530,
+   "지면층추운칸_후": 3530,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 208494,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 208494
+   },
+   "바뀐바이옴_후": {
+    "minecraft:ocean": 70240,
+    "minecraft:forest": 20548,
+    "minecraft:pale_garden": 117706
+   }
+  },
+  "r.0.3": {
+   "높이눈칸_전": 5909,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 5909,
+   "지면층추운칸_후": 5909,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 343087,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 343087
+   },
+   "바뀐바이옴_후": {
+    "minecraft:ocean": 34612,
+    "minecraft:forest": 82258,
+    "minecraft:plains": 22865,
+    "minecraft:pale_garden": 203352
+   }
+  },
+  "r.1.0": {
+   "높이눈칸_전": 3002,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 3002,
+   "지면층추운칸_후": 2987,
+   "snowy_slopes지면칸": 15,
+   "바뀐층칸": 176043,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 175149,
+    "minecraft:snowy_slopes": 894
+   },
+   "바뀐바이옴_후": {
+    "minecraft:ocean": 50621,
+    "minecraft:forest": 4864,
+    "minecraft:pale_garden": 120558
+   }
+  },
+  "r.1.1": {
+   "높이눈칸_전": 242,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 242,
+   "지면층추운칸_후": 242,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 13611,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 13611
+   },
+   "바뀐바이옴_후": {
+    "minecraft:pale_garden": 13611
+   }
+  },
+  "r.1.2": {
+   "높이눈칸_전": 0,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 0,
+   "지면층추운칸_후": 0,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 0,
+   "바뀐바이옴_전": {},
+   "바뀐바이옴_후": {}
+  },
+  "r.1.3": {
+   "높이눈칸_전": 3566,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 3566,
+   "지면층추운칸_후": 3566,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 211918,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 211918
+   },
+   "바뀐바이옴_후": {
+    "minecraft:forest": 61555,
+    "minecraft:pale_garden": 150363
+   }
+  },
+  "r.1.4": {
+   "높이눈칸_전": 104,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 104,
+   "지면층추운칸_후": 104,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 6202,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 6202
+   },
+   "바뀐바이옴_후": {
+    "minecraft:forest": 6202
+   }
+  },
+  "r.2.0": {
+   "높이눈칸_전": 5976,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 5976,
+   "지면층추운칸_후": 5962,
+   "snowy_slopes지면칸": 14,
+   "바뀐층칸": 352980,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 352182,
+    "minecraft:snowy_slopes": 798
+   },
+   "바뀐바이옴_후": {
+    "minecraft:ocean": 136294,
+    "minecraft:plains": 13403,
+    "minecraft:pale_garden": 203283
+   }
+  },
+  "r.2.1": {
+   "높이눈칸_전": 3,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 3,
+   "지면층추운칸_후": 0,
+   "snowy_slopes지면칸": 3,
+   "바뀐층칸": 166,
+   "바뀐바이옴_전": {
+    "minecraft:snowy_slopes": 166
+   },
+   "바뀐바이옴_후": {
+    "minecraft:pale_garden": 166
+   }
+  },
+  "r.2.2": {
+   "높이눈칸_전": 0,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 0,
+   "지면층추운칸_후": 0,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 0,
+   "바뀐바이옴_전": {},
+   "바뀐바이옴_후": {}
+  },
+  "r.2.3": {
+   "높이눈칸_전": 3300,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 3300,
+   "지면층추운칸_후": 3300,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 190874,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 190874
+   },
+   "바뀐바이옴_후": {
+    "minecraft:forest": 51556,
+    "minecraft:pale_garden": 139318
+   }
+  },
+  "r.2.4": {
+   "높이눈칸_전": 4,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 4,
+   "지면층추운칸_후": 4,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 240,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 240
+   },
+   "바뀐바이옴_후": {
+    "minecraft:forest": 240
+   }
+  },
+  "r.2.5": {
+   "높이눈칸_전": 0,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 0,
+   "지면층추운칸_후": 0,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 0,
+   "바뀐바이옴_전": {},
+   "바뀐바이옴_후": {}
+  },
+  "r.2.6": {
+   "높이눈칸_전": 0,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 0,
+   "지면층추운칸_후": 0,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 0,
+   "바뀐바이옴_전": {},
+   "바뀐바이옴_후": {}
+  },
+  "r.2.7": {
+   "높이눈칸_전": 270,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 439,
+   "지면층추운칸_후": 439,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 15609,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 15609
+   },
+   "바뀐바이옴_후": {
+    "minecraft:forest": 473,
+    "minecraft:swamp": 7437,
+    "minecraft:meadow": 7699
+   }
+  },
+  "r.3.0": {
+   "높이눈칸_전": 3532,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 3532,
+   "지면층추운칸_후": 3532,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 207175,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 207175
+   },
+   "바뀐바이옴_후": {
+    "minecraft:ocean": 22365,
+    "minecraft:forest": 14068,
+    "minecraft:plains": 14405,
+    "minecraft:pale_garden": 156337
+   }
+  },
+  "r.3.1": {
+   "높이눈칸_전": 3272,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 3272,
+   "지면층추운칸_후": 3272,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 196673,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 184712,
+    "minecraft:taiga": 11961
+   },
+   "바뀐바이옴_후": {
+    "minecraft:ocean": 52043,
+    "minecraft:pale_garden": 95662,
+    "minecraft:badlands": 418,
+    "beartycoon:olive": 115,
+    "beartycoon:amber": 34078,
+    "beartycoon:maple": 7236,
+    "beartycoon:russet": 7121
+   }
+  },
+  "r.3.2": {
+   "높이눈칸_전": 3524,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 3524,
+   "지면층추운칸_후": 3524,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 206437,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 83665,
+    "minecraft:taiga": 122772
+   },
+   "바뀐바이옴_후": {
+    "minecraft:ocean": 2173,
+    "minecraft:pale_garden": 115202,
+    "minecraft:badlands": 8160,
+    "beartycoon:olive": 1269,
+    "beartycoon:copper": 14066,
+    "beartycoon:amber": 60533,
+    "beartycoon:russet": 5034
+   }
+  },
+  "r.3.3": {
+   "높이눈칸_전": 8277,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 8277,
+   "지면층추운칸_후": 8277,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 455016,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 378622,
+    "minecraft:taiga": 76394
+   },
+   "바뀐바이옴_후": {
+    "minecraft:forest": 75098,
+    "minecraft:pale_garden": 228578,
+    "minecraft:meadow": 24821,
+    "beartycoon:olive": 327,
+    "beartycoon:copper": 15145,
+    "beartycoon:amber": 28371,
+    "beartycoon:maple": 82676
+   }
+  },
+  "r.3.4": {
+   "높이눈칸_전": 66,
+   "높이눈칸_후": 0,
+   "지면층추운칸_전": 66,
+   "지면층추운칸_후": 66,
+   "snowy_slopes지면칸": 0,
+   "바뀐층칸": 3327,
+   "바뀐바이옴_전": {
+    "minecraft:windswept_hills": 3327
+   },
+   "바뀐바이옴_후": {
+    "minecraft:forest": 3327
+   }
+  }
+ }
+}
