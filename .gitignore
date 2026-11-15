@@ -40,3 +40,6 @@ CLI작업장/로그/*.log
 **/venv/**
 .claude/settings.local.json
 .claude/READONLY
+
+# 받은 월드 원본(나무 디자인 등)은 올리지 않음
+/input/나무디자인_*/
