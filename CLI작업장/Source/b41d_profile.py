@@ -86,6 +86,108 @@ def ok(m, flat_max=7):
     return (m['서끝보다아래'] >= 3 and 0.25 <= m['최저비율'] <= 0.5 and m['곧은비탈'] <= 0.25 and m['연속계단최대'] <= 4 and m['그밖'] == 0
             and m['바닥평평'] <= flat_max and (m['첫계단비율'] is None or m['첫계단비율'] >= 0.7) and m['서쪽한칸내림'] == 0)
 
+def dp_tops(n, Tw, Te, target, run_max=4, s_from=0):
+    """칸 윗면 차례를 동적 계획으로: 칸마다 오름 r ∈ {-0.5, 0, 0.5, 1}(1 = 계단, 정수 윗면에서 정수 윗면으로만, s_from 칸부터, 연속 run_max 까지),
+    내림은 바닥 전(가장 낮은 목표 칸 앞)에서만, 오름은 그 뒤에서만. 첫 칸 Tw, 끝 칸 Te. 비용 = Σ(윗면-목표)^2. 반환 tops 또는 None"""
+    imin = int(np.argmin(target))
+    lo = int(min(target.min(), Tw, Te)*2)-4; hi = int(max(Tw, Te)*2)+2
+    H = hi-lo+1; INF = 1e18
+    cost = np.full((n, H, run_max+1), INF); back = {}
+    c0 = int(Tw*2)-lo; cost[0, c0, 0] = (Tw-target[0])**2
+    for i in range(1, n):
+        moves = (-1, 0) if i <= imin else (0, 1, 2)
+        for c in range(H):
+            for rr in range(run_max+1):
+                v = cost[i-1, c, rr]
+                if v >= INF: continue
+                for m in moves:
+                    nc = c+m
+                    if not (0 <= nc < H): continue
+                    if m == 2:
+                        if (c+lo) % 2 or rr >= run_max or i < s_from: continue
+                        nr = rr+1
+                    else: nr = 0
+                    t = (nc+lo)/2
+                    w = v+(t-target[i])**2
+                    if w < cost[i, nc, nr]: cost[i, nc, nr] = w; back[(i, nc, nr)] = (c, rr)
+    ce = int(Te*2)-lo
+    rr = int(np.argmin(cost[n-1, ce]));
+    if cost[n-1, ce, rr] >= INF: return None
+    tops = [0.0]*n; c = ce
+    for i in range(n-1, 0, -1):
+        tops[i] = (c+lo)/2; c, rr = back[(i, c, rr)]
+    tops[0] = (c+lo)/2
+    return tops
+
+def reps_from_tops(tops):
+    """윗면 → 칸 표현. 한 칸 1 오름 = 계단(높은 쪽 s+), 1 내림 = 계단(높은 쪽 s-), 나머지 판/반블록"""
+    reps = []
+    for i, t in enumerate(tops):
+        p = tops[i-1] if i else t; q = tops[i+1] if i+1 < len(tops) else t
+        if t-p == 1: reps.append(('st', t, 1))
+        elif t-q == 1: reps.append(('st', t, -1))
+        else: reps.append(('u', t))
+    return reps
+
+def design2(N, Tw, Te, Fs=(0.25, 0.28, 0.31, 0.34, 0.37, 0.40), deps=(3.0, 3.5, 4.0), pws=(1.6, 2.0, 2.5), pes=(1.6, 1.8, 2.0, 2.3, 2.6), s_frac=0.7, flat_max=7):
+    n = int(round(N)); out = []
+    for F in Fs:
+        for dep in deps:
+            for pw in pws:
+                for pe in pes:
+                    h, s0, Hm = make_profile(n, Tw, Te, F, dep, pw, pe)
+                    tg = h(np.arange(n)+0.5)
+                    tops = dp_tops(n, Tw, Te, tg, s_from=int(math.ceil(s_frac*n))-1)
+                    if tops is None: continue
+                    reps = reps_from_tops(tops)
+                    if jumps(reps): continue
+                    m = metrics(reps, n)
+                    m['인자'] = (F, dep, pw, pe)
+                    if ok(m, flat_max):
+                        out.append((m['곧은비탈']*4+0.05*m['바닥평평']+0.3*abs(m['최저비율']-0.35)-0.5*(m['첫계단비율'] or 1), m))
+    out.sort(key=lambda t: t[0])
+    return out
+
+def make_profile2(N, Tw, Te, s0, dep, x1, sig1, pw=2.0):
+    """서쪽: 끝 Tw → 바닥 Hm=Tw-dep (거듭제곱 pw), 동쪽: 기울기가 바닥에서 0 → x1 칸에서 sig1 → 동끝에서 sig2 로 두 구간 직선 증가(곡률 두 단계).
+    sig2 는 동끝 높이 Te 를 맞추게 정함. 반환 h, sig2"""
+    Hm = Tw-dep; Le = N-s0; E = Te-Hm
+    if x1 >= Le: return None, None
+    sig2 = (E-sig1*x1/2-sig1*(Le-x1)/2)*2/(Le-x1)
+    def h(s):
+        s = np.asarray(s, float); x = s-s0
+        w = Hm+dep*np.clip((s0-s)/s0, 0, 1)**pw
+        x_ = np.clip(x, 0, Le)
+        e1 = sig1*x_**2/(2*x1)
+        xx = np.clip(x_-x1, 0, None); k2 = (sig2-sig1)/(Le-x1)
+        e2 = sig1*x1/2+sig1*xx+k2*xx**2/2
+        return np.where(s <= s0, w, Hm+np.where(x_ <= x1, e1, e2))
+    return h, sig2
+
+def design3(N, Tw, Te, s_frac=0.7, flat_max=7, Fs=(0.26, 0.28, 0.30, 0.33, 0.36, 0.40, 0.44), deps=(3.0, 3.5, 4.0, 4.5, 5.0), pws=(1.6, 2.0, 2.5),
+            x1s=(5, 7, 9, 12, 15, 19), sig1s=(0.2, 0.3, 0.4, 0.5, 0.6)):
+    n = int(round(N)); out = []
+    for F in Fs:
+        s0 = F*n
+        for dep in deps:
+            for pw in pws:
+                for x1 in x1s:
+                    for sig1 in sig1s:
+                        h, sig2 = make_profile2(n, Tw, Te, s0, dep, x1, sig1, pw)
+                        if h is None or sig2 < sig1 or sig2 > 1.3: continue
+                        tg = h(np.arange(n)+0.5)
+                        tops = dp_tops(n, Tw, Te, tg, s_from=int(math.ceil(s_frac*n))-1)
+                        if tops is None: continue
+                        reps = reps_from_tops(tops)
+                        if jumps(reps): continue
+                        m = metrics(reps, n)
+                        m['인자'] = dict(F=F, 깊이=dep, 서지수=pw, x1=x1, 기울기1=sig1, 끝기울기=round(sig2, 3))
+                        m['평평최장'] = max(len(r) for r in m['code'].replace('h', ' ').replace('d', ' ').replace('S', ' ').split()) if '-' in m['code'] else 0
+                        if ok(m, flat_max) and m['평평최장'] <= flat_max:
+                            out.append((m['곧은비탈']*4+0.05*m['바닥평평']+0.3*abs(m['최저비율']-0.35)-0.5*(m['첫계단비율'] or 1), m))
+    out.sort(key=lambda t: t[0])
+    return out
+
 def design(N, Tw, Te, grid=None):
     """칸 수 n=round(N) 직선. 조건 맞는 (F,depth,pw,pe) 중 곧은 비탈 낮고 첫 계단 늦은 것"""
     n = int(round(N)); best = None; allr = []
