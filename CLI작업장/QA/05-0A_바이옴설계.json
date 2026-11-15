@@ -1,0 +1,429 @@
+{
+ "이름": [
+  "?",
+  "ocean",
+  "windswept_hills",
+  "pale_garden",
+  "forest",
+  "plains",
+  "taiga",
+  "olive",
+  "snowy_plains",
+  "frozen_peaks",
+  "snowy_taiga",
+  "copper",
+  "amber",
+  "russet",
+  "maple",
+  "frozen_river",
+  "old_lakebed",
+  "desert",
+  "swamp",
+  "beach",
+  "cherry_grove",
+  "warm_ocean",
+  "sparse_jungle",
+  "meadow",
+  "sunflower_plains",
+  "dark_forest",
+  "flower_forest",
+  "badlands",
+  "grove",
+  "snowy_slopes",
+  "stony_shore",
+  "savanna",
+  "stony_peaks",
+  "wooded_badlands",
+  "cold_ocean"
+ ],
+ "지역별": {
+  "화산": {
+   "전": {
+    "pale_garden": 100.0
+   },
+   "후": {
+    "pale_garden": 81.3,
+    "badlands": 14.9,
+    "snowy_slopes": 3.8
+   },
+   "바뀐칸비율": 18.7
+  },
+  "엘프": {
+   "전": {
+    "forest": 100.0
+   },
+   "후": {
+    "dark_forest": 81.4,
+    "forest": 16.8,
+    "flower_forest": 1.8
+   },
+   "바뀐칸비율": 83.2
+  },
+  "황혼": {
+   "전": {
+    "maple": 25.1,
+    "copper": 20.2,
+    "amber": 17.3,
+    "russet": 14.4,
+    "olive": 9.4,
+    "taiga": 8.2,
+    "old_lakebed": 3.2,
+    "snowy_taiga": 1.2,
+    "snowy_plains": 0.9
+   },
+   "후": {
+    "maple": 23.8,
+    "russet": 22.8,
+    "olive": 16.6,
+    "amber": 16.4,
+    "copper": 7.8,
+    "taiga": 4.9,
+    "snowy_plains": 3.0,
+    "snowy_taiga": 2.3,
+    "old_lakebed": 1.9,
+    "meadow": 0.5
+   },
+   "바뀐칸비율": 76.1
+  },
+  "툰드라": {
+   "전": {
+    "snowy_plains": 59.2,
+    "frozen_peaks": 21.3,
+    "snowy_taiga": 11.6,
+    "windswept_hills": 4.4,
+    "taiga": 3.6
+   },
+   "후": {
+    "snowy_plains": 72.0,
+    "snowy_slopes": 14.2,
+    "frozen_peaks": 9.2,
+    "snowy_taiga": 3.0,
+    "taiga": 1.2
+   },
+   "바뀐칸비율": 32.6
+  },
+  "바람": {
+   "전": {
+    "forest": 94.6,
+    "windswept_hills": 3.3,
+    "snowy_plains": 1.0
+   },
+   "후": {
+    "meadow": 55.6,
+    "forest": 38.9,
+    "snowy_plains": 2.9,
+    "windswept_hills": 2.2
+   },
+   "바뀐칸비율": 59.8
+  },
+  "로비": {
+   "전": {
+    "plains": 99.8
+   },
+   "후": {
+    "meadow": 67.8,
+    "plains": 30.3,
+    "sunflower_plains": 1.7
+   },
+   "바뀐칸비율": 69.6
+  },
+  "사막": {
+   "전": {
+    "desert": 100.0
+   },
+   "후": {
+    "desert": 80.1,
+    "badlands": 19.9
+   },
+   "바뀐칸비율": 19.9
+  },
+  "쌍둥이산": {
+   "전": {
+    "windswept_hills": 41.4,
+    "forest": 30.3,
+    "swamp": 27.6,
+    "cherry_grove": 0.7
+   },
+   "후": {
+    "meadow": 54.1,
+    "swamp": 25.5,
+    "forest": 9.1,
+    "stony_peaks": 8.0,
+    "windswept_hills": 2.0,
+    "cherry_grove": 1.3
+   },
+   "바뀐칸비율": 64.4
+  },
+  "늪·마술학원": {
+   "전": {
+    "swamp": 100.0
+   },
+   "후": {
+    "swamp": 100.0
+   },
+   "바뀐칸비율": 0.0
+  },
+  "섬 버려진 섬": {
+   "전": {
+    "sparse_jungle": 100.0
+   },
+   "후": {
+    "plains": 100.0
+   },
+   "바뀐칸비율": 100.0
+  },
+  "섬 아칼라": {
+   "전": {
+    "sparse_jungle": 100.0
+   },
+   "후": {
+    "sparse_jungle": 100.0
+   },
+   "바뀐칸비율": 0.0
+  },
+  "섬 멜레멜레": {
+   "전": {
+    "sparse_jungle": 100.0
+   },
+   "후": {
+    "meadow": 100.0
+   },
+   "바뀐칸비율": 100.0
+  },
+  "섬 포니": {
+   "전": {
+    "plains": 100.0
+   },
+   "후": {
+    "wooded_badlands": 99.1,
+    "plains": 0.9
+   },
+   "바뀐칸비율": 99.1
+  },
+  "접경 W1": {
+   "전": {
+    "forest": 65.7,
+    "windswept_hills": 19.2,
+    "pale_garden": 9.4,
+    "plains": 5.3
+   },
+   "후": {
+    "forest": 65.7,
+    "windswept_hills": 19.1,
+    "pale_garden": 9.4,
+    "plains": 5.3
+   },
+   "바뀐칸비율": 0.6
+  },
+  "접경 W2": {
+   "전": {
+    "taiga": 38.4,
+    "snowy_taiga": 31.6,
+    "russet": 7.4,
+    "maple": 4.9,
+    "copper": 4.7,
+    "windswept_hills": 4.5,
+    "snowy_plains": 3.9,
+    "olive": 2.9,
+    "amber": 1.3
+   },
+   "후": {
+    "taiga": 51.8,
+    "snowy_taiga": 17.0,
+    "russet": 9.2,
+    "copper": 7.0,
+    "snowy_plains": 5.8,
+    "windswept_hills": 4.5,
+    "maple": 2.1,
+    "olive": 1.1,
+    "meadow": 0.7
+   },
+   "바뀐칸비율": 37.6
+  },
+  "접경 W3": {
+   "전": {
+    "snowy_plains": 36.0,
+    "windswept_hills": 17.7,
+    "snowy_taiga": 13.7,
+    "forest": 13.3,
+    "frozen_peaks": 8.9,
+    "taiga": 8.4,
+    "plains": 2.0
+   },
+   "후": {
+    "snowy_plains": 35.1,
+    "forest": 13.1,
+    "snowy_taiga": 11.6,
+    "windswept_hills": 11.3,
+    "taiga": 10.2,
+    "frozen_peaks": 8.9,
+    "plains": 6.4,
+    "snowy_slopes": 3.0
+   },
+   "바뀐칸비율": 17.4
+  },
+  "접경 W4": {
+   "전": {
+    "forest": 71.5,
+    "plains": 28.5
+   },
+   "후": {
+    "forest": 71.5,
+    "plains": 28.5
+   },
+   "바뀐칸비율": 0.0
+  },
+  "접경 W5": {
+   "전": {
+    "plains": 97.2,
+    "windswept_hills": 2.8
+   },
+   "후": {
+    "plains": 97.1,
+    "windswept_hills": 2.8
+   },
+   "바뀐칸비율": 0.0
+  },
+  "접경 W6": {
+   "전": {
+    "plains": 74.1,
+    "desert": 23.5,
+    "forest": 1.7
+   },
+   "후": {
+    "plains": 74.4,
+    "savanna": 16.0,
+    "desert": 7.3,
+    "forest": 1.7
+   },
+   "바뀐칸비율": 16.4
+  },
+  "접경 W7": {
+   "전": {
+    "swamp": 55.8,
+    "forest": 42.0,
+    "plains": 2.1
+   },
+   "후": {
+    "swamp": 55.9,
+    "forest": 42.0,
+    "plains": 2.1
+   },
+   "바뀐칸비율": 0.1
+  },
+  "접경 W8": {
+   "전": {
+    "desert": 38.7,
+    "plains": 29.0,
+    "snowy_taiga": 11.5,
+    "forest": 10.6,
+    "windswept_hills": 9.8
+   },
+   "후": {
+    "plains": 29.0,
+    "savanna": 24.8,
+    "forest": 21.1,
+    "desert": 14.1,
+    "windswept_hills": 10.3,
+    "taiga": 0.7
+   },
+   "바뀐칸비율": 37.2
+  },
+  "접경 W9": {
+   "전": {
+    "plains": 94.9,
+    "desert": 4.2
+   },
+   "후": {
+    "plains": 95.2,
+    "desert": 3.6
+   },
+   "바뀐칸비율": 0.5
+  },
+  "접경 W10": {
+   "전": {
+    "swamp": 69.6,
+    "forest": 18.4,
+    "plains": 11.9
+   },
+   "후": {
+    "swamp": 69.6,
+    "forest": 18.4,
+    "plains": 11.9
+   },
+   "바뀐칸비율": 0.0
+  },
+  "접경 W11": {
+   "전": {
+    "plains": 27.1,
+    "forest": 15.4,
+    "windswept_hills": 7.4,
+    "amber": 6.7,
+    "copper": 5.8,
+    "snowy_plains": 5.2,
+    "snowy_taiga": 5.1,
+    "desert": 4.7,
+    "pale_garden": 4.6,
+    "taiga": 4.2,
+    "swamp": 4.1,
+    "frozen_peaks": 3.6,
+    "russet": 2.4,
+    "maple": 2.1,
+    "olive": 1.8
+   },
+   "후": {
+    "plains": 28.0,
+    "forest": 18.3,
+    "windswept_hills": 7.1,
+    "snowy_plains": 5.2,
+    "taiga": 5.0,
+    "amber": 4.9,
+    "desert": 4.7,
+    "pale_garden": 4.6,
+    "maple": 4.5,
+    "copper": 4.4,
+    "swamp": 4.1,
+    "russet": 3.6,
+    "frozen_peaks": 3.2,
+    "snowy_taiga": 1.3,
+    "olive": 0.5
+   },
+   "바뀐칸비율": 20.8
+  }
+ },
+ "바뀐칸": 478786,
+ "날씨_전": {
+  "눈바닥_비": 157116,
+  "눈바닥_경계": 8201,
+  "드러난땅_눈_툰드라밖": 636484,
+  "드러난땅_눈_툰드라본체": 275469,
+  "드러난땅_눈_설산풍경밖": 320065,
+  "바다얼음": 258481
+ },
+ "날씨_후": {
+  "눈바닥_비": 1,
+  "눈바닥_경계": 0,
+  "드러난땅_눈_툰드라밖": 264661,
+  "드러난땅_눈_툰드라본체": 312049,
+  "드러난땅_눈_설산풍경밖": 26401,
+  "바다얼음": 27
+ },
+ "녹일눈_블록": 23365,
+ "바이옴직선64_전": 98,
+ "바이옴직선64_후": 79,
+ "새직선64": 1,
+ "새직선목록": [
+  {
+   "축": "가로",
+   "길이": 64,
+   "x": 2456,
+   "z": 996,
+   "x1": 2520,
+   "z1": 1000
+  }
+ ],
+ "섬28_전": 5355,
+ "섬28_후": 591,
+ "새섬28": 0,
+ "새섬목록": []
+}
