@@ -7,6 +7,7 @@ W = os.path.join(os.environ['APPDATA'], '.minecraft', 'saves', 'BearTycoon_W07_ì
 pts = json.load(open(os.path.join(D, 'tour_points.json'), encoding='utf-8'))
 v = {}
 p = os.path.join(W, 'data', 'scoreboard.dat')
+if not os.path.exists(p): p = os.path.join(W, 'data', 'minecraft', 'scoreboard.dat')
 if os.path.exists(p):
     _, r = io.parse(gzip.decompress(open(p, 'rb').read()))
     def find(o):
