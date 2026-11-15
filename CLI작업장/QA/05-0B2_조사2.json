@@ -1,0 +1,178 @@
+{
+ "북쪽눈산": {
+  "칸": 427061,
+  "바닥": {
+   "grass_block": 42.34,
+   "stone": 26.93,
+   "coarse_dirt": 12.46,
+   "podzol": 6.66,
+   "andesite": 5.28,
+   "gravel": 4.76,
+   "cobblestone": 0.72,
+   "smooth_basalt": 0.48,
+   "blackstone": 0.16,
+   "basalt": 0.12,
+   "calcite": 0.07,
+   "dark_oak_slab": 0.01
+  },
+  "덮개": {
+   "air": 83.68,
+   "snow": 7.6,
+   "short_grass": 5.62,
+   "fern": 2.32,
+   "spruce_leaves": 0.48,
+   "spruce_log": 0.28,
+   "iron_bars": 0.02
+  },
+  "바이옴": {
+   "pale_garden": 99.87,
+   "windswept_hills": 0.12,
+   "ocean": 0.02
+  },
+  "chg9비율": 0.818,
+  "core비율": 0.056,
+  "높이": [
+   56,
+   65,
+   81,
+   104,
+   140
+  ]
+ },
+ "aux키": {
+  "range": 0,
+  "range_zone": 0,
+  "ne_shoulder": 0,
+  "ice": 0,
+  "road": 0,
+  "path": 0,
+  "path_trail": 0,
+  "path_s1": 0,
+  "path_s2": 0,
+  "ledge_face": 0,
+  "ledges": 0,
+  "lake": 0,
+  "cave": 0,
+  "cave_wall": 0,
+  "icewall": 0,
+  "faceband": 0,
+  "coastband": 932046
+ },
+ "pres키": {
+  "preserve": 1522836,
+  "m0": 507061,
+  "m1": 197616,
+  "m2": 0,
+  "m3": 77854,
+  "m4": 0,
+  "m5": 0,
+  "m6": 0,
+  "m7": 0,
+  "m8": 0,
+  "m9": 62081,
+  "m10": 0,
+  "m11": 0,
+  "m12": 0
+ },
+ "눈": {
+  "칸": 32555,
+  "덩어리": 2147,
+  "큰것": [
+   14322,
+   3364,
+   1519,
+   826,
+   591,
+   427,
+   405,
+   364,
+   306,
+   208
+  ],
+  "칸_784미만덩어리": 12524
+ },
+ "눈_지역": {
+  "연결지대(미지정)": 3,
+  "화산": 32520,
+  "접경 W11": 32
+ },
+ "눈아래바닥": {
+  "grass_block": 52.39,
+  "coarse_dirt": 19.49,
+  "stone": 11.35,
+  "andesite": 6.17,
+  "gravel": 5.71,
+  "podzol": 3.96,
+  "cobblestone": 0.93
+ },
+ "화산밖거리0-8": {
+  "basalt": 63.56,
+  "gravel": 19.66,
+  "grass_block": 6.51,
+  "coarse_dirt": 4.58,
+  "stone": 3.83,
+  "podzol": 0.89,
+  "andesite": 0.64,
+  "dirt_path": 0.28
+ },
+ "화산밖거리8-30": {
+  "basalt": 38.09,
+  "grass_block": 27.81,
+  "gravel": 16.42,
+  "coarse_dirt": 12.28,
+  "andesite": 3.47,
+  "podzol": 0.78,
+  "stone": 0.73,
+  "dirt_path": 0.24
+ },
+ "화산밖거리30-80": {
+  "grass_block": 34.05,
+  "gravel": 23.12,
+  "basalt": 18.55,
+  "coarse_dirt": 12.84,
+  "podzol": 6.2,
+  "andesite": 4.42,
+  "stone": 0.38,
+  "dirt_path": 0.25
+ },
+ "화산밖거리80-200": {
+  "grass_block": 46.3,
+  "podzol": 23.77,
+  "gravel": 11.38,
+  "coarse_dirt": 10.1,
+  "basalt": 4.52,
+  "andesite": 3.21,
+  "sand": 0.32,
+  "dirt_path": 0.31
+ },
+ "화산안거리0-8": {
+  "stone": 85.96,
+  "grass_block": 5.03,
+  "smooth_basalt": 3.74,
+  "coarse_dirt": 1.42,
+  "basalt": 1.4,
+  "podzol": 0.84,
+  "andesite": 0.53,
+  "gravel": 0.43
+ },
+ "화산안거리8-30": {
+  "stone": 84.78,
+  "grass_block": 7.22,
+  "smooth_basalt": 2.6,
+  "coarse_dirt": 1.97,
+  "podzol": 1.16,
+  "andesite": 0.89,
+  "gravel": 0.78,
+  "dirt_path": 0.22
+ },
+ "화산안거리30-80": {
+  "stone": 78.38,
+  "grass_block": 12.18,
+  "coarse_dirt": 4.11,
+  "podzol": 2.09,
+  "smooth_basalt": 1.29,
+  "andesite": 0.65,
+  "gravel": 0.58,
+  "blackstone": 0.32
+ }
+}
