@@ -17,6 +17,7 @@ P = [
  ('r12', '산5', 2221, 115, 3767, 81, 10, '쌍둥이산 동쪽 하늘 (눈 오던 자리)', '[비 켜기]를 누르고 이 높이에서 눈 대신 비가 오는지. 아래 숲·초원 풀색', 1, 0),
  ('r13', '산6', 2150, 76, 3640, 346, 10, '옛 눈 판 위쪽 변 자리', '예전 네모 판의 곧은 변이 풀색 경계로 보이지 않는지', 0, 0),
  ('r14', '산7', 2040, 140, 3850, 90, 10, '옛 눈 판 위에서', '초원(연두)·숲(초록) 경계가 굽어 있는지, 서쪽 확정 구역과 이어지는지', 0, 0),
+ ('r15', '화3b', 1518, 70, 982, 90, 10, '악지 안쪽 (좌표 다시 잡음)', '앞의 화3 좌표는 악지 밖(재 덮인 풀밭)이라 비가 왔음. 여기는 악지 한가운데 — [비 켜기]를 눌러도 비가 안 오는지, 갈색 풀', 1, 0),
 ]
 ALL = list(range(len(P))); STAR = [i for i, p in enumerate(P) if p[9]]
 NS = 'bt_tour'
@@ -35,14 +36,14 @@ SP = {'text': ' '}
 MENU = J([{'text': '\n━━ 확인 투어 4 (05-0B2 화산·북서 해안 + 쌍둥이산 동쪽 눈) ━━\n', 'color': 'gold', 'bold': True},
           btn(f'★ {len(STAR)}곳만', 11, 'yellow', '결정이 필요한 곳만 (약 10분)'), SP,
           btn(f'전체 {len(ALL)}곳', 10, 'aqua', '모든 확인 지점 (약 20분)'), SP,
-          btn('이어서', 5, 'green', '마지막으로 보던 곳으로'), SP, btn('결과 보기', 6, 'gray', '좋음/별로 개수'),
+          btn('이어서', 5, 'green', '마지막으로 보던 곳으로'), SP, btn('화3b 악지 다시', 14, 'gold', '악지 한가운데로 바로 이동'), SP, btn('결과 보기', 6, 'gray', '좋음/별로 개수'),
           {'text': '\n버튼이 안 보이면 채팅에 /trigger bt_t set 11 (★만) 또는 10 (전체)', 'color': 'gray'}])
 w('load.mcfunction', ['scoreboard objectives add bt_t trigger', 'scoreboard objectives add bt_i dummy', 'scoreboard objectives add bt_m dummy',
                       'scoreboard objectives add bt_c dummy', 'scoreboard objectives add bt_v dummy', 'scoreboard objectives add bt_n dummy',
                       f'scoreboard players set #all bt_n {len(ALL)}', f'scoreboard players set #star bt_n {len(STAR)}'])
 w('tick.mcfunction', ['scoreboard players enable @a bt_t', f'execute as @a[scores={{bt_t=1..}}] run function {NS}:act',
-                      f'execute as @a[tag=!bt_seen4] run function {NS}:hello'])
-w('hello.mcfunction', ['tag @s add bt_seen4', f'tellraw @s {MENU}'])
+                      f'execute as @a[tag=!bt_seen4b] run function {NS}:hello'])
+w('hello.mcfunction', ['tag @s add bt_seen4b', f'tellraw @s {MENU}'])
 w('menu.mcfunction', [f'tellraw @s {MENU}'])
 w('act.mcfunction', [f'execute if score @s bt_t matches 10 run function {NS}:start_all', f'execute if score @s bt_t matches 11 run function {NS}:start_star',
                      f'execute if score @s bt_t matches 1 run function {NS}:next', f'execute if score @s bt_t matches 2 run function {NS}:prev',
@@ -50,8 +51,9 @@ w('act.mcfunction', [f'execute if score @s bt_t matches 10 run function {NS}:sta
                      f'execute if score @s bt_t matches 5 run function {NS}:show', f'execute if score @s bt_t matches 6 run function {NS}:result',
                      'execute if score @s bt_t matches 7 run gamemode survival @s', 'execute if score @s bt_t matches 8 run gamemode creative @s',
                      'execute if score @s bt_t matches 9 run weather rain', 'execute if score @s bt_t matches 12 run weather clear',
-                     f'execute if score @s bt_t matches 13 run function {NS}:menu', 'scoreboard players set @s bt_t 0'])
+                     f'execute if score @s bt_t matches 13 run function {NS}:menu', f'execute if score @s bt_t matches 14 run function {NS}:start_r15', 'scoreboard players set @s bt_t 0'])
 w('start_all.mcfunction', ['scoreboard players set @s bt_m 1', 'scoreboard players set @s bt_i 1', 'gamemode creative @s', 'time set day', f'function {NS}:show'])
+w('start_r15.mcfunction', ['scoreboard players set @s bt_m 1', 'scoreboard players set @s bt_i 15', 'gamemode creative @s', 'time set day', f'function {NS}:show'])
 w('start_star.mcfunction', ['scoreboard players set @s bt_m 2', 'scoreboard players set @s bt_i 1', 'gamemode creative @s', 'time set day', f'function {NS}:show'])
 w('next.mcfunction', ['scoreboard players add @s bt_i 1',
                       f'execute if score @s bt_m matches 1 if score @s bt_i > #all bt_n run return run function {NS}:done',
@@ -80,7 +82,7 @@ for i, (pid, num, x, y, z, yaw, pitch, title, desc, star, surv) in enumerate(P):
     tp = f'tp @s {x} {y} {z}' + (f' {yaw} {pitch}' if yaw is not None else '')
     extra = []
     if surv: extra += [btn('서바이벌로', 7, 'red', '낙하 피해 확인용'), SP]
-    if pid in ('r3', 'r5', 'r12'): extra += [btn('비 켜기', 9, 'blue', '/weather rain'), SP, btn('비 끄기', 12, 'gray', '/weather clear'), SP]
+    if pid in ('r3', 'r5', 'r12', 'r15'): extra += [btn('비 켜기', 9, 'blue', '/weather rain'), SP, btn('비 끄기', 12, 'gray', '/weather clear'), SP]
     lines = [f'scoreboard players set @s bt_c {i + 1}', tp,
              'title @s times 5 60 15', 'title @s title ' + J({'text': m, 'color': 'gold' if star else 'white', 'bold': True}),
              'title @s subtitle ' + J({'text': title, 'color': 'yellow'}),
