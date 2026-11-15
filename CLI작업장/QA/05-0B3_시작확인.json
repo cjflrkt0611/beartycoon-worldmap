@@ -1,0 +1,293 @@
+{
+ "시각": "2026-11-15 22:32:42",
+ "허용리전": [
+  "r.4.1",
+  "r.4.2",
+  "r.4.3",
+  "r.4.4",
+  "r.4.5",
+  "r.4.6",
+  "r.4.7",
+  "r.5.1",
+  "r.5.2",
+  "r.5.3",
+  "r.5.4",
+  "r.5.5",
+  "r.5.6",
+  "r.5.7",
+  "r.6.1",
+  "r.6.2",
+  "r.6.3",
+  "r.6.4",
+  "r.6.5",
+  "r.6.6",
+  "r.6.7",
+  "r.7.3",
+  "r.7.4",
+  "r.7.5",
+  "r.7.6",
+  "r.3.0",
+  "r.3.1",
+  "r.3.2",
+  "r.3.3",
+  "r.3.4",
+  "r.3.5",
+  "r.3.6",
+  "r.3.7",
+  "r.3.8",
+  "r.3.9"
+ ],
+ "B3리전": [
+  "r.4.1",
+  "r.4.2",
+  "r.4.3",
+  "r.4.4",
+  "r.4.5",
+  "r.4.6",
+  "r.4.7",
+  "r.5.1",
+  "r.5.2",
+  "r.5.3",
+  "r.5.4",
+  "r.5.5",
+  "r.5.6",
+  "r.5.7",
+  "r.6.1",
+  "r.6.2",
+  "r.6.3",
+  "r.6.4",
+  "r.6.5",
+  "r.6.6",
+  "r.6.7",
+  "r.7.3",
+  "r.7.4",
+  "r.7.5",
+  "r.7.6"
+ ],
+ "마스크리전": [
+  "r.3.0",
+  "r.3.1",
+  "r.3.2",
+  "r.3.3",
+  "r.3.4",
+  "r.3.5",
+  "r.3.6",
+  "r.3.7",
+  "r.3.8",
+  "r.3.9"
+ ],
+ "리전": {
+  "r.4.1.mca": {
+   "지금": "ef90047d6b142301b2184ae8699f2936dca9e6ee91b783b60665624f298f7048",
+   "목록": "ef90047d6b142301b2184ae8699f2936dca9e6ee91b783b60665624f298f7048",
+   "같음": true,
+   "백업해시": "ef90047d6b142301b2184ae8699f2936dca9e6ee91b783b60665624f298f7048"
+  },
+  "r.4.2.mca": {
+   "지금": "f273c658d0155a0a63bd7d3ae36a187cae69b656fa346574a746ef029fae2730",
+   "목록": "f273c658d0155a0a63bd7d3ae36a187cae69b656fa346574a746ef029fae2730",
+   "같음": true,
+   "백업해시": "f273c658d0155a0a63bd7d3ae36a187cae69b656fa346574a746ef029fae2730"
+  },
+  "r.4.3.mca": {
+   "지금": "209dfe408e771e5d9762d937968b10b1a4de977ce64c0ca191fc6adf6bac2722",
+   "목록": "209dfe408e771e5d9762d937968b10b1a4de977ce64c0ca191fc6adf6bac2722",
+   "같음": true,
+   "백업해시": "209dfe408e771e5d9762d937968b10b1a4de977ce64c0ca191fc6adf6bac2722"
+  },
+  "r.4.4.mca": {
+   "지금": "293906418ee2b43c7c5be32a4c43f57375961d1b08ff4b45e5d915b2c26e4abe",
+   "목록": "293906418ee2b43c7c5be32a4c43f57375961d1b08ff4b45e5d915b2c26e4abe",
+   "같음": true,
+   "백업해시": "293906418ee2b43c7c5be32a4c43f57375961d1b08ff4b45e5d915b2c26e4abe"
+  },
+  "r.4.5.mca": {
+   "지금": "700a83614b17417cd7f1ee1c36626357169ac1a567b39f90d29d8422c2ad4080",
+   "목록": "700a83614b17417cd7f1ee1c36626357169ac1a567b39f90d29d8422c2ad4080",
+   "같음": true,
+   "백업해시": "700a83614b17417cd7f1ee1c36626357169ac1a567b39f90d29d8422c2ad4080"
+  },
+  "r.4.6.mca": {
+   "지금": "380d18ccdecf638bbd45d6f0df668bbfdcd19373ebbab36f8cfe5741bfbd934d",
+   "목록": "380d18ccdecf638bbd45d6f0df668bbfdcd19373ebbab36f8cfe5741bfbd934d",
+   "같음": true,
+   "백업해시": "380d18ccdecf638bbd45d6f0df668bbfdcd19373ebbab36f8cfe5741bfbd934d"
+  },
+  "r.4.7.mca": {
+   "지금": "c3fae8b80434a7637fface0fa0755b70602ebe171c2ff6b88b0fb9d561954df8",
+   "목록": "c3fae8b80434a7637fface0fa0755b70602ebe171c2ff6b88b0fb9d561954df8",
+   "같음": true,
+   "백업해시": "c3fae8b80434a7637fface0fa0755b70602ebe171c2ff6b88b0fb9d561954df8"
+  },
+  "r.5.1.mca": {
+   "지금": "e9d7a78db2d0303a2ceed556731af73f371742f37943eee627a0c0cf273be4da",
+   "목록": "e9d7a78db2d0303a2ceed556731af73f371742f37943eee627a0c0cf273be4da",
+   "같음": true,
+   "백업해시": "e9d7a78db2d0303a2ceed556731af73f371742f37943eee627a0c0cf273be4da"
+  },
+  "r.5.2.mca": {
+   "지금": "a9418bcf240aeacf980999435c783b927c7e9a0346c0779e315a33d5ab2ca3c2",
+   "목록": "a9418bcf240aeacf980999435c783b927c7e9a0346c0779e315a33d5ab2ca3c2",
+   "같음": true,
+   "백업해시": "a9418bcf240aeacf980999435c783b927c7e9a0346c0779e315a33d5ab2ca3c2"
+  },
+  "r.5.3.mca": {
+   "지금": "470e31baa807293ac4837cbe963b9e27be4ba6765d4763fc3de1fcd20c2b519e",
+   "목록": "470e31baa807293ac4837cbe963b9e27be4ba6765d4763fc3de1fcd20c2b519e",
+   "같음": true,
+   "백업해시": "470e31baa807293ac4837cbe963b9e27be4ba6765d4763fc3de1fcd20c2b519e"
+  },
+  "r.5.4.mca": {
+   "지금": "c621d7c7d353a0901a10a842abedc2038f519bf8ea25bcb949bec25b240c5b17",
+   "목록": "c621d7c7d353a0901a10a842abedc2038f519bf8ea25bcb949bec25b240c5b17",
+   "같음": true,
+   "백업해시": "c621d7c7d353a0901a10a842abedc2038f519bf8ea25bcb949bec25b240c5b17"
+  },
+  "r.5.5.mca": {
+   "지금": "d8d4c320555dfe7d24db4e5cc5f203c8fdf8c62730043bab8d0e20f180703937",
+   "목록": "d8d4c320555dfe7d24db4e5cc5f203c8fdf8c62730043bab8d0e20f180703937",
+   "같음": true,
+   "백업해시": "d8d4c320555dfe7d24db4e5cc5f203c8fdf8c62730043bab8d0e20f180703937"
+  },
+  "r.5.6.mca": {
+   "지금": "a76c98d924a6745dee3b8487f98243296802d7f7e1d9d77d015d7bc58803eaf9",
+   "목록": "a76c98d924a6745dee3b8487f98243296802d7f7e1d9d77d015d7bc58803eaf9",
+   "같음": true,
+   "백업해시": "a76c98d924a6745dee3b8487f98243296802d7f7e1d9d77d015d7bc58803eaf9"
+  },
+  "r.5.7.mca": {
+   "지금": "1dd2e96cb996a402ee81e8de90b67740e6280be21e52e0120a9bdccbc678fc90",
+   "목록": "1dd2e96cb996a402ee81e8de90b67740e6280be21e52e0120a9bdccbc678fc90",
+   "같음": true,
+   "백업해시": "1dd2e96cb996a402ee81e8de90b67740e6280be21e52e0120a9bdccbc678fc90"
+  },
+  "r.6.1.mca": {
+   "지금": "c05efb08da1c367c20d4a8233611a60a361e3e1ba9535a1b8aa9723dbd070da6",
+   "목록": "c05efb08da1c367c20d4a8233611a60a361e3e1ba9535a1b8aa9723dbd070da6",
+   "같음": true,
+   "백업해시": "c05efb08da1c367c20d4a8233611a60a361e3e1ba9535a1b8aa9723dbd070da6"
+  },
+  "r.6.2.mca": {
+   "지금": "748630a5da487084d0d0aa2864e4ab54a57157e6421664c0ebeee90afcee59dc",
+   "목록": "748630a5da487084d0d0aa2864e4ab54a57157e6421664c0ebeee90afcee59dc",
+   "같음": true,
+   "백업해시": "748630a5da487084d0d0aa2864e4ab54a57157e6421664c0ebeee90afcee59dc"
+  },
+  "r.6.3.mca": {
+   "지금": "ec8761659ae37f4a78108f2f8030cf94488a5ed2c801bc3698123d95f1ef54dc",
+   "목록": "ec8761659ae37f4a78108f2f8030cf94488a5ed2c801bc3698123d95f1ef54dc",
+   "같음": true,
+   "백업해시": "ec8761659ae37f4a78108f2f8030cf94488a5ed2c801bc3698123d95f1ef54dc"
+  },
+  "r.6.4.mca": {
+   "지금": "c5ad96a185f3eb004551e50449ca15ac566693df015618bc2e1a8257079c50c4",
+   "목록": "c5ad96a185f3eb004551e50449ca15ac566693df015618bc2e1a8257079c50c4",
+   "같음": true,
+   "백업해시": "c5ad96a185f3eb004551e50449ca15ac566693df015618bc2e1a8257079c50c4"
+  },
+  "r.6.5.mca": {
+   "지금": "ac9d9e22cfdd57a5ca65070e12112d33f95ed0976223a41004c982c45cfb9d2c",
+   "목록": "ac9d9e22cfdd57a5ca65070e12112d33f95ed0976223a41004c982c45cfb9d2c",
+   "같음": true,
+   "백업해시": "ac9d9e22cfdd57a5ca65070e12112d33f95ed0976223a41004c982c45cfb9d2c"
+  },
+  "r.6.6.mca": {
+   "지금": "427372e3a57494a18b34c146bdcb1766d30d5b64fca6013077efa5162deef91e",
+   "목록": "427372e3a57494a18b34c146bdcb1766d30d5b64fca6013077efa5162deef91e",
+   "같음": true,
+   "백업해시": "427372e3a57494a18b34c146bdcb1766d30d5b64fca6013077efa5162deef91e"
+  },
+  "r.6.7.mca": {
+   "지금": "ca58d254ed121a31f4450e3a971f0a568eec8338264146eb3dd068ab37305ecd",
+   "목록": "ca58d254ed121a31f4450e3a971f0a568eec8338264146eb3dd068ab37305ecd",
+   "같음": true,
+   "백업해시": "ca58d254ed121a31f4450e3a971f0a568eec8338264146eb3dd068ab37305ecd"
+  },
+  "r.7.3.mca": {
+   "지금": "f299293f9c02b4ffb467e9f894459d433026aa0e14a8e9f8081c99af877318d1",
+   "목록": "f299293f9c02b4ffb467e9f894459d433026aa0e14a8e9f8081c99af877318d1",
+   "같음": true,
+   "백업해시": "f299293f9c02b4ffb467e9f894459d433026aa0e14a8e9f8081c99af877318d1"
+  },
+  "r.7.4.mca": {
+   "지금": "72f36c960f83e8da8d9a622be813ac3ff34d2793c7327e25e53757b88619ecb1",
+   "목록": "72f36c960f83e8da8d9a622be813ac3ff34d2793c7327e25e53757b88619ecb1",
+   "같음": true,
+   "백업해시": "72f36c960f83e8da8d9a622be813ac3ff34d2793c7327e25e53757b88619ecb1"
+  },
+  "r.7.5.mca": {
+   "지금": "339ef75611f80cfbde16b5c9474ea16a96613250d31f981a00facf9df840ca3f",
+   "목록": "339ef75611f80cfbde16b5c9474ea16a96613250d31f981a00facf9df840ca3f",
+   "같음": true,
+   "백업해시": "339ef75611f80cfbde16b5c9474ea16a96613250d31f981a00facf9df840ca3f"
+  },
+  "r.7.6.mca": {
+   "지금": "b8342891845126702b01fcc3b1ab37a1a392521880351d18e140da6c1e1cfdaa",
+   "목록": "b8342891845126702b01fcc3b1ab37a1a392521880351d18e140da6c1e1cfdaa",
+   "같음": true,
+   "백업해시": "b8342891845126702b01fcc3b1ab37a1a392521880351d18e140da6c1e1cfdaa"
+  },
+  "r.3.0.mca": {
+   "지금": "f416fc835ba459bee1c1167e1740b690cd921cdd5e5be5c236c6aa29c2fed095",
+   "목록": "f416fc835ba459bee1c1167e1740b690cd921cdd5e5be5c236c6aa29c2fed095",
+   "같음": true,
+   "백업해시": "f416fc835ba459bee1c1167e1740b690cd921cdd5e5be5c236c6aa29c2fed095"
+  },
+  "r.3.1.mca": {
+   "지금": "501b00a570aa5a27605dbd87d8c45c009bd8dee6041c4b5a50b81f4e48fd1b69",
+   "목록": "501b00a570aa5a27605dbd87d8c45c009bd8dee6041c4b5a50b81f4e48fd1b69",
+   "같음": true,
+   "백업해시": "501b00a570aa5a27605dbd87d8c45c009bd8dee6041c4b5a50b81f4e48fd1b69"
+  },
+  "r.3.2.mca": {
+   "지금": "0303e45595deb5689eea0a4e53210522e31e25d28773872ab97b443cce2adc20",
+   "목록": "0303e45595deb5689eea0a4e53210522e31e25d28773872ab97b443cce2adc20",
+   "같음": true,
+   "백업해시": "0303e45595deb5689eea0a4e53210522e31e25d28773872ab97b443cce2adc20"
+  },
+  "r.3.3.mca": {
+   "지금": "448c7109e48976d211a74ce469a7941473a1125c000acd107208d3f7e3bd0211",
+   "목록": "448c7109e48976d211a74ce469a7941473a1125c000acd107208d3f7e3bd0211",
+   "같음": true,
+   "백업해시": "448c7109e48976d211a74ce469a7941473a1125c000acd107208d3f7e3bd0211"
+  },
+  "r.3.4.mca": {
+   "지금": "74aba1bb0c7d986244d121c1cc1348f792312ba28edf6b5cb661395d7786bc0a",
+   "목록": "74aba1bb0c7d986244d121c1cc1348f792312ba28edf6b5cb661395d7786bc0a",
+   "같음": true,
+   "백업해시": "74aba1bb0c7d986244d121c1cc1348f792312ba28edf6b5cb661395d7786bc0a"
+  },
+  "r.3.5.mca": {
+   "지금": "c05927759a1cfacbcd24e0c8fadf6a9ed3f9a41a721adb593e50880246825fda",
+   "목록": "c05927759a1cfacbcd24e0c8fadf6a9ed3f9a41a721adb593e50880246825fda",
+   "같음": true,
+   "백업해시": "c05927759a1cfacbcd24e0c8fadf6a9ed3f9a41a721adb593e50880246825fda"
+  },
+  "r.3.6.mca": {
+   "지금": "6cb4010ff30bcc88bb3a2463b02321d961cc8c7f61342eae7d03cb2770283bbc",
+   "목록": "6cb4010ff30bcc88bb3a2463b02321d961cc8c7f61342eae7d03cb2770283bbc",
+   "같음": true,
+   "백업해시": "6cb4010ff30bcc88bb3a2463b02321d961cc8c7f61342eae7d03cb2770283bbc"
+  },
+  "r.3.7.mca": {
+   "지금": "b09fcd3b044a77d5507dd5642089f8f111213869c1d035f118632c7996d01670",
+   "목록": "b09fcd3b044a77d5507dd5642089f8f111213869c1d035f118632c7996d01670",
+   "같음": true,
+   "백업해시": "b09fcd3b044a77d5507dd5642089f8f111213869c1d035f118632c7996d01670"
+  },
+  "r.3.8.mca": {
+   "지금": "e6ac37cb559efd830f6e027d259d34d3fc9ce3670fc93e9ca585e3b8120fe1f5",
+   "목록": "e6ac37cb559efd830f6e027d259d34d3fc9ce3670fc93e9ca585e3b8120fe1f5",
+   "같음": true,
+   "백업해시": "e6ac37cb559efd830f6e027d259d34d3fc9ce3670fc93e9ca585e3b8120fe1f5"
+  },
+  "r.3.9.mca": {
+   "지금": "d4c69f1e74a195eda724789879ca64ddef86d12a31b8b4682f7bc9dfbc243a41",
+   "목록": "d4c69f1e74a195eda724789879ca64ddef86d12a31b8b4682f7bc9dfbc243a41",
+   "같음": true,
+   "백업해시": "d4c69f1e74a195eda724789879ca64ddef86d12a31b8b4682f7bc9dfbc243a41"
+  }
+ },
+ "통과": true,
+ "복사": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\백업\\05-0B3"
+}
