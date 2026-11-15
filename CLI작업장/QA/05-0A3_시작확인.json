@@ -1,0 +1,51 @@
+{
+ "시각": "2026-11-15 16:43:21",
+ "허용리전": [
+  "r.0.3",
+  "r.8.5",
+  "r.1.4",
+  "r.2.4",
+  "r.9.5",
+  "r.10.5"
+ ],
+ "리전": {
+  "r.0.3.mca": {
+   "지금": "ed9032f3aa5bed441781104856a3986c10444d9eaa97da9b04c8a4caff9c9d98",
+   "목록": "ed9032f3aa5bed441781104856a3986c10444d9eaa97da9b04c8a4caff9c9d98",
+   "같음": true,
+   "백업해시": "ed9032f3aa5bed441781104856a3986c10444d9eaa97da9b04c8a4caff9c9d98"
+  },
+  "r.8.5.mca": {
+   "지금": "2f87a728b7f915ef056fbae3889b0ad671fd4b1d09c9208abebdee5d4604f73f",
+   "목록": "2f87a728b7f915ef056fbae3889b0ad671fd4b1d09c9208abebdee5d4604f73f",
+   "같음": true,
+   "백업해시": "2f87a728b7f915ef056fbae3889b0ad671fd4b1d09c9208abebdee5d4604f73f"
+  },
+  "r.1.4.mca": {
+   "지금": "f9d730713a20b9278cff8c59f5c2c331be2dc9c172030f4b0ef010430b909553",
+   "목록": "f9d730713a20b9278cff8c59f5c2c331be2dc9c172030f4b0ef010430b909553",
+   "같음": true,
+   "백업해시": "f9d730713a20b9278cff8c59f5c2c331be2dc9c172030f4b0ef010430b909553"
+  },
+  "r.2.4.mca": {
+   "지금": "e34be78d952afa165a8cd4d1d7db10c304cfcd49e8fbc36684ef466e4a6fd3d4",
+   "목록": "e34be78d952afa165a8cd4d1d7db10c304cfcd49e8fbc36684ef466e4a6fd3d4",
+   "같음": true,
+   "백업해시": "e34be78d952afa165a8cd4d1d7db10c304cfcd49e8fbc36684ef466e4a6fd3d4"
+  },
+  "r.9.5.mca": {
+   "지금": "85014330c48b2ec32ea80fbf742ecef767abd024c66d06feca88b5e6fb66234c",
+   "목록": "85014330c48b2ec32ea80fbf742ecef767abd024c66d06feca88b5e6fb66234c",
+   "같음": true,
+   "백업해시": "85014330c48b2ec32ea80fbf742ecef767abd024c66d06feca88b5e6fb66234c"
+  },
+  "r.10.5.mca": {
+   "지금": "c2010265d75b9c5a149c3b97845a56bb05fa912c943309fa446898e1c44bb467",
+   "목록": "c2010265d75b9c5a149c3b97845a56bb05fa912c943309fa446898e1c44bb467",
+   "같음": true,
+   "백업해시": "c2010265d75b9c5a149c3b97845a56bb05fa912c943309fa446898e1c44bb467"
+  }
+ },
+ "통과": true,
+ "복사": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\백업\\05-0A3"
+}

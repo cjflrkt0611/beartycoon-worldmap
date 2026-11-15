@@ -1,0 +1,530 @@
+{
+ "KEYS": [
+  "minecraft:grass_block[snowy=false]",
+  "minecraft:gravel",
+  "minecraft:short_grass",
+  "minecraft:tall_grass[half=upper]",
+  "minecraft:tall_grass[half=lower]",
+  "minecraft:fern",
+  "minecraft:bush",
+  "minecraft:leaf_litter[facing=north,segment_amount=1]",
+  "minecraft:leaf_litter[facing=east,segment_amount=2]",
+  "minecraft:leaf_litter[facing=west,segment_amount=2]",
+  "minecraft:leaf_litter[facing=west,segment_amount=3]",
+  "minecraft:leaf_litter[facing=north,segment_amount=3]",
+  "minecraft:leaf_litter[facing=north,segment_amount=4]",
+  "minecraft:leaf_litter[facing=east,segment_amount=3]",
+  "minecraft:leaf_litter[facing=south,segment_amount=4]",
+  "minecraft:leaf_litter[facing=west,segment_amount=4]",
+  "minecraft:leaf_litter[facing=east,segment_amount=4]",
+  "minecraft:wildflowers[facing=east,flower_amount=3]",
+  "minecraft:wildflowers[facing=north,flower_amount=3]",
+  "minecraft:wildflowers[facing=south,flower_amount=4]",
+  "minecraft:wildflowers[facing=north,flower_amount=1]",
+  "minecraft:wildflowers[facing=west,flower_amount=2]",
+  "minecraft:leaf_litter[facing=south,segment_amount=3]",
+  "minecraft:wildflowers[facing=south,flower_amount=3]",
+  "minecraft:wildflowers[facing=west,flower_amount=3]",
+  "minecraft:wildflowers[facing=south,flower_amount=1]",
+  "minecraft:wildflowers[facing=south,flower_amount=2]",
+  "minecraft:wildflowers[facing=west,flower_amount=4]",
+  "minecraft:wildflowers[facing=north,flower_amount=2]",
+  "minecraft:wildflowers[facing=west,flower_amount=1]",
+  "minecraft:wildflowers[facing=north,flower_amount=4]",
+  "minecraft:wildflowers[facing=east,flower_amount=1]",
+  "minecraft:leaf_litter[facing=north,segment_amount=2]",
+  "minecraft:wildflowers[facing=east,flower_amount=4]",
+  "minecraft:wildflowers[facing=east,flower_amount=2]",
+  "minecraft:leaf_litter[facing=south,segment_amount=2]",
+  "minecraft:leaf_litter[facing=west,segment_amount=1]",
+  "minecraft:leaf_litter[facing=south,segment_amount=1]",
+  "minecraft:leaf_litter[facing=east,segment_amount=1]",
+  "minecraft:poppy",
+  "minecraft:andesite",
+  "minecraft:coarse_dirt",
+  "minecraft:podzol[snowy=false]",
+  "minecraft:stone",
+  "minecraft:short_dry_grass",
+  "minecraft:tall_dry_grass",
+  "minecraft:large_fern[half=upper]",
+  "minecraft:large_fern[half=lower]",
+  "minecraft:dead_bush",
+  "minecraft:moss_block",
+  "minecraft:moss_carpet"
+ ],
+ "구역": {
+  "①화산서쪽": {
+   "x0": 88,
+   "z0": 1488,
+   "상자": [
+    136,
+    1536,
+    256
+   ]
+  },
+  "②사막바깥": {
+   "x0": 4242,
+   "z0": 2512,
+   "상자": [
+    4290,
+    2560,
+    256
+   ]
+  },
+  "③엘프숲바닥": {
+   "x0": 852,
+   "z0": 2072,
+   "상자": [
+    900,
+    2120,
+    256
+   ]
+  },
+  "④마른풀경계": {
+   "x0": 4832,
+   "z0": 2512,
+   "상자": [
+    4880,
+    2560,
+    256
+   ]
+  }
+ },
+ "수치": {
+  "①화산서쪽": {
+   "바닥바뀐칸": 53771,
+   "덮개바뀐칸": 35793,
+   "세재질_전": {
+    "andesite": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    },
+    "podzol": {
+     "칸": 23704,
+     "평지비율": 1.0,
+     "평지600덩어리": 1,
+     "평지최대덩어리": 23704
+    },
+    "coarse_dirt": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    }
+   },
+   "세재질_후": {
+    "andesite": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    },
+    "podzol": {
+     "칸": 146,
+     "평지비율": 1.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 119
+    },
+    "coarse_dirt": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    }
+   },
+   "세재질_후_편집칸만": {
+    "andesite": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    },
+    "podzol": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    },
+    "coarse_dirt": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    }
+   },
+   "새바닥종류": {
+    "grass_block": 53667,
+    "gravel": 104
+   },
+   "덮개종류": {
+    "bush": 1575,
+    "fern": 1695,
+    "leaf_litter": 1205,
+    "poppy": 10,
+    "short_grass": 16770,
+    "tall_grass": 14146,
+    "wildflowers": 392
+   },
+   "종류바꿈": {
+    "초록to마른": 0,
+    "마른to초록": 0
+   },
+   "꽃밭": [
+    {
+     "id": 1,
+     "지름": 36,
+     "종류": [
+      "wildflowers",
+      "poppy"
+     ],
+     "x": 219,
+     "z": 1754
+    }
+   ],
+   "풀배율": {
+    "P": {
+     "칸": 50798,
+     "있던것": 1351,
+     "필요": 33191,
+     "심을수있는칸": 49447,
+     "배율": 0.831
+    },
+    "F": {
+     "칸": 1512,
+     "있던것": 931,
+     "필요": -99,
+     "심을수있는칸": 581,
+     "배율": 0.0
+    }
+   },
+   "구역칸": 67797,
+   "편집가능칸": 58397,
+   "회백토섞임구역칸": 0,
+   "건조섞임구역칸": 0,
+   "현무암남김": 568,
+   "외벽발치남김": null
+  },
+  "②사막바깥": {
+   "바닥바뀐칸": 37252,
+   "덮개바뀐칸": 23887,
+   "세재질_전": {
+    "andesite": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    },
+    "podzol": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    },
+    "coarse_dirt": {
+     "칸": 16085,
+     "평지비율": 0.98,
+     "평지600덩어리": 3,
+     "평지최대덩어리": 9697
+    }
+   },
+   "세재질_후": {
+    "andesite": {
+     "칸": 8,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    },
+    "podzol": {
+     "칸": 30,
+     "평지비율": 1.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 8
+    },
+    "coarse_dirt": {
+     "칸": 3936,
+     "평지비율": 0.977,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 114
+    }
+   },
+   "세재질_후_편집칸만": {
+    "andesite": {
+     "칸": 8,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    },
+    "podzol": {
+     "칸": 30,
+     "평지비율": 1.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 8
+    },
+    "coarse_dirt": {
+     "칸": 3888,
+     "평지비율": 0.976,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 114
+    }
+   },
+   "새바닥종류": {
+    "andesite": 8,
+    "coarse_dirt": 2427,
+    "grass_block": 34748,
+    "gravel": 7,
+    "podzol": 30,
+    "stone": 32
+   },
+   "덮개종류": {
+    "bush": 488,
+    "dead_bush": 616,
+    "fern": 659,
+    "large_fern": 36,
+    "short_dry_grass": 8760,
+    "short_grass": 5135,
+    "tall_dry_grass": 4040,
+    "tall_grass": 4153
+   },
+   "종류바꿈": {
+    "초록to마른": 1294,
+    "마른to초록": 734
+   },
+   "꽃밭": [],
+   "풀배율": {
+    "Y": {
+     "칸": 26113,
+     "있던것": 261,
+     "필요": 12795,
+     "심을수있는칸": 25405,
+     "배율": 0.623
+    },
+    "P": {
+     "칸": 17824,
+     "있던것": 750,
+     "필요": 9053,
+     "심을수있는칸": 16424,
+     "배율": 0.558
+    },
+    "F": {
+     "칸": 1110,
+     "있던것": 51,
+     "필요": 504,
+     "심을수있는칸": 925,
+     "배율": 0.54
+    }
+   },
+   "구역칸": 67859,
+   "편집가능칸": 58855,
+   "회백토섞임구역칸": 330,
+   "건조섞임구역칸": 44762,
+   "현무암남김": null,
+   "외벽발치남김": 1811
+  },
+  "③엘프숲바닥": {
+   "바닥바뀐칸": 14450,
+   "덮개바뀐칸": 2440,
+   "세재질_전": {
+    "andesite": {
+     "칸": 1412,
+     "평지비율": 1.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 401
+    },
+    "podzol": {
+     "칸": 6032,
+     "평지비율": 1.0,
+     "평지600덩어리": 4,
+     "평지최대덩어리": 1327
+    },
+    "coarse_dirt": {
+     "칸": 889,
+     "평지비율": 1.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 304
+    }
+   },
+   "세재질_후": {
+    "andesite": {
+     "칸": 6,
+     "평지비율": 1.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 4
+    },
+    "podzol": {
+     "칸": 5641,
+     "평지비율": 1.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 44
+    },
+    "coarse_dirt": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    }
+   },
+   "세재질_후_편집칸만": {
+    "andesite": {
+     "칸": 3,
+     "평지비율": 1.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 1
+    },
+    "podzol": {
+     "칸": 5625,
+     "평지비율": 1.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 44
+    },
+    "coarse_dirt": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    }
+   },
+   "새바닥종류": {
+    "grass_block": 9202,
+    "moss_block": 1315,
+    "podzol": 3933
+   },
+   "덮개종류": {
+    "bush": 27,
+    "fern": 24,
+    "leaf_litter": 1875,
+    "moss_carpet": 168,
+    "short_grass": 227,
+    "tall_grass": 119
+   },
+   "종류바꿈": {
+    "초록to마른": 0,
+    "마른to초록": 0
+   },
+   "꽃밭": [],
+   "풀배율": {
+    "D": {
+     "칸": 9136,
+     "있던것": 8579,
+     "필요": -2914,
+     "심을수있는칸": 557,
+     "배율": 0.0
+    },
+    "F": {
+     "칸": 758,
+     "있던것": 489,
+     "필요": -49,
+     "심을수있는칸": 269,
+     "배율": 0.0
+    },
+    "P": {
+     "칸": 830,
+     "있던것": 144,
+     "필요": 337,
+     "심을수있는칸": 686,
+     "배율": 0.674
+    }
+   },
+   "구역칸": 73030,
+   "편집가능칸": 71746,
+   "회백토섞임구역칸": 19958,
+   "건조섞임구역칸": 0,
+   "현무암남김": null,
+   "외벽발치남김": null
+  },
+  "④마른풀경계": {
+   "바닥바뀐칸": 567,
+   "덮개바뀐칸": 2549,
+   "세재질_전": {
+    "andesite": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    },
+    "podzol": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    },
+    "coarse_dirt": {
+     "칸": 567,
+     "평지비율": 1.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 233
+    }
+   },
+   "세재질_후": {
+    "andesite": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    },
+    "podzol": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    },
+    "coarse_dirt": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    }
+   },
+   "세재질_후_편집칸만": {
+    "andesite": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    },
+    "podzol": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    },
+    "coarse_dirt": {
+     "칸": 0,
+     "평지비율": 0.0,
+     "평지600덩어리": 0,
+     "평지최대덩어리": 0
+    }
+   },
+   "새바닥종류": {
+    "grass_block": 567
+   },
+   "덮개종류": {
+    "bush": 18,
+    "short_dry_grass": 1328,
+    "short_grass": 897,
+    "tall_dry_grass": 306
+   },
+   "종류바꿈": {
+    "초록to마른": 1634,
+    "마른to초록": 915
+   },
+   "꽃밭": [],
+   "풀배율": {
+    "Y": {
+     "칸": 314,
+     "있던것": 288,
+     "필요": -115,
+     "심을수있는칸": 26,
+     "배율": 0.0
+    }
+   },
+   "구역칸": 65082,
+   "편집가능칸": 25879,
+   "회백토섞임구역칸": 0,
+   "건조섞임구역칸": 0,
+   "현무암남김": null,
+   "외벽발치남김": null
+  }
+ }
+}
