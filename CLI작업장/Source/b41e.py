@@ -73,6 +73,48 @@ def protect_mask(b):
     for k in (1, 2, 3): up[k:] |= m[:-k]
     return up
 
+def cleanup_old(b, oldm, carved, g, seed):
+    """옛 동굴 칸 중 새 동굴(+2칸) 밖에 남은 공기·물·덩굴·사다리·빛·장식 → 암반(지면 아래)"""
+    P = props()
+    near = nd.binary_dilation(carved, iterations=2)
+    Y = b.Y[:, None, None]
+    bad = nd.binary_dilation(oldm, iterations=1) & ~near & (Y <= g[None]-1) & \
+        (~P['solid'][b.V] | P['water'][b.V] | P['climb'][b.V] | np.isin(b.V, [S('shroomlight'), S('sea_lantern')])) & np.isin(b.tag, (0, 14)) & ~protect_mask(b)
+    M = rock_noise(b, seed)
+    b.V[bad] = M[bad]; b.tag[bad] = 14
+    return int(bad.sum())
+
+def fill_enclosed(b, carved, near, seed):
+    """닫힌 빈틈(바깥·새 동굴과 이어지지 않은 공기 덩어리) 중 near 와 겹치는 것 → 암반"""
+    P = props()
+    emp = ~P['solid'][b.V] & ~P['water'][b.V]
+    lab, n = nd.label(emp)
+    if n == 0: return 0
+    keep = np.zeros(n+1, bool)
+    for sl in (lab[-1], lab[0], lab[:, 0], lab[:, -1], lab[:, :, 0], lab[:, :, -1]): keep[np.unique(sl)] = True
+    keep[np.unique(lab[carved & emp])] = True
+    hit = np.zeros(n+1, bool); hit[np.unique(lab[near & emp])] = True
+    m = (lab > 0) & ~keep[lab] & hit[lab] & ~b.lock
+    M = rock_noise(b, seed)
+    b.V[m] = M[m]; b.tag[m] = 14
+    return int(m.sum())
+
+def fit_inside(b, dcl, pts, need):
+    """점이 절벽에 너무 가까우면(같은 높이 수평 거리 < need) 거리가 늘어나는 쪽(기울기)으로 옮긴다"""
+    out = []
+    for (x, z, h) in pts:
+        iy = int(math.floor(h))-b.y0
+        for _ in range(40):
+            ix, iz = int(round(x))-b.x0, int(round(z))-b.z0
+            if not (2 <= ix < b.nx-2 and 2 <= iz < b.nz-2): break
+            if dcl[iy, iz, ix] >= need: break
+            gx = dcl[iy, iz, ix+1]-dcl[iy, iz, ix-1]; gz = dcl[iy, iz+1, ix]-dcl[iy, iz-1, ix]
+            n = math.hypot(gx, gz)
+            if n < 1e-6: break
+            x += gx/n; z += gz/n
+        out.append((x, z, h))
+    return out
+
 def meander(pts, amp, seed, step=6.0):
     """[(x,z,h)] 꺾은선 → 옆으로 굽은 점(끝점 고정). amp: 최대 옆 흔들림(칸)"""
     P_ = []
