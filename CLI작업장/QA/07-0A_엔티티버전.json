@@ -1,0 +1,147 @@
+{
+ "마술학원A": {
+  "엔티티청크버전": {
+   "4903": 25
+  },
+  "종류": {
+   "minecraft:chicken": 4,
+   "minecraft:item": 4,
+   "minecraft:sheep": 6,
+   "minecraft:armor_stand": 2,
+   "minecraft:donkey": 1,
+   "minecraft:rabbit": 8
+  },
+  "장식키": [
+   {
+    "id": "minecraft:armor_stand",
+    "keys": [
+     "AbsorptionAmount",
+     "Air",
+     "Brain",
+     "DeathTime",
+     "DisabledSlots",
+     "FallFlying",
+     "Fire",
+     "Health",
+     "HurtTime",
+     "Invisible",
+     "Invulnerable",
+     "Motion",
+     "NoBasePlate",
+     "OnGround",
+     "PortalCooldown",
+     "Pos",
+     "Pose",
+     "Rotation",
+     "ShowArms",
+     "Small",
+     "UUID",
+     "attributes",
+     "current_impulse_context_reset_grace_time",
+     "equipment",
+     "fall_distance",
+     "id"
+    ],
+    "n": 2
+   }
+  ]
+ },
+ "마술학원B": {
+  "엔티티청크버전": {
+   "4903": 8
+  },
+  "종류": {
+   "minecraft:cow": 2,
+   "minecraft:sheep": 4,
+   "minecraft:pig": 2
+  },
+  "장식키": []
+ },
+ "마술학원C": {
+  "엔티티청크버전": {
+   "4903": 14
+  },
+  "종류": {
+   "minecraft:item": 2,
+   "minecraft:chicken": 4,
+   "minecraft:armor_stand": 3,
+   "minecraft:cow": 3,
+   "minecraft:sheep": 1,
+   "minecraft:pig": 1
+  },
+  "장식키": [
+   {
+    "id": "minecraft:armor_stand",
+    "keys": [
+     "AbsorptionAmount",
+     "Air",
+     "Brain",
+     "DeathTime",
+     "DisabledSlots",
+     "FallFlying",
+     "Fire",
+     "Health",
+     "HurtTime",
+     "Invisible",
+     "Invulnerable",
+     "Motion",
+     "NoBasePlate",
+     "OnGround",
+     "PortalCooldown",
+     "Pos",
+     "Pose",
+     "Rotation",
+     "ShowArms",
+     "Small",
+     "UUID",
+     "attributes",
+     "current_impulse_context_reset_grace_time",
+     "fall_distance",
+     "id"
+    ],
+    "n": 1
+   },
+   {
+    "id": "minecraft:armor_stand",
+    "keys": [
+     "AbsorptionAmount",
+     "Air",
+     "Brain",
+     "DeathTime",
+     "DisabledSlots",
+     "FallFlying",
+     "Fire",
+     "Health",
+     "HurtTime",
+     "Invisible",
+     "Invulnerable",
+     "Motion",
+     "NoBasePlate",
+     "OnGround",
+     "PortalCooldown",
+     "Pos",
+     "Pose",
+     "Rotation",
+     "ShowArms",
+     "Small",
+     "UUID",
+     "attributes",
+     "current_impulse_context_reset_grace_time",
+     "equipment",
+     "fall_distance",
+     "id"
+    ],
+    "n": 2
+   }
+  ]
+ },
+ "바람": {
+  "엔티티청크버전": {
+   "4903": 17
+  },
+  "종류": {
+   "minecraft:bat": 17
+  },
+  "장식키": []
+ }
+}

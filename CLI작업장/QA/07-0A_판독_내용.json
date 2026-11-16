@@ -1,0 +1,682 @@
+{
+ "마술학원A": {
+  "칸": 1198802,
+  "인공칸": 93741,
+  "블록종류": 253,
+  "주재료": [
+   [
+    "stone",
+    921488
+   ],
+   [
+    "dirt",
+    76573
+   ],
+   [
+    "grass_block",
+    24789
+   ],
+   [
+    "stone_bricks",
+    20221
+   ],
+   [
+    "andesite_wall",
+    14010
+   ],
+   [
+    "gravel",
+    13908
+   ],
+   [
+    "coal_ore",
+    13028
+   ],
+   [
+    "tuff",
+    10257
+   ],
+   [
+    "andesite",
+    7857
+   ],
+   [
+    "cobblestone",
+    7145
+   ],
+   [
+    "deepslate_bricks",
+    6656
+   ],
+   [
+    "light_gray_concrete",
+    6095
+   ],
+   [
+    "granite",
+    5809
+   ],
+   [
+    "diorite",
+    5664
+   ],
+   [
+    "copper_ore",
+    4630
+   ],
+   [
+    "stone_stairs",
+    4598
+   ],
+   [
+    "stone_slab",
+    4141
+   ],
+   [
+    "water",
+    4107
+   ],
+   [
+    "deepslate_brick_stairs",
+    3537
+   ],
+   [
+    "short_grass",
+    2320
+   ],
+   [
+    "birch_leaves",
+    2192
+   ],
+   [
+    "light_gray_wool",
+    2077
+   ],
+   [
+    "iron_ore",
+    1967
+   ],
+   [
+    "dripstone_block",
+    1799
+   ],
+   [
+    "andesite_stairs",
+    1728
+   ]
+  ],
+  "분류": {
+   "빛": {
+    "glow_lichen": 1208,
+    "torch": 182,
+    "gray_candle": 64,
+    "wall_torch": 57,
+    "soul_lantern": 54,
+    "ochre_froglight": 53,
+    "lantern": 44,
+    "sea_lantern": 42,
+    "light_gray_candle": 36,
+    "amethyst_cluster": 24,
+    "pearlescent_froglight": 20,
+    "shroomlight": 6,
+    "furnace": 4,
+    "candle": 3,
+    "soul_campfire": 1,
+    "enchanting_table": 1,
+    "brewing_stand": 1
+   },
+   "물용암": {
+    "water": 4107,
+    "lava": 205
+   },
+   "레드스톤": {
+    "stone_button": 34,
+    "stone_pressure_plate": 29,
+    "note_block": 7,
+    "dark_oak_button": 4,
+    "observer": 4,
+    "tripwire": 3,
+    "acacia_button": 3,
+    "bell": 2,
+    "lightning_rod": 2,
+    "spruce_pressure_plate": 2,
+    "exposed_lightning_rod": 1
+   },
+   "명령": {
+    "command_block": 1
+   }
+  },
+  "블록엔티티": {
+   "chiseled_bookshelf": 825,
+   "beehive": 92,
+   "barrel": 23,
+   "lectern": 12,
+   "skull": 11,
+   "banner": 10,
+   "decorated_pot": 6,
+   "sign": 4,
+   "chest": 4,
+   "furnace": 4,
+   "bell": 2,
+   "enchanting_table": 1,
+   "brewing_stand": 1,
+   "command_block": 1,
+   "campfire": 1
+  },
+  "내용있는블록엔티티": {
+   "chiseled_bookshelf": 532,
+   "barrel": 1,
+   "decorated_pot": 1,
+   "chest": 1
+  },
+  "표지판글": [
+   {
+    "pos": [
+     600,
+     129,
+     1238
+    ],
+    "글": [
+     "Step on p-plate ",
+     "to go back"
+    ]
+   }
+  ],
+  "명령블록": [
+   {
+    "pos": [
+     600,
+     127,
+     1239
+    ],
+    "cmd": "/tp @p 725.505 119.00000 1066.365"
+   }
+  ],
+  "엔티티": {
+   "rabbit": 8,
+   "chicken": 4,
+   "item": 4,
+   "sheep": 4,
+   "armor_stand": 2,
+   "donkey": 1
+  },
+  "장식엔티티": [
+   {
+    "id": "minecraft:armor_stand",
+    "pos": [
+     631.5,
+     163.0,
+     1138.5
+    ],
+    "Invisible": 0
+   },
+   {
+    "id": "minecraft:armor_stand",
+    "pos": [
+     641.5,
+     163.0,
+     1138.5
+    ],
+    "Invisible": 0
+   }
+  ],
+  "회전속성칸": {
+   "axis": 3457,
+   "north": 18869,
+   "facing": 15746,
+   "type": 8237,
+   "shape": 11440,
+   "half": 12308,
+   "face": 44,
+   "hinge": 20,
+   "rotation": 9,
+   "attachment": 2
+  },
+  "청크버전": {
+   "4903": 118
+  }
+ },
+ "마술학원B": {
+  "칸": 41139,
+  "인공칸": 14963,
+  "블록종류": 30,
+  "주재료": [
+   [
+    "stone",
+    11278
+   ],
+   [
+    "stone_bricks",
+    8254
+   ],
+   [
+    "cobblestone",
+    6501
+   ],
+   [
+    "dirt",
+    4320
+   ],
+   [
+    "oak_leaves",
+    3798
+   ],
+   [
+    "grass_block",
+    2643
+   ],
+   [
+    "andesite",
+    1993
+   ],
+   [
+    "birch_leaves",
+    885
+   ],
+   [
+    "oak_log",
+    326
+   ],
+   [
+    "diorite",
+    298
+   ],
+   [
+    "short_grass",
+    251
+   ],
+   [
+    "coal_ore",
+    149
+   ],
+   [
+    "birch_log",
+    113
+   ],
+   [
+    "andesite_wall",
+    74
+   ],
+   [
+    "gravel",
+    57
+   ],
+   [
+    "iron_bars",
+    48
+   ],
+   [
+    "stone_stairs",
+    44
+   ],
+   [
+    "copper_ore",
+    27
+   ],
+   [
+    "iron_ore",
+    25
+   ],
+   [
+    "polished_andesite",
+    18
+   ],
+   [
+    "polished_deepslate_wall",
+    12
+   ],
+   [
+    "stone_pressure_plate",
+    7
+   ],
+   [
+    "tall_grass",
+    4
+   ],
+   [
+    "oxeye_daisy",
+    4
+   ],
+   [
+    "bee_nest",
+    3
+   ]
+  ],
+  "분류": {
+   "빛": {},
+   "물용암": {},
+   "레드스톤": {
+    "stone_pressure_plate": 7
+   },
+   "명령": {}
+  },
+  "블록엔티티": {
+   "beehive": 3
+  },
+  "내용있는블록엔티티": {},
+  "표지판글": [],
+  "명령블록": [],
+  "엔티티": {
+   "sheep": 1
+  },
+  "장식엔티티": [],
+  "회전속성칸": {
+   "axis": 439,
+   "facing": 47,
+   "north": 134,
+   "shape": 44,
+   "half": 48,
+   "type": 3
+  },
+  "청크버전": {
+   "4903": 32
+  }
+ },
+ "마술학원C": {
+  "칸": 6569,
+  "인공칸": 5776,
+  "블록종류": 77,
+  "주재료": [
+   [
+    "andesite_wall",
+    1079
+   ],
+   [
+    "deepslate_brick_stairs",
+    1024
+   ],
+   [
+    "deepslate_bricks",
+    542
+   ],
+   [
+    "stone_stairs",
+    427
+   ],
+   [
+    "oak_leaves",
+    296
+   ],
+   [
+    "stone_bricks",
+    288
+   ],
+   [
+    "short_grass",
+    270
+   ],
+   [
+    "spruce_fence",
+    265
+   ],
+   [
+    "stone_slab",
+    237
+   ],
+   [
+    "andesite_slab",
+    224
+   ],
+   [
+    "andesite_stairs",
+    187
+   ],
+   [
+    "polished_deepslate_slab",
+    143
+   ],
+   [
+    "birch_leaves",
+    132
+   ],
+   [
+    "spruce_trapdoor",
+    128
+   ],
+   [
+    "iron_bars",
+    106
+   ],
+   [
+    "deepslate_brick_wall",
+    101
+   ],
+   [
+    "light_gray_wool",
+    94
+   ],
+   [
+    "oak_wood",
+    86
+   ],
+   [
+    "light_gray_concrete",
+    73
+   ],
+   [
+    "mossy_cobblestone",
+    67
+   ],
+   [
+    "cobbled_deepslate_stairs",
+    59
+   ],
+   [
+    "polished_andesite_stairs",
+    53
+   ],
+   [
+    "polished_deepslate",
+    52
+   ],
+   [
+    "light_gray_concrete_powder",
+    47
+   ],
+   [
+    "stone_brick_wall",
+    46
+   ]
+  ],
+  "분류": {
+   "빛": {
+    "lantern": 4,
+    "torch": 3,
+    "verdant_froglight": 2,
+    "wall_torch": 2,
+    "amethyst_cluster": 1,
+    "ochre_froglight": 1
+   },
+   "물용암": {},
+   "레드스톤": {
+    "tripwire": 10
+   },
+   "명령": {}
+  },
+  "블록엔티티": {
+   "barrel": 11,
+   "decorated_pot": 5,
+   "banner": 2,
+   "hanging_sign": 1,
+   "skull": 1,
+   "chest": 1
+  },
+  "내용있는블록엔티티": {},
+  "표지판글": [],
+  "명령블록": [],
+  "엔티티": {},
+  "장식엔티티": [],
+  "회전속성칸": {
+   "axis": 110,
+   "facing": 2076,
+   "north": 1648,
+   "type": 633,
+   "shape": 1868,
+   "half": 2045,
+   "hinge": 6,
+   "rotation": 2
+  },
+  "청크버전": {
+   "4903": 45
+  }
+ },
+ "바람": {
+  "칸": 179426,
+  "인공칸": 43863,
+  "블록종류": 29,
+  "주재료": [
+   [
+    "deepslate",
+    124438
+   ],
+   [
+    "spruce_slab",
+    18457
+   ],
+   [
+    "stripped_spruce_log",
+    9310
+   ],
+   [
+    "birch_planks",
+    5203
+   ],
+   [
+    "tuff",
+    4546
+   ],
+   [
+    "moss_carpet",
+    3286
+   ],
+   [
+    "stripped_birch_log",
+    2974
+   ],
+   [
+    "spruce_fence",
+    2005
+   ],
+   [
+    "spruce_planks",
+    1924
+   ],
+   [
+    "oak_leaves",
+    1864
+   ],
+   [
+    "spruce_leaves",
+    1391
+   ],
+   [
+    "spruce_stairs",
+    1303
+   ],
+   [
+    "birch_slab",
+    924
+   ],
+   [
+    "oak_wood",
+    833
+   ],
+   [
+    "lantern",
+    624
+   ],
+   [
+    "spruce_wood",
+    160
+   ],
+   [
+    "dark_oak_wood",
+    70
+   ],
+   [
+    "spruce_fence_gate",
+    36
+   ],
+   [
+    "smooth_basalt",
+    15
+   ],
+   [
+    "iron_bars",
+    15
+   ],
+   [
+    "iron_chain",
+    12
+   ],
+   [
+    "moss_block",
+    7
+   ],
+   [
+    "dark_oak_log",
+    6
+   ],
+   [
+    "dripstone_block",
+    5
+   ],
+   [
+    "spruce_trapdoor",
+    5
+   ]
+  ],
+  "분류": {
+   "빛": {
+    "lantern": 624,
+    "glow_lichen": 5
+   },
+   "물용암": {},
+   "레드스톤": {
+    "dispenser": 4
+   },
+   "명령": {}
+  },
+  "블록엔티티": {
+   "dispenser": 4
+  },
+  "내용있는블록엔티티": {},
+  "표지판글": [],
+  "명령블록": [],
+  "엔티티": {
+   "bat": 17
+  },
+  "장식엔티티": [],
+  "회전속성칸": {
+   "axis": 137803,
+   "type": 19381,
+   "facing": 1350,
+   "shape": 1303,
+   "half": 1308,
+   "north": 2025,
+   "face": 2
+  },
+  "청크버전": {
+   "4903": 106
+  }
+ },
+ "마술학원_전체_명령블록": [
+  {
+   "pos": [
+    725,
+    117,
+    1067
+   ],
+   "cmd": "tp @p 603.448 129.00000 1237.863"
+  },
+  {
+   "pos": [
+    600,
+    127,
+    1239
+   ],
+   "cmd": "/tp @p 725.505 119.00000 1066.365"
+  }
+ ],
+ "바람_전체_명령블록": []
+}

@@ -1,0 +1,356 @@
+{
+"save": "바람",
+"origin": [
+-1024,
+-1024
+],
+"size": [
+2048,
+2048
+],
+"chunk_dv_status": {
+"4903|minecraft:structure_starts": 3056,
+"4903|minecraft:biomes": 346,
+"4903|minecraft:carvers": 338,
+"4903|minecraft:initialize_light": 330,
+"4903|minecraft:full": 6565
+},
+"entity_chunk_dv": {
+"4903": 6
+},
+"namespaces": {},
+"count_art": {
+"spruce_slab": 18457,
+"stripped_spruce_log": 9310,
+"birch_planks": 5203,
+"stripped_birch_log": 2974,
+"spruce_fence": 2005,
+"spruce_planks": 1924,
+"oak_leaves": 1864,
+"spruce_leaves": 1391,
+"spruce_stairs": 1303,
+"birch_slab": 924,
+"oak_wood": 833,
+"lantern": 624,
+"spruce_wood": 160,
+"dark_oak_wood": 70,
+"spruce_fence_gate": 36,
+"iron_bars": 15,
+"iron_chain": 12,
+"spruce_trapdoor": 5,
+"dispenser": 4,
+"waxed_weathered_copper": 2,
+"grindstone": 2
+},
+"count_all_top": {
+"air": 1180390,
+"deepslate": 124494,
+"spruce_slab": 18457,
+"stripped_spruce_log": 9310,
+"birch_planks": 5203,
+"tuff": 4546,
+"moss_carpet": 3286,
+"stripped_birch_log": 2974,
+"spruce_fence": 2005,
+"spruce_planks": 1924,
+"oak_leaves": 1864,
+"spruce_leaves": 1391,
+"spruce_stairs": 1303,
+"birch_slab": 924,
+"oak_wood": 833,
+"lantern": 624,
+"spruce_wood": 160,
+"dark_oak_wood": 70,
+"spruce_fence_gate": 36,
+"smooth_basalt": 15,
+"iron_bars": 15,
+"iron_chain": 12,
+"moss_block": 7,
+"dark_oak_log": 6,
+"dripstone_block": 5,
+"spruce_trapdoor": 5,
+"glow_lichen": 5,
+"dispenser": 4,
+"waxed_weathered_copper": 2,
+"grindstone": 2
+},
+"states_art": {
+"minecraft:spruce_slab[type=top,waterlogged=false]": 8502,
+"minecraft:spruce_slab[type=bottom,waterlogged=false]": 7217,
+"minecraft:birch_planks": 5203,
+"minecraft:stripped_spruce_log[axis=y]": 5044,
+"minecraft:stripped_birch_log[axis=y]": 2974,
+"minecraft:spruce_slab[type=double,waterlogged=false]": 2738,
+"minecraft:stripped_spruce_log[axis=z]": 2139,
+"minecraft:stripped_spruce_log[axis=x]": 2127,
+"minecraft:spruce_planks": 1924,
+"minecraft:spruce_fence[east=false,north=true,south=true,waterlogged=false,west=false]": 968,
+"minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]": 958,
+"minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=true]": 902,
+"minecraft:oak_wood[axis=y]": 831,
+"minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]": 635,
+"minecraft:birch_slab[type=bottom,waterlogged=false]": 475,
+"minecraft:birch_slab[type=top,waterlogged=false]": 376,
+"minecraft:lantern[hanging=false,waterlogged=false]": 343,
+"minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]": 342,
+"minecraft:spruce_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]": 305,
+"minecraft:spruce_leaves[distance=2,persistent=true,waterlogged=false]": 289,
+"minecraft:lantern[hanging=true,waterlogged=false]": 281,
+"minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]": 268,
+"minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]": 231,
+"minecraft:spruce_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]": 230,
+"minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]": 209,
+"minecraft:spruce_wood[axis=y]": 160,
+"minecraft:spruce_leaves[distance=3,persistent=true,waterlogged=false]": 156,
+"minecraft:spruce_leaves[distance=7,persistent=true,waterlogged=false]": 146,
+"minecraft:oak_leaves[distance=3,persistent=true,waterlogged=false]": 137,
+"minecraft:spruce_leaves[distance=4,persistent=true,waterlogged=false]": 101,
+"minecraft:oak_leaves[distance=4,persistent=true,waterlogged=false]": 90,
+"minecraft:birch_slab[type=double,waterlogged=false]": 73,
+"minecraft:dark_oak_wood[axis=y]": 70,
+"minecraft:oak_leaves[distance=5,persistent=true,waterlogged=false]": 69,
+"minecraft:spruce_stairs[facing=north,half=top,shape=straight,waterlogged=false]": 66,
+"minecraft:oak_leaves[distance=6,persistent=true,waterlogged=false]": 59,
+"minecraft:spruce_stairs[facing=south,half=top,shape=straight,waterlogged=false]": 58,
+"minecraft:spruce_stairs[facing=east,half=top,shape=straight,waterlogged=false]": 51,
+"minecraft:spruce_stairs[facing=west,half=top,shape=straight,waterlogged=false]": 51,
+"minecraft:spruce_leaves[distance=5,persistent=true,waterlogged=false]": 41,
+"minecraft:spruce_fence_gate[facing=east,in_wall=false,open=false,powered=false]": 36,
+"minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]": 35,
+"minecraft:spruce_leaves[distance=6,persistent=true,waterlogged=false]": 23,
+"minecraft:spruce_fence[east=false,north=false,south=true,waterlogged=false,west=false]": 20,
+"minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=true]": 18,
+"minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=false]": 15,
+"minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=true]": 15,
+"minecraft:spruce_fence[east=false,north=true,south=false,waterlogged=false,west=false]": 15,
+"minecraft:iron_chain[axis=y,waterlogged=false]": 10,
+"minecraft:spruce_fence[east=true,north=false,south=true,waterlogged=false,west=false]": 8,
+"minecraft:spruce_fence[east=false,north=false,south=true,waterlogged=false,west=true]": 8,
+"minecraft:spruce_fence[east=true,north=true,south=false,waterlogged=false,west=false]": 8,
+"minecraft:spruce_fence[east=false,north=true,south=false,waterlogged=false,west=true]": 8,
+"minecraft:spruce_stairs[facing=east,half=bottom,shape=outer_right,waterlogged=false]": 7,
+"minecraft:spruce_stairs[facing=north,half=bottom,shape=outer_right,waterlogged=false]": 7,
+"minecraft:spruce_stairs[facing=south,half=bottom,shape=outer_right,waterlogged=false]": 6,
+"minecraft:spruce_stairs[facing=west,half=bottom,shape=outer_left,waterlogged=false]": 5,
+"minecraft:spruce_stairs[facing=west,half=bottom,shape=outer_right,waterlogged=false]": 5,
+"minecraft:spruce_stairs[facing=north,half=bottom,shape=outer_left,waterlogged=false]": 5,
+"minecraft:spruce_trapdoor[facing=south,half=top,open=false,powered=false,waterlogged=false]": 5,
+"minecraft:spruce_stairs[facing=south,half=bottom,shape=outer_left,waterlogged=false]": 4,
+"minecraft:spruce_stairs[facing=east,half=bottom,shape=outer_left,waterlogged=false]": 4,
+"minecraft:waxed_weathered_copper": 2,
+"minecraft:iron_chain[axis=x,waterlogged=false]": 2,
+"minecraft:dispenser[facing=up,triggered=false]": 2,
+"minecraft:oak_wood[axis=x]": 1,
+"minecraft:oak_wood[axis=z]": 1,
+"minecraft:dispenser[facing=east,triggered=false]": 1,
+"minecraft:grindstone[face=ceiling,facing=west]": 1,
+"minecraft:grindstone[face=ceiling,facing=east]": 1,
+"minecraft:dispenser[facing=west,triggered=false]": 1
+},
+"block_entities": [
+{
+"id": "minecraft:dispenser",
+"x": -2,
+"y": 125,
+"z": 33,
+"items": 0
+},
+{
+"id": "minecraft:dispenser",
+"x": -4,
+"y": 134,
+"z": 33,
+"items": 0
+},
+{
+"id": "minecraft:dispenser",
+"x": 2,
+"y": 125,
+"z": 33,
+"items": 0
+},
+{
+"id": "minecraft:dispenser",
+"x": 4,
+"y": 134,
+"z": 33,
+"items": 0
+}
+],
+"entities": [
+{
+"id": "minecraft:bat",
+"pos": [
+-18.75,
+134.92,
+-6.46
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+-16.12,
+133.05,
+-5.61
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+-11.89,
+134.54,
+-3.4
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+-13.73,
+130.76,
+-3.55
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+-15.07,
+134.39,
+-5.46
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+-9.13,
+135.89,
+-0.54
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+-4.56,
+139.1,
+1.75
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+-13.31,
+130.07,
+1.32
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+-7.07,
+131.87,
+0.4
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+1.99,
+139.1,
+-0.43
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+46.28,
+133.1,
+10.75
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+43.56,
+133.1,
+6.25
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+47.7,
+133.1,
+2.32
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+37.5,
+133.1,
+9.25
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+46.69,
+133.1,
+10.75
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+47.31,
+129.87,
+9.25
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+},
+{
+"id": "minecraft:bat",
+"pos": [
+52.75,
+132.1,
+2.75
+],
+"PersistenceRequired": 0,
+"Invulnerable": 0
+}
+],
+"poi": {
+"minecraft:weaponsmith": 2
+},
+"sec": 2
+}

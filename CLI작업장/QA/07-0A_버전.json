@@ -1,0 +1,162 @@
+{
+ "마술학원": {
+  "DataVersion": 4903,
+  "Version": {
+   "Snapshot": 0,
+   "Series": "main",
+   "Id": 4903,
+   "Name": "26.2"
+  },
+  "LevelName": "Elden Ring",
+  "spawn": {
+   "pos": "<11:12>",
+   "pitch": 0.0,
+   "dimension": "minecraft:overworld",
+   "yaw": 0.0
+  },
+  "DataPacks": {
+   "Enabled": [
+    "vanilla",
+    "fabric-convention-tags-v2"
+   ],
+   "Disabled": [
+    "minecart_improvements",
+    "redstone_experiments",
+    "trade_rebalance"
+   ]
+  },
+  "청크표본": {
+   "3953/minecraft:structure_starts": 99,
+   "3953/minecraft:biomes": 8,
+   "3953/minecraft:carvers": 7,
+   "3953/minecraft:full": 117,
+   "3953/minecraft:initialize_light": 8,
+   "4903/minecraft:carvers": 8,
+   "4903/minecraft:biomes": 10,
+   "4903/minecraft:structure_starts": 33,
+   "4903/minecraft:initialize_light": 5,
+   "4903/minecraft:full": 244,
+   "3953/minecraft:noise": 1
+  },
+  "level_keys": [
+   "DataPacks",
+   "DataVersion",
+   "GameType",
+   "LastPlayed",
+   "LevelName",
+   "ServerBrands",
+   "Time",
+   "Version",
+   "WasModded",
+   "allowCommands",
+   "difficulty_settings",
+   "initialized",
+   "singleplayer_uuid",
+   "spawn",
+   "version"
+  ]
+ },
+ "바람의 수도원": {
+  "DataVersion": 4903,
+  "Version": {
+   "Snapshot": 0,
+   "Series": "main",
+   "Id": 4903,
+   "Name": "26.2"
+  },
+  "LevelName": "Embelion Entry #1",
+  "spawn": {
+   "pos": "<11:12>",
+   "pitch": 0.0,
+   "dimension": "minecraft:overworld",
+   "yaw": 0.0
+  },
+  "DataPacks": {
+   "Enabled": [
+    "vanilla",
+    "fabric-convention-tags-v2"
+   ],
+   "Disabled": [
+    "minecart_improvements",
+    "redstone_experiments",
+    "trade_rebalance"
+   ]
+  },
+  "청크표본": {
+   "4903/minecraft:full": 181,
+   "4903/minecraft:structure_starts": 79,
+   "4903/minecraft:carvers": 8,
+   "4903/minecraft:initialize_light": 11,
+   "4903/minecraft:biomes": 8
+  },
+  "level_keys": [
+   "DataPacks",
+   "DataVersion",
+   "GameType",
+   "LastPlayed",
+   "LevelName",
+   "ServerBrands",
+   "Time",
+   "Version",
+   "WasModded",
+   "allowCommands",
+   "difficulty_settings",
+   "initialized",
+   "singleplayer_uuid",
+   "spawn",
+   "version"
+  ]
+ },
+ "작업장": {
+  "DataVersion": 4903,
+  "Version": {
+   "Snapshot": 0,
+   "Series": "main",
+   "Id": 4903,
+   "Name": "26.2"
+  },
+  "LevelName": "BearTycoon W07 6000",
+  "spawn": {
+   "pos": "<11:12>",
+   "dimension": "minecraft:overworld",
+   "yaw": -90.0,
+   "pitch": 0.0
+  },
+  "DataPacks": {
+   "Enabled": [
+    "vanilla",
+    "file/twilight_autumn",
+    "file/beartycoon_boundary"
+   ],
+   "Disabled": []
+  },
+  "청크표본": {
+   "4903/minecraft:full": 1058
+  },
+  "level_keys": [
+   "BonusChest",
+   "BorderCenterX",
+   "BorderCenterZ",
+   "BorderDamagePerBlock",
+   "BorderSafeZone",
+   "BorderSize",
+   "BorderSizeLerpTarget",
+   "BorderSizeLerpTime",
+   "BorderWarningBlocks",
+   "BorderWarningTime",
+   "DataPacks",
+   "DataVersion",
+   "DayTime",
+   "GameType",
+   "LastPlayed",
+   "LevelName",
+   "MapHeight",
+   "Version",
+   "allowCommands",
+   "difficulty_settings",
+   "hardcore",
+   "spawn",
+   "version"
+  ]
+ }
+}
