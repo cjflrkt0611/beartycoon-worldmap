@@ -1,0 +1,47 @@
+# ---------------- 바이옴 ----------------
+BZ = np.load(ED/'05-0A_바이옴설계.npz'); BNL = list(BZ['names'])
+def bix(n):
+    if n not in BNL: BNL.append(n)
+    return BNL.index(n)
+bmap = np.array([bix(n.split(':')[-1]) for n in bnames], np.int32)
+cur = bmap[BIOR[2::4, 2::4]]
+T = BZ['new'][WZ0//4:WZ1//4, WX0//4:WX1//4].astype(np.int32).copy()
+DONEc = DONE[2::4, 2::4]; T[DONEc] = cur[DONEc]
+RMc = RM[2::4, 2::4]
+ALc = ALLOW.reshape(HC, 4, WC, 4).all((1, 3))
+ZMc = ZM[2::4, 2::4] & ALc
+zfc = zf[2::4, 2::4]
+landc = land.reshape(HC, 4, WC, 4).mean((1, 3)) > 0.3
+WATB = {'ocean', 'deep_ocean', 'cold_ocean', 'deep_cold_ocean', 'lukewarm_ocean', 'warm_ocean', 'frozen_ocean', 'deep_frozen_ocean', 'river', 'frozen_river', 'beach', 'stony_shore', 'snowy_beach'}
+WATI = [bix(n) for n in WATB]
+SNOWBN = ('snowy_plains', 'snowy_taiga', 'snowy_slopes', 'frozen_peaks', 'jagged_peaks', 'grove', 'ice_spikes', 'frozen_river', 'frozen_ocean', 'deep_frozen_ocean', 'snowy_beach')
+SNOWBI = [bix(n) for n in SNOWBN]
+C31c = CH31[2::4, 2::4]
+BIOFIX = C31c & np.isin(cur, SNOWBI)          # 03-1 설산 9차 범위의 눈 바이옴 칸: 03-1·03-2B1 결과 그대로
+keepb = np.isin(cur, WATI)
+CH = ZMc & ~keepb & ~BIOFIX
+T[~CH & ~DONEc] = cur[~CH & ~DONEc]        # 바꿀 수 없는 칸은 지금 그대로(05-0A 설계가 여유 띠에 남긴 값 무시)
+def cnoise(sig): a = ndi.gaussian_filter(rng.standard_normal((HC, WC)), sig); return (a/(a.std()+1e-9)).astype(np.float32)
+def cwarp(sig, amp):
+    base = cnoise(sig); wx = cnoise(sig*1.4)*amp; wz = cnoise(sig*1.4)*amp
+    zz, xx = np.mgrid[0:HC, 0:WC].astype(np.float32)
+    return ndi.map_coordinates(base, [np.clip(zz+wz, 0, HC-1), np.clip(xx+wx, 0, WC-1)], order=1, mode='nearest')
+B = {n: bix(n) for n in ('forest', 'meadow', 'plains', 'sunflower_plains', 'cherry_grove', 'windswept_hills', 'taiga', 'snowy_taiga', 'snowy_plains', 'swamp', 'desert', 'savanna',
+                        'beach', 'stony_peaks', 'frozen_peaks', 'snowy_slopes', 'grove', 'cold_ocean', 'deep_cold_ocean', 'ocean', 'deep_ocean', 'stony_shore')}
+TWIX = [bix(n) for n in TWI6]
+def coldlist(): return [i for i, n in enumerate(BNL) if (lambda b: b is not None and b['기온'] <= 0.3 and bool(b['강수']))(BINFO.get(n))]
+BIONUM = {}
+m_ = (T == B['cherry_grove']) & (cur != B['cherry_grove']); T[m_] = B['meadow']; BIONUM['cherry_새로_안넣음칸'] = int((m_ & CH).sum())
+# 1) 북쪽 바다: 큰 바다와 이어진 물 칸(4칸 칸 물 70%↑) 중 북쪽(굽은 선 Z≈1300–1700 위) → cold_ocean / deep_cold_ocean
+labw_, nw__ = ndi.label(water); szw_ = np.bincount(labw_.ravel()); szw_[0] = 0
+ocean_b = np.isin(labw_, np.nonzero(szw_ > 200000)[0])
+del labw_
+oceanc = ocean_b.reshape(HC, 4, WC, 4).mean((1, 3)) > 0.7
+depthc = (np.where(water, FL - g, 0)).reshape(HC, 4, WC, 4).max((1, 3))
+zcc = zz_[2::4, 2::4]
+northc = zcc < 1500 + 160*cwarp(30.0, 40.0) + 30*cwarp(8.0, 10.0)
+SEAc = ZMc & oceanc & northc & ~np.isin(cur, [bix(n) for n in ('river', 'frozen_river', 'beach', 'stony_shore', 'snowy_beach')])
+SEAV = np.where(depthc >= 30, B['deep_cold_ocean'], B['cold_ocean'])
+BIONUM['북쪽바다'] = dict(칸=int(SEAc.sum()), 전=dict(zip(*[[BNL[a] for a in np.unique(cur[SEAc])], [int((cur[SEAc] == a).sum()) for a in np.unique(cur[SEAc])]])),
+                      깊은칸=int((SEAc & (depthc >= 30)).sum()))
+log('북쪽 바다', BIONUM['북쪽바다'])

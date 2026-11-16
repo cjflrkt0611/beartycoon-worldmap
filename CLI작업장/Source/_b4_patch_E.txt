@@ -1,0 +1,49 @@
+CH &= ~SEAc; T[SEAc] = cur[SEAc]
+# 2) 눈 바닥: 곧은 눈 경계 굽히기(녹임) → 눈 칸 = 눈 바이옴
+snow_left = snowc & ~melt
+FROZ = (icec | topsnow)                      # 얼음 바닥·수관 위 눈도 눈 바닥으로 셈(날씨 판정)
+def snowcells(sl_): return (sl_ | FROZ).reshape(HC, 4, WC, 4).any((1, 3))
+SNOWB = []
+uS = ndtr(0.8*noise((HH, WW), 3.0, rng) + 0.6*rng.standard_normal((HH, WW)).astype(np.float32)).astype(np.float32)
+for it in range(6):
+    sc = snowcells(snow_left)
+    n0, l0, k0 = K.biome_lines(sc.astype(np.int32), ALc & landc, 16, 0); n1, l1, k1 = K.biome_lines(sc.astype(np.int32), ALc & landc, 32, 1)
+    kk = k0 | k1
+    SNOWB.append(dict(반복=it, 정확16=n0, 칸32=n1, 위치=[(l['x']*4+WX0, l['z']*4+WZ0, l['x1']*4+WX0, l['z1']*4+WZ0) for l in (l0+l1)][:6]))
+    if not kk.any(): break
+    kb = np.repeat(np.repeat(ndi.binary_dilation(kk, iterations=1), 4, 0), 4, 1)
+    dline = ndi.distance_transform_edt(~kb)
+    depth = 4 + 40*ndtr(1.6*noise((HH, WW), 10.0, rng))
+    mm = snow_left & (CV0 == NI['snow']) & EDIT & (dline <= depth) & (uS < np.clip((depth - dline)/3, 0, 1))
+    if not mm.any(): break
+    melt |= mm; snow_left &= ~mm
+    slab2, _ = ndi.label(snow_left, structure=np.ones((3, 3))); ssz2 = np.bincount(slab2.ravel()); ssz2[0] = 0
+    sm2 = (ssz2 < 784)[slab2] & snow_left & EDIT & (CV0 == NI['snow']); melt |= sm2; snow_left &= ~sm2
+BIONUM['눈경계굽힘'] = SNOWB
+log('눈경계', SNOWB)
+snowc2 = snow_left
+slab2, _ = ndi.label(snowc2, structure=np.ones((3, 3))); ssz2 = np.bincount(slab2.ravel()); ssz2[0] = 0
+sm2 = (ssz2 < 784)[slab2] & snowc2 & EDIT & (CV0 == NI['snow']); melt |= sm2; snow_left &= ~sm2
+snowcell = snowcells(snow_left)
+# 2b) 툰드라 눈밭 안 눈 없는 칸(σ24블록 눈 비율 0.45↑, 또는 눈 칸에 둘러싸인 49칸 미만 구멍): 편집 칸 윗면에 눈층 → 툰드라
+SNOWABLE = ['grass_block', 'dirt', 'coarse_dirt', 'podzol', 'rooted_dirt', 'mycelium', 'stone', 'andesite', 'diorite', 'granite', 'tuff', 'calcite', 'gravel', 'cobblestone',
+            'moss_block', 'sand', 'snow_block', 'deepslate']
+sfrac = ndi.gaussian_filter(snowcell.astype(np.float32), 6.0)
+labn, _ = ndi.label(~snowcell & landc); szn_ = np.bincount(labn.ravel()); szn_[0] = 0
+encl = (szn_ < 49)[labn] & ~snowcell & landc & ndi.binary_dilation(snowcell, iterations=2)
+DOMc = ((sfrac >= 0.45) | encl) & landc & CH & ~snowcell
+sky = (TP <= g + 2) & ~LEAFN[TI]
+ADDSNOW = np.repeat(np.repeat(DOMc, 4, 0), 4, 1) & EDIT & ((CV0 == AIRI) | PLANTN[CV0]) & sky & ~trunk & isn(GI, SNOWABLE) & land
+snowcell = snowcell | ADDSNOW.reshape(HC, 4, WC, 4).any((1, 3))
+BIONUM['툰드라눈층'] = dict(눈밭안눈없는칸4=int(DOMc.sum()), 눈층블록=int(ADDSNOW.sum()), 덮은칸4=int((DOMc & ADDSNOW.reshape(HC, 4, WC, 4).any((1, 3))).sum()))
+log('툰드라 눈층', BIONUM['툰드라눈층'])
+conifc = ndi.gaussian_filter(conif.astype(np.float32), 6.0)[2::4, 2::4]
+gmx = g.reshape(HC, 4, WC, 4).max((1, 3))
+def snowy_for(m):
+    return np.where(conifc > 0.12, B['snowy_taiga'], B['snowy_plains'])
+WL = weather_lut(BNL)
+need_snow = snowcell & CH & (WL[T, np.clip(gmx+1, -64, 320)+64] != 2)
+keep_t = np.isin(T, [B['frozen_peaks'], B['snowy_slopes'], B['grove']]) | (RMc == 4)
+T[need_snow & ~keep_t] = snowy_for(need_snow)[need_snow & ~keep_t]
+T[need_snow & keep_t & (WL[T, np.clip(gmx+1, -64, 320)+64] != 2)] = B['snowy_plains']
+BIONUM['눈'] = dict(눈칸=int(snowc.sum()), 얼음·수관눈=int(FROZ.sum()), 녹임=int(melt.sum()), 남은눈=int(snow_left.sum()), 눈칸4=int((snowcell & CH).sum()), 눈바이옴으로=int(need_snow.sum()))

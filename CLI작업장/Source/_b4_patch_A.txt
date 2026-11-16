@@ -1,0 +1,77 @@
+"""05-0B4 바이옴·지면 전면 적용 설계 — B4 북동(툰드라·바람 + 북쪽 바다). 월드 쓰기 없음. B1·B2·B3(05-0B3_설계.py) 방식을 이어 씀.
+출발점 = Editing/05-0B4_전판독(= 백업/05-0B4, 맵 전체 다시 읽음), 3차원 바이옴 Editing/05-0B4_3D바이옴_전. 시드 50074.
+허용: B4 22리전(r.6.0, r.7.0–7.2, r.8.0–8.4, r.9.0–9.4, r.10.1–10.4, r.11.1–11.4, r.9.3 포함 — C 다리·다리·쉼터 블록 0)
+      + B3 남긴띠 5리전(r.6.1–6.3, r.7.3, r.7.4)은 Editing/05-0B3_경계.npz 남긴띠 안만(B3 칠한 칸과 여유 0).
+03-1 북부 설산(9차 범위 ch31 + 8): 블록 0, 눈 바이옴 칸 바이옴 0(03-1·03-2B1 결과 그대로), 그 밖 바이옴 칸은 날씨 규칙으로만 이어 칠함.
+바이옴(공통 규칙 1):
+  - 출발 = 05-0A 배정(툰드라 snowy_plains/snowy_taiga/snowy_slopes/frozen_peaks, 바람 고원 정상 meadow·저지대 forest, 동쪽 저지대 snowy_taiga 없앰), 끝난 묶음 칸은 지금 바이옴
+  - 북쪽 바다: ocean·frozen_ocean·바다 위 눈 바이옴 → cold_ocean(깊은 곳 deep_cold_ocean). 남쪽 끝은 굽은 노이즈 선(Z≈1300–1700)
+  - 눈 바닥(눈층·눈 블록·얼음, 수관 위 눈 포함) ↔ 눈 바이옴: 28×28 미만 눈 조각 녹임, 눈밭(σ24블록 눈 비율 0.45↑) 안 눈 없는 칸은 눈층을 덮어 툰드라로(편집 칸만),
+    눈밭 밖 눈 없는 칸은 따뜻한 바이옴(비틀린 최근접)
+  - 높이 따라 오는 눈 금지: 눈 바닥 없는 칸(3차원, 표면–Y319)에 기온 0.3 이하 바이옴 두지 않음
+  - 곧은 경계(물가 해안선 제외)·28×28 미만 섬·동심 띠
+지면(공통 규칙 2–6): B1–B3 규칙. 청소: 해안 나란한 띠, 수관 구멍 흙, 반점, 단색 판, 안산암 고리 → 잔디(지형 규칙만 다시 얹음)
+잠금(공통 규칙 9): 물가 12 + 굽은 여유, 길 2, 구조물 6 + 묶음 상자 8, 진입로·동굴 16, 03-1 핵심층·9차 범위, 랜드마크(반지름 명시).
+출력: Editing/05-0B4_설계.npz·json, Editing/05-0B4_경계.npz. 실행: python -I Source/05-0B4_설계.py"""
+import sys, json, time
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import numpy as np
+from scipy import ndimage as ndi
+from scipy.special import ndtr
+from b50_공통 import *
+import b50_검사 as K
+import b5a2_측정 as MS
+from b23_접경 import wind_entry_lock
+t0 = time.time()
+def log(*a): print(f'[{time.time()-t0:5.0f}s]', *a, flush=True)
+def warp_noise(shape, sig, amp, rng):
+    h, w = shape; base = noise(shape, sig, rng); wx = noise(shape, sig*1.4, rng)*amp; wz = noise(shape, sig*1.4, rng)*amp
+    zz, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    r = ndi.map_coordinates(base, [np.clip(zz+wz, 0, h-1), np.clip(xx+wx, 0, w-1)], order=1, mode='nearest'); del zz, xx, wx, wz
+    return r.astype(np.float32)
+def solve_scale(mod, need, cap=0.95):
+    if need <= 0 or mod.sum() == 0: return 0.0
+    lo, hi = 0.0, 50.0
+    for _ in range(50):
+        s = (lo+hi)/2
+        if np.clip(s*mod, 0, cap).sum() < need: lo = s
+        else: hi = s
+    return (lo+hi)/2
+RSB4 = ['r.6.0'] + [f'r.7.{z}' for z in range(0, 3)] + [f'r.8.{z}' for z in range(0, 5)] + [f'r.9.{z}' for z in range(0, 5)] \
+       + [f'r.10.{z}' for z in range(1, 5)] + [f'r.11.{z}' for z in range(1, 5)]
+RSM = ['r.6.1', 'r.6.2', 'r.6.3', 'r.7.3', 'r.7.4']
+RS = RSB4 + RSM
+WX0, WZ0, WX1, WZ1 = 2992, 0, 6000, 2640        # 작업 창(B4 + B3 남긴띠 리전 + 이웃 여유 80)
+HH, WW = WZ1-WZ0, WX1-WX0; HC, WC = HH//4, WW//4
+sl = (slice(WZ0, WZ1), slice(WX0, WX1))
+rng = np.random.default_rng(50074)
+zz_, xx_ = np.mgrid[WZ0:WZ1, WX0:WX1].astype(np.int32)
+def regmask(rs):
+    m = np.zeros((HH, WW), bool)
+    for r in rs:
+        rx, rz = map(int, r.split('.')[1:3]); m[(xx_ >= rx*512) & (xx_ < rx*512+512) & (zz_ >= rz*512) & (zz_ < rz*512+512)] = True
+    return m
+REG4 = regmask(RSB4); REGM = regmask(RSM)
+# B3 남긴띠·칠한 칸
+LEFTB3 = np.zeros((HH, WW), bool); PAINTB3 = np.zeros((HH, WW), bool)
+def paste(dst, src, win):
+    x0, z0, x1, z1 = map(int, win)
+    xa, za, xb, zb = max(x0, WX0), max(z0, WZ0), min(x1, WX1), min(z1, WZ1)
+    if xa < xb and za < zb: dst[za-WZ0:zb-WZ0, xa-WX0:xb-WX0] |= src[za-z0:zb-z0, xa-x0:xb-x0]
+E3 = np.load(ED/'05-0B3_경계.npz')
+paste(LEFTB3, E3['남긴띠'], E3['창']); paste(PAINTB3, E3['ZM'], E3['창'])
+B3REG = np.zeros((HH, WW), bool); paste(B3REG, E3['묶음리전'], E3['창'])
+del E3
+M4 = LEFTB3 & REGM & ~PAINTB3
+S, names, bnames = load_read('05-0B4_전')
+RM = region_map()[0][sl]
+ALLOW = REG4 | M4
+DONE = (B3REG & ~M4) | PAINTB3                # 끝난 묶음 칸(B3): 여유 없이 맞닿음
+DONE &= ~ALLOW
+# 03-1 북부 설산 9차 범위(블록 0, 눈 바이옴 칸 바이옴 0)
+cur31 = np.load(ED/'03-1A_현황.npz')['ground']; d9 = np.load(ED/'03-1A_설계높이_9차.npy')
+CH31 = np.zeros((HH, WW), bool); CH31[:2048, :] = (d9.astype(np.int32) != cur31.astype(np.int32))[:2048, WX0:WX1]
+del cur31, d9
+CH31 = ndi.binary_dilation(CH31, iterations=8)
+log('마스크', dict(B4리전칸=int(REG4.sum()), B3남긴띠마스크=int(M4.sum()), 끝난B3칸=int(DONE.sum()), 허용=int(ALLOW.sum()), 설산9차_8=int((CH31 & ALLOW).sum())))

@@ -1,0 +1,35 @@
+# 남은 곧은 경계 끊기: 선 둘레 띠(±7칸)를 두 바이옴 중 하나로, 부호 거리 + 굽은 오프셋으로 다시 나눔(날씨: 눈 없는 칸 추운 바이옴 금지, 눈 칸은 눈 오는 쪽)
+NZ1 = cwarp(3.0, 4.0); NZ2 = cnoise(1.2)
+def break_lines(T, maxit=5):
+    rec = []
+    for it in range(maxit):
+        fin = fin_of(T)
+        n0, l0, k0 = K.biome_lines(fin, ALc, 16, 0); n1, l1, k1 = K.biome_lines(fin, ALc, 32, 1)
+        kk = (k0 | k1) & ~OLDW & ~BIOFIX & ~DONEc
+        rec.append(dict(반복=it, 정확16=n0, 칸32=n1, 고칠칸=int(kk.sum())))
+        if not kk.any(): break
+        CL = coldlist(); WLn = weather_lut(BNL)
+        lab, nl = ndi.label(ndi.binary_dilation(kk, iterations=1))
+        for j, s0 in enumerate(ndi.find_objects(lab), 1):
+            if s0 is None: continue
+            s = (slice(max(s0[0].start-10, 0), min(s0[0].stop+10, HC)), slice(max(s0[1].start-10, 0), min(s0[1].stop+10, WC)))
+            line = lab[s] == j
+            f = fin[s]
+            vals, cnts = np.unique(f[ndi.binary_dilation(line, iterations=2)], return_counts=True)
+            if len(vals) < 2: continue
+            a, b = vals[np.argsort(-cnts)[:2]]
+            band = ndi.binary_dilation(line, iterations=7) & (CHB | CHX)[s] & landc[s] & ~BIOFIX[s] & ~SEAc[s] & ~DONEc[s] & np.isin(f, [a, b])
+            if band.sum() < 8: continue
+            da = ndi.distance_transform_edt(f != a); db = ndi.distance_transform_edt(f != b)
+            newv = np.where(da - db > 2.6*NZ1[s] + 1.2*NZ2[s], b, a)
+            yy = np.clip(gmx[s]+1, -64, 320)+64
+            def okv(v): return np.where(snowok[s], WLn[v, yy] == 2, ~np.isin(v, CL))
+            ok_n = okv(newv); alt = np.where(newv == a, b, a); ok_a = okv(alt)
+            newv = np.where(~ok_n & ok_a, alt, newv)
+            m = band & okv(newv)
+            Ts = T[s]; Ts[m] = newv[m]; T[s] = Ts
+            cb = CHB[s]; cb |= m; CHB[s] = cb
+        islands_fix(T, it=3)
+    return rec
+BIONUM['곧은경계끊기'] = break_lines(T)
+log('곧은경계끊기', BIONUM['곧은경계끊기'])
