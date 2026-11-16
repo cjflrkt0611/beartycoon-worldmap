@@ -1,0 +1,58 @@
+"""06-9 시작 확인 + 백업 (06-0 공통 규칙 1).
+대상(쓸 수 있는 리전 후보):
+  설산 A 언덕: r.8.1 r.9.1 r.8.2 r.9.2
+  쌍둥이산 벽·틈·높이 눈: r.3.7
+  선인장 조형(마른·쓰러진 4곳): r.8.6 r.9.6 r.8.7
+  화산 악지 비 통일(바이옴만): r.0.0–r.3.3
+기준: QA/리전해시_작업장월드.txt 와 QA/*_저장해시.txt 중 그 리전을 마지막으로 적은 것.
+실행: python -I Source/06-9_백업.py"""
+import json, shutil, time, hashlib
+from pathlib import Path
+WS = Path(__file__).resolve().parents[1]
+QA = WS/'QA'; BK = WS/'백업/06-9'
+REGION = WS/'월드/BearTycoon_W07_6000/dimensions/minecraft/overworld/region'
+def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+USE = {}
+for r in ('r.8.1', 'r.9.1', 'r.8.2', 'r.9.2'): USE[r] = '설산 A 언덕'
+USE['r.3.7'] = '쌍둥이산'
+for r in ('r.8.6', 'r.9.6', 'r.8.7'): USE[r] = '선인장 조형'
+for x in range(4):
+    for z in range(4): USE[f'r.{x}.{z}'] = '화산 악지 바이옴'
+REGS = list(USE)
+assert 'r.9.3' not in REGS
+recs = []
+f = QA/'리전해시_작업장월드.txt'; recs.append((f.stat().st_mtime, f.name, f))
+for f in QA.glob('*_저장해시.txt'):
+    if f.name.startswith('06-9'): continue
+    recs.append((f.stat().st_mtime, f.name, f))
+recs.sort()
+LAST = {}; ANY = {}
+for mt, nm, f in recs:
+    for l in f.read_text(encoding='utf8').splitlines():
+        p_ = l.split('\t')
+        if len(p_) >= 3 and p_[0].endswith('.mca'):
+            rn = Path(p_[0]).name
+            LAST[rn] = (p_[2], nm, time.strftime('%m-%d %H:%M', time.localtime(mt)))
+            ANY.setdefault(rn, []).append((nm, p_[2]))
+BK.mkdir(parents=True, exist_ok=True)
+out = {}; ok = True
+for r in REGS:
+    rn = r+'.mca'; src = REGION/rn; hs = sha(src); last = LAST.get(rn)
+    passed = last is not None and last[0] == hs
+    out[rn] = dict(작업장해시=hs, 작업장수정시각=time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(src.stat().st_mtime)),
+                   최근기록=dict(파일=last[1], 시각=last[2]) if last else None, 최근기록과같음=passed,
+                   같은기록=[n for n, h in ANY.get(rn, []) if h == hs], 용도=USE[r], 시작확인='PASS' if passed else 'FAIL')
+    ok &= passed
+(QA/'06-9_시작확인.json').write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding='utf8')
+for k, v in out.items(): print(k, v['시작확인'], v['최근기록'])
+print('PASS', sum(v['시작확인'] == 'PASS' for v in out.values()), '/', len(out))
+if not ok: raise SystemExit('시작 확인 실패 — 멈춤')
+for r in REGS:
+    rn = r+'.mca'; src = REGION/rn; dst = BK/rn; info = out[rn]
+    if dst.exists():
+        hb = sha(dst); info['백업'] = '기존'; info['백업해시'] = hb
+        if hb != info['작업장해시']: raise SystemExit(f'{rn}: 기존 백업이 지금 작업장과 다르다')
+    else:
+        shutil.copy2(src, dst); hb = sha(dst); assert hb == info['작업장해시']; info['백업'] = '복사'; info['백업해시'] = hb
+(QA/'06-9_백업.json').write_text(json.dumps(dict(시각=time.strftime('%Y-%m-%d %H:%M:%S'), 리전=out), ensure_ascii=False, indent=1), encoding='utf8')
+print('백업 끝', len(out))

@@ -1,0 +1,287 @@
+{
+ "Z0쪽": {
+  "자리": [
+   4600,
+   39,
+   0
+  ],
+  "맨위": "air",
+  "바이옴": "cold_ocean",
+  "둘레높이": [
+   39,
+   39,
+   39
+  ],
+  "물칸": 861
+ },
+ "Z1000쪽": {
+  "자리": [
+   4600,
+   128,
+   1000
+  ],
+  "맨위": "snow_block",
+  "바이옴": "snowy_plains",
+  "둘레높이": [
+   117,
+   129,
+   134
+  ],
+  "물칸": 0
+ },
+ "A둘레": {
+  "4600,1000": {
+   "Y": 128,
+   "블록": "snow_block",
+   "경사": 0.3,
+   "길": false,
+   "R31": false
+  },
+  "4600,990": {
+   "Y": 128,
+   "블록": "snow_block",
+   "경사": 0.28,
+   "길": false,
+   "R31": false
+  },
+  "4620,1000": {
+   "Y": 132,
+   "블록": "snow_block",
+   "경사": 0.45,
+   "길": false,
+   "R31": false
+  },
+  "4650,1000": {
+   "Y": 134,
+   "블록": "snow_block",
+   "경사": 0.68,
+   "길": false,
+   "R31": false
+  },
+  "4680,1000": {
+   "Y": 159,
+   "블록": "dirt_path",
+   "경사": 0.8,
+   "길": true,
+   "R31": false
+  },
+  "4700,990": {
+   "Y": 172,
+   "블록": "snow_block",
+   "경사": 0.74,
+   "길": false,
+   "R31": false
+  },
+  "4722,983": {
+   "Y": 189,
+   "블록": "snow_block",
+   "경사": 0.62,
+   "길": false,
+   "R31": false
+  },
+  "4760,995": {
+   "Y": 203,
+   "블록": "snow_block",
+   "경사": 0.24,
+   "길": false,
+   "R31": false
+  },
+  "4797,1001": {
+   "Y": 229,
+   "블록": "andesite",
+   "경사": 0.29,
+   "길": false,
+   "R31": false
+  },
+  "4827,920": {
+   "Y": 238,
+   "블록": "snow_block",
+   "경사": 0.41,
+   "길": false,
+   "R31": true
+  }
+ },
+ "단면Z1000": [
+  [
+   4560,
+   122,
+   "snow_block",
+   false
+  ],
+  [
+   4570,
+   119,
+   "snow_block",
+   false
+  ],
+  [
+   4580,
+   120,
+   "snow_block",
+   false
+  ],
+  [
+   4590,
+   126,
+   "snow_block",
+   false
+  ],
+  [
+   4600,
+   128,
+   "snow_block",
+   false
+  ],
+  [
+   4610,
+   130,
+   "snow_block",
+   false
+  ],
+  [
+   4620,
+   132,
+   "snow_block",
+   false
+  ],
+  [
+   4630,
+   136,
+   "snow_block",
+   false
+  ],
+  [
+   4640,
+   136,
+   "snow_block",
+   false
+  ],
+  [
+   4650,
+   134,
+   "snow_block",
+   false
+  ],
+  [
+   4660,
+   140,
+   "snow_block",
+   false
+  ],
+  [
+   4670,
+   151,
+   "snow_block",
+   false
+  ],
+  [
+   4680,
+   159,
+   "dirt_path",
+   true
+  ],
+  [
+   4690,
+   169,
+   "snow_block",
+   false
+  ],
+  [
+   4700,
+   178,
+   "snow_block",
+   false
+  ],
+  [
+   4710,
+   185,
+   "dirt_path",
+   true
+  ],
+  [
+   4720,
+   189,
+   "cobblestone",
+   false
+  ],
+  [
+   4730,
+   195,
+   "snow_block",
+   false
+  ],
+  [
+   4740,
+   196,
+   "gravel",
+   false
+  ],
+  [
+   4750,
+   201,
+   "stone",
+   false
+  ],
+  [
+   4760,
+   203,
+   "snow_block",
+   false
+  ],
+  [
+   4770,
+   212,
+   "snow_block",
+   false
+  ],
+  [
+   4780,
+   221,
+   "snow_block",
+   false
+  ],
+  [
+   4790,
+   229,
+   "andesite",
+   false
+  ],
+  [
+   4800,
+   231,
+   "cobblestone",
+   false
+  ],
+  [
+   4810,
+   232,
+   "stone",
+   false
+  ],
+  [
+   4820,
+   232,
+   "stone",
+   false
+  ],
+  [
+   4830,
+   229,
+   "snow_block",
+   false
+  ],
+  [
+   4840,
+   224,
+   "snow_block",
+   false
+  ],
+  [
+   4850,
+   223,
+   "dirt_path",
+   true
+  ]
+ ],
+ "큰턱칸(4↑)_X4580-4820_Z940-1060": 2202
+}
