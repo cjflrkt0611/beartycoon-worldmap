@@ -23,7 +23,7 @@ if os.path.exists(p):
         if e.get('Objective') == 'bt_v': v[e['Name']] = int.from_bytes(e['Score'], 'big', signed=True) if isinstance(e['Score'], bytes) else e['Score']
 for pid, num, title, star in pts:
     s = v.get(pid); print(f"{'✔' if s == 1 else '✘' if s == 2 else '·'} {num}{'★' if star else ''} {title}")
-log = os.path.join(os.environ['APPDATA'], '.minecraft', 'logs', 'latest.log')
+log = os.path.join(os.environ['APPDATA'], '.minecraft', 'shader-instance-26.2', 'logs', 'latest.log')
 print('--- 채팅 ---')
 for l in open(log, encoding='utf-8', errors='replace'):
     if '[CHAT]' in l and '<' in l: print(l.strip())
