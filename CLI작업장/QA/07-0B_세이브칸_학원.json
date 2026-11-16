@@ -1,0 +1,92 @@
+{
+ "A칸": 1198802,
+ "B칸": 33423,
+ "B덩어리": [
+  17473,
+  4643
+ ],
+ "B버린인공": 39,
+ "B아치자연돌": 11307,
+ "블록엔티티": 995,
+ "블록엔티티종류": {
+  "minecraft:chiseled_bookshelf": 825,
+  "minecraft:beehive": 92,
+  "minecraft:banner": 10,
+  "minecraft:skull": 11,
+  "minecraft:bell": 2,
+  "minecraft:barrel": 23,
+  "minecraft:lectern": 12,
+  "minecraft:sign": 3,
+  "minecraft:decorated_pot": 6,
+  "minecraft:enchanting_table": 1,
+  "minecraft:brewing_stand": 1,
+  "minecraft:chest": 4,
+  "minecraft:furnace": 4,
+  "minecraft:campfire": 1
+ },
+ "명령블록": [
+  [
+   600,
+   127,
+   1239,
+   "/tp @p 725.505 119.00000 1066.365"
+  ]
+ ],
+ "표지판": [
+  [
+   600,
+   129,
+   1238,
+   "black     minecraft:sign black Step on p-plate  to go back  "
+  ]
+ ],
+ "지운칸": {
+  "(600, 127, 1239)": [
+   "minecraft:command_block[conditional=false,facing=south]",
+   "minecraft:stone_bricks"
+  ],
+  "(600, 129, 1239)": [
+   "minecraft:stone_pressure_plate[powered=false]",
+   "minecraft:air"
+  ],
+  "(600, 129, 1238)": [
+   "minecraft:spruce_sign[rotation=0,waterlogged=false]",
+   "minecraft:air"
+  ]
+ },
+ "명령블록둘레": {
+  "600,126,1239": "minecraft:air",
+  "600,127,1239": "minecraft:command_block[conditional=false,facing=south]",
+  "600,128,1239": "minecraft:stone",
+  "600,129,1239": "minecraft:stone_pressure_plate[powered=false]"
+ },
+ "엔티티_범위안": {
+  "minecraft:sheep": 12,
+  "minecraft:cow": 7,
+  "minecraft:bee": 1,
+  "minecraft:pig": 2,
+  "minecraft:chicken": 8,
+  "minecraft:item": 8,
+  "minecraft:armor_stand": 2,
+  "minecraft:donkey": 1,
+  "minecraft:rabbit": 8
+ },
+ "엔티티_옮김": 2,
+ "칸": 1232225,
+ "맵상자": {
+  "X": [
+   1677,
+   1881
+  ],
+  "Y": [
+   70,
+   308
+  ],
+  "Z": [
+   4207,
+   4525
+  ]
+ },
+ "물": 4108,
+ "용암": 205
+}

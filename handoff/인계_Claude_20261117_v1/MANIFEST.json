@@ -1,0 +1,71 @@
+{
+ "name": "인계_Claude_20261117_v1",
+ "version": 1,
+ "created": "2026-11-17T03:22",
+ "receiver": "다른 계정 Claude Code(같은 PC·같은 프로젝트 폴더)",
+ "files": [
+  {
+   "path": "PROMPT_첫작업.md",
+   "size": 2919,
+   "sha256": "a871959c2ed8759c97131e32fd2bb576ffa571ab1ff131a61fc3f452fa053732"
+  },
+  {
+   "path": "START_HERE.md",
+   "size": 4116,
+   "sha256": "a939c69dbcc0539965fd6356f918ebaea1543f5315e1ddf8820a5fbaa1f03f1e"
+  },
+  {
+   "path": "docs/결정기록.md",
+   "size": 1923,
+   "sha256": "8b9512fc5999a4a2c905c4420c0e4ee703562f319d830649f3a8a6960692d9b8"
+  },
+  {
+   "path": "docs/현재상태.md",
+   "size": 7490,
+   "sha256": "b486211116b4e30c8db45d19a53aebe77ebca165ddcca53eb143863168ca03cd"
+  }
+ ],
+ "project_files_referenced": [
+  {
+   "path": "CLAUDE.md",
+   "exists": true,
+   "sha256": "b4afaf6f44b35d912311d4557c3efc20f1dc3fcf4ae2629842db58723a3d107a"
+  },
+  {
+   "path": "PROGRESS.md",
+   "exists": true,
+   "sha256": "8258818b4987736f9a3f79426ac5cc380add0490554099ef1a9968a1b72105f2"
+  },
+  {
+   "path": "docs/QUALITY_BAR.md",
+   "exists": true,
+   "sha256": "bd96bffcb9e97fd8e1912dbd86dd5f053718b734ce9f94264b9107f8943c9740"
+  },
+  {
+   "path": "docs/FEEDBACK_LOG.md",
+   "exists": true,
+   "sha256": "c1b26ffed37d4280f32510388a065de9f7512a13efe7c73db5f2d9ce56109bed"
+  },
+  {
+   "path": "review/claude/도구/README.md",
+   "exists": true,
+   "sha256": "47c6e52b1c62554ffaaa5b794edb57ef1d40dbee8a10f419fb99676474733ab1"
+  },
+  {
+   "path": "review/claude/07-0_건축세이브/WorldEdit_배치_안내.md",
+   "exists": true,
+   "sha256": "aa17e7fc45ed427dc225669febdfde49ee4395d18ae2361a8f8d3f02143c7cad"
+  },
+  {
+   "path": "CLI작업장/QA/리전해시_작업장월드.txt",
+   "exists": true,
+   "sha256": "e17a36d5a21ee4381e1123ded4f8701ac495eeed9b1e90fcb66ba21041afce65"
+  },
+  {
+   "path": "CLI작업장/산출물/07-0A_건축배치_설계.md",
+   "exists": true,
+   "sha256": "0221ef6498a814164e3613cdb5fc5b8950708c9bd4457427be7e140b5c51473e"
+  }
+ ],
+ "note": "프로젝트 파일은 복사하지 않음(같은 폴더). 참조 파일 해시는 인계 시점 확인용이며 이후 바뀌어도 정상."
+}
