@@ -1,0 +1,367 @@
+{
+ "시각": "2026-11-16 15:00:35",
+ "리전수": 98,
+ "원래부터": 33,
+ "새것": [
+  {
+   "자리": [
+    3784,
+    91,
+    1162
+   ],
+   "블록": "minecraft:grass_block[snowy=true]",
+   "06-1": "minecraft:andesite",
+   "06-3": "minecraft:andesite",
+   "리전": "r.7.2.mca",
+   "만든단계": "06-3"
+  }
+ ],
+ "원래부터목록": [
+  {
+   "자리": [
+    5331,
+    157,
+    2249
+   ],
+   "블록": "minecraft:tuff",
+   "06-3": "minecraft:tuff",
+   "리전": "r.10.4.mca"
+  },
+  {
+   "자리": [
+    5120,
+    204,
+    2324
+   ],
+   "블록": "minecraft:stone",
+   "06-3": "minecraft:stone",
+   "리전": "r.10.4.mca"
+  },
+  {
+   "자리": [
+    1535,
+    68,
+    4470
+   ],
+   "블록": "minecraft:mossy_cobblestone",
+   "03-3E": "minecraft:mossy_cobblestone",
+   "06-1": "minecraft:mossy_cobblestone",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1476,
+    74,
+    4594
+   ],
+   "블록": "minecraft:glowstone",
+   "03-3E": "minecraft:glowstone",
+   "06-1": "minecraft:glowstone",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1379,
+    77,
+    4754
+   ],
+   "블록": "minecraft:mossy_cobblestone",
+   "03-3E": "minecraft:mossy_cobblestone",
+   "06-1": "minecraft:mossy_cobblestone",
+   "리전": "r.2.9.mca"
+  },
+  {
+   "자리": [
+    1379,
+    77,
+    4757
+   ],
+   "블록": "minecraft:mossy_cobblestone",
+   "03-3E": "minecraft:mossy_cobblestone",
+   "06-1": "minecraft:mossy_cobblestone",
+   "리전": "r.2.9.mca"
+  },
+  {
+   "자리": [
+    1706,
+    188,
+    3752
+   ],
+   "블록": "minecraft:andesite",
+   "03-3E": "minecraft:andesite",
+   "06-1": "minecraft:andesite",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1690,
+    189,
+    3847
+   ],
+   "블록": "minecraft:andesite",
+   "03-3E": "minecraft:andesite",
+   "06-1": "minecraft:andesite",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    2137,
+    74,
+    4529
+   ],
+   "블록": "minecraft:glowstone",
+   "03-3E": "minecraft:glowstone",
+   "06-1": "minecraft:glowstone",
+   "리전": "r.4.8.mca"
+  },
+  {
+   "자리": [
+    4006,
+    69,
+    582
+   ],
+   "블록": "minecraft:snow_block",
+   "06-1": "minecraft:snow_block",
+   "06-3": "minecraft:snow_block",
+   "리전": "r.7.1.mca"
+  },
+  {
+   "자리": [
+    4007,
+    69,
+    583
+   ],
+   "블록": "minecraft:snow_block",
+   "06-1": "minecraft:snow_block",
+   "06-3": "minecraft:snow_block",
+   "리전": "r.7.1.mca"
+  },
+  {
+   "자리": [
+    4002,
+    70,
+    595
+   ],
+   "블록": "minecraft:snow_block",
+   "06-1": "minecraft:snow_block",
+   "06-3": "minecraft:snow_block",
+   "리전": "r.7.1.mca"
+  },
+  {
+   "자리": [
+    4081,
+    135,
+    616
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-1": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.7.1.mca"
+  },
+  {
+   "자리": [
+    4315,
+    193,
+    352
+   ],
+   "블록": "minecraft:ice",
+   "06-3": "minecraft:ice",
+   "리전": "r.8.0.mca"
+  },
+  {
+   "자리": [
+    4289,
+    166,
+    387
+   ],
+   "블록": "minecraft:ice",
+   "06-3": "minecraft:ice",
+   "리전": "r.8.0.mca"
+  },
+  {
+   "자리": [
+    4199,
+    128,
+    903
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4194,
+    130,
+    908
+   ],
+   "블록": "minecraft:ice",
+   "06-3": "minecraft:ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4194,
+    136,
+    908
+   ],
+   "블록": "minecraft:ice",
+   "06-3": "minecraft:ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4189,
+    138,
+    913
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4189,
+    144,
+    913
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4207,
+    134,
+    919
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4173,
+    163,
+    928
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4171,
+    166,
+    930
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4173,
+    169,
+    928
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4168,
+    171,
+    933
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4171,
+    172,
+    930
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4168,
+    177,
+    933
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4189,
+    156,
+    936
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4186,
+    161,
+    939
+   ],
+   "블록": "minecraft:ice",
+   "06-3": "minecraft:ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4189,
+    162,
+    936
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4186,
+    167,
+    939
+   ],
+   "블록": "minecraft:ice",
+   "06-3": "minecraft:ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4353,
+    164,
+    1957
+   ],
+   "블록": "minecraft:stone",
+   "06-3": "minecraft:stone",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4364,
+    157,
+    1970
+   ],
+   "블록": "minecraft:mossy_cobblestone",
+   "06-3": "minecraft:mossy_cobblestone",
+   "리전": "r.8.3.mca"
+  }
+ ],
+ "단계별": {
+  "06-3": {
+   "r.7.2.mca": 1
+  }
+ }
+}
