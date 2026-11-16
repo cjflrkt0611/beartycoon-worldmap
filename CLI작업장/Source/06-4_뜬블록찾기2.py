@@ -12,6 +12,7 @@ WS = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(WS/'Source'))
 OUTD = WS/'산출물'; QA = WS/'QA'
 REGION = WS/'월드/BearTycoon_W07_6000/dimensions/minecraft/overworld/region'
 STAGES = ['03-3E', '06-1', '06-3']
+MODE = '모두' if '모두' in sys.argv else '땅'
 ART_KW = ('planks', 'stairs', '_slab', 'fence', '_door', 'lantern', 'torch', 'brick', 'bell', 'banner', 'chain', 'wool', '_wall', 'stripped_', 'polished_',
           'chiseled_', 'smooth_stone', 'glass', 'trapdoor', 'ladder', 'barrel', 'chest', 'crafting', 'campfire', '_bed', 'sign', 'bookshelf', 'flower_pot',
           'scaffolding', 'rail', 'hay_block', 'glazed', 'concrete', 'iron_bars', 'cauldron', 'anvil', 'lectern', 'composter', 'dirt_path', 'candle', 'button',
@@ -27,6 +28,7 @@ def terr_of(REG):
                                'short_dry_grass', 'tall_dry_grass', 'dead_bush', 'pink_petals', 'sweet_berry_bush', 'sugar_cane', 'brown_mushroom', 'red_mushroom', 'moss_carpet', 'peony',
                                'rose_bush', 'lilac', 'sunflower', 'cactus', 'cactus_flower', 'lily_pad', 'cobweb', 'pointed_dripstone', 'hanging_roots', 'closed_eyeblossom', 'open_eyeblossom') for a in nm])
     mush = np.array(['mushroom_block' in a for a in nm])
+    if MODE == '모두': return ~(air | wat | plant)
     return ~(air | wat | log_ | leaf | art | plant | mush)
 
 def job(args):
@@ -99,7 +101,7 @@ def main():
     fin = list(seen.values())
     summ = {}
     for r in fin: summ.setdefault(r['단계'], {}); summ[r['단계']][r['리전']] = summ[r['단계']].get(r['리전'], 0)+r['칸수']
-    (QA/'06-4_뜬블록2.json').write_text(json.dumps(dict(시각=time.strftime('%Y-%m-%d %H:%M:%S'), 덩어리=fin, 단계별칸=summ), ensure_ascii=False, indent=1), encoding='utf8')
+    (QA/('06-4_뜬블록2.json' if MODE == '땅' else '06-4_뜬블록2_모두.json')).write_text(json.dumps(dict(시각=time.strftime('%Y-%m-%d %H:%M:%S'), 덩어리=fin, 단계별칸=summ), ensure_ascii=False, indent=1), encoding='utf8')
     print('덩어리', len(fin), json.dumps(summ, ensure_ascii=False))
     for r in fin: print(r['단계'], r['리전'], r['칸수'], r['칸'][:3], r['백업'][:3])
 

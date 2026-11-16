@@ -1,0 +1,8505 @@
+{
+ "시각": "2026-11-16 15:03:52",
+ "리전수": 98,
+ "원래부터": 807,
+ "새것": [
+  {
+   "자리": [
+    5317,
+    135,
+    994
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:snow[layers=1]",
+   "리전": "r.10.1.mca",
+   "만든단계": "06-3"
+  },
+  {
+   "자리": [
+    5318,
+    135,
+    995
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:air",
+   "리전": "r.10.1.mca",
+   "만든단계": "06-3"
+  },
+  {
+   "자리": [
+    5170,
+    133,
+    1166
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:snow_block",
+   "리전": "r.10.2.mca",
+   "만든단계": "06-3"
+  },
+  {
+   "자리": [
+    5758,
+    79,
+    2554
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:air",
+   "리전": "r.11.4.mca",
+   "만든단계": "06-3"
+  },
+  {
+   "자리": [
+    1650,
+    72,
+    3233
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:air",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.3.6.mca",
+   "만든단계": "03-3E"
+  },
+  {
+   "자리": [
+    1828,
+    90,
+    3634
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:air",
+   "06-1": "minecraft:air",
+   "리전": "r.3.7.mca",
+   "만든단계": "06-1"
+  },
+  {
+   "자리": [
+    1935,
+    91,
+    3935
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:air",
+   "06-1": "minecraft:air",
+   "리전": "r.3.7.mca",
+   "만든단계": "06-1"
+  },
+  {
+   "자리": [
+    1982,
+    77,
+    3964
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:air",
+   "06-1": "minecraft:air",
+   "리전": "r.3.7.mca",
+   "만든단계": "06-1"
+  },
+  {
+   "자리": [
+    1987,
+    79,
+    3972
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:air",
+   "06-1": "minecraft:air",
+   "리전": "r.3.7.mca",
+   "만든단계": "06-1"
+  },
+  {
+   "자리": [
+    1909,
+    84,
+    4005
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:air",
+   "06-1": "minecraft:air",
+   "리전": "r.3.7.mca",
+   "만든단계": "06-1"
+  },
+  {
+   "자리": [
+    2225,
+    73,
+    3970
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:air",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca",
+   "만든단계": "03-3E"
+  },
+  {
+   "자리": [
+    2684,
+    108,
+    2863
+   ],
+   "블록": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:stone",
+   "리전": "r.5.5.mca",
+   "만든단계": "06-1"
+  },
+  {
+   "자리": [
+    2683,
+    109,
+    2863
+   ],
+   "블록": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:stone",
+   "리전": "r.5.5.mca",
+   "만든단계": "06-1"
+  },
+  {
+   "자리": [
+    2694,
+    166,
+    2862
+   ],
+   "블록": "minecraft:oak_leaves[distance=3,persistent=false]",
+   "06-1": "minecraft:air",
+   "리전": "r.5.5.mca",
+   "만든단계": "06-1"
+  },
+  {
+   "자리": [
+    2681,
+    166,
+    2873
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:air",
+   "리전": "r.5.5.mca",
+   "만든단계": "06-1"
+  },
+  {
+   "자리": [
+    3784,
+    91,
+    1162
+   ],
+   "블록": "minecraft:grass_block[snowy=true]",
+   "06-1": "minecraft:andesite",
+   "06-3": "minecraft:andesite",
+   "리전": "r.7.2.mca",
+   "만든단계": "06-3"
+  },
+  {
+   "자리": [
+    3773,
+    175,
+    3328
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=3,persistent=false]",
+   "리전": "r.7.6.mca",
+   "만든단계": "06-1"
+  }
+ ],
+ "원래부터목록": [
+  {
+   "자리": [
+    511,
+    80,
+    2085
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.0.4.mca"
+  },
+  {
+   "자리": [
+    443,
+    82,
+    2121
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.0.4.mca"
+  },
+  {
+   "자리": [
+    370,
+    81,
+    2217
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.0.4.mca"
+  },
+  {
+   "자리": [
+    376,
+    82,
+    2219
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.0.4.mca"
+  },
+  {
+   "자리": [
+    377,
+    82,
+    2220
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.0.4.mca"
+  },
+  {
+   "자리": [
+    379,
+    86,
+    2222
+   ],
+   "블록": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.0.4.mca"
+  },
+  {
+   "자리": [
+    376,
+    81,
+    2236
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.0.4.mca"
+  },
+  {
+   "자리": [
+    438,
+    80,
+    2226
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.0.4.mca"
+  },
+  {
+   "자리": [
+    436,
+    80,
+    2232
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.0.4.mca"
+  },
+  {
+   "자리": [
+    511,
+    104,
+    2477
+   ],
+   "블록": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.0.4.mca"
+  },
+  {
+   "자리": [
+    481,
+    92,
+    2528
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.0.4.mca"
+  },
+  {
+   "자리": [
+    297,
+    79,
+    2560
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.0.5.mca"
+  },
+  {
+   "자리": [
+    511,
+    78,
+    2813
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.0.5.mca"
+  },
+  {
+   "자리": [
+    489,
+    80,
+    2930
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.0.5.mca"
+  },
+  {
+   "자리": [
+    358,
+    81,
+    3163
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.0.6.mca"
+  },
+  {
+   "자리": [
+    375,
+    89,
+    3257
+   ],
+   "블록": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.0.6.mca"
+  },
+  {
+   "자리": [
+    388,
+    85,
+    3259
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.0.6.mca"
+  },
+  {
+   "자리": [
+    426,
+    92,
+    3291
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.0.6.mca"
+  },
+  {
+   "자리": [
+    427,
+    93,
+    3291
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.0.6.mca"
+  },
+  {
+   "자리": [
+    511,
+    107,
+    3413
+   ],
+   "블록": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.0.6.mca"
+  },
+  {
+   "자리": [
+    511,
+    75,
+    3550
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.0.6.mca"
+  },
+  {
+   "자리": [
+    972,
+    77,
+    1894
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.3.mca"
+  },
+  {
+   "자리": [
+    869,
+    77,
+    1927
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.3.mca"
+  },
+  {
+   "자리": [
+    932,
+    74,
+    1954
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.3.mca"
+  },
+  {
+   "자리": [
+    937,
+    75,
+    1953
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.3.mca"
+  },
+  {
+   "자리": [
+    740,
+    71,
+    1992
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.1.3.mca"
+  },
+  {
+   "자리": [
+    676,
+    70,
+    2064
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    685,
+    69,
+    2103
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    742,
+    73,
+    2110
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    742,
+    74,
+    2111
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    999,
+    71,
+    2130
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    608,
+    74,
+    2165
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    714,
+    72,
+    2182
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    553,
+    89,
+    2233
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    524,
+    88,
+    2255
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    560,
+    90,
+    2245
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    979,
+    80,
+    2286
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    512,
+    80,
+    2300
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    585,
+    87,
+    2318
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    890,
+    83,
+    2363
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    978,
+    77,
+    2454
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    1006,
+    78,
+    2512
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    792,
+    83,
+    2540
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    716,
+    86,
+    2551
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    792,
+    82,
+    2558
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.4.mca"
+  },
+  {
+   "자리": [
+    910,
+    81,
+    2578
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    909,
+    82,
+    2578
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    721,
+    83,
+    2604
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    714,
+    83,
+    2612
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    692,
+    85,
+    2640
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    691,
+    86,
+    2640
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    825,
+    85,
+    2649
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    777,
+    82,
+    2673
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    846,
+    84,
+    2683
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    799,
+    84,
+    2701
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    923,
+    81,
+    2705
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    841,
+    85,
+    2735
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    737,
+    83,
+    2749
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    997,
+    89,
+    2766
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    804,
+    85,
+    2789
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    543,
+    79,
+    2801
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    646,
+    78,
+    2846
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    843,
+    80,
+    2837
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    687,
+    81,
+    2907
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    780,
+    85,
+    2896
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    777,
+    84,
+    2950
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    904,
+    86,
+    2975
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    964,
+    82,
+    2990
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    782,
+    84,
+    3000
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    946,
+    82,
+    3002
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    649,
+    77,
+    3017
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    964,
+    83,
+    3015
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    878,
+    87,
+    3031
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    878,
+    88,
+    3030
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    591,
+    84,
+    3068
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.5.mca"
+  },
+  {
+   "자리": [
+    650,
+    84,
+    3072
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    982,
+    80,
+    3072
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    687,
+    87,
+    3131
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    792,
+    84,
+    3188
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    792,
+    85,
+    3189
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    934,
+    77,
+    3195
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    565,
+    91,
+    3217
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    938,
+    77,
+    3222
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    569,
+    97,
+    3279
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    518,
+    95,
+    3281
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    827,
+    86,
+    3288
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    795,
+    83,
+    3357
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    666,
+    93,
+    3402
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    724,
+    88,
+    3415
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    823,
+    81,
+    3482
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    723,
+    82,
+    3490
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    732,
+    82,
+    3532
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    733,
+    83,
+    3532
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    926,
+    77,
+    3539
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    947,
+    71,
+    3583
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.1.6.mca"
+  },
+  {
+   "자리": [
+    975,
+    72,
+    3654
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.1.7.mca"
+  },
+  {
+   "자리": [
+    971,
+    81,
+    3661
+   ],
+   "블록": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.1.7.mca"
+  },
+  {
+   "자리": [
+    851,
+    75,
+    3684
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.1.7.mca"
+  },
+  {
+   "자리": [
+    775,
+    80,
+    3700
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.1.7.mca"
+  },
+  {
+   "자리": [
+    1023,
+    77,
+    3723
+   ],
+   "블록": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.1.7.mca"
+  },
+  {
+   "자리": [
+    5331,
+    157,
+    2249
+   ],
+   "블록": "minecraft:tuff",
+   "06-3": "minecraft:tuff",
+   "리전": "r.10.4.mca"
+  },
+  {
+   "자리": [
+    5120,
+    204,
+    2324
+   ],
+   "블록": "minecraft:stone",
+   "06-3": "minecraft:stone",
+   "리전": "r.10.4.mca"
+  },
+  {
+   "자리": [
+    5742,
+    82,
+    1440
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.11.2.mca"
+  },
+  {
+   "자리": [
+    1054,
+    75,
+    1910
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.3.mca"
+  },
+  {
+   "자리": [
+    1180,
+    73,
+    1939
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.3.mca"
+  },
+  {
+   "자리": [
+    1179,
+    73,
+    1940
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.3.mca"
+  },
+  {
+   "자리": [
+    1173,
+    76,
+    1938
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.3.mca"
+  },
+  {
+   "자리": [
+    1076,
+    72,
+    1960
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.3.mca"
+  },
+  {
+   "자리": [
+    1268,
+    77,
+    2006
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.3.mca"
+  },
+  {
+   "자리": [
+    1333,
+    98,
+    2034
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.3.mca"
+  },
+  {
+   "자리": [
+    1313,
+    95,
+    2050
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1491,
+    93,
+    2103
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1474,
+    95,
+    2125
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1535,
+    99,
+    2118
+   ],
+   "블록": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1230,
+    73,
+    2129
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1383,
+    83,
+    2131
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1403,
+    87,
+    2136
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1063,
+    71,
+    2190
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1062,
+    71,
+    2191
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1145,
+    81,
+    2197
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1301,
+    89,
+    2195
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1300,
+    90,
+    2195
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1033,
+    78,
+    2224
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1449,
+    97,
+    2227
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1046,
+    79,
+    2248
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1502,
+    97,
+    2318
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1514,
+    104,
+    2371
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1032,
+    77,
+    2420
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1123,
+    84,
+    2474
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1192,
+    87,
+    2537
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.4.mca"
+  },
+  {
+   "자리": [
+    1358,
+    92,
+    2607
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1382,
+    93,
+    2592
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1214,
+    84,
+    2624
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1192,
+    82,
+    2659
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1206,
+    83,
+    2657
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1092,
+    86,
+    2715
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1251,
+    84,
+    2709
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1092,
+    86,
+    2740
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1246,
+    84,
+    2741
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1202,
+    87,
+    2759
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1136,
+    81,
+    2811
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1136,
+    82,
+    2812
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1192,
+    86,
+    2888
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1297,
+    85,
+    2885
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1412,
+    85,
+    2922
+   ],
+   "블록": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1087,
+    85,
+    2993
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1082,
+    85,
+    2999
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1122,
+    84,
+    3003
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1166,
+    84,
+    3003
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1226,
+    84,
+    3036
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1076,
+    80,
+    3071
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.5.mca"
+  },
+  {
+   "자리": [
+    1099,
+    90,
+    3081
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1202,
+    82,
+    3098
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1171,
+    85,
+    3106
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1103,
+    83,
+    3162
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1103,
+    84,
+    3161
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1292,
+    83,
+    3180
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1114,
+    79,
+    3239
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1293,
+    84,
+    3314
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1279,
+    84,
+    3345
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1461,
+    91,
+    3408
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1237,
+    78,
+    3443
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1237,
+    79,
+    3442
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1143,
+    79,
+    3458
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1144,
+    80,
+    3458
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1156,
+    79,
+    3480
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.2.6.mca"
+  },
+  {
+   "자리": [
+    1047,
+    71,
+    3644
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.7.mca"
+  },
+  {
+   "자리": [
+    1456,
+    81,
+    3641
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.2.7.mca"
+  },
+  {
+   "자리": [
+    1359,
+    82,
+    3822
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.7.mca"
+  },
+  {
+   "자리": [
+    1388,
+    76,
+    3878
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.2.7.mca"
+  },
+  {
+   "자리": [
+    1417,
+    76,
+    3872
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.2.7.mca"
+  },
+  {
+   "자리": [
+    1416,
+    77,
+    3872
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.2.7.mca"
+  },
+  {
+   "자리": [
+    1481,
+    85,
+    3897
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.2.7.mca"
+  },
+  {
+   "자리": [
+    1446,
+    85,
+    3905
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.2.7.mca"
+  },
+  {
+   "자리": [
+    1265,
+    72,
+    3933
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.7.mca"
+  },
+  {
+   "자리": [
+    1265,
+    73,
+    3934
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.7.mca"
+  },
+  {
+   "자리": [
+    1264,
+    73,
+    3935
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.7.mca"
+  },
+  {
+   "자리": [
+    1206,
+    73,
+    3957
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.7.mca"
+  },
+  {
+   "자리": [
+    1234,
+    79,
+    3991
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.7.mca"
+  },
+  {
+   "자리": [
+    1244,
+    83,
+    4044
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.7.mca"
+  },
+  {
+   "자리": [
+    1299,
+    84,
+    4098
+   ],
+   "블록": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1239,
+    81,
+    4150
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1501,
+    84,
+    4175
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1501,
+    83,
+    4176
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1375,
+    72,
+    4196
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1496,
+    82,
+    4205
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1086,
+    72,
+    4338
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1085,
+    73,
+    4338
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1087,
+    73,
+    4353
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1480,
+    79,
+    4384
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1104,
+    68,
+    4438
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1535,
+    68,
+    4470
+   ],
+   "블록": "minecraft:mossy_cobblestone",
+   "03-3E": "minecraft:mossy_cobblestone",
+   "06-1": "minecraft:mossy_cobblestone",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1476,
+    74,
+    4594
+   ],
+   "블록": "minecraft:glowstone",
+   "03-3E": "minecraft:glowstone",
+   "06-1": "minecraft:glowstone",
+   "리전": "r.2.8.mca"
+  },
+  {
+   "자리": [
+    1528,
+    72,
+    4647
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.2.9.mca"
+  },
+  {
+   "자리": [
+    1488,
+    74,
+    4690
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.2.9.mca"
+  },
+  {
+   "자리": [
+    1379,
+    77,
+    4754
+   ],
+   "블록": "minecraft:mossy_cobblestone",
+   "03-3E": "minecraft:mossy_cobblestone",
+   "06-1": "minecraft:mossy_cobblestone",
+   "리전": "r.2.9.mca"
+  },
+  {
+   "자리": [
+    1379,
+    77,
+    4757
+   ],
+   "블록": "minecraft:mossy_cobblestone",
+   "03-3E": "minecraft:mossy_cobblestone",
+   "06-1": "minecraft:mossy_cobblestone",
+   "리전": "r.2.9.mca"
+  },
+  {
+   "자리": [
+    1535,
+    76,
+    4756
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.2.9.mca"
+  },
+  {
+   "자리": [
+    1915,
+    67,
+    617
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.1.mca"
+  },
+  {
+   "자리": [
+    2047,
+    75,
+    854
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.1.mca"
+  },
+  {
+   "자리": [
+    2009,
+    72,
+    872
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.1.mca"
+  },
+  {
+   "자리": [
+    1958,
+    77,
+    1191
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.2.mca"
+  },
+  {
+   "자리": [
+    2005,
+    81,
+    1220
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.2.mca"
+  },
+  {
+   "자리": [
+    1971,
+    80,
+    1240
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.2.mca"
+  },
+  {
+   "자리": [
+    2014,
+    93,
+    1382
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.2.mca"
+  },
+  {
+   "자리": [
+    2016,
+    92,
+    1384
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.2.mca"
+  },
+  {
+   "자리": [
+    2004,
+    91,
+    1399
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.2.mca"
+  },
+  {
+   "자리": [
+    2047,
+    103,
+    1431
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.2.mca"
+  },
+  {
+   "자리": [
+    1950,
+    89,
+    1480
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.2.mca"
+  },
+  {
+   "자리": [
+    1838,
+    81,
+    1530
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.2.mca"
+  },
+  {
+   "자리": [
+    1839,
+    83,
+    1534
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.2.mca"
+  },
+  {
+   "자리": [
+    1805,
+    72,
+    1563
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    1898,
+    89,
+    1601
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    1869,
+    84,
+    1702
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    1880,
+    86,
+    1705
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    1868,
+    80,
+    1718
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    1866,
+    83,
+    1716
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    1883,
+    78,
+    1725
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    1857,
+    75,
+    1729
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    1893,
+    77,
+    1730
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    1949,
+    81,
+    1817
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    2008,
+    95,
+    1917
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    2042,
+    90,
+    1907
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    2043,
+    90,
+    1908
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    2047,
+    92,
+    1934
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    2047,
+    93,
+    1935
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.3.mca"
+  },
+  {
+   "자리": [
+    2047,
+    93,
+    2129
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.4.mca"
+  },
+  {
+   "자리": [
+    2041,
+    95,
+    2164
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.4.mca"
+  },
+  {
+   "자리": [
+    2043,
+    95,
+    2165
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.4.mca"
+  },
+  {
+   "자리": [
+    2022,
+    92,
+    2211
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.4.mca"
+  },
+  {
+   "자리": [
+    1899,
+    87,
+    2409
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.4.mca"
+  },
+  {
+   "자리": [
+    1581,
+    99,
+    2465
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.3.4.mca"
+  },
+  {
+   "자리": [
+    1569,
+    100,
+    2490
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.3.4.mca"
+  },
+  {
+   "자리": [
+    1994,
+    79,
+    2578
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.5.mca"
+  },
+  {
+   "자리": [
+    1719,
+    70,
+    2709
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.5.mca"
+  },
+  {
+   "자리": [
+    1640,
+    80,
+    2771
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.3.5.mca"
+  },
+  {
+   "자리": [
+    1586,
+    89,
+    2840
+   ],
+   "블록": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.5.mca"
+  },
+  {
+   "자리": [
+    1586,
+    88,
+    2969
+   ],
+   "블록": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.5.mca"
+  },
+  {
+   "자리": [
+    1584,
+    89,
+    2973
+   ],
+   "블록": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.5.mca"
+  },
+  {
+   "자리": [
+    1581,
+    89,
+    3034
+   ],
+   "블록": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.5.mca"
+  },
+  {
+   "자리": [
+    1635,
+    79,
+    3102
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.3.6.mca"
+  },
+  {
+   "자리": [
+    1587,
+    83,
+    3120
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.3.6.mca"
+  },
+  {
+   "자리": [
+    1594,
+    92,
+    3153
+   ],
+   "블록": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.6.mca"
+  },
+  {
+   "자리": [
+    1567,
+    88,
+    3241
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.3.6.mca"
+  },
+  {
+   "자리": [
+    1642,
+    83,
+    3283
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.3.6.mca"
+  },
+  {
+   "자리": [
+    1536,
+    81,
+    3371
+   ],
+   "블록": "minecraft:dark_oak_wood[axis=y]",
+   "03-3E": "minecraft:dark_oak_wood[axis=y]",
+   "06-1": "minecraft:dark_oak_wood[axis=y]",
+   "리전": "r.3.6.mca"
+  },
+  {
+   "자리": [
+    2007,
+    80,
+    3626
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1572,
+    76,
+    3642
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    2025,
+    82,
+    3637
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1706,
+    188,
+    3752
+   ],
+   "블록": "minecraft:andesite",
+   "03-3E": "minecraft:andesite",
+   "06-1": "minecraft:andesite",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1690,
+    189,
+    3847
+   ],
+   "블록": "minecraft:andesite",
+   "03-3E": "minecraft:andesite",
+   "06-1": "minecraft:andesite",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1909,
+    148,
+    3869
+   ],
+   "블록": "minecraft:cherry_log[axis=y]",
+   "03-3E": "minecraft:cherry_log[axis=y]",
+   "06-1": "minecraft:cherry_log[axis=y]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1906,
+    151,
+    3866
+   ],
+   "블록": "minecraft:cherry_log[axis=y]",
+   "03-3E": "minecraft:cherry_log[axis=y]",
+   "06-1": "minecraft:cherry_log[axis=y]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1591,
+    111,
+    3880
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1625,
+    105,
+    3926
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1933,
+    81,
+    3963
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1881,
+    82,
+    3982
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1883,
+    82,
+    3982
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    2004,
+    78,
+    3971
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1708,
+    82,
+    3994
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1889,
+    77,
+    4042
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1654,
+    74,
+    4053
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1935,
+    82,
+    4055
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.7.mca"
+  },
+  {
+   "자리": [
+    1848,
+    76,
+    4110
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.8.mca"
+  },
+  {
+   "자리": [
+    1956,
+    79,
+    4105
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.8.mca"
+  },
+  {
+   "자리": [
+    1809,
+    78,
+    4141
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.8.mca"
+  },
+  {
+   "자리": [
+    2034,
+    76,
+    4182
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.8.mca"
+  },
+  {
+   "자리": [
+    2032,
+    78,
+    4182
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.8.mca"
+  },
+  {
+   "자리": [
+    1817,
+    81,
+    4283
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.8.mca"
+  },
+  {
+   "자리": [
+    1541,
+    79,
+    4343
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.8.mca"
+  },
+  {
+   "자리": [
+    1619,
+    78,
+    4498
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.8.mca"
+  },
+  {
+   "자리": [
+    2017,
+    78,
+    4501
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.8.mca"
+  },
+  {
+   "자리": [
+    1612,
+    75,
+    4525
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.8.mca"
+  },
+  {
+   "자리": [
+    1567,
+    74,
+    4650
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.3.9.mca"
+  },
+  {
+   "자리": [
+    1746,
+    77,
+    4709
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.9.mca"
+  },
+  {
+   "자리": [
+    1765,
+    77,
+    4750
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.9.mca"
+  },
+  {
+   "자리": [
+    1766,
+    77,
+    4751
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.9.mca"
+  },
+  {
+   "자리": [
+    1704,
+    76,
+    4817
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.3.9.mca"
+  },
+  {
+   "자리": [
+    2048,
+    70,
+    844
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.1.mca"
+  },
+  {
+   "자리": [
+    2048,
+    79,
+    906
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.1.mca"
+  },
+  {
+   "자리": [
+    2260,
+    85,
+    914
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.1.mca"
+  },
+  {
+   "자리": [
+    2261,
+    86,
+    919
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.1.mca"
+  },
+  {
+   "자리": [
+    2259,
+    87,
+    928
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.1.mca"
+  },
+  {
+   "자리": [
+    2157,
+    95,
+    1023
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.1.mca"
+  },
+  {
+   "자리": [
+    2365,
+    116,
+    1023
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.1.mca"
+  },
+  {
+   "자리": [
+    2179,
+    91,
+    1024
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.2.mca"
+  },
+  {
+   "자리": [
+    2374,
+    122,
+    1024
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.2.mca"
+  },
+  {
+   "자리": [
+    2048,
+    88,
+    1223
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.2.mca"
+  },
+  {
+   "자리": [
+    2559,
+    117,
+    1244
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.2.mca"
+  },
+  {
+   "자리": [
+    2088,
+    100,
+    1389
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.2.mca"
+  },
+  {
+   "자리": [
+    2048,
+    99,
+    1403
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.2.mca"
+  },
+  {
+   "자리": [
+    2062,
+    98,
+    1433
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.2.mca"
+  },
+  {
+   "자리": [
+    2065,
+    95,
+    1437
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.2.mca"
+  },
+  {
+   "자리": [
+    2064,
+    96,
+    1432
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.2.mca"
+  },
+  {
+   "자리": [
+    2054,
+    95,
+    1465
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.2.mca"
+  },
+  {
+   "자리": [
+    2049,
+    96,
+    1466
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.2.mca"
+  },
+  {
+   "자리": [
+    2050,
+    98,
+    1468
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.2.mca"
+  },
+  {
+   "자리": [
+    2221,
+    114,
+    1535
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.2.mca"
+  },
+  {
+   "자리": [
+    2143,
+    88,
+    1838
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2268,
+    82,
+    1883
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2053,
+    91,
+    1899
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2250,
+    78,
+    1914
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2249,
+    79,
+    1909
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2247,
+    81,
+    1910
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2519,
+    98,
+    1910
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2429,
+    79,
+    1941
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2430,
+    80,
+    1946
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2432,
+    82,
+    1945
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2456,
+    81,
+    1945
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2457,
+    82,
+    1950
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2459,
+    84,
+    1949
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2477,
+    83,
+    1962
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2478,
+    85,
+    1964
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2482,
+    82,
+    1961
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2118,
+    90,
+    1978
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2233,
+    85,
+    1981
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2179,
+    90,
+    2047
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.3.mca"
+  },
+  {
+   "자리": [
+    2149,
+    93,
+    2048
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.4.mca"
+  },
+  {
+   "자리": [
+    2186,
+    92,
+    2049
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.4.mca"
+  },
+  {
+   "자리": [
+    2223,
+    93,
+    2105
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.4.mca"
+  },
+  {
+   "자리": [
+    2057,
+    97,
+    2121
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.4.mca"
+  },
+  {
+   "자리": [
+    2102,
+    94,
+    2164
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.4.mca"
+  },
+  {
+   "자리": [
+    2126,
+    90,
+    2198
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.4.mca"
+  },
+  {
+   "자리": [
+    2559,
+    93,
+    2258
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.4.mca"
+  },
+  {
+   "자리": [
+    2512,
+    90,
+    2285
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.4.4.mca"
+  },
+  {
+   "자리": [
+    2514,
+    92,
+    2283
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.4.4.mca"
+  },
+  {
+   "자리": [
+    2519,
+    87,
+    2450
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.4.4.mca"
+  },
+  {
+   "자리": [
+    2518,
+    88,
+    2450
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.4.4.mca"
+  },
+  {
+   "자리": [
+    2558,
+    87,
+    2466
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.4.4.mca"
+  },
+  {
+   "자리": [
+    2206,
+    81,
+    3615
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2077,
+    81,
+    3664
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2101,
+    78,
+    3678
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2059,
+    79,
+    3681
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2149,
+    79,
+    3705
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2078,
+    76,
+    3742
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2221,
+    83,
+    3734
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2077,
+    76,
+    3752
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2077,
+    77,
+    3751
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2138,
+    73,
+    3779
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2185,
+    85,
+    3818
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2203,
+    84,
+    3871
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2048,
+    88,
+    3943
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "03-3E": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2162,
+    76,
+    4034
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2141,
+    74,
+    4056
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.7.mca"
+  },
+  {
+   "자리": [
+    2149,
+    74,
+    4454
+   ],
+   "블록": "minecraft:oak_log[axis=y]",
+   "03-3E": "minecraft:oak_log[axis=y]",
+   "06-1": "minecraft:oak_log[axis=y]",
+   "리전": "r.4.8.mca"
+  },
+  {
+   "자리": [
+    2137,
+    74,
+    4529
+   ],
+   "블록": "minecraft:glowstone",
+   "03-3E": "minecraft:glowstone",
+   "06-1": "minecraft:glowstone",
+   "리전": "r.4.8.mca"
+  },
+  {
+   "자리": [
+    2721,
+    151,
+    1024
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.2.mca"
+  },
+  {
+   "자리": [
+    2560,
+    106,
+    1250
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.2.mca"
+  },
+  {
+   "자리": [
+    3071,
+    94,
+    1461
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.2.mca"
+  },
+  {
+   "자리": [
+    2747,
+    81,
+    1509
+   ],
+   "블록": "minecraft:lantern[hanging=true,waterlogged=false]",
+   "06-1": "minecraft:lantern[hanging=true,waterlogged=false]",
+   "리전": "r.5.2.mca"
+  },
+  {
+   "자리": [
+    3071,
+    95,
+    1504
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.2.mca"
+  },
+  {
+   "자리": [
+    3071,
+    93,
+    1588
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    3071,
+    116,
+    1618
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    3071,
+    119,
+    1622
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    2560,
+    138,
+    1836
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    3071,
+    127,
+    1825
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    2698,
+    95,
+    1938
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    2705,
+    99,
+    1939
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    2807,
+    87,
+    1992
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    2753,
+    79,
+    2011
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    2755,
+    81,
+    2013
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    2996,
+    96,
+    2012
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    2994,
+    98,
+    2010
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    3029,
+    102,
+    2013
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    3027,
+    104,
+    2011
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    2921,
+    88,
+    2027
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    2919,
+    90,
+    2029
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    2861,
+    84,
+    2047
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    2973,
+    94,
+    2043
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.3.mca"
+  },
+  {
+   "자리": [
+    2871,
+    87,
+    2051
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2883,
+    86,
+    2058
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2881,
+    88,
+    2060
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2934,
+    89,
+    2048
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2948,
+    88,
+    2061
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2979,
+    91,
+    2058
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2981,
+    93,
+    2060
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    3012,
+    98,
+    2056
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    3010,
+    100,
+    2054
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2991,
+    91,
+    2075
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2993,
+    93,
+    2073
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2994,
+    91,
+    2088
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2992,
+    93,
+    2086
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2655,
+    86,
+    2194
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2657,
+    84,
+    2192
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2704,
+    84,
+    2196
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2576,
+    89,
+    2214
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2632,
+    89,
+    2221
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2630,
+    91,
+    2223
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2688,
+    87,
+    2214
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2653,
+    89,
+    2233
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2651,
+    91,
+    2235
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2761,
+    85,
+    2226
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2759,
+    87,
+    2224
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2711,
+    92,
+    2255
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2709,
+    90,
+    2257
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2601,
+    93,
+    2303
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2703,
+    96,
+    2311
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2705,
+    98,
+    2309
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2737,
+    99,
+    2346
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2739,
+    101,
+    2348
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2730,
+    99,
+    2355
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2728,
+    101,
+    2353
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2674,
+    94,
+    2370
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2672,
+    96,
+    2368
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2662,
+    94,
+    2397
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2662,
+    95,
+    2396
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2763,
+    103,
+    2412
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2761,
+    105,
+    2410
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2687,
+    97,
+    2419
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2753,
+    102,
+    2425
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2754,
+    103,
+    2425
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2575,
+    89,
+    2441
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2573,
+    91,
+    2443
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2693,
+    95,
+    2433
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2695,
+    97,
+    2435
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2717,
+    97,
+    2436
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2715,
+    99,
+    2438
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2560,
+    89,
+    2468
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2638,
+    94,
+    2471
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2636,
+    96,
+    2469
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2659,
+    95,
+    2482
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2657,
+    97,
+    2480
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2703,
+    99,
+    2494
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2705,
+    97,
+    2496
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2710,
+    97,
+    2504
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2711,
+    98,
+    2504
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.5.4.mca"
+  },
+  {
+   "자리": [
+    2935,
+    174,
+    2735
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2827,
+    179,
+    2750
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2909,
+    176,
+    2738
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2914,
+    174,
+    2739
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2919,
+    174,
+    2742
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2916,
+    174,
+    2750
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2942,
+    175,
+    2739
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2939,
+    175,
+    2744
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2936,
+    175,
+    2747
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2943,
+    177,
+    2741
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2953,
+    172,
+    2746
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2948,
+    174,
+    2745
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2957,
+    175,
+    2748
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    3063,
+    166,
+    2748
+   ],
+   "블록": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2944,
+    173,
+    2766
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2946,
+    176,
+    2752
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2952,
+    176,
+    2753
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2954,
+    176,
+    2757
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2955,
+    177,
+    2756
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2789,
+    174,
+    2781
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2789,
+    174,
+    2783
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2796,
+    177,
+    2782
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2806,
+    177,
+    2777
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2746,
+    177,
+    2859
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2746,
+    177,
+    2861
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2745,
+    178,
+    2861
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2754,
+    176,
+    2854
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2749,
+    178,
+    2877
+   ],
+   "블록": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2759,
+    175,
+    2873
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2755,
+    176,
+    2867
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2757,
+    179,
+    2871
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    3001,
+    183,
+    2873
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    3000,
+    184,
+    2874
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    3024,
+    177,
+    2876
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2711,
+    174,
+    2881
+   ],
+   "블록": "minecraft:oak_leaves[distance=2,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=2,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2711,
+    174,
+    2883
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2711,
+    174,
+    2886
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2707,
+    175,
+    2881
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2709,
+    177,
+    2885
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2652,
+    175,
+    2905
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2641,
+    175,
+    2911
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2653,
+    178,
+    2899
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2657,
+    177,
+    2900
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2648,
+    173,
+    2923
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2647,
+    175,
+    2919
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2884,
+    184,
+    2922
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2631,
+    174,
+    2937
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2625,
+    176,
+    2933
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2626,
+    176,
+    2934
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2639,
+    178,
+    2936
+   ],
+   "블록": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "리전": "r.5.5.mca"
+  },
+  {
+   "자리": [
+    2681,
+    178,
+    3528
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.6.mca"
+  },
+  {
+   "자리": [
+    2681,
+    178,
+    3530
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.6.mca"
+  },
+  {
+   "자리": [
+    2694,
+    181,
+    3528
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.6.mca"
+  },
+  {
+   "자리": [
+    2693,
+    182,
+    3528
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.6.mca"
+  },
+  {
+   "자리": [
+    2694,
+    182,
+    3533
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.6.mca"
+  },
+  {
+   "자리": [
+    2669,
+    180,
+    3543
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.6.mca"
+  },
+  {
+   "자리": [
+    2672,
+    179,
+    3547
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.6.mca"
+  },
+  {
+   "자리": [
+    2674,
+    179,
+    3550
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.6.mca"
+  },
+  {
+   "자리": [
+    2687,
+    184,
+    3552
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=false]",
+   "리전": "r.5.6.mca"
+  },
+  {
+   "자리": [
+    2686,
+    184,
+    3553
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.6.mca"
+  },
+  {
+   "자리": [
+    3013,
+    174,
+    3624
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.5.7.mca"
+  },
+  {
+   "자리": [
+    3564,
+    131,
+    302
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.0.mca"
+  },
+  {
+   "자리": [
+    3332,
+    81,
+    825
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.1.mca"
+  },
+  {
+   "자리": [
+    3242,
+    88,
+    899
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.1.mca"
+  },
+  {
+   "자리": [
+    3247,
+    89,
+    898
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.1.mca"
+  },
+  {
+   "자리": [
+    3246,
+    91,
+    896
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.1.mca"
+  },
+  {
+   "자리": [
+    3583,
+    105,
+    990
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.1.mca"
+  },
+  {
+   "자리": [
+    3072,
+    92,
+    1597
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3475,
+    92,
+    1590
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3467,
+    95,
+    1613
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3498,
+    79,
+    1605
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3496,
+    81,
+    1606
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3501,
+    75,
+    1629
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3500,
+    76,
+    1624
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3498,
+    78,
+    1625
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3555,
+    78,
+    1625
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3346,
+    94,
+    1829
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3322,
+    90,
+    1854
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3321,
+    90,
+    1855
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3329,
+    93,
+    1847
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3209,
+    97,
+    1912
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3271,
+    117,
+    1947
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3273,
+    119,
+    1949
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3109,
+    106,
+    1998
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3111,
+    108,
+    2000
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3583,
+    110,
+    2014
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3572,
+    111,
+    2025
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3574,
+    113,
+    2023
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.3.mca"
+  },
+  {
+   "자리": [
+    3348,
+    132,
+    2055
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3350,
+    134,
+    2053
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3462,
+    125,
+    2048
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3540,
+    113,
+    2071
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3538,
+    115,
+    2069
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3415,
+    121,
+    2095
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3370,
+    120,
+    2102
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3369,
+    121,
+    2102
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3413,
+    123,
+    2097
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3348,
+    113,
+    2116
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3351,
+    114,
+    2115
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3346,
+    115,
+    2118
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3349,
+    116,
+    2113
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3316,
+    108,
+    2134
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3318,
+    110,
+    2132
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3342,
+    96,
+    2212
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3344,
+    94,
+    2214
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3468,
+    81,
+    2267
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3526,
+    73,
+    2298
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3524,
+    75,
+    2296
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3483,
+    72,
+    2304
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3485,
+    74,
+    2306
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3366,
+    81,
+    2322
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3368,
+    83,
+    2324
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3485,
+    71,
+    2328
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3486,
+    72,
+    2328
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3334,
+    80,
+    2351
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3336,
+    82,
+    2349
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3433,
+    72,
+    2354
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3435,
+    74,
+    2356
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3503,
+    68,
+    2366
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3505,
+    70,
+    2364
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3198,
+    90,
+    2373
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3198,
+    91,
+    2374
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3498,
+    68,
+    2372
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3496,
+    70,
+    2370
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3542,
+    70,
+    2368
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3544,
+    72,
+    2370
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3188,
+    89,
+    2387
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3186,
+    91,
+    2389
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3201,
+    92,
+    2385
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3487,
+    68,
+    2388
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3487,
+    69,
+    2389
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3198,
+    91,
+    2413
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3196,
+    93,
+    2415
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3072,
+    99,
+    2450
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3447,
+    71,
+    2458
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3445,
+    73,
+    2456
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3112,
+    98,
+    2490
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3114,
+    100,
+    2492
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3122,
+    99,
+    2495
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3122,
+    100,
+    2494
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3176,
+    95,
+    2508
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3178,
+    97,
+    2506
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3226,
+    89,
+    2498
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3228,
+    91,
+    2496
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3128,
+    96,
+    2514
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3130,
+    98,
+    2516
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3229,
+    89,
+    2521
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3102,
+    95,
+    2530
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3100,
+    97,
+    2532
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=true]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3198,
+    91,
+    2531
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.6.4.mca"
+  },
+  {
+   "자리": [
+    3243,
+    176,
+    2731
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3247,
+    177,
+    2732
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3243,
+    178,
+    2725
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3237,
+    178,
+    2730
+   ],
+   "블록": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3238,
+    179,
+    2732
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3241,
+    180,
+    2735
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3252,
+    177,
+    2728
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3260,
+    179,
+    2728
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3263,
+    180,
+    2733
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3267,
+    179,
+    2729
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3269,
+    180,
+    2724
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3279,
+    183,
+    2730
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3280,
+    180,
+    2734
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3301,
+    179,
+    2734
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3303,
+    181,
+    2735
+   ],
+   "블록": "minecraft:oak_leaves[distance=3,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=3,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3087,
+    170,
+    2751
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3259,
+    180,
+    2748
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3256,
+    182,
+    2740
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3259,
+    182,
+    2749
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3258,
+    183,
+    2750
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3265,
+    179,
+    2740
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3266,
+    182,
+    2747
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3304,
+    179,
+    2736
+   ],
+   "블록": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3308,
+    182,
+    2736
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3311,
+    182,
+    2739
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3310,
+    187,
+    2820
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3308,
+    189,
+    2825
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.5.mca"
+  },
+  {
+   "자리": [
+    3546,
+    178,
+    3253
+   ],
+   "블록": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3551,
+    181,
+    3249
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3548,
+    181,
+    3262
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3551,
+    182,
+    3255
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3555,
+    181,
+    3259
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3579,
+    186,
+    3360
+   ],
+   "블록": "minecraft:birch_leaves[distance=3,persistent=false]",
+   "06-1": "minecraft:birch_leaves[distance=3,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3583,
+    186,
+    3364
+   ],
+   "블록": "minecraft:oak_leaves[distance=2,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=2,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3578,
+    186,
+    3367
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3582,
+    187,
+    3362
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3577,
+    188,
+    3374
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3468,
+    189,
+    3385
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3477,
+    191,
+    3388
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3475,
+    194,
+    3389
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3452,
+    190,
+    3392
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3460,
+    189,
+    3392
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3460,
+    192,
+    3394
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3444,
+    189,
+    3418
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3468,
+    183,
+    3462
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3224,
+    179,
+    3533
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3229,
+    180,
+    3530
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3235,
+    177,
+    3522
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3235,
+    178,
+    3521
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3234,
+    180,
+    3526
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3215,
+    178,
+    3545
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3223,
+    179,
+    3544
+   ],
+   "블록": "minecraft:oak_leaves[distance=3,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=3,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3223,
+    181,
+    3547
+   ],
+   "블록": "minecraft:oak_leaves[distance=4,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=4,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3210,
+    179,
+    3556
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3208,
+    179,
+    3557
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3212,
+    180,
+    3563
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3214,
+    181,
+    3564
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3218,
+    177,
+    3558
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3218,
+    177,
+    3560
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3218,
+    178,
+    3565
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.6.6.mca"
+  },
+  {
+   "자리": [
+    3254,
+    179,
+    3600
+   ],
+   "블록": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:birch_leaves[distance=7,persistent=false]",
+   "리전": "r.6.7.mca"
+  },
+  {
+   "자리": [
+    4006,
+    69,
+    582
+   ],
+   "블록": "minecraft:snow_block",
+   "06-1": "minecraft:snow_block",
+   "06-3": "minecraft:snow_block",
+   "리전": "r.7.1.mca"
+  },
+  {
+   "자리": [
+    4007,
+    69,
+    583
+   ],
+   "블록": "minecraft:snow_block",
+   "06-1": "minecraft:snow_block",
+   "06-3": "minecraft:snow_block",
+   "리전": "r.7.1.mca"
+  },
+  {
+   "자리": [
+    4002,
+    70,
+    595
+   ],
+   "블록": "minecraft:snow_block",
+   "06-1": "minecraft:snow_block",
+   "06-3": "minecraft:snow_block",
+   "리전": "r.7.1.mca"
+  },
+  {
+   "자리": [
+    4081,
+    135,
+    616
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-1": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.7.1.mca"
+  },
+  {
+   "자리": [
+    3586,
+    97,
+    1023
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.1.mca"
+  },
+  {
+   "자리": [
+    3584,
+    101,
+    1074
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3584,
+    101,
+    1122
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3630,
+    93,
+    1157
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3786,
+    92,
+    1160
+   ],
+   "블록": "minecraft:stripped_spruce_log[axis=y]",
+   "06-1": "minecraft:stripped_spruce_log[axis=y]",
+   "06-3": "minecraft:stripped_spruce_log[axis=y]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3785,
+    94,
+    1159
+   ],
+   "블록": "minecraft:stripped_spruce_log[axis=y]",
+   "06-1": "minecraft:stripped_spruce_log[axis=y]",
+   "06-3": "minecraft:stripped_spruce_log[axis=y]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    4095,
+    100,
+    1209
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3926,
+    98,
+    1232
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    4032,
+    118,
+    1279
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3624,
+    102,
+    1290
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3623,
+    103,
+    1285
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3621,
+    105,
+    1286
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3818,
+    112,
+    1358
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3819,
+    113,
+    1363
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3821,
+    115,
+    1362
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3834,
+    105,
+    1404
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3788,
+    108,
+    1420
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3786,
+    110,
+    1421
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    4053,
+    119,
+    1418
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3789,
+    107,
+    1425
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3945,
+    110,
+    1469
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3945,
+    115,
+    1467
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    4095,
+    114,
+    1457
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3832,
+    103,
+    1478
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3837,
+    104,
+    1477
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3836,
+    106,
+    1475
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3764,
+    84,
+    1535
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.2.mca"
+  },
+  {
+   "자리": [
+    3774,
+    81,
+    1536
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.3.mca"
+  },
+  {
+   "자리": [
+    3923,
+    95,
+    1536
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.3.mca"
+  },
+  {
+   "자리": [
+    4058,
+    116,
+    1561
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.3.mca"
+  },
+  {
+   "자리": [
+    4069,
+    115,
+    1556
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.3.mca"
+  },
+  {
+   "자리": [
+    3925,
+    96,
+    1592
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.3.mca"
+  },
+  {
+   "자리": [
+    4004,
+    113,
+    1594
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.3.mca"
+  },
+  {
+   "자리": [
+    4038,
+    116,
+    1599
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.3.mca"
+  },
+  {
+   "자리": [
+    3919,
+    95,
+    1613
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.3.mca"
+  },
+  {
+   "자리": [
+    4049,
+    114,
+    1624
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.3.mca"
+  },
+  {
+   "자리": [
+    3938,
+    107,
+    1694
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.3.mca"
+  },
+  {
+   "자리": [
+    3939,
+    109,
+    1682
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.3.mca"
+  },
+  {
+   "자리": [
+    3951,
+    111,
+    1700
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.3.mca"
+  },
+  {
+   "자리": [
+    4018,
+    117,
+    1741
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.3.mca"
+  },
+  {
+   "자리": [
+    4013,
+    110,
+    1797
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.3.mca"
+  },
+  {
+   "자리": [
+    3724,
+    178,
+    3179
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3725,
+    178,
+    3180
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3720,
+    179,
+    3174
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3729,
+    179,
+    3177
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3738,
+    178,
+    3197
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3740,
+    180,
+    3199
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3744,
+    178,
+    3194
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3773,
+    175,
+    3245
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3778,
+    175,
+    3240
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3784,
+    176,
+    3279
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3786,
+    177,
+    3266
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3787,
+    177,
+    3276
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3796,
+    177,
+    3290
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3788,
+    178,
+    3304
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3586,
+    185,
+    3368
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3586,
+    185,
+    3370
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3586,
+    186,
+    3367
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3584,
+    187,
+    3360
+   ],
+   "블록": "minecraft:oak_leaves[distance=3,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=3,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3611,
+    181,
+    3431
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3611,
+    184,
+    3436
+   ],
+   "블록": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "06-1": "minecraft:oak_leaves[distance=7,persistent=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    3891,
+    79,
+    3583
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-1": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.7.6.mca"
+  },
+  {
+   "자리": [
+    4315,
+    193,
+    352
+   ],
+   "블록": "minecraft:ice",
+   "06-3": "minecraft:ice",
+   "리전": "r.8.0.mca"
+  },
+  {
+   "자리": [
+    4289,
+    166,
+    387
+   ],
+   "블록": "minecraft:ice",
+   "06-3": "minecraft:ice",
+   "리전": "r.8.0.mca"
+  },
+  {
+   "자리": [
+    4418,
+    148,
+    512
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4563,
+    126,
+    512
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4340,
+    154,
+    539
+   ],
+   "블록": "minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+   "06-3": "minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4326,
+    182,
+    553
+   ],
+   "블록": "minecraft:spruce_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]",
+   "06-3": "minecraft:spruce_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4340,
+    168,
+    553
+   ],
+   "블록": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "06-3": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4383,
+    156,
+    554
+   ],
+   "블록": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "06-3": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4525,
+    156,
+    554
+   ],
+   "블록": "minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+   "06-3": "minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4525,
+    172,
+    570
+   ],
+   "블록": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "06-3": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4337,
+    148,
+    642
+   ],
+   "블록": "minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+   "06-3": "minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4337,
+    156,
+    650
+   ],
+   "블록": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "06-3": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4521,
+    150,
+    643
+   ],
+   "블록": "minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+   "06-3": "minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4521,
+    160,
+    653
+   ],
+   "블록": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "06-3": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4415,
+    152,
+    656
+   ],
+   "블록": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "06-3": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4443,
+    152,
+    656
+   ],
+   "블록": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "06-3": "minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4199,
+    128,
+    903
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4194,
+    130,
+    908
+   ],
+   "블록": "minecraft:ice",
+   "06-3": "minecraft:ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4194,
+    136,
+    908
+   ],
+   "블록": "minecraft:ice",
+   "06-3": "minecraft:ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4189,
+    138,
+    913
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4189,
+    144,
+    913
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4207,
+    134,
+    919
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4173,
+    163,
+    928
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4171,
+    166,
+    930
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4173,
+    169,
+    928
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4168,
+    171,
+    933
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4171,
+    172,
+    930
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4168,
+    177,
+    933
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4189,
+    156,
+    936
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4186,
+    161,
+    939
+   ],
+   "블록": "minecraft:ice",
+   "06-3": "minecraft:ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4189,
+    162,
+    936
+   ],
+   "블록": "minecraft:packed_ice",
+   "06-3": "minecraft:packed_ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4186,
+    167,
+    939
+   ],
+   "블록": "minecraft:ice",
+   "06-3": "minecraft:ice",
+   "리전": "r.8.1.mca"
+  },
+  {
+   "자리": [
+    4191,
+    126,
+    1024
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4607,
+    84,
+    1238
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4535,
+    82,
+    1302
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4607,
+    77,
+    1319
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4526,
+    84,
+    1332
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4513,
+    89,
+    1339
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4548,
+    93,
+    1340
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4141,
+    114,
+    1357
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4525,
+    92,
+    1352
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4180,
+    114,
+    1371
+   ],
+   "블록": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4456,
+    98,
+    1387
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4521,
+    91,
+    1377
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4405,
+    105,
+    1398
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4126,
+    113,
+    1408
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4418,
+    103,
+    1414
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4451,
+    102,
+    1414
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4494,
+    96,
+    1413
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4480,
+    99,
+    1417
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4345,
+    101,
+    1429
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4363,
+    100,
+    1431
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4413,
+    99,
+    1431
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4495,
+    97,
+    1431
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4360,
+    97,
+    1449
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4383,
+    97,
+    1440
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4506,
+    95,
+    1455
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4232,
+    100,
+    1458
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4433,
+    97,
+    1465
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4413,
+    92,
+    1482
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4448,
+    96,
+    1475
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4473,
+    97,
+    1486
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4496,
+    97,
+    1473
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4136,
+    116,
+    1493
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4426,
+    87,
+    1501
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4450,
+    92,
+    1492
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4467,
+    96,
+    1501
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4304,
+    85,
+    1513
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4427,
+    89,
+    1513
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4177,
+    108,
+    1535
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4446,
+    91,
+    1522
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.2.mca"
+  },
+  {
+   "자리": [
+    4433,
+    86,
+    1603
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4497,
+    83,
+    1611
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4483,
+    85,
+    1623
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4508,
+    81,
+    1619
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4397,
+    86,
+    1639
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4399,
+    89,
+    1639
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4451,
+    91,
+    1634
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4478,
+    83,
+    1636
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4483,
+    87,
+    1635
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4501,
+    84,
+    1632
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4538,
+    78,
+    1635
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4291,
+    83,
+    1654
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4328,
+    78,
+    1656
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4498,
+    85,
+    1660
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4270,
+    84,
+    1664
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4378,
+    82,
+    1677
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4510,
+    81,
+    1673
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4262,
+    80,
+    1684
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4295,
+    78,
+    1691
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4475,
+    88,
+    1680
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4481,
+    87,
+    1685
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4270,
+    78,
+    1703
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4269,
+    80,
+    1698
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4382,
+    81,
+    1700
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4372,
+    83,
+    1707
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4435,
+    82,
+    1708
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4600,
+    76,
+    1696
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4600,
+    76,
+    1706
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4440,
+    80,
+    1712
+   ],
+   "블록": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4353,
+    164,
+    1957
+   ],
+   "블록": "minecraft:stone",
+   "06-3": "minecraft:stone",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4364,
+    157,
+    1970
+   ],
+   "블록": "minecraft:mossy_cobblestone",
+   "06-3": "minecraft:mossy_cobblestone",
+   "리전": "r.8.3.mca"
+  },
+  {
+   "자리": [
+    4607,
+    73,
+    2092
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.8.4.mca"
+  },
+  {
+   "자리": [
+    4931,
+    82,
+    1353
+   ],
+   "블록": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "06-3": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "리전": "r.9.2.mca"
+  }
+ ],
+ "단계별": {
+  "06-3": {
+   "r.10.1.mca": 2,
+   "r.10.2.mca": 1,
+   "r.11.4.mca": 1,
+   "r.7.2.mca": 1
+  },
+  "03-3E": {
+   "r.3.6.mca": 1,
+   "r.4.7.mca": 1
+  },
+  "06-1": {
+   "r.3.7.mca": 5,
+   "r.5.5.mca": 4,
+   "r.7.6.mca": 1
+  }
+ }
+}
