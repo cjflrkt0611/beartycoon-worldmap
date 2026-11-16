@@ -1,0 +1,218 @@
+[
+ {
+  "자리": [
+   5085,
+   568
+  ],
+  "전": [
+   68,
+   "andesite",
+   "dirt",
+   "minecraft:snowy_plains"
+  ],
+  "후": [
+   67,
+   "snow_block",
+   "dirt",
+   "minecraft:plains"
+  ]
+ },
+ {
+  "자리": [
+   5086,
+   568
+  ],
+  "전": [
+   69,
+   "gravel",
+   "dirt",
+   "minecraft:snowy_plains"
+  ],
+  "후": [
+   67,
+   "snow_block",
+   "dirt",
+   "minecraft:plains"
+  ]
+ },
+ {
+  "자리": [
+   5135,
+   573
+  ],
+  "전": [
+   65,
+   "snow_block",
+   "dirt",
+   "minecraft:plains"
+  ],
+  "후": [
+   67,
+   "snow_block",
+   "dirt",
+   "minecraft:plains"
+  ]
+ },
+ {
+  "자리": [
+   5100,
+   689
+  ],
+  "전": [
+   86,
+   "snow_block",
+   "dirt",
+   "minecraft:plains"
+  ],
+  "후": [
+   87,
+   "snow_block",
+   "dirt",
+   "minecraft:plains"
+  ]
+ },
+ {
+  "자리": [
+   4838,
+   1139
+  ],
+  "전": [
+   154,
+   "snow_block",
+   "dirt",
+   "minecraft:frozen_peaks"
+  ],
+  "후": [
+   151,
+   "snow_block",
+   "dirt",
+   "minecraft:taiga"
+  ]
+ },
+ {
+  "자리": [
+   4839,
+   1139
+  ],
+  "전": [
+   152,
+   "snow_block",
+   "dirt",
+   "minecraft:frozen_peaks"
+  ],
+  "후": [
+   151,
+   "snow_block",
+   "dirt",
+   "minecraft:taiga"
+  ]
+ },
+ {
+  "자리": [
+   4834,
+   1145
+  ],
+  "전": [
+   144,
+   "snow_block",
+   "dirt",
+   "minecraft:frozen_peaks"
+  ],
+  "후": [
+   139,
+   "snow_block",
+   "dirt",
+   "minecraft:taiga"
+  ]
+ },
+ {
+  "자리": [
+   4835,
+   1145
+  ],
+  "전": [
+   144,
+   "snow_block",
+   "dirt",
+   "minecraft:frozen_peaks"
+  ],
+  "후": [
+   139,
+   "snow_block",
+   "dirt",
+   "minecraft:taiga"
+  ]
+ },
+ {
+  "자리": [
+   4796,
+   1208
+  ],
+  "전": [
+   184,
+   "snow_block",
+   "andesite",
+   "minecraft:frozen_peaks"
+  ],
+  "후": [
+   179,
+   "snow_block",
+   "dirt",
+   "minecraft:taiga"
+  ]
+ },
+ {
+  "자리": [
+   4796,
+   1209
+  ],
+  "전": [
+   178,
+   "snow_block",
+   "dirt",
+   "minecraft:taiga"
+  ],
+  "후": [
+   179,
+   "snow_block",
+   "dirt",
+   "minecraft:taiga"
+  ]
+ },
+ {
+  "자리": [
+   4792,
+   1212
+  ],
+  "전": [
+   178,
+   "snow_block",
+   "dirt",
+   "minecraft:taiga"
+  ],
+  "후": [
+   179,
+   "snow_block",
+   "dirt",
+   "minecraft:taiga"
+  ]
+ },
+ {
+  "자리": [
+   4815,
+   1222
+  ],
+  "전": [
+   159,
+   "andesite",
+   "dirt",
+   "minecraft:frozen_peaks"
+  ],
+  "후": [
+   155,
+   "snow_block",
+   "dirt",
+   "minecraft:taiga"
+  ]
+ }
+]
