@@ -1,8 +1,8 @@
 """06-4 뜬 블록 찾기 2(읽기만): 단계 백업과 지금 작업장이 다른 청크에서, 땅 블록(풀·잎·통나무·물·눈층·인공 제외)을 6면 이어 묶은 덩어리 중
 땅과 이어지지 않은 작은 덩어리(12칸 이하)를 찾고, 그 덩어리에 그 단계 백업과 다른 칸이 있으면 '그 단계 뒤에 생긴 뜬 블록'으로 본다.
 덩어리 둘레(위·옆·아래)가 공기·풀·잎·물 무엇이든 땅에 닿지 않으면 뜬 것으로 본다(사방이 공기인 칸 포함).
-대상: 03-3E·06-1·06-3 각 변경리전 × 그 단계 백업. 출력 QA/06-4_뜬블록2.json
-실행: python -I Source/06-4_뜬블록찾기2.py"""
+대상: 03-3E·06-1·06-3 각 백업 리전 전부(뒤 단계가 바꾼 것도 잡힘) × 그 단계 백업. 출력 QA/06-4_뜬블록2.json
+실행: python -I Source/06-4_뜬블록찾기2.py [모두] [06-4]  (06-4: 이번 단계 백업 대비 저장 월드 → QA/06-4_후_뜬블록*.json)"""
 import sys, json, time
 from pathlib import Path
 import numpy as np
@@ -11,7 +11,7 @@ from multiprocessing import Pool
 WS = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(WS/'Source'))
 OUTD = WS/'산출물'; QA = WS/'QA'
 REGION = WS/'월드/BearTycoon_W07_6000/dimensions/minecraft/overworld/region'
-STAGES = ['03-3E', '06-1', '06-3']
+STAGES = ['06-4'] if '06-4' in sys.argv else ['03-3E', '06-1', '06-3']
 MODE = '모두' if '모두' in sys.argv else '땅'
 ART_KW = ('planks', 'stairs', '_slab', 'fence', '_door', 'lantern', 'torch', 'brick', 'bell', 'banner', 'chain', 'wool', '_wall', 'stripped_', 'polished_',
           'chiseled_', 'smooth_stone', 'glass', 'trapdoor', 'ladder', 'barrel', 'chest', 'crafting', 'campfire', '_bed', 'sign', 'bookshelf', 'flower_pot',
@@ -86,7 +86,7 @@ def job(args):
 def main():
     jobs = []
     for st in STAGES:
-        for rn in (OUTD/f'{st}_변경리전.txt').read_text(encoding='utf8').split():
+        for rn in sorted(q.name for q in (WS/f'백업/{st}').glob('r.*.mca')):
             if (WS/f'백업/{st}/{rn}').exists() and rn != 'r.9.3.mca': jobs.append((st, rn))
     t0 = time.time(); res = []
     with Pool(8) as pool:
@@ -101,7 +101,7 @@ def main():
     fin = list(seen.values())
     summ = {}
     for r in fin: summ.setdefault(r['단계'], {}); summ[r['단계']][r['리전']] = summ[r['단계']].get(r['리전'], 0)+r['칸수']
-    (QA/('06-4_뜬블록2.json' if MODE == '땅' else '06-4_뜬블록2_모두.json')).write_text(json.dumps(dict(시각=time.strftime('%Y-%m-%d %H:%M:%S'), 덩어리=fin, 단계별칸=summ), ensure_ascii=False, indent=1), encoding='utf8')
+    (QA/(('06-4_뜬블록2' if STAGES != ['06-4'] else '06-4_후_뜬블록')+('.json' if MODE == '땅' else '_모두.json'))).write_text(json.dumps(dict(시각=time.strftime('%Y-%m-%d %H:%M:%S'), 덩어리=fin, 단계별칸=summ), ensure_ascii=False, indent=1), encoding='utf8')
     print('덩어리', len(fin), json.dumps(summ, ensure_ascii=False))
     for r in fin: print(r['단계'], r['리전'], r['칸수'], r['칸'][:3], r['백업'][:3])
 

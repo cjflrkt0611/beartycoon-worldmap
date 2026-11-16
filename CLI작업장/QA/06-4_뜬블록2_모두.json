@@ -1,0 +1,517 @@
+{
+ "시각": "2026-11-16 15:07:09",
+ "덩어리": [
+  {
+   "단계": "03-3E",
+   "리전": "r.4.7.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     2225,
+     73,
+     3970,
+     "minecraft:oak_log[axis=y]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air"
+   ]
+  },
+  {
+   "단계": "03-3E",
+   "리전": "r.3.6.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     1650,
+     72,
+     3233,
+     "minecraft:dark_oak_wood[axis=y]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air"
+   ]
+  },
+  {
+   "단계": "03-3E",
+   "리전": "r.2.5.mca",
+   "칸수": 3,
+   "칸": [
+    [
+     1421,
+     81,
+     2930,
+     "minecraft:dark_oak_wood[axis=y]"
+    ],
+    [
+     1421,
+     82,
+     2930,
+     "minecraft:dark_oak_wood[axis=y]"
+    ],
+    [
+     1422,
+     82,
+     2930,
+     "minecraft:dark_oak_wood[axis=y]"
+    ]
+   ],
+   "백업": [
+    "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+    "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]",
+    "minecraft:dark_oak_leaves[distance=1,persistent=true,waterlogged=false]"
+   ]
+  },
+  {
+   "단계": "06-1",
+   "리전": "r.3.7.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     1828,
+     90,
+     3634,
+     "minecraft:oak_log[axis=y]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air"
+   ]
+  },
+  {
+   "단계": "06-1",
+   "리전": "r.3.7.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     1935,
+     91,
+     3935,
+     "minecraft:oak_log[axis=y]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air"
+   ]
+  },
+  {
+   "단계": "06-1",
+   "리전": "r.3.7.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     1982,
+     77,
+     3964,
+     "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air"
+   ]
+  },
+  {
+   "단계": "06-1",
+   "리전": "r.3.7.mca",
+   "칸수": 2,
+   "칸": [
+    [
+     1988,
+     77,
+     3971,
+     "minecraft:oak_log[axis=y]"
+    ],
+    [
+     1988,
+     78,
+     3971,
+     "minecraft:oak_log[axis=y]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air",
+    "minecraft:oak_log[axis=y]"
+   ]
+  },
+  {
+   "단계": "06-1",
+   "리전": "r.3.7.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     1987,
+     79,
+     3972,
+     "minecraft:oak_log[axis=y]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air"
+   ]
+  },
+  {
+   "단계": "06-1",
+   "리전": "r.3.7.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     1909,
+     84,
+     4005,
+     "minecraft:oak_log[axis=y]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air"
+   ]
+  },
+  {
+   "단계": "06-1",
+   "리전": "r.5.5.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     2684,
+     108,
+     2863,
+     "minecraft:birch_leaves[distance=7,persistent=false]"
+    ]
+   ],
+   "백업": [
+    "minecraft:stone"
+   ]
+  },
+  {
+   "단계": "06-1",
+   "리전": "r.5.5.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     2683,
+     109,
+     2863,
+     "minecraft:birch_leaves[distance=7,persistent=false]"
+    ]
+   ],
+   "백업": [
+    "minecraft:stone"
+   ]
+  },
+  {
+   "단계": "06-1",
+   "리전": "r.5.5.mca",
+   "칸수": 10,
+   "칸": [
+    [
+     2694,
+     164,
+     2862,
+     "minecraft:oak_leaves[distance=4,persistent=false]"
+    ],
+    [
+     2693,
+     164,
+     2863,
+     "minecraft:oak_leaves[distance=4,persistent=false]"
+    ],
+    [
+     2694,
+     164,
+     2863,
+     "minecraft:oak_leaves[distance=3,persistent=false]"
+    ],
+    [
+     2695,
+     164,
+     2863,
+     "minecraft:oak_leaves[distance=4,persistent=false]"
+    ],
+    [
+     2692,
+     164,
+     2864,
+     "?"
+    ],
+    [
+     2693,
+     164,
+     2864,
+     "?"
+    ],
+    [
+     2694,
+     164,
+     2864,
+     "?"
+    ],
+    [
+     2695,
+     164,
+     2864,
+     "?"
+    ],
+    [
+     2694,
+     164,
+     2865,
+     "?"
+    ],
+    [
+     2695,
+     164,
+     2865,
+     "?"
+    ]
+   ],
+   "백업": [
+    "minecraft:air",
+    "minecraft:air",
+    "minecraft:air",
+    "minecraft:dirt",
+    "?",
+    "?",
+    "?",
+    "?",
+    "?",
+    "?"
+   ]
+  },
+  {
+   "단계": "06-1",
+   "리전": "r.5.5.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     2694,
+     166,
+     2862,
+     "minecraft:oak_leaves[distance=3,persistent=false]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air"
+   ]
+  },
+  {
+   "단계": "06-1",
+   "리전": "r.5.5.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     2681,
+     166,
+     2873,
+     "minecraft:oak_leaves[distance=7,persistent=false]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air"
+   ]
+  },
+  {
+   "단계": "06-1",
+   "리전": "r.7.6.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     3773,
+     175,
+     3328,
+     "minecraft:oak_leaves[distance=4,persistent=false]"
+    ]
+   ],
+   "백업": [
+    "minecraft:oak_leaves[distance=3,persistent=false]"
+   ]
+  },
+  {
+   "단계": "06-3",
+   "리전": "r.7.2.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     3784,
+     91,
+     1162,
+     "minecraft:grass_block[snowy=true]"
+    ]
+   ],
+   "백업": [
+    "minecraft:andesite"
+   ]
+  },
+  {
+   "단계": "06-3",
+   "리전": "r.10.1.mca",
+   "칸수": 3,
+   "칸": [
+    [
+     5309,
+     136,
+     997,
+     "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]"
+    ],
+    [
+     5309,
+     136,
+     998,
+     "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]"
+    ],
+    [
+     5309,
+     136,
+     999,
+     "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air",
+    "minecraft:air",
+    "minecraft:snow_block"
+   ]
+  },
+  {
+   "단계": "06-3",
+   "리전": "r.10.1.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     5317,
+     135,
+     994,
+     "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]"
+    ]
+   ],
+   "백업": [
+    "minecraft:snow[layers=1]"
+   ]
+  },
+  {
+   "단계": "06-3",
+   "리전": "r.10.1.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     5318,
+     135,
+     995,
+     "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air"
+   ]
+  },
+  {
+   "단계": "06-3",
+   "리전": "r.10.2.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     5170,
+     133,
+     1166,
+     "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]"
+    ]
+   ],
+   "백업": [
+    "minecraft:snow_block"
+   ]
+  },
+  {
+   "단계": "06-3",
+   "리전": "r.11.4.mca",
+   "칸수": 3,
+   "칸": [
+    [
+     5758,
+     77,
+     2555,
+     "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]"
+    ],
+    [
+     5758,
+     77,
+     2556,
+     "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]"
+    ],
+    [
+     5758,
+     78,
+     2555,
+     "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air",
+    "minecraft:air",
+    "minecraft:air"
+   ]
+  },
+  {
+   "단계": "06-3",
+   "리전": "r.11.4.mca",
+   "칸수": 1,
+   "칸": [
+    [
+     5758,
+     79,
+     2554,
+     "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air"
+   ]
+  },
+  {
+   "단계": "06-3",
+   "리전": "r.11.4.mca",
+   "칸수": 3,
+   "칸": [
+    [
+     5759,
+     79,
+     2555,
+     "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]"
+    ],
+    [
+     5759,
+     79,
+     2556,
+     "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]"
+    ],
+    [
+     5759,
+     80,
+     2555,
+     "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]"
+    ]
+   ],
+   "백업": [
+    "minecraft:air",
+    "minecraft:air",
+    "minecraft:air"
+   ]
+  }
+ ],
+ "단계별칸": {
+  "03-3E": {
+   "r.4.7.mca": 1,
+   "r.3.6.mca": 1,
+   "r.2.5.mca": 3
+  },
+  "06-1": {
+   "r.3.7.mca": 7,
+   "r.5.5.mca": 14,
+   "r.7.6.mca": 1
+  },
+  "06-3": {
+   "r.7.2.mca": 1,
+   "r.10.1.mca": 5,
+   "r.10.2.mca": 1,
+   "r.11.4.mca": 7
+  }
+ }
+}
