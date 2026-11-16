@@ -1,0 +1,217 @@
+{
+ "시각": "2026-11-16 12:24:46",
+ "리전": {
+  "r.10.4.mca": {
+   "백업": "474b3819accb09bb6d4f5b01ffe335d2312668f5ce0ad8435095d4d1d81d7774",
+   "작업장": "474b3819accb09bb6d4f5b01ffe335d2312668f5ce0ad8435095d4d1d81d7774",
+   "같음": true
+  },
+  "r.10.5.mca": {
+   "백업": "680b575270a1d903b6d7a95017f4b94c1e48010f5ca2ca1a7c9b31deabb55da0",
+   "작업장": "680b575270a1d903b6d7a95017f4b94c1e48010f5ca2ca1a7c9b31deabb55da0",
+   "같음": true
+  },
+  "r.10.6.mca": {
+   "백업": "00de83959170e16868b00225fa5c4a81ce27bc0b2ac5a2afe2ed9fe00ed46911",
+   "작업장": "00de83959170e16868b00225fa5c4a81ce27bc0b2ac5a2afe2ed9fe00ed46911",
+   "같음": true
+  },
+  "r.10.7.mca": {
+   "백업": "7195a1a14fd38a146f92f10e5767ff80df815597e777ec328fbb91e3cf17ce11",
+   "작업장": "7195a1a14fd38a146f92f10e5767ff80df815597e777ec328fbb91e3cf17ce11",
+   "같음": true
+  },
+  "r.10.8.mca": {
+   "백업": "bf338b96590be438b0a25f78c51921656d7e951489adb92a0513b9bf17d64b51",
+   "작업장": "bf338b96590be438b0a25f78c51921656d7e951489adb92a0513b9bf17d64b51",
+   "같음": true
+  },
+  "r.11.4.mca": {
+   "백업": "fc764b67dd1baafec0f3d8f4bc9a314a0771b03ca2248631a80c61bd8717ecfd",
+   "작업장": "fc764b67dd1baafec0f3d8f4bc9a314a0771b03ca2248631a80c61bd8717ecfd",
+   "같음": true
+  },
+  "r.11.5.mca": {
+   "백업": "568a894f62ad3d3ccaddc8eefb39b75147435f0937e69257e608832316e2f400",
+   "작업장": "568a894f62ad3d3ccaddc8eefb39b75147435f0937e69257e608832316e2f400",
+   "같음": true
+  },
+  "r.11.6.mca": {
+   "백업": "c9b453a339c7e1373a45220eeb3fc9d890bceb49a087b37889dc1f62a61d7ddd",
+   "작업장": "c9b453a339c7e1373a45220eeb3fc9d890bceb49a087b37889dc1f62a61d7ddd",
+   "같음": true
+  },
+  "r.11.7.mca": {
+   "백업": "3636864e16f213c913b16e50b5656fb9f114595e090db116ef92b77343bc6b31",
+   "작업장": "3636864e16f213c913b16e50b5656fb9f114595e090db116ef92b77343bc6b31",
+   "같음": true
+  },
+  "r.11.8.mca": {
+   "백업": "a30cf5530f4abca9c0dec12fa91335ebbbbf344eff548e8bad1b3ee77f0373c9",
+   "작업장": "a30cf5530f4abca9c0dec12fa91335ebbbbf344eff548e8bad1b3ee77f0373c9",
+   "같음": true
+  },
+  "r.3.10.mca": {
+   "백업": "440a659d9f465491a9ac2b6201b6cef8ff750f02a28b44dd529dc75a43fdaa11",
+   "작업장": "440a659d9f465491a9ac2b6201b6cef8ff750f02a28b44dd529dc75a43fdaa11",
+   "같음": true
+  },
+  "r.3.7.mca": {
+   "백업": "ff8867794c75fb7627fc7148c18801ef51e04abf8f2461bd1b81c5ddfa7b9496",
+   "작업장": "ff8867794c75fb7627fc7148c18801ef51e04abf8f2461bd1b81c5ddfa7b9496",
+   "같음": true
+  },
+  "r.3.8.mca": {
+   "백업": "9c82d268178ff906d6496887a93009f8f8c6913ff1e89c3e5270fc0f9f552ee6",
+   "작업장": "9c82d268178ff906d6496887a93009f8f8c6913ff1e89c3e5270fc0f9f552ee6",
+   "같음": true
+  },
+  "r.3.9.mca": {
+   "백업": "767edae2b761b2799ef092c6daa1d5df2e19eefcf9755f6fa4d4a43e3df5cd07",
+   "작업장": "767edae2b761b2799ef092c6daa1d5df2e19eefcf9755f6fa4d4a43e3df5cd07",
+   "같음": true
+  },
+  "r.4.10.mca": {
+   "백업": "2264fc51c4a2a9c0f5b19c5c73d60e4b8763596ff3ffcf0cc8cc35f0494b50aa",
+   "작업장": "2264fc51c4a2a9c0f5b19c5c73d60e4b8763596ff3ffcf0cc8cc35f0494b50aa",
+   "같음": true
+  },
+  "r.4.7.mca": {
+   "백업": "e92524ea5b6fc8e20eda46d75b06ff6c5b9479230f43ddaaa6804eae08064eae",
+   "작업장": "e92524ea5b6fc8e20eda46d75b06ff6c5b9479230f43ddaaa6804eae08064eae",
+   "같음": true
+  },
+  "r.4.8.mca": {
+   "백업": "0c298e63c761b94f9b3b46b6dd065e8b82bcc84bdb3a990757aff3b54bd66607",
+   "작업장": "0c298e63c761b94f9b3b46b6dd065e8b82bcc84bdb3a990757aff3b54bd66607",
+   "같음": true
+  },
+  "r.4.9.mca": {
+   "백업": "dc436b52f9d3f213274ea09e4fe77f833dd14dbcf6b65018b662b068d7bd36a6",
+   "작업장": "dc436b52f9d3f213274ea09e4fe77f833dd14dbcf6b65018b662b068d7bd36a6",
+   "같음": true
+  },
+  "r.5.10.mca": {
+   "백업": "2b6133a39d8ca4d749818b03bff719fba89a8848719c2e9d9c005009b94de9ca",
+   "작업장": "2b6133a39d8ca4d749818b03bff719fba89a8848719c2e9d9c005009b94de9ca",
+   "같음": true
+  },
+  "r.5.8.mca": {
+   "백업": "04f27bd798e4f7074d11c45c953418c848e9151387930a5737aad1b60152d00a",
+   "작업장": "04f27bd798e4f7074d11c45c953418c848e9151387930a5737aad1b60152d00a",
+   "같음": true
+  },
+  "r.5.9.mca": {
+   "백업": "4f8d8f8794d6fb8187d20654daf947d7bed903ed5b8d6b97dd3da5f12ba1c361",
+   "작업장": "4f8d8f8794d6fb8187d20654daf947d7bed903ed5b8d6b97dd3da5f12ba1c361",
+   "같음": true
+  },
+  "r.6.10.mca": {
+   "백업": "5894856598db92a7abb66cf95433b10c37af87c2aedddbf9d44aaef5fe30e567",
+   "작업장": "5894856598db92a7abb66cf95433b10c37af87c2aedddbf9d44aaef5fe30e567",
+   "같음": true
+  },
+  "r.6.6.mca": {
+   "백업": "cfa1da7fed1c9e768a78ec99c891ccb9bf6b38cc64352331d0a45f2bd38a735f",
+   "작업장": "cfa1da7fed1c9e768a78ec99c891ccb9bf6b38cc64352331d0a45f2bd38a735f",
+   "같음": true
+  },
+  "r.6.7.mca": {
+   "백업": "b0a69d874022380122e2803daa2c6839fa4da0faf59cd1275a923e86a051a0ae",
+   "작업장": "b0a69d874022380122e2803daa2c6839fa4da0faf59cd1275a923e86a051a0ae",
+   "같음": true
+  },
+  "r.6.8.mca": {
+   "백업": "24de6fbc13c94a7411d2bc77acda5ce29bedad3a705ae223c7689063887cfc92",
+   "작업장": "24de6fbc13c94a7411d2bc77acda5ce29bedad3a705ae223c7689063887cfc92",
+   "같음": true
+  },
+  "r.6.9.mca": {
+   "백업": "1ae8d3e747e5bf1caa78983c24428d34e21f85ada8e7bccbf23e8b93fe061dd8",
+   "작업장": "1ae8d3e747e5bf1caa78983c24428d34e21f85ada8e7bccbf23e8b93fe061dd8",
+   "같음": true
+  },
+  "r.7.10.mca": {
+   "백업": "98bb0915f5a9553a32bcdc825167db6e6e9185575488d4acfedb243840ccd4ec",
+   "작업장": "98bb0915f5a9553a32bcdc825167db6e6e9185575488d4acfedb243840ccd4ec",
+   "같음": true
+  },
+  "r.7.5.mca": {
+   "백업": "0cc54c3a005337c7e889ffbe3a65d568853234e0d98b3b8798d43e4a1c8cd871",
+   "작업장": "0cc54c3a005337c7e889ffbe3a65d568853234e0d98b3b8798d43e4a1c8cd871",
+   "같음": true
+  },
+  "r.7.6.mca": {
+   "백업": "92fad107ec4c5de9a4a57d5b008a39d7b53fa38661a963d833427f9f1051ce5b",
+   "작업장": "92fad107ec4c5de9a4a57d5b008a39d7b53fa38661a963d833427f9f1051ce5b",
+   "같음": true
+  },
+  "r.7.7.mca": {
+   "백업": "2e2f25c32f16874e37e0fede021cfd5788039165b7707feeca8fba4fb8c13158",
+   "작업장": "2e2f25c32f16874e37e0fede021cfd5788039165b7707feeca8fba4fb8c13158",
+   "같음": true
+  },
+  "r.7.8.mca": {
+   "백업": "951aa71329499884bb44ef675b37c83fd5b672f33bd76336a5168c0458ac7e2d",
+   "작업장": "951aa71329499884bb44ef675b37c83fd5b672f33bd76336a5168c0458ac7e2d",
+   "같음": true
+  },
+  "r.7.9.mca": {
+   "백업": "1c851f533ac83b36a74ab54733a77f772ee2bf111189b635e519fa4cfde1aa43",
+   "작업장": "1c851f533ac83b36a74ab54733a77f772ee2bf111189b635e519fa4cfde1aa43",
+   "같음": true
+  },
+  "r.8.4.mca": {
+   "백업": "142b4605128c89f822270ba2a1c42f8541d3f39bdeaa3382f9f96e9790f0ade1",
+   "작업장": "142b4605128c89f822270ba2a1c42f8541d3f39bdeaa3382f9f96e9790f0ade1",
+   "같음": true
+  },
+  "r.8.5.mca": {
+   "백업": "bcf2bf63f26de15773a191eec907ee5a49559e47fbbe0785ba840bef85f93252",
+   "작업장": "bcf2bf63f26de15773a191eec907ee5a49559e47fbbe0785ba840bef85f93252",
+   "같음": true
+  },
+  "r.8.6.mca": {
+   "백업": "b53365ecbab515997b5090cea33262b5c42943323dc7db91f0f8ae2b99df1329",
+   "작업장": "b53365ecbab515997b5090cea33262b5c42943323dc7db91f0f8ae2b99df1329",
+   "같음": true
+  },
+  "r.8.7.mca": {
+   "백업": "f4e30513556b9a9a89aecc3ddaa3d0e5eff53580804726900edf97d6015724e0",
+   "작업장": "f4e30513556b9a9a89aecc3ddaa3d0e5eff53580804726900edf97d6015724e0",
+   "같음": true
+  },
+  "r.8.8.mca": {
+   "백업": "7492726f9f2759f54bf5350daf3cbc90c1e38e8b272fab3a8771bc4ed30c87b9",
+   "작업장": "7492726f9f2759f54bf5350daf3cbc90c1e38e8b272fab3a8771bc4ed30c87b9",
+   "같음": true
+  },
+  "r.9.4.mca": {
+   "백업": "461799df40069d9d8f69198881e2f5e973f83f80b1cc5cba737117411161fc99",
+   "작업장": "461799df40069d9d8f69198881e2f5e973f83f80b1cc5cba737117411161fc99",
+   "같음": true
+  },
+  "r.9.5.mca": {
+   "백업": "38b956d046191c4f958286142f7d678c3f73abe6cffb88bed65ee8933412bdfe",
+   "작업장": "38b956d046191c4f958286142f7d678c3f73abe6cffb88bed65ee8933412bdfe",
+   "같음": true
+  },
+  "r.9.6.mca": {
+   "백업": "45f5b20e6afb10f387b198fad45db9736c0b955254892e68caedaffe4e1ace2a",
+   "작업장": "45f5b20e6afb10f387b198fad45db9736c0b955254892e68caedaffe4e1ace2a",
+   "같음": true
+  },
+  "r.9.7.mca": {
+   "백업": "00d4b00f0e6e9c94278e6ba083dc0b86045e7e1eff7e051d095bb05e537fae87",
+   "작업장": "00d4b00f0e6e9c94278e6ba083dc0b86045e7e1eff7e051d095bb05e537fae87",
+   "같음": true
+  },
+  "r.9.8.mca": {
+   "백업": "0895896550600b949986531c39d9e6634d131bd1c831523acd08fb482fc3139a",
+   "작업장": "0895896550600b949986531c39d9e6634d131bd1c831523acd08fb482fc3139a",
+   "같음": true
+  }
+ },
+ "수": 42,
+ "통과": true
+}

@@ -1,0 +1,361 @@
+{
+ "r.10.4.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 81,
+  "deep": 0,
+  "chunks": 64,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.10.5.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 83,
+  "deep": 0,
+  "chunks": 961,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.10.6.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 75,
+  "deep": 0,
+  "chunks": 402,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.10.7.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 83,
+  "deep": 0,
+  "chunks": 549,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.10.8.mca": {
+  "fluid_o": 51,
+  "fluid_w": 51,
+  "maxY": 83,
+  "deep": 0,
+  "chunks": 267,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.11.4.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 76,
+  "deep": 0,
+  "chunks": 27,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.11.5.mca": {
+  "fluid_o": 16,
+  "fluid_w": 16,
+  "maxY": 79,
+  "deep": 0,
+  "chunks": 441,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.11.6.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 82,
+  "deep": 0,
+  "chunks": 503,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.11.7.mca": {
+  "fluid_o": 161,
+  "fluid_w": 161,
+  "maxY": 87,
+  "deep": 0,
+  "chunks": 445,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.11.8.mca": {
+  "fluid_o": 14,
+  "fluid_w": 14,
+  "maxY": 72,
+  "deep": 0,
+  "chunks": 14,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.3.10.mca": {
+  "fluid_o": 1,
+  "fluid_w": 1,
+  "maxY": 73,
+  "deep": 0,
+  "chunks": 41,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.3.8.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 75,
+  "deep": 0,
+  "chunks": 17,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.3.9.mca": {
+  "fluid_o": 1,
+  "fluid_w": 1,
+  "maxY": 74,
+  "deep": 0,
+  "chunks": 72,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.4.10.mca": {
+  "fluid_o": 32,
+  "fluid_w": 32,
+  "maxY": 70,
+  "deep": 0,
+  "chunks": 14,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.4.7.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 79,
+  "deep": 0,
+  "chunks": 30,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.4.8.mca": {
+  "fluid_o": 160,
+  "fluid_w": 160,
+  "maxY": 79,
+  "deep": 0,
+  "chunks": 346,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.4.9.mca": {
+  "fluid_o": 306,
+  "fluid_w": 306,
+  "maxY": 80,
+  "deep": 0,
+  "chunks": 386,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.5.10.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 102,
+  "deep": 0,
+  "chunks": 399,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.5.8.mca": {
+  "fluid_o": 28,
+  "fluid_w": 28,
+  "maxY": 92,
+  "deep": 0,
+  "chunks": 799,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.5.9.mca": {
+  "fluid_o": 10,
+  "fluid_w": 10,
+  "maxY": 106,
+  "deep": 0,
+  "chunks": 638,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.6.10.mca": {
+  "fluid_o": 66,
+  "fluid_w": 66,
+  "maxY": 101,
+  "deep": 0,
+  "chunks": 633,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.6.6.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 77,
+  "deep": 0,
+  "chunks": 3,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.6.7.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 83,
+  "deep": 0,
+  "chunks": 60,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.6.8.mca": {
+  "fluid_o": 24,
+  "fluid_w": 24,
+  "maxY": 97,
+  "deep": 0,
+  "chunks": 998,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.6.9.mca": {
+  "fluid_o": 29,
+  "fluid_w": 29,
+  "maxY": 105,
+  "deep": 0,
+  "chunks": 1006,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.7.10.mca": {
+  "fluid_o": 4,
+  "fluid_w": 4,
+  "maxY": 100,
+  "deep": 0,
+  "chunks": 600,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.7.5.mca": {
+  "fluid_o": 48,
+  "fluid_w": 48,
+  "maxY": 78,
+  "deep": 0,
+  "chunks": 35,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.7.6.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 90,
+  "deep": 0,
+  "chunks": 110,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.7.7.mca": {
+  "fluid_o": 172,
+  "fluid_w": 172,
+  "maxY": 90,
+  "deep": 0,
+  "chunks": 683,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.7.8.mca": {
+  "fluid_o": 510,
+  "fluid_w": 510,
+  "maxY": 93,
+  "deep": 0,
+  "chunks": 844,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.7.9.mca": {
+  "fluid_o": 82,
+  "fluid_w": 82,
+  "maxY": 98,
+  "deep": 0,
+  "chunks": 945,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.8.4.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 83,
+  "deep": 0,
+  "chunks": 48,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.8.5.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 85,
+  "deep": 0,
+  "chunks": 866,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.8.6.mca": {
+  "fluid_o": 26,
+  "fluid_w": 26,
+  "maxY": 85,
+  "deep": 0,
+  "chunks": 644,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.8.7.mca": {
+  "fluid_o": 31,
+  "fluid_w": 31,
+  "maxY": 87,
+  "deep": 0,
+  "chunks": 661,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.8.8.mca": {
+  "fluid_o": 39,
+  "fluid_w": 39,
+  "maxY": 79,
+  "deep": 0,
+  "chunks": 220,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.9.4.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 77,
+  "deep": 0,
+  "chunks": 50,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.9.5.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 85,
+  "deep": 0,
+  "chunks": 616,
+  "err": 0,
+  "fluid_pos": 0
+ },
+ "r.9.7.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": -999,
+  "deep": 0,
+  "chunks": 272,
+  "err": 0
+ },
+ "r.9.8.mca": {
+  "fluid_o": 0,
+  "fluid_w": 0,
+  "maxY": 99,
+  "deep": 0,
+  "chunks": 339,
+  "err": 0,
+  "fluid_pos": 0
+ }
+}
