@@ -1,5 +1,7 @@
 # WorldEdit 명령어 정리 (7.4.x, 이번 건물 배치에 쓰는 것 위주)
 
+전체 명령어(7.4.5 jar 기준)는 `WorldEdit_명령어_전체.md`에 있다.
+
 `//`로 시작하는 것은 WorldEdit 명령, `/`로 시작하는 것은 이동·편의 명령이다. 좌표는 `x,y,z`처럼 쉼표로 쓴다.
 
 ## 1. 선택
@@ -116,12 +118,12 @@
 | `//brush cylinder air 5 3` | 반지름 5·높이 3 원기둥 모양으로 납작하게 깎기 |
 | `//brush smooth 5` | 반지름 5 지면 부드럽게(가장 많이 씀) |
 | `//brush erode` / `//brush dilate` | 튀어나온 곳 깎기 / 파인 곳 메우기(자연스러운 침식 느낌) |
-| `//mask grass_block,dirt,stone` | 브러시가 이 블록에만 작용(건물 블록 보호) |
-| `//mask` | 마스크 풀기 |
+| `/mask grass_block,dirt,stone` | 브러시가 이 블록에만 작용(건물 블록 보호) |
+| `/mask` | 마스크 풀기 |
 | `/range 200` | 브러시가 닿는 거리 늘리기 |
 | `/tool none` | 손에 든 도구에서 브러시 풀기 |
 
 ### 안전하게 쓰는 법
 - 넓게 깎기 전에 `//size`로 블록 수를 확인한다. 실수하면 바로 `//undo`.
-- 건물 둘레를 다듬을 때는 `//mask grass_block,dirt,coarse_dirt,stone,gravel,sand,mud`처럼 자연 블록만 마스크로 걸고 브러시를 쓰면 건물이 깎이지 않는다.
+- 건물 둘레를 다듬을 때는 `/mask grass_block,dirt,coarse_dirt,stone,gravel,sand,mud`처럼 자연 블록만 마스크로 걸고 브러시를 쓰면 건물이 깎이지 않는다.
 - 물 근처를 깎으면 물이 흘러들 수 있다. 끝나고 `//drain 10` 또는 `//fill water 10`으로 정리한다.
