@@ -1,0 +1,28 @@
+{
+ "name": "인계_Claude_건축물_20261118_v1",
+ "version": "v1",
+ "created": "2026-11-18 01:52",
+ "note": "문서만 담음. 실제 자료는 프로젝트 폴더 경로를 따라간다(같은 PC). 해시는 파일이 바뀌지 않았는지 보는 용도이고, 풀고 나서 지워도 된다",
+ "files": [
+  {
+   "path": "PROMPT_첫작업.md",
+   "size": 2794,
+   "sha256": "3473a10decdd7f4ea0d22fd67825f4ea1c14f62c9358c266b1a8f2c2c6221b86"
+  },
+  {
+   "path": "START_HERE.md",
+   "size": 5830,
+   "sha256": "7126c10e9669f821d2cecd37c3320b300736245126d88b965f7d6598d0431110"
+  },
+  {
+   "path": "docs/결정기록.md",
+   "size": 1251,
+   "sha256": "c357f8f8ec9ba0d19cfe9ceb31b5075f5f530fcd0751aa084db4ee7908fc7696"
+  },
+  {
+   "path": "docs/현재상태.md",
+   "size": 4087,
+   "sha256": "c0ed5b8de4a6ff82c29f3d3396314b96b4a618fa1cea2c618d1fc03a2358bc51"
+  }
+ ]
+}

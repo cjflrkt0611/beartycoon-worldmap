@@ -190,12 +190,13 @@ def btn(label, cmd, color, hover):
 
 groups = [g for g, _ in GROUPS]
 MENU = J([{'text': '\n━━ 베어타이쿤 건축물 확인용 ━━\n', 'color': 'gold', 'bold': True},
-          btn('1. 건축물 세우기', f'/function {NS}:build', 'yellow', '처음 한 번만 누르세요(약 5초)'), SP,
+          btn('1. 건축물 세우기', f'/function {NS}:build', 'yellow', '들어오면 자동으로 세웁니다. 안 보이면 누르세요'), SP,
           btn('다시 세우기', f'/function {NS}:rebuild', 'red', '지우고 처음 상태로 다시 세움'), {'text': '\n'},
           *sum([[btn(g, f'/function {NS}:menu_{i}', 'aqua', f'{g} 목록'), SP] for i, g in enumerate(groups)], []),
           {'text': '\n'}, btn('낮 고정', '/time set noon', 'gray', '낮으로'), SP,
           btn('메뉴 다시', f'/function {NS}:menu', 'gray', '이 메뉴')])
-fn('hello', ['tag @s add bt_hello', 'gamemode creative @s', f'tellraw @s {MENU}'])
+AUTO = f'execute unless score #built bt_show matches 1 run function {NS}:build'
+fn('hello', ['tag @s add bt_hello', 'gamemode creative @s', f'tellraw @s {MENU}', AUTO])
 fn('menu', [f'tellraw @s {MENU}'])
 for i, g in enumerate(groups):
     row = [{'text': f'\n━━ {g} ━━\n', 'color': 'gold', 'bold': True}]
@@ -203,9 +204,9 @@ for i, g in enumerate(groups):
         x, y, z, yaw, pitch = tps[it['key']]
         row += [btn(it['title'].split('(')[0].strip()[:24], f'/tp @s {x} {y} {z} {yaw} {pitch}', 'green', it['title']), {'text': '\n'}]
     row += [btn('처음 메뉴', f'/function {NS}:menu', 'gray', '메뉴')]
-    fn(f'menu_{i}', [f'tellraw @s {J(row)}'])
+    fn(f'menu_{i}', [AUTO, f'tellraw @s {J(row)}'])
 fn('build', ['execute if score #built bt_show matches 1 run return run tellraw @s {"text":"이미 세웠습니다. 다시 세우려면 [다시 세우기]","color":"gray"}',
-             *fl_add, 'tellraw @s {"text":"청크를 불러오는 중… 3초 뒤 세웁니다","color":"yellow"}',
+             *fl_add, 'tellraw @s {"text":"청크를 불러오는 중… 3초 뒤 건축물을 세웁니다. 잠시 기다리세요","color":"yellow"}',
              f'schedule function {NS}:build2 60t'])
 fn('build2', [*water, *place, 'kill @e[type=text_display,tag=bt_label]', *labels, *fl_rem,
               'scoreboard players set #built bt_show 1',
