@@ -1,0 +1,1984 @@
+{
+"air": [
+[]
+],
+"bedrock": [
+[]
+],
+"deepslate": [
+[
+"axis"
+]
+],
+"stone": [
+[]
+],
+"dirt": [
+[]
+],
+"grass_block": [
+[
+"snowy"
+]
+],
+"tuff": [
+[]
+],
+"deepslate_redstone_ore": [
+[
+"lit"
+]
+],
+"iron_ore": [
+[]
+],
+"granite": [
+[]
+],
+"diorite": [
+[]
+],
+"gravel": [
+[]
+],
+"andesite": [
+[]
+],
+"coal_ore": [
+[]
+],
+"glow_lichen": [
+[
+"down",
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"deepslate_lapis_ore": [
+[]
+],
+"sculk_vein": [
+[
+"down",
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"sculk": [
+[]
+],
+"deepslate_gold_ore": [
+[]
+],
+"copper_ore": [
+[]
+],
+"short_grass": [
+[]
+],
+"deepslate_copper_ore": [
+[]
+],
+"deepslate_diamond_ore": [
+[]
+],
+"deepslate_iron_ore": [
+[]
+],
+"oak_leaves": [
+[
+"distance",
+"persistent",
+"waterlogged"
+]
+],
+"birch_leaves": [
+[
+"distance",
+"persistent",
+"waterlogged"
+]
+],
+"lava": [
+[
+"level"
+]
+],
+"deepslate_coal_ore": [
+[]
+],
+"water": [
+[
+"level"
+]
+],
+"diamond_ore": [
+[]
+],
+"lapis_ore": [
+[]
+],
+"sculk_sensor": [
+[
+"power",
+"sculk_sensor_phase",
+"waterlogged"
+]
+],
+"sculk_catalyst": [
+[
+"bloom"
+]
+],
+"gold_ore": [
+[]
+],
+"dripstone_block": [
+[]
+],
+"pointed_dripstone": [
+[
+"thickness",
+"vertical_direction",
+"waterlogged"
+]
+],
+"birch_log": [
+[
+"axis"
+]
+],
+"oak_log": [
+[
+"axis"
+]
+],
+"redstone_ore": [
+[
+"lit"
+]
+],
+"sand": [
+[]
+],
+"magma_block": [
+[]
+],
+"seagrass": [
+[]
+],
+"tall_seagrass": [
+[
+"half"
+]
+],
+"tall_grass": [
+[
+"half"
+]
+],
+"smooth_basalt": [
+[]
+],
+"calcite": [
+[]
+],
+"amethyst_block": [
+[]
+],
+"budding_amethyst": [
+[]
+],
+"small_amethyst_bud": [
+[
+"facing",
+"waterlogged"
+]
+],
+"amethyst_cluster": [
+[
+"facing",
+"waterlogged"
+]
+],
+"medium_amethyst_bud": [
+[
+"facing",
+"waterlogged"
+]
+],
+"lily_of_the_valley": [
+[]
+],
+"clay": [
+[]
+],
+"cave_air": [
+[]
+],
+"bubble_column": [
+[
+"drag"
+]
+],
+"dandelion": [
+[]
+],
+"poppy": [
+[]
+],
+"azure_bluet": [
+[]
+],
+"cornflower": [
+[]
+],
+"oxeye_daisy": [
+[]
+],
+"raw_copper_block": [
+[]
+],
+"raw_iron_block": [
+[]
+],
+"infested_deepslate": [
+[
+"axis"
+]
+],
+"infested_stone": [
+[]
+],
+"emerald_ore": [
+[]
+],
+"mossy_cobblestone": [
+[]
+],
+"cobblestone": [
+[]
+],
+"chest": [
+[
+"facing",
+"type",
+"waterlogged"
+]
+],
+"spawner": [
+[]
+],
+"obsidian": [
+[]
+],
+"bee_nest": [
+[
+"facing",
+"honey_level"
+]
+],
+"deepslate_emerald_ore": [
+[]
+],
+"sculk_shrieker": [
+[
+"can_summon",
+"shrieking",
+"waterlogged"
+]
+],
+"peony": [
+[
+"half"
+]
+],
+"pink_petals": [
+[
+"facing",
+"flower_amount"
+]
+],
+"cherry_log": [
+[
+"axis"
+]
+],
+"cherry_leaves": [
+[
+"distance",
+"persistent",
+"waterlogged"
+]
+],
+"snow_block": [
+[]
+],
+"snow": [
+[
+"layers"
+]
+],
+"rose_bush": [
+[
+"half"
+]
+],
+"spruce_log": [
+[
+"axis"
+]
+],
+"spruce_leaves": [
+[
+"distance",
+"persistent",
+"waterlogged"
+]
+],
+"large_amethyst_bud": [
+[
+"facing",
+"waterlogged"
+]
+],
+"powder_snow": [
+[]
+],
+"dark_oak_leaves": [
+[
+"distance",
+"persistent",
+"waterlogged"
+]
+],
+"dark_oak_log": [
+[
+"axis"
+]
+],
+"mushroom_stem": [
+[
+"down",
+"east",
+"north",
+"south",
+"up",
+"west"
+]
+],
+"brown_mushroom_block": [
+[
+"down",
+"east",
+"north",
+"south",
+"up",
+"west"
+]
+],
+"red_mushroom_block": [
+[
+"down",
+"east",
+"north",
+"south",
+"up",
+"west"
+]
+],
+"wildflowers": [
+[
+"facing",
+"flower_amount"
+]
+],
+"pale_moss_block": [
+[]
+],
+"pale_moss_carpet": [
+[
+"bottom",
+"east",
+"north",
+"south",
+"west"
+]
+],
+"pale_hanging_moss": [
+[
+"tip"
+]
+],
+"pale_oak_log": [
+[
+"axis"
+]
+],
+"pale_oak_leaves": [
+[
+"distance",
+"persistent",
+"waterlogged"
+]
+],
+"creaking_heart": [
+[
+"axis",
+"creaking_heart_state",
+"natural"
+]
+],
+"moss_block": [
+[]
+],
+"moss_carpet": [
+[]
+],
+"cave_vines": [
+[
+"age",
+"berries"
+]
+],
+"cave_vines_plant": [
+[
+"berries"
+]
+],
+"azalea": [
+[]
+],
+"flowering_azalea": [
+[]
+],
+"vine": [
+[
+"east",
+"north",
+"south",
+"up",
+"west"
+]
+],
+"big_dripleaf": [
+[
+"facing",
+"tilt",
+"waterlogged"
+]
+],
+"big_dripleaf_stem": [
+[
+"facing",
+"waterlogged"
+]
+],
+"small_dripleaf": [
+[
+"facing",
+"half",
+"waterlogged"
+]
+],
+"spore_blossom": [
+[]
+],
+"brown_mushroom": [
+[]
+],
+"lilac": [
+[
+"half"
+]
+],
+"red_mushroom": [
+[]
+],
+"rooted_dirt": [
+[]
+],
+"azalea_leaves": [
+[
+"distance",
+"persistent",
+"waterlogged"
+]
+],
+"flowering_azalea_leaves": [
+[
+"distance",
+"persistent",
+"waterlogged"
+]
+],
+"hanging_roots": [
+[
+"waterlogged"
+]
+],
+"sugar_cane": [
+[
+"age"
+]
+],
+"pumpkin": [
+[]
+],
+"sandstone": [
+[]
+],
+"coarse_dirt": [
+[]
+],
+"acacia_log": [
+[
+"axis"
+]
+],
+"acacia_leaves": [
+[
+"distance",
+"persistent",
+"waterlogged"
+]
+],
+"lily_pad": [
+[]
+],
+"dead_bush": [
+[]
+],
+"blue_orchid": [
+[]
+],
+"kelp_plant": [
+[]
+],
+"kelp": [
+[
+"age"
+]
+],
+"ice": [
+[]
+],
+"allium": [
+[]
+],
+"packed_ice": [
+[]
+],
+"spruce_fence": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"spruce_fence_gate": [
+[
+"facing",
+"in_wall",
+"open",
+"powered"
+]
+],
+"oak_wood": [
+[
+"axis"
+]
+],
+"orange_tulip": [
+[]
+],
+"spruce_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"acacia_wood": [
+[
+"axis"
+]
+],
+"spruce_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"dark_oak_fence": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"dark_oak_fence_gate": [
+[
+"facing",
+"in_wall",
+"open",
+"powered"
+]
+],
+"dark_oak_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"spruce_wood": [
+[
+"axis"
+]
+],
+"dark_oak_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"dark_oak_planks": [
+[]
+],
+"dark_oak_button": [
+[
+"face",
+"facing",
+"powered"
+]
+],
+"nether_brick_wall": [
+[
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"andesite_wall": [
+[
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"stone_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"stone_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"stone_bricks": [
+[]
+],
+"stone_brick_wall": [
+[
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"bone_block": [
+[
+"axis"
+]
+],
+"fire": [
+[
+"age",
+"east",
+"north",
+"south",
+"up",
+"west"
+]
+],
+"fern": [
+[]
+],
+"large_fern": [
+[
+"half"
+]
+],
+"sweet_berry_bush": [
+[
+"age"
+]
+],
+"mossy_stone_bricks": [
+[]
+],
+"cobblestone_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"light_gray_concrete": [
+[]
+],
+"mangrove_roots": [
+[
+"waterlogged"
+]
+],
+"dirt_path": [
+[]
+],
+"mossy_stone_brick_wall": [
+[
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"cobblestone_wall": [
+[
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"spruce_trapdoor": [
+[
+"facing",
+"half",
+"open",
+"powered",
+"waterlogged"
+]
+],
+"stripped_spruce_wood": [
+[
+"axis"
+]
+],
+"cracked_stone_bricks": [
+[]
+],
+"campfire": [
+[
+"facing",
+"lit",
+"signal_fire",
+"waterlogged"
+]
+],
+"stone_brick_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"spruce_wall_sign": [
+[
+"facing",
+"waterlogged"
+]
+],
+"lantern": [
+[
+"hanging",
+"waterlogged"
+]
+],
+"packed_mud": [
+[]
+],
+"dead_brain_coral_block": [
+[]
+],
+"iron_chain": [
+[
+"axis",
+"waterlogged"
+]
+],
+"andesite_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"light_gray_wool": [
+[]
+],
+"smooth_stone_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"stone_button": [
+[
+"face",
+"facing",
+"powered"
+]
+],
+"stone_brick_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"oak_fence": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"decorated_pot": [
+[
+"cracked",
+"facing",
+"waterlogged"
+]
+],
+"oak_trapdoor": [
+[
+"facing",
+"half",
+"open",
+"powered",
+"waterlogged"
+]
+],
+"soul_campfire": [
+[
+"facing",
+"lit",
+"signal_fire",
+"waterlogged"
+]
+],
+"water_cauldron": [
+[
+"level"
+]
+],
+"mossy_cobblestone_wall": [
+[
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"gray_concrete_powder": [
+[]
+],
+"spruce_door": [
+[
+"facing",
+"half",
+"hinge",
+"open",
+"powered"
+]
+],
+"spruce_planks": [
+[]
+],
+"chiseled_bookshelf": [
+[
+"facing",
+"slot_0_occupied",
+"slot_1_occupied",
+"slot_2_occupied",
+"slot_3_occupied",
+"slot_4_occupied",
+"slot_5_occupied"
+]
+],
+"light_gray_bed": [
+[
+"facing",
+"occupied",
+"part"
+]
+],
+"furnace": [
+[
+"facing",
+"lit"
+]
+],
+"flower_pot": [
+[]
+],
+"stripped_jungle_wood": [
+[
+"axis"
+]
+],
+"barrel": [
+[
+"facing",
+"open"
+]
+],
+"deepslate_bricks": [
+[]
+],
+"polished_deepslate_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"deepslate_brick_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"deepslate_brick_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"mossy_cobblestone_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"light_gray_candle": [
+[
+"candles",
+"lit",
+"waterlogged"
+]
+],
+"mossy_cobblestone_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"jungle_leaves": [
+[
+"distance",
+"persistent",
+"waterlogged"
+]
+],
+"green_terracotta": [
+[]
+],
+"dead_horn_coral": [
+[
+"waterlogged"
+]
+],
+"cobbled_deepslate_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"cobbled_deepslate_wall": [
+[
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"cobbled_deepslate_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"mud": [
+[]
+],
+"soul_lantern": [
+[
+"hanging",
+"waterlogged"
+]
+],
+"mossy_stone_brick_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"mangrove_leaves": [
+[
+"distance",
+"persistent",
+"waterlogged"
+]
+],
+"lime_terracotta": [
+[]
+],
+"polished_basalt": [
+[
+"axis"
+]
+],
+"glass": [
+[]
+],
+"iron_bars": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"light_gray_concrete_powder": [
+[]
+],
+"torch": [
+[]
+],
+"polished_andesite": [
+[]
+],
+"green_concrete_powder": [
+[]
+],
+"green_concrete": [
+[]
+],
+"cyan_stained_glass_pane": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"light_blue_stained_glass": [
+[]
+],
+"verdant_froglight": [
+[
+"axis"
+]
+],
+"cobbled_deepslate": [
+[]
+],
+"chiseled_stone_bricks": [
+[]
+],
+"smooth_stone": [
+[]
+],
+"cobblestone_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"deepslate_brick_wall": [
+[
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"polished_deepslate_wall": [
+[
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"nether_brick_fence": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"andesite_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"polished_andesite_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"soul_sand": [
+[]
+],
+"blue_ice": [
+[]
+],
+"warped_nylium": [
+[]
+],
+"light": [
+[
+"level",
+"waterlogged"
+]
+],
+"cyan_stained_glass": [
+[]
+],
+"soul_fire": [
+[]
+],
+"cyan_carpet": [
+[]
+],
+"light_blue_concrete_powder": [
+[]
+],
+"light_blue_carpet": [
+[]
+],
+"gray_carpet": [
+[]
+],
+"tripwire": [
+[
+"attached",
+"disarmed",
+"east",
+"north",
+"powered",
+"south",
+"west"
+]
+],
+"spruce_hanging_sign": [
+[
+"attached",
+"rotation",
+"waterlogged"
+]
+],
+"gray_wool": [
+[]
+],
+"polished_blackstone_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"polished_blackstone_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"deepslate_tile_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"basalt": [
+[
+"axis"
+]
+],
+"coal_block": [
+[]
+],
+"blackstone_wall": [
+[
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"black_concrete_powder": [
+[]
+],
+"blackstone": [
+[]
+],
+"blackstone_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"black_stained_glass_pane": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"blackstone_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"deepslate_tiles": [
+[]
+],
+"deepslate_tile_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"crimson_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"ochre_froglight": [
+[
+"axis"
+]
+],
+"cyan_terracotta": [
+[]
+],
+"oak_wall_sign": [
+[
+"facing",
+"waterlogged"
+]
+],
+"stripped_spruce_log": [
+[
+"axis"
+]
+],
+"gray_stained_glass_pane": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"skeleton_skull": [
+[
+"powered",
+"rotation"
+]
+],
+"polished_deepslate": [
+[]
+],
+"wall_torch": [
+[
+"facing"
+]
+],
+"polished_deepslate_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"red_wall_banner": [
+[
+"facing"
+]
+],
+"blue_wall_banner": [
+[
+"facing"
+]
+],
+"bell": [
+[
+"attachment",
+"facing",
+"powered"
+]
+],
+"command_block": [
+[
+"conditional",
+"facing"
+]
+],
+"sea_lantern": [
+[]
+],
+"dispenser": [
+[
+"facing",
+"triggered"
+]
+],
+"spruce_sign": [
+[
+"rotation",
+"waterlogged"
+]
+],
+"white_stained_glass_pane": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"stone_pressure_plate": [
+[
+"powered"
+]
+],
+"light_blue_stained_glass_pane": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"blue_stained_glass_pane": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"light_gray_terracotta": [
+[]
+],
+"gray_concrete": [
+[]
+],
+"chiseled_deepslate": [
+[]
+],
+"polished_andesite_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"beehive": [
+[
+"facing",
+"honey_level"
+]
+],
+"ladder": [
+[
+"facing",
+"waterlogged"
+]
+],
+"dark_oak_trapdoor": [
+[
+"facing",
+"half",
+"open",
+"powered",
+"waterlogged"
+]
+],
+"red_glazed_terracotta": [
+[
+"facing"
+]
+],
+"orange_glazed_terracotta": [
+[
+"facing"
+]
+],
+"yellow_glazed_terracotta": [
+[
+"facing"
+]
+],
+"cyan_glazed_terracotta": [
+[
+"facing"
+]
+],
+"cracked_deepslate_bricks": [
+[]
+],
+"polished_blackstone_brick_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"gray_candle": [
+[
+"candles",
+"lit",
+"waterlogged"
+]
+],
+"acacia_button": [
+[
+"face",
+"facing",
+"powered"
+]
+],
+"acacia_fence": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"barrier": [
+[
+"waterlogged"
+]
+],
+"yellow_stained_glass_pane": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"red_stained_glass_pane": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"mossy_stone_brick_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"deepslate_tile_wall": [
+[
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"brown_wool": [
+[]
+],
+"black_concrete": [
+[]
+],
+"acacia_trapdoor": [
+[
+"facing",
+"half",
+"open",
+"powered",
+"waterlogged"
+]
+],
+"composter": [
+[
+"level"
+]
+],
+"lectern": [
+[
+"facing",
+"has_book",
+"powered"
+]
+],
+"shroomlight": [
+[]
+],
+"blue_wool": [
+[]
+],
+"light_blue_terracotta": [
+[]
+],
+"smooth_red_sandstone_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"blue_carpet": [
+[]
+],
+"smooth_red_sandstone_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"acacia_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"acacia_wall_sign": [
+[
+"facing",
+"waterlogged"
+]
+],
+"orange_terracotta": [
+[]
+],
+"red_terracotta": [
+[]
+],
+"acacia_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"acacia_fence_gate": [
+[
+"facing",
+"in_wall",
+"open",
+"powered"
+]
+],
+"orange_stained_glass_pane": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"acacia_planks": [
+[]
+],
+"brown_carpet": [
+[]
+],
+"orange_carpet": [
+[]
+],
+"pearlescent_froglight": [
+[
+"axis"
+]
+],
+"brown_glazed_terracotta": [
+[
+"facing"
+]
+],
+"black_stained_glass": [
+[]
+],
+"black_carpet": [
+[]
+],
+"white_concrete": [
+[]
+],
+"red_wool": [
+[]
+],
+"red_carpet": [
+[]
+],
+"crafting_table": [
+[]
+],
+"dark_oak_wood": [
+[
+"axis"
+]
+],
+"enchanting_table": [
+[]
+],
+"cauldron": [
+[]
+],
+"bookshelf": [
+[]
+],
+"skeleton_wall_skull": [
+[
+"facing",
+"powered"
+]
+],
+"brewing_stand": [
+[
+"has_bottle_0",
+"has_bottle_1",
+"has_bottle_2"
+]
+],
+"pink_tulip": [
+[]
+],
+"loom": [
+[
+"facing"
+]
+],
+"candle": [
+[
+"candles",
+"lit",
+"waterlogged"
+]
+],
+"light_gray_carpet": [
+[]
+],
+"grindstone": [
+[
+"face",
+"facing"
+]
+],
+"gray_stained_glass": [
+[]
+],
+"wither_skeleton_skull": [
+[
+"powered",
+"rotation"
+]
+],
+"light_gray_banner": [
+[
+"rotation"
+]
+],
+"lightning_rod": [
+[
+"facing",
+"powered",
+"waterlogged"
+]
+],
+"exposed_lightning_rod": [
+[
+"facing",
+"powered",
+"waterlogged"
+]
+],
+"tinted_glass": [
+[]
+],
+"yellow_terracotta": [
+[]
+],
+"yellow_carpet": [
+[]
+],
+"green_glazed_terracotta": [
+[
+"facing"
+]
+],
+"observer": [
+[
+"facing",
+"powered"
+]
+],
+"note_block": [
+[
+"instrument",
+"note",
+"powered"
+]
+],
+"gray_glazed_terracotta": [
+[
+"facing"
+]
+],
+"mangrove_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"mangrove_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"blue_terracotta": [
+[]
+],
+"polished_blackstone": [
+[]
+],
+"polished_blackstone_wall": [
+[
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"nether_brick_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"mangrove_fence": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"mangrove_trapdoor": [
+[
+"facing",
+"half",
+"open",
+"powered",
+"waterlogged"
+]
+],
+"sandstone_wall": [
+[
+"east",
+"north",
+"south",
+"up",
+"waterlogged",
+"west"
+]
+],
+"smooth_sandstone_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"oak_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"oak_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"birch_stairs": [
+[
+"facing",
+"half",
+"shape",
+"waterlogged"
+]
+],
+"oak_planks": [
+[]
+],
+"smooth_sandstone": [
+[]
+],
+"birch_fence_gate": [
+[
+"facing",
+"in_wall",
+"open",
+"powered"
+]
+],
+"birch_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"smooth_sandstone_slab": [
+[
+"type",
+"waterlogged"
+]
+],
+"stripped_birch_wood": [
+[
+"axis"
+]
+],
+"bamboo_fence": [
+[
+"east",
+"north",
+"south",
+"waterlogged",
+"west"
+]
+],
+"spruce_pressure_plate": [
+[
+"powered"
+]
+],
+"leaf_litter": [
+[
+"facing",
+"segment_amount"
+]
+],
+"bush": [
+[]
+],
+"stripped_birch_log": [
+[
+"axis"
+]
+],
+"birch_planks": [
+[]
+],
+"waxed_weathered_copper": [
+[]
+]
+}
