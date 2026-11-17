@@ -15,18 +15,46 @@ import b31_io as nbt  # noqa: E402
 DATA_VERSION = 4903  # 26.2 (W07 건축배치 level.dat)
 
 # ---------------- 블록 분류 ----------------
-FULL = {
+FULL_EXTRA = {
     'stone', 'cobblestone', 'mossy_cobblestone', 'stone_bricks', 'mossy_stone_bricks', 'cracked_stone_bricks',
-    'chiseled_stone_bricks', 'andesite', 'polished_andesite', 'tuff', 'gravel', 'spruce_planks', 'spruce_log',
-    'stripped_spruce_log', 'dark_oak_log', 'cobbled_deepslate', 'smooth_stone', 'dirt', 'coarse_dirt', 'packed_mud',
-    'mud_bricks', 'oak_planks', 'oak_log',
 }
-WALLS = {'stone_brick_wall', 'mossy_stone_brick_wall', 'cobblestone_wall', 'mossy_cobblestone_wall', 'andesite_wall'}
-FENCES = {'spruce_fence', 'dark_oak_fence', 'oak_fence'}
-BARS = {'iron_bars'}
+NONFULL_END = ('_stairs', '_slab', '_wall', '_fence', '_fence_gate', '_pane', '_bars', '_door', '_trapdoor', '_carpet',
+               '_button', 'lantern', 'chain', '_rod', '_pot', 'candle', '_sign', 'vine', 'ladder', 'lever', 'torch',
+               'campfire', 'anvil', 'grindstone', 'stonecutter', 'cauldron', 'composter', '_bush', 'flower_pot',
+               '_plate', 'cobweb', 'air', '_layer', 'snow', 'bell', 'chest', 'dead_bush', 'lichen', 'water', 'lava')
+
+
+class _Full:
+    def __contains__(self, nm):
+        if nm is None:
+            return False
+        if nm == 'sea_lantern':
+            return True
+        return not nm.endswith(NONFULL_END) and not nm.startswith('potted_')
+
+
+FULL = _Full()
+class _Suffix:
+    def __init__(self, *ends):
+        self.ends = ends
+
+    def __contains__(self, nm):
+        return nm is not None and nm.endswith(self.ends) and not nm.endswith('_gate')
+
+
+WALLS = _Suffix('_wall')
+FENCES = _Suffix('_fence')
+BARS = _Suffix('_bars', 'glass_pane')
+GRAVITY = ('concrete_powder', 'gravel', 'sand')
 STONE_FAMILY = {'stone_bricks', 'mossy_stone_bricks', 'cracked_stone_bricks', 'cobblestone', 'mossy_cobblestone'}
 # 땅에 닿지 않아도 되는 것(매달리거나 붙는 것)은 뜬 블록 검사에서 따로 본다
-ATTACHED = {'vine', 'lantern', 'iron_chain', 'ladder', 'lever', 'glow_lichen', 'moss_carpet', 'candle', 'spruce_trapdoor'}
+class _Att:
+    def __contains__(self, nm):
+        return nm is not None and nm != 'sea_lantern' and (nm.endswith(('lantern', 'chain', 'vine', 'ladder', 'lever', 'lichen', '_carpet', 'candle',
+                                                '_trapdoor', '_button', '_rod')) and nm != 'lightning_rod_base')
+
+
+ATTACHED = _Att()
 
 
 def name_of(state):
@@ -262,13 +290,15 @@ class Build:
     # ---- 검사 ----
     def floating(self):
         """땅(y<=0 칸)에서 6방향으로 이어지지 않는 블록 덩어리. 붙는 블록은 붙는 면만 본다."""
-        solid = {p for p, s in self.b.items() if name_of(s) not in ATTACHED}
+        # 사슬·등도 잇는 다리로 친다. 모서리끼리 닿는 것(계단식 지붕·원형 단)도 이어진 것으로 본다.
+        solid = {p for p, s in self.b.items() if name_of(s) not in ATTACHED or name_of(s).endswith('chain')}
         seen = set()
         dq = deque(p for p in solid if p[1] <= 0)
         seen.update(dq)
+        N26 = [(dx, dy, dz) for dx in (-1, 0, 1) for dy in (-1, 0, 1) for dz in (-1, 0, 1) if (dx, dy, dz) != (0, 0, 0)]
         while dq:
             x, y, z = dq.popleft()
-            for dx, dy, dz in ((1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1)):
+            for dx, dy, dz in N26:
                 q = (x + dx, y + dy, z + dz)
                 if q in solid and q not in seen:
                     seen.add(q)
@@ -280,14 +310,18 @@ class Build:
             x, y, z = p
             pr = props_of(s)
             ok = True
-            if nm == 'lantern':
+            if nm.endswith('lantern'):
                 ok = (x, y + 1, z) in self.b if pr.get('hanging') == 'true' else (x, y - 1, z) in self.b or y <= 0
-            elif nm == 'iron_chain':
-                ok = (x, y + 1, z) in self.b
+            elif nm.endswith('chain'):
+                ok = (x, y + 1, z) in self.b or (x, y - 1, z) in self.b if pr.get('axis', 'y') == 'y' else True
+            elif nm.endswith('_rod') or nm.endswith('_trapdoor') or nm.endswith('_button') or nm.endswith('_carpet'):
+                ok = any((x + dx, y + dy, z + dz) in self.b for dx, dy, dz in ((1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1))) or y <= 0
+            elif nm.endswith(GRAVITY):
+                ok = y <= 0 or name_of(self.b.get((x, y - 1, z), 'air')) in FULL
             elif nm == 'ladder':
                 dx, _, dz = DIRS[OPP[pr['facing']]]
                 ok = self.is_full(x + dx, y, z + dz)
-            elif nm in ('moss_carpet', 'candle'):
+            elif nm == 'candle':
                 ok = (x, y - 1, z) in self.b or y <= 0
             elif nm == 'vine':
                 face = [d for d in DIRS if pr.get(d) == 'true'][0]
@@ -389,7 +423,7 @@ def validate(states, jar, props_json):
                 w = part.get('when', {})
                 for c in (w.get('OR') or w.get('AND') or [w]):
                     ks |= set(c)
-            if not set(ks) <= set(keys) or not set(keys) - set(ks) <= {'waterlogged', 'powered'}:
+            if not set(ks) <= set(keys) or not set(keys) - set(ks) <= {'waterlogged', 'powered', 'signal_fire'}:
                 errs.append(f'속성 확인 필요 {s} (모델 {sorted(ks)})')
     return errs
 
@@ -408,16 +442,37 @@ COL = {
 }
 
 
+KEYCOL = [
+    ('oxidized', (88, 160, 140)), ('weathered', (104, 150, 120)), ('exposed', (164, 120, 92)), ('copper', (222, 136, 84)),
+    ('lightning_rod', (196, 112, 80)), ('red_terracotta', (150, 66, 52)), ('terracotta', (160, 96, 70)),
+    ('chiseled_tuff', (112, 116, 104)), ('tuff', (106, 110, 100)), ('deepslate', (72, 72, 78)), ('nether_brick', (60, 30, 34)),
+    ('mud_brick', (140, 110, 86)), ('stone_brick', (130, 128, 126)), ('brick', (136, 58, 48)), ('red_', (170, 40, 40)), ('carpet', (220, 220, 220)), ('blackstone', (44, 38, 44)),
+    ('basalt', (76, 76, 82)), ('magma', (190, 80, 30)), ('glass', (170, 205, 225)), ('deepslate', (72, 72, 78)),
+    ('iron', (196, 196, 200)), ('light_gray_concrete_powder', (170, 170, 166)), ('gray_concrete_powder', (100, 102, 104)),
+    ('dark_oak', (66, 44, 26)), ('hay', (200, 170, 50)), ('cauldron', (70, 70, 74)), ('anvil', (70, 70, 74)),
+    ('grindstone', (140, 140, 140)), ('quartz', (230, 226, 218)), ('calcite', (222, 222, 216)), ('diorite', (200, 200, 200)),
+    ('smooth_stone', (160, 160, 160)), ('polished_andesite', (150, 150, 150)), ('gravel', (128, 122, 118)),
+    ('campfire', (120, 70, 30)), ('piston', (150, 130, 100)), ('observer', (90, 90, 90)), ('crafting', (140, 100, 60)),
+    ('table', (120, 90, 60)), ('loom', (150, 120, 90)), ('stonecutter', (120, 120, 120)), ('pot', (150, 90, 60)),
+    ('water', (60, 100, 200)), ('mud', (110, 90, 72)), ('white', (230, 230, 230)), ('sea_lantern', (200, 230, 230)),
+]
+
+
 def color(nm):
     for k in (nm, nm.replace('_stairs', '').replace('_slab', '').replace('_wall', '')):
         if k in COL:
             return COL[k]
         if k + 's' in COL:
             return COL[k + 's']
+    for k, c in KEYCOL:
+        if k in nm:
+            return c
     if 'mossy' in nm:
         return (104, 122, 96)
     if 'stone' in nm or 'cobble' in nm or 'andesite' in nm:
         return (128, 126, 124)
+    if 'spruce' in nm or 'oak' in nm or 'planks' in nm:
+        return (114, 84, 48)
     return (200, 0, 200)
 
 
@@ -437,7 +492,7 @@ def shape(s):
     return (0, 1)
 
 
-THIN = ('_fence', '_wall', 'iron_bars', 'iron_chain', 'lantern', 'candle', 'lever', 'vine', 'ladder')
+THIN = ('_fence', '_wall', '_bars', 'chain', 'lantern', 'candle', 'lever', 'vine', 'ladder', '_pane', '_rod', 'flower_pot', 'potted_')
 
 
 def render(blocks, path, title='', a=14):
