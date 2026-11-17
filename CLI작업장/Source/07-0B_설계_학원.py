@@ -83,7 +83,7 @@ lowA = np.where(Acol, np.argmax(solidV[70-Y0:] & PROT[70-Y0:], 0)+70, 999)
 lowA = np.where(Acol & (solidV[70-Y0:] & PROT[70-Y0:]).any(0), lowA, 999)
 nfill = 0
 for z, x in zip(*np.nonzero(Acol & (lowA <= 72))):
-    yy = lowA[z, x]-1-Y0
+    yy = 70-1-Y0          # 세이브 칸(Y70↑, 동굴 입구 공기·종유석 포함)은 그대로 두고 그 아래만 메움
     while yy >= 0 and not T['ground'][V[yy, z, x]]:
         if T['art'][V0[yy, z, x]] and not PROT[yy, z, x]: break
         V[yy, z, x] = M['stone']; PROT[yy, z, x] = True; yy -= 1; nfill += 1
@@ -97,7 +97,8 @@ edgeA = Acol & ndi.binary_dilation(~Acol)
 N16 = nz((NZ, NX), X0, Z0, 16, 701); N48 = nz((NZ, NX), X0, Z0, 48, 702); N6 = nz((NZ, NX), X0, Z0, 6, 703)
 src_up = np.full((NZ, NX), -1e9, np.float32)
 cutface = edgeA & (sout >= 73) & (ctop >= 70)
-src_up[cutface] = np.minimum(ctop, sout)[cutface]
+# 잘린 면은 면 꼭대기 바로 밑(0–3칸)에서 산록 시작 → 곧은 단차가 남지 않게
+src_up[cutface] = (ctop-np.clip(1.5+1.5*N6, 0, 3))[cutface]
 natedge = edgeA & ~cutface & (ctop >= 70)
 src_up[natedge] = (69+np.clip(1.5+1.2*N16+0.8*N6, 0, 3)).astype(np.int32)[natedge]
 # 기둥 밑동 돌무더기
@@ -106,13 +107,20 @@ for (z, x) in pier_cols:
     if WET0[z, x]: h = min(h, 65)
     src_up[z, x] = max(src_up[z, x], h)
 STAT['잘린면열'] = int(cutface.sum()); STAT['자연절벽열'] = int(natedge.sum())
-cost_up = slope_cost((NZ, NX), X0, Z0, 0.75, 1.5, 711)
-near_art = ndi.binary_dilation(artcol & ~Acol, iterations=3)
+# 산록 모양: 위는 가파르고(1.1–2.0/칸) 아래는 완만한(0.35–0.7/칸, 6–10칸 낮은 데서 시작) 오목한 비탈 + 6·16칸 굴곡
+cost_st = slope_cost((NZ, NX), X0, Z0, 1.1, 2.0, 711)
+cost_gn = slope_cost((NZ, NX), X0, Z0, 0.35, 0.7, 712)
+low_top = (75+2*N48).astype(np.float32)          # 완만한 자락은 물가 위 Y73–77 높이에서 시작
+near_art = artcol & ~Acol
 allow = ~Acol & ~near_art
-Hlo = envelope_up(src_up, cost_up, allow=allow)
-# 길·석교 높이 상한
-src_cap = np.where(artcol & ~Acol, arttop.astype(np.float32), 1e9)
-Ccap = envelope_down(src_cap, np.full((NZ, NX), 0.9, np.float32))
+H1_ = envelope_up(src_up, cost_st, allow=allow)
+H2_ = envelope_up(np.where(src_up > -1e8, np.minimum(src_up, low_top), -1e9), cost_gn, allow=allow)
+Hlo = np.maximum(H1_, H2_)
+Hlo = np.where(Hlo > G0, Hlo+1.4*N6+1.0*N16, Hlo)
+# 길·석교 높이 상한: 그 열 땅 높이(석교면 물 밑 바닥)에서 0.8/칸으로만 오름(곧은 단차 없게)
+src_cap = np.where(near_art, G0.astype(np.float32), 1e9)
+Ccap = envelope_down(src_cap, np.full((NZ, NX), 0.8, np.float32))
+near_art3 = ndi.binary_dilation(near_art, iterations=3)
 # 수도교 상판 밑: 그 열 가장 낮은 B 칸(이어 내린 기둥 제외) − 4
 deckcap = np.full((NZ, NX), 1e9, np.float32)
 for (z, x), (y, s_) in colmin.items():
@@ -123,7 +131,7 @@ src_dn[edgeA & (ctop >= 69)] = ctop[edgeA & (ctop >= 69)]
 cost_dn = slope_cost((NZ, NX), X0, Z0, 0.6, 1.3, 721)
 Hup = envelope_down(src_dn, cost_dn, allow=~Acol)
 G1 = G0.astype(np.float32).copy()
-lower = allow & ~Bcol & (G0 > np.maximum(Hup, 67)) & (G0 >= 68)
+lower = allow & ~near_art3 & ~Bcol & (G0 > np.maximum(Hup, 67)) & (G0 >= 68)
 G1[lower] = np.maximum(np.floor(Hup[lower]), 67)
 raise_ = allow & (np.floor(np.minimum(np.minimum(Hlo, Ccap), deckcap)) > G1)
 G1[raise_] = np.floor(np.minimum(np.minimum(Hlo, Ccap), deckcap))[raise_]
@@ -131,7 +139,7 @@ G1 = G1.astype(np.int32)
 G1[Acol] = G0[Acol]
 CH = (G1 != G0) & ~Acol
 # 너무 먼(48칸↑) 변경은 막음
-far = ~ndi.binary_dilation(Acol | Bcol, iterations=48)
+far = ~ndi.binary_dilation(Acol | Bcol, iterations=80)
 CH &= ~far; G1[far] = G0[far]
 STAT['높이바뀐열'] = int(CH.sum()); STAT['올린열'] = int((CH & (G1 > G0)).sum()); STAT['깎은열'] = int((CH & (G1 < G0)).sum())
 STAT['올림최대'] = int((G1-G0)[CH].max()) if CH.any() else 0; STAT['깎음최대'] = int((G0-G1)[CH].max()) if CH.any() else 0
@@ -215,11 +223,11 @@ for z, x in zip(zz.tolist(), xx.tolist()):
     if top != M['mud'] and gn >= 68 and sl_ >= 1.0 and (N6[z, x] > 0.55 or (N16[z, x] > 0.5 and N6[z, x] > 0.2)):
         V[yt, z, x] = M['mossy_cobblestone'] if N16[z, x]+0.5*N6[z, x] > 0.75 else M['cobblestone']; rubble += 1
     elif top == M['grass']:
-        r = (N6[z, x]*0.5+0.5+0.37*((x*7919+z*104729) % 97)/97.0) % 1.0
-        if r < 0.30: V[yt, z, x] = M['sg']; plants['short_grass'] += 1
-        elif r < 0.36: V[yt, z, x] = M['fern']; plants['fern'] += 1
-        elif r < 0.39 and T['air'][V[yt+1, z, x]]: V[yt, z, x] = M['tg_l']; V[yt+1, z, x] = M['tg_u']; plants['tall_grass'] += 1
-        elif r < 0.40: V[yt, z, x] = M['orchid']; plants['blue_orchid'] += 1
+        r = (((x*73856093) ^ (z*19349663)) % 10007)/10007.0+0.12*N6[z, x]     # 늪 숲 바닥 덮개 목표 35–50%
+        if r < 0.33: V[yt, z, x] = M['sg']; plants['short_grass'] += 1
+        elif r < 0.40: V[yt, z, x] = M['fern']; plants['fern'] += 1
+        elif r < 0.44 and T['air'][V[yt+1, z, x]]: V[yt, z, x] = M['tg_l']; V[yt+1, z, x] = M['tg_u']; plants['tall_grass'] += 1
+        elif r < 0.455: V[yt, z, x] = M['orchid']; plants['blue_orchid'] += 1
         else: V[yt, z, x] = AIR
     else: V[yt, z, x] = AIR
 STAT['지면'] = dict(채운칸=nfill, 깎은칸=ncut, 윗면재질=dict(mats), 낙석=rubble, 풀=dict(plants))

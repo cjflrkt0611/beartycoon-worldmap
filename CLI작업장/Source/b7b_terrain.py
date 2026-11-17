@@ -26,12 +26,13 @@ def tables():
     c = cats(); nm = REG.names; ks = REG.keys
     ground = c == 1
     log = np.array([(n.endswith('_log') or n.endswith('_wood') or n in ('mangrove_roots', 'muddy_mangrove_roots')) and not n.startswith('stripped') for n in nm])
-    leaf = np.array([n.endswith('_leaves') and 'persistent=true' not in k for n, k in zip(nm, ks)])
+    # 맵 나무 잎은 놓은 잎(persistent=true)으로 저장된 것이 많다 → 잎은 모두 나무로 본다(맵 쪽 판정만, 세이브 칸은 놓을 칸으로 따로 보호)
+    leaf = np.array([n.endswith('_leaves') for n in nm])
     plant = (c == 3) & ~log & ~leaf
     air = c == 0
     water = np.array([n in ('water', 'bubble_column') for n in nm])
     lava = np.array([n == 'lava' for n in nm])
-    art = c == 9
+    art = (c == 9) & ~leaf
     flam = np.array([flammable(n) for n in nm])
     wlog = np.array(['waterlogged=true' in k for k in ks])
     return dict(c=c, ground=ground, log=log, leaf=leaf, plant=plant, air=air, water=water, lava=lava, art=art, flam=flam, wlog=wlog)
