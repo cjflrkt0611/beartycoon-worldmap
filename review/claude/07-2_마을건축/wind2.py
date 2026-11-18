@@ -1771,10 +1771,10 @@ def _parkour(fl, d, nxt, seed):
 
 
 def tin_tower(b, cx, cz, y0):
-    """방울탑 모티브 큰 탑: 1층 예배실(반폭 18) + 퍼즐 층 다섯(반폭 15: 미로·점프·구멍 미로·점프·가운데 사다리 미로)
+    """방울탑 모티브 큰 탑: 1층 예배실(반폭 18) + 퍼즐 층 셋(반폭 15: 미로·점프·구멍 미로 → 가운데 사다리)
     + 맨 위 종각(반폭 12, 큰 종·발코니). 층마다 처마 고리, 층 높이 7, 층 사이 10."""
     rec = []
-    top = tier_tower(b, cx, cz, [18, HS, HS, HS, HS, HS, 12], y0, fh=7, over=3, chimes=True, balcony=(6,),
+    top = tier_tower(b, cx, cz, [18, HS, HS, HS, 12], y0, fh=6, over=3, chimes=True, balcony=(4,),
                      cap=['stripped_spruce_log[axis=y]', 'spruce_fence', 'spruce_fence', 'gold_block', 'lightning_rod[facing=up,powered=false,waterlogged=false]'],
                      ladder_core=False, record=rec)
     F = [y - 1 for (y, hs) in rec]
@@ -1812,25 +1812,22 @@ def tin_tower(b, cx, cz, y0):
                 f1.put(u, v, k - 1, 'spruce_planks')
             if k >= d - 2:
                 f2.put(u, v, 0, None)
-    # ---- 퍼즐 층 ----
-    sg = [1, -1, 1, -1, 1]
-    fls = [_Floor(b, cx, cz, F[i], sg[i - 1]) for i in range(1, 6)] + [_Floor(b, cx, cz, F[6], -1)]
+    # ---- 퍼즐 층(높이 한계 때문에 셋: 미로 → 점프 → 구멍 미로·가운데 사다리) ----
+    sg = [1, -1, 1]
+    fls = [_Floor(b, cx, cz, F[i], sg[i - 1]) for i in range(1, 4)] + [_Floor(b, cx, cz, F[4], -1)]
     for f_ in fls:
         f_.d = d
     _maze(fls[0], 11)                                   # 2층 미로
     _stair_exit(fls[0], d, fls[1])
     _parkour(fls[1], d, fls[2], 12)                     # 3층 점프
-    _maze(fls[2], 13, gaps=4)                           # 4층 구멍 미로
-    _stair_exit(fls[2], d, fls[3])
-    _parkour(fls[3], d, fls[4], 14)                     # 5층 점프
-    ec = _maze(fls[4], 15, exit_center=True)            # 6층 미로 → 가운데 사다리
-    f6 = fls[4]
+    _maze(fls[2], 13, gaps=4, exit_center=True)         # 4층 구멍 미로 → 가운데 사다리
+    f6 = fls[2]
     for dy in range(1, d):
         f6.put(0, 1, dy, log(POST))
         f6.put(0, 2, dy, st('ladder', facing='south', waterlogged=False))
     f6.put(0, 2, d, st('ladder', facing='south', waterlogged=False))
-    # ---- 7층 종각 ----
-    yb = rec[6][0]
+    # ---- 5층 종각 ----
+    yb = rec[4][0]
     for u in range(-11, 12):
         b.set(cx + u, yb + 6, cz, log(POST, 'x'))
     b.set(cx, yb + 5, cz, 'iron_chain[axis=y,waterlogged=false]')
@@ -1842,11 +1839,11 @@ def tin_tower(b, cx, cz, y0):
 
 def w0_monastery(seed=100):
     """큰 수도원 3차(세이브 「바람의 수도원」을 크게, 2차의 약 2배 넓이·1.3배 높이). 흰 건물 없음.
-    가운데 암반 단(지름 약 146) 위 둘째 단에 방울탑 모티브 큰 탑(1층 예배실 + 미로·점프 다섯 층 + 종각, 높이 약 97),
+    가운데 암반 단(지름 약 146) 위 둘째 단에 방울탑 모티브 큰 탑(1층 예배실 + 미로·점프 세 층 + 종각, 전체 높이 76 이하),
     둘레 겹처마 탑 일곱과 회랑, 남쪽 큰 계단·문루. 떠 있는 암반 섬 여섯(2차보다 높게, 가운데에서 1.7배 멀리)을 휘어진 다리로 잇는다."""
     b = Build('바람 큰 수도원 3차', seed)
-    T, T2 = 10, 18
-    main = rock_island(b, 0, 0, 73, T, 0, floating=False)
+    T, T2 = 6, 12                              # 높이 한계(고원 Y243 + 76 = 319) 안으로
+    main = rock_island(b, 0, 0, 92, T, 0, floating=False)       # 옆 탑을 1.7배 멀리 두려고 넓힘
     inner = _blob(b, 0, -6, 38)
     for (x, z), d in inner.items():
         for y in range(T + 1, T2):
@@ -1877,11 +1874,12 @@ def w0_monastery(seed=100):
             if b.b.get((w, T + 1, z), '').startswith('moss'):
                 b.set(w, T + 1, z, None)
     tin_tower(b, 0, -8, T2 + 1)
-    towers = [(-51, -31, [9, 8, 7, 6]), (51, -31, [9, 8, 7, 6]), (-54, 25, [8, 7, 6, 5]), (54, 25, [8, 7, 6, 5]),
-              (-21, 57, [5, 4, 3]), (21, 57, [5, 4, 3]), (0, -62, [8, 7, 6, 5])]
+    old2 = [(-36, -22, [9, 8, 7, 6]), (36, -22, [9, 8, 7, 6]), (-38, 18, [8, 7, 6]), (38, 18, [8, 7, 6]),
+            (-15, 40, [5, 4, 3]), (15, 40, [5, 4, 3]), (0, -44, [8, 7, 6, 5])]
+    towers = [(round(1.7 * x), round(-8 + 1.7 * (z + 6)), sz) for (x, z, sz) in old2]   # 큰 탑과 거리 1.7배
     for (x, z, sz) in towers:
         tier_tower(b, x, z, sz, T + 1, fh=6, over=2, chimes=True, cap=MCAP, door_side='south' if z < 40 else 'north')
-    for (a0, c0, a1, c1) in ((-58, -20, -46, 14), (46, -20, 58, 14)):
+    for (a0, c0, a1, c1) in ((-68, -24, -56, 22), (56, -24, 68, 22)):
         gallery(b, a0, c0, a1, c1, T + 1, h=6)
     for x in (-8, 8):                           # 문루
         for z in (zs - 6, zs):
@@ -1908,12 +1906,12 @@ def w0_monastery(seed=100):
             spruce(b, x, T + 1, z, b.rng.randint(7, 12))
     # ---- 떠 있는 섬(2차보다 높게, 1.7배 멀리) ----
     isl = [
-        ('w1', -150, -14, 16, 34, 26, [7, 6, 5, 4]),
-        ('w2', -133, 34, 14, 31, 22, [7, 6, 5, 4]),
-        ('n', 0, -150, 21, 37, 30, [8, 7, 6, 5]),
-        ('e', 146, -24, 18, 35, 28, [8, 7, 6, 5]),
-        ('se', 112, 105, 16, 30, 22, None),
-        ('sw', -99, 119, 14, 28, 20, None),
+        ('w1', -141, -13, 16, 34, 26, [7, 6, 5]),
+        ('w2', -125, 32, 14, 31, 22, [7, 6, 5]),
+        ('n', 0, -141, 21, 37, 30, [8, 7, 6]),
+        ('e', 138, -22, 18, 35, 28, [8, 7, 6]),
+        ('se', 106, 99, 16, 30, 22, None),
+        ('sw', -93, 112, 14, 28, 20, None),
     ]
     tops = {}
     for (nm, cx, cz, R, top, dep, sz) in isl:
@@ -1952,7 +1950,7 @@ def w0_monastery(seed=100):
         ex, ez = edge_pt(cx, cz)
         L_ = math.hypot(cx - ex, cz - ez)
         ix, iz = cx - (cx - ex) / L_ * (R - 4), cz - (cz - ez) / L_ * (R - 4)
-        pts = [(ex, ez), (ex - 30, ez + 45), (ix + 40, iz - 8), (ix, iz)] if mid else [(ex, ez), (ix, iz)]
+        pts = [(ex, ez), (ex - 15, ez + 25), (ix + 25, iz - 5), (ix, iz)] if mid else [(ex, ez), (ix, iz)]
         sky_bridge(b, pts, T, top, w=2, sag=2)
     cw1, cw2 = tops['w1'], tops['w2']
     sky_bridge(b, [(cw1[0] + 6, cw1[1] + 10), (cw2[0] - 4, cw2[1] - 8)], cw1[3], cw2[3], w=1, sag=2)
