@@ -67,24 +67,45 @@ if SET == '바람사막':
         ('도적 캠프', [d for d in desert2.DESIGNS if d[0].startswith('des_c')]),
     ]
 
-# ---------------- 배치: 묶음마다 동서 한 줄, 묶음 사이 남북 간격 ----------------
+# ---------------- 배치 ----------------
+# 마을 건물: 묶음마다 2줄(동서), 묶음 사이 남북 간격. 큰 건축물(가로·세로 70칸 넘음): 오른쪽(동쪽)에 따로 한 줄(남북).
+# 평지 세계 바닥(Y-64) 아래로 내려가는 부분은 잘라 낸다(안 자르면 게임이 그 구조물을 통째로 놓지 않음).
+LARGE = 70
 items = []
 z_line = 0
+large = []
+row_w = 0
 for gi, (gname, ds) in enumerate(GROUPS):
     built = []
     for key, title, fn in ds:
         b = norm(fn())
+        b.b = {p: s for p, s in b.b.items() if GY + p[1] >= -64}
         (x0, y0, z0), (x1, y1, z1) = b.bounds()
-        built.append((key, title, b, (x0, y0, z0), (x1, y1, z1)))
-    depth = max(z1 - z0 + 1 for *_, (x0, y0, z0), (x1, y1, z1) in built)
-    x = 0
-    for key, title, b, mn, mx in built:
-        w = mx[0] - mn[0] + 1
-        ox = x - mn[0]                  # 원점 x
-        oz = z_line + depth - mx[2]     # 앞(남쪽) 끝을 줄의 남쪽 끝에 맞춤
-        items.append(dict(group=gname, key=key, title=title, b=b, mn=mn, mx=mx, ox=ox, oz=oz))
-        x += w + 10
-    z_line += depth + 24
+        e = (key, title, b, (x0, y0, z0), (x1, y1, z1))
+        (large if max(x1 - x0 + 1, z1 - z0 + 1) > LARGE else built).append((gname, e) if max(x1 - x0 + 1, z1 - z0 + 1) > LARGE else e)
+    if not built:
+        continue
+    half = (len(built) + 1) // 2 if len(built) > 4 else len(built)
+    for row in (built[:half], built[half:]):
+        if not row:
+            continue
+        depth = max(z1 - z0 + 1 for *_, (x0, y0, z0), (x1, y1, z1) in row)
+        x = 0
+        for key, title, b, mn, mx in row:
+            w = mx[0] - mn[0] + 1
+            items.append(dict(group=gname, key=key, title=title, b=b, mn=mn, mx=mx, ox=x - mn[0], oz=z_line + depth - mx[2]))
+            x += w + 10
+        row_w = max(row_w, x)
+        z_line += depth + 16
+    z_line += 14
+# 큰 건축물 줄
+xl = row_w + 40
+zc = 0
+for gname, (key, title, b, mn, mx) in large:
+    L = mx[2] - mn[2] + 1
+    items.append(dict(group='큰 건축물', key=key, title=title, b=b, mn=mn, mx=mx, ox=xl - mn[0], oz=zc + L - 1 - mx[2] + 0))
+    zc += L + 30
+GROUPS = [(g, ds) for g, ds in GROUPS if any(it['group'] == g for it in items)] + [('큰 건축물', [])]
 # 원점 좌표를 세계 좌표로(가운데 근처 0,0)
 X_SHIFT, Z_SHIFT = 16, 16
 for it in items:

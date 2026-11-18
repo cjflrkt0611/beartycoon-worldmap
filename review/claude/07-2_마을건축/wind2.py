@@ -111,8 +111,9 @@ def hroof(b, x0, z0, x1, z1, y, mat=ROOF, over=2, pitch=1, rings=None, flick=Tru
     if flick:
         for (cx_, cz_, sx, sz) in ((x0 - over, z0 - over, -1, -1), (x1 + over, z0 - over, 1, -1),
                                    (x0 - over, z1 + over, -1, 1), (x1 + over, z1 + over, 1, 1)):
-            b.set(cx_ + sx, y + 1, cz_ + sz, slab(mat))
             b.set(cx_, y, cz_, slab(mat, 'top'))
+            b.set(cx_ + sx, y, cz_, slab(mat, 'top'))
+            b.set(cx_, y, cz_ + sz, slab(mat, 'top'))
             if chimes:
                 b.set(cx_, y - 1, cz_, lantern(True))
     if cap and rings is None:
@@ -249,7 +250,7 @@ def frame_c(b, cx, cz, hs, y0, y1, wall=WALLW, pane='glass_pane'):
 
 
 def tier_tower(b, cx, cz, sizes, y0, fh=5, roof=ROOF, over=2, chimes=True, wall=WALLW, cap=None, balcony=(),
-               pane='glass_pane', door_side='south', ladder_core=True, top_pitch=1):
+               pane='glass_pane', door_side='south', ladder_core=True, top_pitch=1, record=None):
     """겹처마 탑(세이브 탑): sizes = 층마다 반폭. 층 위에 처마 고리, 맨 위는 모임지붕 + 꼭대기 장식.
     가운데 심주(통나무) 남쪽 면에 사다리. 반환: 맨 위 높이."""
     y = y0
@@ -257,6 +258,8 @@ def tier_tower(b, cx, cz, sizes, y0, fh=5, roof=ROOF, over=2, chimes=True, wall=
     for i, hs in enumerate(sizes):
         x0, x1, z0, z1 = cx - hs, cx + hs, cz - hs, cz + hs
         frame_c(b, cx, cz, hs, y, y + fh - 1, wall, pane)
+        if record is not None:
+            record.append((y, hs))
         fill(b, x0 + 1, y - 1, z0 + 1, x1 - 1, y - 1, z1 - 1, 'spruce_planks')
         if i > 0:   # 아래 처마 반블록 위에 벽이 뜨지 않게: 벽 밑 한 줄을 통나무 깔도리로
             for x in range(x0, x1 + 1):
@@ -1623,137 +1626,336 @@ def gallery(b, x0, z0, x1, z1, y0, h=5):
     hroof(b, x0, z0, x1, z1, y0 + h, over=2, chimes=True, cap=None)
 
 
+from kit2 import rot_state as _rot
+
+
+class _Floor:
+    """큰 탑 한 층의 지역 좌표(u,v) → 세계 좌표. sgn=-1이면 180° 돌린 배치(도착 띠가 반대쪽)."""
+    def __init__(self, b, cx, cz, F, sgn):
+        self.b, self.cx, self.cz, self.F, self.s = b, cx, cz, F, sgn
+
+    def xz(self, u, v):
+        return self.cx + self.s * u, self.cz + self.s * v
+
+    def put(self, u, v, dy, st_):
+        x, z = self.xz(u, v)
+        self.b.set(x, self.F + dy, z, st_ if (st_ is None or self.s > 0) else _rot(st_, 2))
+
+    def get(self, u, v, dy):
+        x, z = self.xz(u, v)
+        return self.b.b.get((x, self.F + dy, z))
+
+
+HS = 15   # 퍼즐 층 반폭(안쪽 u,v ∈ [-14, 14])
+
+
+def _maze(fl, seed, gaps=0, exit_center=False):
+    """미로 층: 남쪽 띠(v 13–14)로 들어와 9×8칸 미로(길 2칸·벽 1칸·높이 3)를 지나 북쪽 띠(v −14…−13)로 나간다.
+    exit_center면 가운데 칸 사다리로 나간다. gaps: 정답 길 위 바닥 구멍(2칸 뛰어넘기, 빠지면 아래층으로) 수."""
+    import random as _r
+    rng = _r.Random(seed)
+    C, Rr = 9, 8
+    exit_cell = (4, 4) if exit_center else (8, 0)
+    start = (0, 7)
+    seen, stack, links = {start}, [start], set()
+    while stack:
+        i, j = stack[-1]
+        nb = [(i + di, j + dj) for di, dj in ((1, 0), (-1, 0), (0, 1), (0, -1)) if 0 <= i + di < C and 0 <= j + dj < Rr and (i + di, j + dj) not in seen]
+        if not nb:
+            stack.pop(); continue
+        n = rng.choice(nb)
+        links.add(frozenset(((i, j), n))); seen.add(n); stack.append(n)
+
+    def cu(i):
+        return -13 + 3 * i
+    def cv(j):
+        return -11 + 3 * j
+    walls_ = set()
+    for i in range(C + 1):
+        for v in range(-12, 13):
+            walls_.add((-14 + 3 * i, v))
+    for j in range(Rr + 1):
+        for u in range(-14, 14):
+            walls_.add((u, -12 + 3 * j))
+    for lk in links:
+        (a, b_) = sorted(lk)
+        if a[1] == b_[1]:      # 가로 이웃
+            wu = -14 + 3 * max(a[0], b_[0])
+            for v in (cv(a[1]), cv(a[1]) + 1):
+                walls_.discard((wu, v))
+        else:
+            wv = -12 + 3 * max(a[1], b_[1])
+            for u in (cu(a[0]), cu(a[0]) + 1):
+                walls_.discard((u, wv))
+    for u in (cu(start[0]), cu(start[0]) + 1):
+        walls_.discard((u, 12))
+    if not exit_center:
+        for u in (cu(8), cu(8) + 1):
+            walls_.discard((u, -12))
+    for v in range(-12, 13):      # 동쪽 1칸 틈 막기
+        walls_.add((14, v))
+    fence_seg = {w for w in walls_ if rng.random() < 0.18}
+    for (u, v) in walls_:
+        junction = (u + 14) % 3 == 0 and (v + 12) % 3 == 0
+        for dy in (1, 2, 3):
+            if junction:
+                fl.put(u, v, dy, log(POST))
+            elif (u, v) in fence_seg and dy < 3:
+                fl.put(u, v, dy, RAIL)
+            else:
+                fl.put(u, v, dy, WALLW)
+    # 정답 길(바닥 구멍 자리 고르기)
+    from collections import deque as _dq
+    prev = {start: None}; q = _dq([start])
+    while q:
+        c = q.popleft()
+        for di, dj in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            n = (c[0] + di, c[1] + dj)
+            if n not in prev and frozenset((c, n)) in links:
+                prev[n] = c; q.append(n)
+    path = []
+    c = exit_cell
+    while c is not None:
+        path.append(c); c = prev[c]
+    path.reverse()
+    cand = path[2:-2]
+    rng.shuffle(cand)
+    for (i, j) in cand[:gaps]:
+        for du in (0, 1):
+            for dv in (0, 1):
+                fl.put(cu(i) + du, cv(j) + dv, 0, None)
+    # 매단 등
+    for (i, j) in path[1:-1:3]:
+        fl.put(cu(i), cv(j), fl.d - 1, lantern(True))
+    return exit_cell
+
+
+def _stair_exit(fl, d, nxt):
+    """북쪽 띠(v −14…−13)에서 서쪽으로 오르는 계단(u 10 → 2), 위층 바닥 구멍 2칸, 위층 u=1에 내림."""
+    for k in range(1, d):
+        u = 10 - (k - 1)
+        for v in (-14, -13):
+            fl.put(u, v, k, stairs('spruce', 'west'))
+            for dy in range(1, k):
+                fl.put(u, v, dy, 'spruce_planks') if dy == k - 1 else None
+            if k >= d - 2:
+                nxt.put(-u, -v, 0, None)   # 위층(180° 돌린 좌표)에서 같은 자리
+
+
+def _parkour(fl, d, nxt, seed):
+    """점프 층: 동쪽 벽(u=14) 따라 북쪽으로, 북서로 꺾여 북쪽 벽(v=−14) 따라 서쪽으로 벽에 붙은 발판을 뛰어 오른다.
+    한 칸·두 칸 틈, 한 칸씩 오름, 중간 쉼턱(3칸 + 등), 끝 발판 위 천장 구멍."""
+    path = [(14, v) for v in range(11, -15, -1)] + [(u, -14) for u in range(13, -15, -1)]
+    pattern = [(2, 1), (2, 1), (3, 0), (2, 1), 'L', (2, 1), (3, 0), (2, 1), (2, 1), (3, 0), (2, 1), (3, 0), (2, 1)]
+    idx, h = 0, 1
+    mats = ['spruce_planks', 'stripped_spruce_log[axis=y]', 'spruce_planks', 'deepslate_bricks']
+    fl.put(*path[idx], h, mats[0])
+    k = 0
+    while h < d - 1:
+        m = pattern[k % len(pattern)]; k += 1
+        if m == 'L':
+            for t in (1, 2):
+                fl.put(*path[idx + t], h, 'spruce_planks')
+            fl.put(*path[idx + 1], h + 1, lantern(False))
+            idx += 2
+            continue
+        sp, rise = m
+        if h + rise > d - 1:
+            rise = 0
+        idx += sp; h += rise
+        fl.put(*path[idx], h, mats[k % len(mats)])
+    u, v = path[idx]
+    nxt.put(-u, -v, 0, None)
+    # 바닥은 그대로(떨어지면 다시) + 가운데 향로·방석
+    fl.put(0, 0, 1, 'chiseled_tuff_bricks'); fl.put(0, 0, 2, st('campfire', facing='north', lit=True, signal_fire=False, waterlogged=False))
+
+
+def tin_tower(b, cx, cz, y0):
+    """방울탑 모티브 큰 탑: 1층 예배실(반폭 18) + 퍼즐 층 다섯(반폭 15: 미로·점프·구멍 미로·점프·가운데 사다리 미로)
+    + 맨 위 종각(반폭 12, 큰 종·발코니). 층마다 처마 고리, 층 높이 7, 층 사이 10."""
+    rec = []
+    top = tier_tower(b, cx, cz, [18, HS, HS, HS, HS, HS, 12], y0, fh=7, over=3, chimes=True, balcony=(6,),
+                     cap=['stripped_spruce_log[axis=y]', 'spruce_fence', 'spruce_fence', 'gold_block', 'lightning_rod[facing=up,powered=false,waterlogged=false]'],
+                     ladder_core=False, record=rec)
+    F = [y - 1 for (y, hs) in rec]
+    d = F[1] - F[0]
+    # ---- 1층 예배실 ----
+    f1 = _Floor(b, cx, cz, F[0], 1)
+    for u in range(-6, 7):
+        for v in range(-17, -11):
+            f1.put(u, v, 1, 'polished_deepslate')
+    for (u, v, dy) in [(u, v, dy) for u in (-1, 0, 1) for v in (-15, -14) for dy in (2, 3, 4)] + [(0, -15, 5), (0, -15, 6)]:
+        f1.put(u, v, dy, 'gold_block')
+    for u in (-2, 2):
+        f1.put(u, -14, 2, 'raw_gold_block')
+    for u in range(-5, 6, 2):
+        f1.put(u, -12, 2, st('orange_candle', candles=3, lit=True, waterlogged=False))
+    for u in (-6, 6):
+        f1.put(u, -13, 2, 'chiseled_tuff_bricks'); f1.put(u, -13, 3, st('campfire', facing='north', lit=True, signal_fire=False, waterlogged=False))
+    for u in (-9, 9):
+        for v in range(-12, 13, 4):
+            for dy in range(1, 8):
+                f1.put(u, v, dy, log(POST))
+    for u in range(-7, 8):
+        for v in range(-9, 11, 2):
+            if abs(u) >= 1:
+                f1.put(u, v, 1, f'{"orange" if (u + v) % 4 else "red"}_carpet')
+    for u in (-13, -5, 5, 13):
+        for v in (-6, 4):
+            f1.put(u, v, 9, 'iron_chain[axis=y,waterlogged=false]'); f1.put(u, v, 8, lantern(True))
+    f2 = _Floor(b, cx, cz, F[1], 1)
+    for k in range(1, d):                     # 예배실 → 2층 계단(남쪽 안, 동쪽으로 오름)
+        u = -11 + (k - 1)
+        for v in (13, 14):
+            f1.put(u, v, k, stairs('spruce', 'east'))
+            if k >= 2:
+                f1.put(u, v, k - 1, 'spruce_planks')
+            if k >= d - 2:
+                f2.put(u, v, 0, None)
+    # ---- 퍼즐 층 ----
+    sg = [1, -1, 1, -1, 1]
+    fls = [_Floor(b, cx, cz, F[i], sg[i - 1]) for i in range(1, 6)] + [_Floor(b, cx, cz, F[6], -1)]
+    for f_ in fls:
+        f_.d = d
+    _maze(fls[0], 11)                                   # 2층 미로
+    _stair_exit(fls[0], d, fls[1])
+    _parkour(fls[1], d, fls[2], 12)                     # 3층 점프
+    _maze(fls[2], 13, gaps=4)                           # 4층 구멍 미로
+    _stair_exit(fls[2], d, fls[3])
+    _parkour(fls[3], d, fls[4], 14)                     # 5층 점프
+    ec = _maze(fls[4], 15, exit_center=True)            # 6층 미로 → 가운데 사다리
+    f6 = fls[4]
+    for dy in range(1, d):
+        f6.put(0, 1, dy, log(POST))
+        f6.put(0, 2, dy, st('ladder', facing='south', waterlogged=False))
+    f6.put(0, 2, d, st('ladder', facing='south', waterlogged=False))
+    # ---- 7층 종각 ----
+    yb = rec[6][0]
+    for u in range(-11, 12):
+        b.set(cx + u, yb + 6, cz, log(POST, 'x'))
+    b.set(cx, yb + 5, cz, 'iron_chain[axis=y,waterlogged=false]')
+    b.set(cx, yb + 4, cz, 'bell[attachment=ceiling,facing=north,powered=false]')
+    for (u, v) in ((-6, -6), (6, -6), (-6, 6), (6, 6)):
+        b.set(cx + u, yb, cz + v, f'{"orange"}_carpet')
+    return top
+
+
 def w0_monastery(seed=100):
-    """큰 수도원 2차(세이브 「바람의 수도원」을 크게): 약 200×200. 흰 건물 없음(자작 벽·가문비 기둥·가문비 겹처마·심층암 암반만).
-    가운데 암반 단(지름 약 104) 위 두 단: 위 단에 여섯 겹 큰 탑, 둘레에 겹처마 탑 여섯과 이어진 회랑, 남쪽 큰 계단·문루.
-    둘레에 떠 있는 암반 섬 여섯(쌍탑 섬·북쪽 큰 탑 섬·동쪽 탑 섬·남동 정자 섬·남서 종각 섬)을 휘어진 다리로 잇는다.
-    높이는 고원 위 약 75칸 이하(고원 Y243 + 75 = 세계 높이 한계 320 안)."""
-    b = Build('바람 큰 수도원 2차', seed)
-    T = 8                                    # 가운데 단 윗면
-    main = rock_island(b, 0, 0, 52, T, 0, floating=False)
-    inner = _blob(b, 0, -4, 27)
-    T2 = 14
+    """큰 수도원 3차(세이브 「바람의 수도원」을 크게, 2차의 약 2배 넓이·1.3배 높이). 흰 건물 없음.
+    가운데 암반 단(지름 약 146) 위 둘째 단에 방울탑 모티브 큰 탑(1층 예배실 + 미로·점프 다섯 층 + 종각, 높이 약 97),
+    둘레 겹처마 탑 일곱과 회랑, 남쪽 큰 계단·문루. 떠 있는 암반 섬 여섯(2차보다 높게, 가운데에서 1.7배 멀리)을 휘어진 다리로 잇는다."""
+    b = Build('바람 큰 수도원 3차', seed)
+    T, T2 = 10, 18
+    main = rock_island(b, 0, 0, 73, T, 0, floating=False)
+    inner = _blob(b, 0, -6, 38)
     for (x, z), d in inner.items():
         for y in range(T + 1, T2):
             b.set(x, y, z, 'deepslate_bricks' if d > 0.9 else M(b, ROCK)())
         b.set(x, T2, z, 'polished_deepslate' if d < 0.9 else 'deepslate_bricks')
         if d > 0.93:
             b.set(x, T2 + 1, z, RAIL)
-    # 남쪽 큰 계단(땅 → 가운데 단) + 위 단 계단
     zs = max(z for (x, z) in main if x == 0)
-    for i in range(T + 1):
-        for w in range(-6, 7):
+    for i in range(T + 1):                     # 남쪽 큰 계단(폭 17)
+        for w in range(-8, 9):
             y = T - i
-            b.set(w, y, zs + 1 + i, stairs('deepslate_brick', 'north') if abs(w) < 6 else 'deepslate_bricks')
+            b.set(w, y, zs + 1 + i, stairs('deepslate_brick', 'north') if abs(w) < 8 else 'deepslate_bricks')
             for yy in range(-2, y):
                 b.set(w, yy, zs + 1 + i, M(b, ROCK)())
-            if abs(w) == 6:
+            if abs(w) == 8:
                 b.set(w, y + 1, zs + 1 + i, RAIL)
     zi = max(z for (x, z) in inner if x == 0)
-    for i in range(T2 - T):
-        for w in range(-4, 5):
-            b.set(w, T2 - i, zi + 1 + i - 1 + 1, stairs('deepslate_brick', 'north'))
+    for i in range(T2 - T):                    # 둘째 단 계단(폭 11)
+        for w in range(-5, 6):
+            b.set(w, T2 - i, zi + 1 + i, stairs('deepslate_brick', 'north'))
             for yy in range(T, T2 - i):
                 b.set(w, yy, zi + 1 + i, 'deepslate_bricks')
-        for w in (-4, -3, -2, -1, 0, 1, 2, 3, 4):
+        for w in range(-5, 6):
             b.set(w, T2 + 1, zi, None)
-    # 돌 길(남 계단 → 위 단 계단)
-    for z in range(zi + T2 - T, zs + 1):
-        for w in range(-3, 4):
-            b.set(w, T, z, 'polished_deepslate' if abs(w) < 3 else 'deepslate_tiles')
-            b.set(w, T + 1, z, None) if b.b.get((w, T + 1, z), '').startswith('moss') else None
-    # 큰 탑(위 단 가운데)
-    ptop = tier_tower(b, 0, -6, [13, 11, 10, 8, 7, 5], T2 + 1, fh=5, over=3, chimes=True, balcony=(1, 3),
-                      cap=MCAP)
-    # 둘레 탑 여섯 + 회랑
-    towers = [(-36, -22, [7, 6, 5, 4]), (36, -22, [7, 6, 5, 4]), (-38, 18, [6, 5, 4]), (38, 18, [6, 5, 4]),
-              (-15, 40, [4, 3, 2]), (15, 40, [4, 3, 2]), (0, -44, [6, 5, 4, 3])]
+    for z in range(zi + T2 - T + 1, zs + 1):  # 돌 길
+        for w in range(-4, 5):
+            b.set(w, T, z, 'polished_deepslate' if abs(w) < 4 else 'deepslate_tiles')
+            if b.b.get((w, T + 1, z), '').startswith('moss'):
+                b.set(w, T + 1, z, None)
+    tin_tower(b, 0, -8, T2 + 1)
+    towers = [(-51, -31, [9, 8, 7, 6]), (51, -31, [9, 8, 7, 6]), (-54, 25, [8, 7, 6, 5]), (54, 25, [8, 7, 6, 5]),
+              (-21, 57, [5, 4, 3]), (21, 57, [5, 4, 3]), (0, -62, [8, 7, 6, 5])]
     for (x, z, sz) in towers:
-        tier_tower(b, x, z, sz, T + 1, fh=5, over=2, chimes=True, cap=MCAP,
-                   door_side='south' if z < 30 else 'north')
-    gallery(b, -36 + 8, -26, -29 + 6, -18, T + 1) if False else None
-    for (a0, c0, a1, c1) in ((-41, -14, -33, 10), (33, -14, 41, 10)):
-        gallery(b, a0, c0, a1, c1, T + 1)
-    # 문루(남쪽 계단 위)
-    for x in (-6, 6):
-        for z in (zs - 4, zs):
-            column(b, x, z, T + 1, 7, log(POST))
-    for x in range(-6, 7):
-        for z in (zs - 4, zs):
-            b.set(x, T + 8, z, log(POST, 'x'))
-    hroof(b, -6, zs - 4, 6, zs, T + 9, over=2, rings=3, chimes=True)
-    hroof(b, -4, zs - 3, 4, zs - 1, T + 11, over=2, chimes=True, cap=MCAP[:2])
-    for x in range(-4, 5):
-        for z in (zs - 3, zs - 1):
-            b.set(x, T + 11, z, WALLW if x % 2 else log(POST))
-    # 위 단 등불·향로
-    for (x, z) in ((-6, zi - 3), (6, zi - 3), (-18, -6), (18, -6)):
+        tier_tower(b, x, z, sz, T + 1, fh=6, over=2, chimes=True, cap=MCAP, door_side='south' if z < 40 else 'north')
+    for (a0, c0, a1, c1) in ((-58, -20, -46, 14), (46, -20, 58, 14)):
+        gallery(b, a0, c0, a1, c1, T + 1, h=6)
+    for x in (-8, 8):                           # 문루
+        for z in (zs - 6, zs):
+            column(b, x, z, T + 1, 9, log(POST))
+    for x in range(-8, 9):
+        for z in (zs - 6, zs):
+            b.set(x, T + 10, z, log(POST, 'x'))
+    for z in range(zs - 6, zs + 1):
+        for x in (-8, 8):
+            b.set(x, T + 10, z, log(POST, 'z'))
+    hroof(b, -8, zs - 6, 8, zs, T + 11, over=3, rings=4, chimes=True)
+    walls(b, -5, zs - 5, 5, zs - 1, T + 13, T + 16, WALLW, corner=log(POST))
+    lattice(b, -5, zs - 5, 5, zs - 1, T + 14, 2, 3, 2)
+    hroof(b, -5, zs - 5, 5, zs - 1, T + 17, over=2, chimes=True, cap=MCAP[:2])
+    for (x, z) in ((-8, zi - 4), (8, zi - 4), (-26, -8), (26, -8)):
         stone_lantern(b, x, z, T2 + 1)
-    # 가운데 단 가장자리 가문비
-    edge = [p for p, d in main.items() if 0.82 < d < 0.92]
-    for _ in range(26):
+    deco_surface(b, main, T, 0.10, trees=0)
+    edge = [p for p, dd in main.items() if 0.82 < dd < 0.92]
+    for _ in range(46):
         x, z = b.rng.choice(edge)
-        if abs(x) < 9 and z > 0:
+        if abs(x) < 12 and z > 0:
             continue
         if not any((x + dx, y, z + dz) in b.b for dx in range(-2, 3) for dz in range(-2, 3) for y in range(T + 1, T + 4)):
-            spruce(b, x, T + 1, z, b.rng.randint(6, 10))
-    deco_surface(b, main, T, 0.10, trees=0)
-    # ---- 떠 있는 섬 ----
-    isl = [  # (이름, cx, cz, R, top, depth, 탑)
-        ('w1', -88, -8, 11, 24, 18, [5, 4, 3]),
-        ('w2', -78, 20, 10, 22, 16, [5, 4, 3]),
-        ('n', 0, -88, 15, 22, 22, [6, 5, 4, 3]),
-        ('e', 86, -14, 13, 20, 20, [6, 5, 4, 3]),
-        ('se', 66, 62, 11, 17, 15, None),
-        ('sw', -58, 70, 10, 15, 14, None),
+            spruce(b, x, T + 1, z, b.rng.randint(7, 12))
+    # ---- 떠 있는 섬(2차보다 높게, 1.7배 멀리) ----
+    isl = [
+        ('w1', -150, -14, 16, 34, 26, [7, 6, 5, 4]),
+        ('w2', -133, 34, 14, 31, 22, [7, 6, 5, 4]),
+        ('n', 0, -150, 21, 37, 30, [8, 7, 6, 5]),
+        ('e', 146, -24, 18, 35, 28, [8, 7, 6, 5]),
+        ('se', 112, 105, 16, 30, 22, None),
+        ('sw', -99, 119, 14, 28, 20, None),
     ]
     tops = {}
     for (nm, cx, cz, R, top, dep, sz) in isl:
         cells = rock_island(b, cx, cz, R, top, dep)
         tops[nm] = (cx, cz, R, top)
         if sz:
-            tier_tower(b, cx, cz, sz, top + 1, fh=5, over=2, chimes=True, cap=MCAP,
-                       door_side='south' if cz < 0 else 'north')
-        deco_surface(b, cells, top, 0.15, trees=2 if R > 10 else 1)
-    # 남동 정자 섬: 사방 트인 정자 + 향로
-    cx, cz, R, top = tops['se']
-    for (x, z) in ((cx - 4, cz - 4), (cx + 4, cz - 4), (cx - 4, cz + 4), (cx + 4, cz + 4)):
-        column(b, x, z, top + 1, 5, log(POST))
-    for x in range(cx - 4, cx + 5):
-        for z in (cz - 4, cz + 4):
-            b.set(x, top + 6, z, log(POST, 'x'))
-    for z in range(cz - 4, cz + 5):
-        for x in (cx - 4, cx + 4):
-            b.set(x, top + 6, z, log(POST, 'z'))
-    hroof(b, cx - 4, cz - 4, cx + 4, cz + 4, top + 7, over=3, rings=4, chimes=True)
-    hroof(b, cx - 2, cz - 2, cx + 2, cz + 2, top + 9, over=2, chimes=True, cap=MCAP)
-    brazier(b, cx, cz, top + 1)
-    # 남서 종각 섬
-    cx, cz, R, top = tops['sw']
-    for (x, z) in ((cx - 3, cz - 3), (cx + 3, cz - 3), (cx - 3, cz + 3), (cx + 3, cz + 3)):
+            tier_tower(b, cx, cz, sz, top + 1, fh=6, over=2, chimes=True, cap=MCAP, door_side='south' if cz < 0 else 'north')
+        deco_surface(b, cells, top, 0.15, trees=3 if R > 15 else 2)
+    cx, cz, R, top = tops['se']                 # 정자 섬
+    for (x, z) in ((cx - 6, cz - 6), (cx + 6, cz - 6), (cx - 6, cz + 6), (cx + 6, cz + 6)):
         column(b, x, z, top + 1, 7, log(POST))
-    for x in range(cx - 3, cx + 4):
-        for z in (cz - 3, cz + 3, cz):
+    for x in range(cx - 6, cx + 7):
+        for z in (cz - 6, cz + 6):
             b.set(x, top + 8, z, log(POST, 'x'))
-    b.set(cx, top + 7, cz, 'bell[attachment=ceiling,facing=north,powered=false]')
-    hroof(b, cx - 3, cz - 3, cx + 3, cz + 3, top + 9, over=2, chimes=True, cap=MCAP[:2])
-    # 다리: 가운데 단 가장자리 → 섬 (반 칸 단위로 내려갔다 오름)
+    for z in range(cz - 6, cz + 7):
+        for x in (cx - 6, cx + 6):
+            b.set(x, top + 8, z, log(POST, 'z'))
+    hroof(b, cx - 6, cz - 6, cx + 6, cz + 6, top + 9, over=3, rings=5, chimes=True)
+    hroof(b, cx - 3, cz - 3, cx + 3, cz + 3, top + 12, over=2, chimes=True, cap=MCAP)
+    brazier(b, cx, cz, top + 1)
+    cx, cz, R, top = tops['sw']                 # 종각 섬
+    for (x, z) in ((cx - 4, cz - 4), (cx + 4, cz - 4), (cx - 4, cz + 4), (cx + 4, cz + 4)):
+        column(b, x, z, top + 1, 9, log(POST))
+    for x in range(cx - 4, cx + 5):
+        for z in (cz - 4, cz + 4, cz):
+            b.set(x, top + 10, z, log(POST, 'x'))
+    b.set(cx, top + 9, cz, 'bell[attachment=ceiling,facing=north,powered=false]')
+    hroof(b, cx - 4, cz - 4, cx + 4, cz + 4, top + 11, over=2, chimes=True, cap=MCAP[:2])
+
     def edge_pt(tx, tz):
         a = math.atan2(tz, tx)
-        best_ = max((p for p in main if abs(math.atan2(p[1], p[0]) - a) < 0.05), key=lambda p: math.hypot(*p))
-        return (best_[0] - math.cos(a) * 3, best_[1] - math.sin(a) * 3)
+        best_ = max((p for p in main if abs(math.atan2(p[1], p[0]) - a) < 0.04), key=lambda p: math.hypot(*p))
+        return (best_[0] - math.cos(a) * 4, best_[1] - math.sin(a) * 4)
     for nm, mid in (('w1', None), ('n', None), ('e', None), ('se', None), ('sw', 'curve')):
         cx, cz, R, top = tops[nm]
         ex, ez = edge_pt(cx, cz)
-        ix, iz = cx - (cx - ex) / math.hypot(cx - ex, cz - ez) * (R - 3), cz - (cz - ez) / math.hypot(cx - ex, cz - ez) * (R - 3)
-        if mid:   # 세이브처럼 S자로 굽은 다리
-            pts = [(ex, ez), (ex - 20, ez + 30), (ix + 25, iz - 5), (ix, iz)]
-        else:
-            pts = [(ex, ez), (ix, iz)]
-        span = math.hypot(ix - ex, iz - ez)
-        sky_bridge(b, pts, T, top, w=2, sag=min(9, span / 6))
-    cw1, cw2 = tops['w1'], tops['w2']   # 쌍탑 섬 사이 짧은 다리
-    sky_bridge(b, [(cw1[0] + 4, cw1[1] + 6), (cw2[0] - 3, cw2[1] - 6)], cw1[3], cw2[3], w=1, sag=3)
+        L_ = math.hypot(cx - ex, cz - ez)
+        ix, iz = cx - (cx - ex) / L_ * (R - 4), cz - (cz - ez) / L_ * (R - 4)
+        pts = [(ex, ez), (ex - 30, ez + 45), (ix + 40, iz - 8), (ix, iz)] if mid else [(ex, ez), (ix, iz)]
+        sky_bridge(b, pts, T, top, w=2, sag=2)
+    cw1, cw2 = tops['w1'], tops['w2']
+    sky_bridge(b, [(cw1[0] + 6, cw1[1] + 10), (cw2[0] - 4, cw2[1] - 8)], cw1[3], cw2[3], w=1, sag=2)
     return done(b)
 
 
@@ -1778,5 +1980,5 @@ DESIGNS = [
     ('wind_w18_lookout', '바람 18. 바람 전망대', w18_lookout),
     ('wind_w19_granary', '바람 19. 곡물 창고·탈곡장', w19_granary),
     ('wind_w20_glider', '바람 20. 활공 발판', w20_glider),
-    ('wind_monastery', '바람 큰 수도원 2차(가짓수 밖)', w0_monastery),
+    ('wind_monastery', '바람 큰 수도원 3차(가짓수 밖)', w0_monastery),
 ]

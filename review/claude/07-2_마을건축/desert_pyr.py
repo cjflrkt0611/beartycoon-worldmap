@@ -40,6 +40,281 @@ def center_front(b):
 
 
 # ---------------------------------------------------------------- 피라미드
+def _room(b, x0, x1, y0, y1, z0, z1, floor=('cut_sandstone', 'chiseled_sandstone'), bands=()):
+    """속이 빈 상자 방: 바닥 y0, 천장 y1, 벽 겉돌(+ 새김 띠 높이들). 안은 비운다."""
+    for x in range(x0, x1 + 1):
+        for z in range(z0, z1 + 1):
+            edge = x in (x0, x1) or z in (z0, z1)
+            for y in range(y0, y1 + 1):
+                if y == y0:
+                    b.set(x, y, z, floor[(x + z) % 2] if not edge else 'sandstone')
+                elif y == y1:
+                    b.set(x, y, z, 'sandstone' if (x + z) % 5 else 'cut_sandstone')
+                elif edge:
+                    b.set(x, y, z, M(b, BAND)() if (y - y0) in bands else M(b, CASE)())
+                else:
+                    b.set(x, y, z, None)
+
+
+def _open(b, x0, x1, y0, y1, z0, z1):
+    for x in range(x0, x1 + 1):
+        for y in range(y0, y1 + 1):
+            for z in range(z0, z1 + 1):
+                b.set(x, y, z, None)
+
+
+def _pillar(b, x, z, y0, h, w=2):
+    for y in range(y0, y0 + h):
+        for dx in range(w):
+            for dz in range(w):
+                m = 'chiseled_sandstone' if y in (y0, y0 + h - 1) else 'orange_terracotta' if y == y0 + h // 2 else 'cut_sandstone'
+                b.set(x + dx, y, z + dz, m)
+
+
+def _gallery(b, xc, half, z_start, dz, run, y_start, rise, height, step_face):
+    """오르는 큰 회랑: z_start에서 dz(±1) 방향으로 run 칸, y_start에서 rise만큼 오름. 단면 안쪽 폭 2*half+1, 높이 height,
+    벽 위쪽은 안으로 들여 쌓은(내쌓기) 천장. 바닥은 오를 때 계단. 반환: 끝 z, 끝 바닥 위 칸 y."""
+    prev = None
+    for k in range(run + 1):
+        z = z_start + dz * k
+        yb = y_start + round(k * rise / run)
+        for x in range(xc - half - 1, xc + half + 2):
+            for y in range(yb - 2, yb + height + 1):
+                edge = x in (xc - half - 1, xc + half + 1)
+                if y <= yb - 1:
+                    if y == yb - 1:
+                        s = stairs('smooth_sandstone', step_face) if (prev is not None and yb > prev and not edge) else ('cut_sandstone' if not edge else 'sandstone')
+                    else:
+                        s = 'sandstone'
+                    b.set(x, y, z, s)
+                elif y == yb + height:
+                    b.set(x, y, z, 'sandstone')
+                elif edge:
+                    b.set(x, y, z, M(b, BAND)() if y == yb + 3 else M(b, CASE)())
+                elif y >= yb + height - 2 and abs(x - xc) == half and half >= 2:   # 내쌓기
+                    b.set(x, y, z, stairs('cut_sandstone', 'east' if x < xc else 'west', 'top'))
+                else:
+                    b.set(x, y, z, None)
+        if k % 10 == 5:
+            b.set(xc, yb + height - 1, z, lantern(True))
+        prev = yb
+    return z_start + dz * run, y_start + rise
+
+
+def _maze_block(b, x0, x1, z0, z1, y0, h, seed, entry, exit_):
+    """미로 구역(길 3칸·벽 1칸·높이 h): 통째로 돌을 채운 뒤 길을 판다. entry/exit = (칸 i, 칸 j, 방향)."""
+    import random as _r
+    rng = _r.Random(seed)
+    C, R = (x1 - x0) // 4, (z1 - z0) // 4
+    x1, z1 = x0 + C * 4, z0 + R * 4
+    for x in range(x0, x1 + 1):
+        for z in range(z0, z1 + 1):
+            b.set(x, y0 - 1, z, 'cut_sandstone')
+            for y in range(y0, y0 + h):
+                b.set(x, y, z, M(b, CASE)())
+            b.set(x, y0 + h, z, 'sandstone')
+    seen, stack = {(0, 0)}, [(0, 0)]
+    def cell(i, j):
+        _open(b, x0 + 1 + 4 * i, x0 + 3 + 4 * i, y0, y0 + h - 1, z0 + 1 + 4 * j, z0 + 3 + 4 * j)
+    cell(0, 0)
+    while stack:
+        i, j = stack[-1]
+        nb = [(i + a, j + c) for a, c in ((1, 0), (-1, 0), (0, 1), (0, -1)) if 0 <= i + a < C and 0 <= j + c < R and (i + a, j + c) not in seen]
+        if not nb:
+            stack.pop(); continue
+        n = rng.choice(nb); seen.add(n); stack.append(n); cell(*n)
+        if n[0] != i:
+            wx = x0 + 4 * max(i, n[0])
+            _open(b, wx, wx, y0, y0 + h - 1, z0 + 1 + 4 * j, z0 + 3 + 4 * j)
+        else:
+            wz = z0 + 4 * max(j, n[1])
+            _open(b, x0 + 1 + 4 * i, x0 + 3 + 4 * i, y0, y0 + h - 1, wz, wz)
+    for (i, j, side) in (entry, exit_):
+        if side == 'east':
+            _open(b, x1, x1, y0, y0 + h - 1, z0 + 1 + 4 * j, z0 + 3 + 4 * j)
+        else:
+            _open(b, x0, x0, y0, y0 + h - 1, z0 + 1 + 4 * j, z0 + 3 + 4 * j)
+    for k in range(0, C * R, 7):   # 거미줄·의심스러운 모래
+        i, j = k % C, (k // C) % R
+        b.set(x0 + 2 + 4 * i, y0 + h - 1, z0 + 2 + 4 * j, 'cobweb')
+        if k % 3 == 0:
+            b.set(x0 + 1 + 4 * i, y0, z0 + 3 + 4 * j, 'suspicious_sand[dusted=0]')
+    return C, R, x1, z1
+
+
+def interior(b, cx, cz, W, H, f, rng):
+    """피라미드 속: 큰 열주 홀 → 서쪽 미로 → 보물방 / 동쪽 창고 복도 → 창고 넷 / 북쪽 큰 회랑(오름) → 왕의 방 →
+    둘째 회랑(남쪽으로 오름) → 위 성소 → 사다리 굴 → 꼭대기 사당."""
+    Rh = round(20 * f); Hh = round(18 * f)
+    g1 = 3 if f > 0.8 else 2                         # 큰 회랑 안 반폭
+    # 큰 열주 홀
+    _room(b, cx - Rh, cx + Rh, -1, Hh, cz - Rh, cz + Rh, bands=(4, Hh - 4))
+    step = max(6, round(8 * f))
+    for px in range(cx - Rh + step // 2 + 1, cx + Rh - 2, step):
+        for pz in range(cz - Rh + step // 2 + 1, cz + Rh - 2, step):
+            if abs(px - cx) <= 3 or abs(pz - cz) <= 2:
+                continue
+            _pillar(b, px, pz, 0, Hh, 3 if f > 0.8 else 2)
+    b.set(cx, 0, cz, 'chiseled_sandstone'); b.set(cx, 1, cz, 'gold_block')
+    for (dx, dz) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+        b.set(cx + dx, 0, cz + dz, st('yellow_candle', candles=3, lit=True, waterlogged=False))
+    for x in range(cx - Rh + 3, cx + Rh - 2, 6):       # 벽 앞 수호상(2단 몸 + 머리)
+        for zz, fz in ((cz - Rh + 1, 1), (cz + Rh - 1, -1)):
+            if abs(x - cx) <= 4:
+                continue
+            for y in range(0, 5):
+                b.set(x, y, zz, 'cut_sandstone' if y < 4 else 'chiseled_sandstone')
+            b.set(x, 5, zz, 'blue_terracotta'); b.set(x, 6, zz, 'yellow_terracotta')
+    for x in (cx - Rh // 2, cx + Rh // 2):
+        b.set(x, Hh - 1, cz, 'iron_chain[axis=y,waterlogged=false]'); b.set(x, Hh - 2, cz, lantern(True))
+    # 서쪽 미로 → 보물방
+    Lw = round(56 * f); Lz = round(26 * f)
+    Cm, Rm = Lw // 4, (2 * Lz) // 4
+    jm = Rm // 2
+    mx1 = cx - Rh
+    mx0 = mx1 - 4 * Cm
+    _open(b, cx - 3, cx + 3, 0, 8, cz + Rh, cz + Rh)        # 남쪽 굴 → 홀
+    _maze_block(b, mx0, mx1, cz - Lz, cz - Lz + 4 * Rm, 0, 5, rng.randint(0, 9999), (Cm - 1, jm, 'east'), (0, jm, 'west'))
+    tr = round(9 * f) + 2
+    tx1 = mx0
+    _room(b, tx1 - 2 * tr, tx1, -1, round(10 * f) + 4, cz - tr, cz + tr, bands=(3,))
+    _open(b, mx0, mx0, 0, 4, cz - Lz + 1 + 4 * jm, cz - Lz + 3 + 4 * jm)
+    for x in range(tx1 - 2 * tr + 2, tx1 - 1, 2):
+        b.set(x, 0, cz - tr + 1, 'gold_block' if x % 4 else 'raw_gold_block')
+        b.set(x, 0, cz + tr - 1, st('chest', facing='north', type='single', waterlogged=False) if x % 4 else 'gold_block')
+    b.set(tx1 - tr, 0, cz, 'gold_block'); b.set(tx1 - tr, 1, cz, 'gold_block'); b.set(tx1 - tr, 2, cz, 'raw_gold_block')
+    # 동쪽 창고 복도 + 창고 넷
+    Le = round(48 * f)
+    _room(b, cx + Rh, cx + Rh + Le, -1, 6, cz - 3, cz + 3, bands=(3,))
+    _open(b, cx + Rh, cx + Rh, 0, 4, cz - 2, cz + 2)
+    sr = max(4, round(5 * f))
+    for k, xs in enumerate(range(cx + Rh + sr + 3, cx + Rh + Le - sr, 2 * sr + 3)):
+        for side in (-1, 1):
+            zc0 = cz + side * (3 + sr + 1)
+            _room(b, xs - sr, xs + sr, -1, 6, zc0 - sr, zc0 + sr, bands=(3,))
+            _open(b, xs - 1, xs + 1, 0, 3, min(cz + side * 3, cz + side * (4)), max(cz + side * 3, cz + side * 4))
+            for x in range(xs - sr + 1, xs + sr, 2):
+                b.set(x, 0, zc0 + side * (sr - 1), 'decorated_pot[cracked=false,facing=south,waterlogged=false]' if (x + k) % 3 else 'suspicious_sand[dusted=0]')
+                b.set(x, 0, zc0 - side * (sr - 1), 'barrel[facing=up,open=false]' if (x + k) % 2 else 'decorated_pot[cracked=true,facing=north,waterlogged=false]')
+    # 북쪽 큰 회랑 → 왕의 방
+    run1, rise1 = round(50 * f), round(40 * f)
+    _open(b, cx - g1, cx + g1, 0, 8, cz - Rh, cz - Rh)
+    zk, yk = _gallery(b, cx, g1, cz - Rh - 1, -1, run1, 0, rise1, 10 if f > 0.8 else 8, 'north')
+    g2c = cx + g1 + 4
+    Kw = max(round(10 * f), g2c - cx + 3)
+    Kd = round(20 * f)
+    Kh = round(14 * f)
+    kz1 = zk - 1
+    _room(b, cx - Kw, cx + Kw, yk - 1, yk + Kh, kz1 - Kd, kz1, bands=(3, Kh - 3))
+    _open(b, cx - g1, cx + g1, yk, yk + 7, kz1, kz1)
+    fill(b, cx - 2, yk, kz1 - Kd // 2 - 3, cx + 2, yk + 2, kz1 - Kd // 2 + 3, 'smooth_sandstone')   # 큰 석관
+    for z in range(kz1 - Kd // 2 - 3, kz1 - Kd // 2 + 4):
+        b.set(cx, yk + 3, z, 'gold_block' if z % 3 == 0 else slab('cut_sandstone'))
+    for (px, pz) in ((cx - Kw + 2, kz1 - Kd + 2), (cx + Kw - 3, kz1 - Kd + 2), (cx - Kw + 2, kz1 - 3), (cx + Kw - 3, kz1 - 3)):
+        _pillar(b, px, pz, yk, Kh, 2)
+    for x in range(cx - Kw + 2, cx + Kw - 1, 3):
+        b.set(x, yk, kz1 - Kd + 1, 'gold_block' if x % 2 else 'decorated_pot[cracked=false,facing=south,waterlogged=false]')
+    # 둘째 회랑(남쪽으로 오름) → 위 성소
+    Sr = max(round(8 * f), g2c - cx + 2)
+    yu = round(95 * f)
+    zs0 = kz1 + 1
+    run2 = (cz - Sr) - zs0
+    _open(b, g2c - 1, g2c + 1, yk, yk + 4, kz1, kz1)
+    zu, yu2 = _gallery(b, g2c, 1, zs0, 1, run2, yk, yu - yk, 5, 'south')
+    Sh = round(12 * f)
+    _room(b, cx - Sr, cx + Sr, yu2 - 1, yu2 + Sh, cz - Sr, cz + Sr, bands=(3,))
+    _open(b, g2c - 1, g2c + 1, yu2, yu2 + 3, cz - Sr, cz - Sr)
+    b.set(cx, yu2, cz, 'chiseled_sandstone'); b.set(cx, yu2 + 1, cz, 'gold_block'); b.set(cx, yu2 + 2, cz, 'gold_block')
+    for (x, z) in ((cx - 2, cz), (cx + 2, cz), (cx, cz - 2)):
+        b.set(x, yu2, z, st('orange_candle', candles=4, lit=True, waterlogged=False))
+    # 사다리 굴(성소 천장 → 꼭대기)
+    sx_, sz_ = cx - 2, cz + 2
+    for y in range(yu2, H):
+        for dx in (-1, 0, 1):
+            for dz in (-1, 0, 1):
+                if (dx, dz) != (0, 0):
+                    if y > yu2 + Sh:
+                        b.set(sx_ + dx, y, sz_ + dz, 'sandstone')
+        b.set(sx_, y, sz_, st('ladder', facing='south', waterlogged=False))
+        if y > yu2 + Sh or y >= yu2:
+            b.set(sx_, y, sz_ - 1, 'sandstone')
+    for y in range(H, H + 2):
+        b.set(sx_, y, sz_, None)
+    return dict(hall=Rh)
+
+
+def majesty(b, cx, zf, f, rng):
+    """바깥 위엄: 앞 큰 탑문(파일론 둘 + 가운데 문, 깃대·붉은 깃발), 길 양옆 누운 수호 사자상(스핑크스) 둘."""
+    # 탑문
+    pz0 = zf + 54
+    D = max(6, round(10 * f)); TH = round(38 * f); TW = round(12 * f)
+    gate_h = 5
+    for side in (-1, 1):
+        xc = cx + side * (gate_h + TW + 1)
+        for y in range(0, TH):
+            inset = y // 6
+            hw = TW - inset
+            hd = D // 2 - inset // 2
+            for x in range(xc - hw, xc + hw + 1):
+                for z in range(pz0 - hd, pz0 + hd + 1):
+                    edge = abs(x - xc) == hw or abs(z - pz0) == hd
+                    if edge or y in (0, TH - 1):
+                        b.set(x, y, z, M(b, BAND)() if y % 9 == 4 else ('chiseled_sandstone' if abs(x - xc) == hw and abs(z - pz0) == hd else M(b, CASE)()))
+        top_hw = TW - (TH - 1) // 6
+        top_hd = D // 2 - ((TH - 1) // 6) // 2
+        for x in range(xc - top_hw - 1, xc + top_hw + 2):        # 처마(갈매기 돌림띠)
+            for z in range(pz0 - top_hd - 1, pz0 + top_hd + 2):
+                if abs(x - xc) == top_hw + 1 or abs(z - pz0) == top_hd + 1:
+                    b.set(x, TH, z, 'cut_sandstone')
+        for x in range(xc - top_hw, xc + top_hw + 1):
+            for z in range(pz0 - top_hd, pz0 + top_hd + 1):
+                b.set(x, TH, z, 'smooth_sandstone')
+        for k in (-1, 1):                                          # 깃대 + 깃발
+            fx = xc + k * (TW // 2)
+            for y in range(0, TH + 6):
+                b.set(fx, y, pz0 + D // 2 + 1, 'dark_oak_fence') if (fx, y, pz0 + D // 2 + 1) not in b.b else None
+            for y in (TH - 6, TH - 14):
+                hd_ = D // 2 - (y // 6) // 2
+                b.set(fx, y, pz0 + hd_ + 1, st('red_wall_banner', facing='south'))
+        if rng.random() < 2:   # 한쪽 위 모서리가 깨짐
+            for x in range(xc + side * (top_hw - 3), xc + side * (top_hw + 2), side):
+                for y in range(TH - 5, TH + 1):
+                    if rng.random() < 0.6:
+                        b.set(x, y, pz0 - top_hd, None)
+    for x in range(cx - gate_h, cx + gate_h + 1):               # 가운데 문(상인방)
+        for z in range(pz0 - 2, pz0 + 3):
+            for y in range(round(20 * f), round(20 * f) + 4):
+                b.set(x, y, z, 'cut_sandstone' if y < round(20 * f) + 3 else M(b, BAND)())
+    for x in (cx - gate_h, cx + gate_h):
+        for z in range(pz0 - 2, pz0 + 3):
+            for y in range(0, round(20 * f)):
+                b.set(x, y, z, 'chiseled_sandstone' if y % 5 == 0 else 'cut_sandstone')
+    # 누운 수호 사자상 둘
+    L = round(26 * f); Wd = max(5, round(9 * f)); Hb = max(4, round(7 * f))
+    for side in (-1, 1):
+        sx = cx + side * round(24 * f)
+        z0 = zf + 10
+        for z in range(z0, z0 + L):
+            for x in range(sx - Wd // 2, sx + Wd // 2 + 1):
+                hh = Hb - (1 if abs(x - sx) == Wd // 2 else 0) - (1 if z > z0 + L - 4 else 0)
+                for y in range(0, hh):
+                    if rng.random() < 0.97:
+                        b.set(x, y, z, 'sandstone' if y < hh - 1 else 'smooth_sandstone')
+        for k in (-1, 1):                                          # 앞발
+            for z in range(z0 + L, z0 + L + round(8 * f)):
+                for x in (sx + k * (Wd // 2 - 1), sx + k * (Wd // 2 - 2)):
+                    b.set(x, 0, z, 'cut_sandstone'); b.set(x, 1, z, 'smooth_sandstone')
+        hz = z0 + L - 3
+        hw2 = max(3, round(4 * f))
+        for y in range(Hb, Hb + round(9 * f)):                     # 머리 + 머리쓰개 줄무늬
+            for x in range(sx - hw2, sx + hw2 + 1):
+                for z in range(hz - 3, hz + 3):
+                    face = z == hz + 2 and abs(x - sx) <= hw2 - 2
+                    stripe = 'yellow_terracotta' if (y + x) % 2 else 'blue_terracotta'
+                    b.set(x, y, z, 'cut_sandstone' if face else stripe if abs(x - sx) >= hw2 - 1 or z < hz else 'cut_sandstone')
+        b.set(sx, Hb + round(9 * f) // 2, hz + 2, None)          # 떨어져 나간 코
+
+
 def pyramid(name, seed, W, H, risers, top_hw=6, collapse=None, drift_west=5, band_every=6):
     """W: 밑변, H: 높이, risers: 층 높이 목록(합 = H). 원점 = 밑변 남서 모서리(0,0), 바닥 y=0."""
     assert sum(risers) == H, (sum(risers), H)
@@ -153,7 +428,7 @@ def pyramid(name, seed, W, H, risers, top_hw=6, collapse=None, drift_west=5, ban
     cx = int(round(c))
     zf = W - 1
     ph = 11   # 문 높이
-    for z in range(int(c) + 13, zf + 1):          # 굴(폭 7, 높이 9) — 껍질 뚫고 벽 세움
+    for z in range(int(c) + round(20 * W / 336) + 1, zf + 1):          # 굴(폭 7, 높이 9) — 껍질 뚫고 벽 세움
         for x in range(cx - 3, cx + 4):
             for y in range(0, 9):
                 b.set(x, y, z, None)
@@ -180,42 +455,6 @@ def pyramid(name, seed, W, H, risers, top_hw=6, collapse=None, drift_west=5, ban
     for x in range(cx - 6, cx + 7):    # 문 앞 계단 바닥
         for z in range(zf + 2, zf + 5):
             b.set(x, -1, z, SS)
-    # 무덤방(가운데, 25×25×14)
-    r = 12
-    for x in range(cx - r, cx + r + 1):
-        for z in range(int(c) - r, int(c) + r + 1):
-            for y in range(-1, 15):
-                edge = x in (cx - r, cx + r) or z in (int(c) - r, int(c) + r)
-                if y == -1 or y == 14:
-                    b.set(x, y, z, 'cut_sandstone' if (x + z) % 2 else 'chiseled_sandstone' if y == -1 else 'sandstone')
-                elif edge:
-                    b.set(x, y, z, M(b, BAND)() if y in (4, 10) else M(b, CASE)())
-                else:
-                    b.set(x, y, z, None)
-    cz = int(c)
-    for x in range(cx - 3, cx + 4):      # 굴과 이음
-        for y in range(0, 9):
-            b.set(x, y, cz + r, None)
-    for px in (cx - 7, cx + 7):
-        for pz in (cz - 7, cz + 7):
-            for y in range(0, 14):
-                for dx in (0, 1):
-                    for dz in (0, 1):
-                        b.set(px + dx, y, pz + dz, 'chiseled_sandstone' if y in (0, 13) else 'cut_sandstone')
-    fill(b, cx - 1, 0, cz - 3, cx + 1, 1, cz + 1, 'smooth_sandstone')     # 석관
-    for z in range(cz - 3, cz + 2):
-        b.set(cx, 2, z, slab('cut_sandstone'))
-    b.set(cx, 2, cz - 3, 'gold_block')
-    for (x, z) in ((cx - 9, cz - 9), (cx + 9, cz - 9), (cx - 9, cz + 9), (cx + 9, cz + 9), (cx - 4, cz - 10), (cx + 4, cz - 10)):
-        b.set(x, 0, z, 'decorated_pot[cracked=true,facing=south,waterlogged=false]')
-        b.set(x + 1, 0, z, 'suspicious_sand[dusted=0]')
-    for (x, z) in ((cx - 10, cz + 3), (cx + 10, cz - 2), (cx - 3, cz + 9)):
-        b.set(x, 0, z, 'gold_block'); b.set(x, 1, z, 'raw_gold_block') if x % 2 else None
-    for (x, y, z) in ((cx - 11, 12, cz - 11), (cx + 11, 12, cz + 11), (cx - 11, 13, cz + 6), (cx + 6, 13, cz - 11)):
-        b.set(x, y, z, 'cobweb')
-    for (x, z) in ((cx - 5, cz), (cx + 5, cz)):
-        b.set(x, 13, z, 'iron_chain[axis=y,waterlogged=false]'); b.set(x, 12, z, lantern(True))
-
     # 꼭대기: 무너진 사당 + 금빛 갓돌 조각
     cc = int(c)
     for x in range(cc - 6, cc + 7):      # 꼭대기 바닥 고르게(사당 자리)
@@ -238,6 +477,8 @@ def pyramid(name, seed, W, H, risers, top_hw=6, collapse=None, drift_west=5, ban
         if (x, z) in t:
             b.set(x, t[(x, z)] + 1, z, 'raw_gold_block')
 
+    interior(b, cx, int(c), W, H, W / 336, rng)
+    majesty(b, cx, zf, W / 336, rng)
     # 앞 열주 길 + 오벨리스크
     for sx in (-1, 1):
         for k in range(6):
@@ -279,7 +520,9 @@ def pyramid(name, seed, W, H, risers, top_hw=6, collapse=None, drift_west=5, ban
             b.set(x, 0, z, m)
             if rng.random() < 0.3 and name_of(m) in FULL:
                 b.set(x, 1, z, rng.choice(['sandstone', slab('cut_sandstone')]))
-    for p in b.floating():   # 깎다 남은 외톨이 조각 정리
+    fl_ = b.floating()
+    print('  외톨이 조각 정리', len(fl_), fl_[:5])
+    for p in fl_:   # 깎다 남은 외톨이 조각 정리
         b.b.pop(p, None)
     return center_front(b)
 
