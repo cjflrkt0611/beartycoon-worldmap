@@ -73,7 +73,10 @@ def colonnade_temple(b, cx, cz, y0, W=56, L=104, H=42):
         for x in range(cx - W // 2 - 6 + 2 * i, cx + W // 2 + 7 - 2 * i):
             for z in range(cz - L // 2 - 6 + 2 * i, cz + L // 2 + 7 - 2 * i):
                 b.set(x, y0 + i, z, 'polished_andesite' if (x + z) % 4 == 0 else M(b, STONE)())
-                b.set(x, y0 + i - 1, z, 'stone') if i == 0 else None
+                if i == 0:                               # 기단 밑을 땅(y=0)까지 채움
+                    for yy in range(0, y0):
+                        if (x, yy, z) not in b.b:
+                            b.set(x, yy, z, 'stone')
     yb = y0 + 3
     for x in range(cx - W // 2, cx + W // 2 + 1):
         for z in range(cz - L // 2, cz + L // 2 + 1):
@@ -227,56 +230,126 @@ def snow_mohgwyn(seed=981):
     TOP = 36
     PX, PZ = 46, -52                             # 꼭대기 신전 자리(섬 안에서도 치우침)
 
-    def H(x, z):
+    CX, CZ, CY = IX - 40, IZ + 40, 18                 # 교회 단(아래 단)
+
+    def raw(x, z):
         s = blob(x, z, IX, IZ, R, ph)
         if s > 1:
-            return -1
+            return None
         dP = math.hypot(x - PX, z - PZ)
         g = max(0.0, min(1.0, (1 - s) / 0.8)) ** 1.3          # 바깥 → 안쪽 서서히
         g = max(g, max(0.0, 1 - (dP - 60) / 150) ** 1.5)       # 꼭대기 쪽으로 더 높게(치우친 봉우리)
-        h = g * TOP + 5 * nz(b, x, z, 18, 1) + 2 * nz(b, x, z, 6, 7)
-        if math.hypot(x - PX, z - PZ) < 64:          # 꼭대기 평평하게
-            h = max(h, TOP)
-        if x < IX - 60 and s < 0.9:                    # 서쪽 가파른 절벽(높이 차를 키움)
-            h = h * 1.3 + 4
-        return int(max(1, min(TOP, h)))
-    HM = {}
+        h = g * TOP + 3 * nz(b, x, z, 26, 1)                    # 큰 물결만(잔물결 없음)
+        t = max(0.0, min(1.0, (IX - 60 - x) / 16)) if s < 0.9 else 0.0
+        h = h * (1 + 0.3 * t) + 4 * t                           # 서쪽 절벽: 16칸에 걸쳐 높아짐(곧은 단면 없음)
+        return max(1.0, min(float(TOP), h))
+    HF = {}
     for x in range(-LR - 20, LR + 21):
         for z in range(-LR - 20, LR + 21):
             if blob(x, z, 0, 0, LR, phL) <= 1:
-                h = H(x, z)
-                if h < 0:
+                h = raw(x, z)
+                if h is None:
                     b.set(x, -1, z, 'ice' if rng.random() < 0.6 else 'packed_ice')
-                    b.set(x, -2, z, 'water[level=0]'.replace('[level=0]', '') if False else st('water', level=0))
+                    b.set(x, -2, z, st('water', level=0))
                     b.set(x, -3, z, 'gravel')
                 else:
-                    HM[(x, z)] = h
+                    HF[(x, z)] = h
             elif blob(x, z, 0, 0, LR + 12, phL) <= 1:
                 b.set(x, -1, z, rng.choice(['snow_block', 'stone', 'snow_block', 'gravel']))
-    for (x, z), h in HM.items():                       # 바위섬(겉만)
-        lo = min(HM.get((x + dx, z + dz), 0) for dx, dz in ((1, 0), (-1, 0), (0, 1), (0, -1)))
-        for y in range(max(0, min(h, lo) - 2), h):
-            b.set(x, y, z, M(b, ROCK)())
-        b.set(x, h, z, 'snow_block' if nz(b, x, z, 14, 9) > 0.15 else M(b, ROCK)())
-    # 꼭대기 신전
+    # 평평한 단 둘(꼭대기 신전·아래 교회): 둘레 14칸에 걸쳐 지형과 완만하게 이음
+    pads = [(PX - 36, PZ - 60, PX + 36, PZ + 60, float(TOP)), (CX - 22, CZ - 36, CX + 22, CZ + 44, float(CY - 1))]
+    BL = 14.0
+    inpad = set()
+    for (x, z) in list(HF):
+        h = HF[(x, z)]
+        for (a0, c0, a1, c1, lv) in pads:
+            d = math.hypot(max(a0 - x, 0, x - a1), max(c0 - z, 0, z - c1))
+            if d <= 0:
+                h = lv; inpad.add((x, z))
+            elif d < BL:
+                t = d / BL; t = t * t * (3 - 2 * t)
+                h = lv + (h - lv) * t
+        HF[(x, z)] = h
+    # 굽은 큰 계단 길: 나루 → 교회 단 → 꼭대기. 지형을 따라가되 한 칸에 1단까지만 오르내림
+    path = ruins4.spline([(IX - 110, 0, IZ + 120), (CX - 10, 0, CZ + 74), (CX + 4, 0, CZ + 62), (CX + 30, 0, CZ + 10),
+                          (CX + 46, 0, CZ - 20), (PX - 40, 0, PZ + 72), (PX - 6, 0, PZ + 64)], 4)
+    pts = []
+    for k in range(len(path) - 1):                      # 촘촘하게(이웃 칸끼리 이어지게)
+        (x0, _, z0), (x1, _, z1) = path[k], path[k + 1]
+        n = max(1, int(math.hypot(x1 - x0, z1 - z0) * 2))
+        for m in range(n):
+            q = (int(round(x0 + (x1 - x0) * m / n)), int(round(z0 + (z1 - z0) * m / n)))
+            if not pts or pts[-1] != q:
+                pts.append(q)
+    ph_ = []
+    for k, q in enumerate(pts):
+        w = HF.get(q, 0.0)
+        if k:
+            w = max(ph_[-1] - 0.7, min(ph_[-1] + 0.7, w))
+        ph_.append(w)
+    for k in range(len(ph_) - 2, -1, -1):               # 끝(꼭대기)에서도 맞춤
+        ph_[k] = max(ph_[k], ph_[k + 1] - 0.7)
+    PH = {}
+    for q, hp in zip(pts, ph_):
+        for w in range(-9, 10):
+            for w2 in range(-9, 10):
+                d = math.hypot(w, w2)
+                c = (q[0] + w, q[1] + w2)
+                if d > 9 or c not in HF:
+                    continue
+                if d <= 4.5:
+                    if c not in PH:
+                        PH[c] = hp
+                elif c not in PH and c not in inpad:
+                    t = (d - 4.5) / 4.5; t = t * t * (3 - 2 * t)
+                    HF[c] = hp + (HF[c] - hp) * t        # 길 둘레를 길 높이로 완만하게
+    for c, hp in PH.items():
+        HF[c] = hp
+    keep = set(PH) | inpad
+    for _ in range(3):                                  # 매끄럽게(3×3 평균)
+        nh = {}
+        for (x, z), h in HF.items():
+            if (x, z) in keep:
+                nh[(x, z)] = h; continue
+            vs = [HF.get((x + dx, z + dz), h) for dx in (-1, 0, 1) for dz in (-1, 0, 1)]
+            nh[(x, z)] = sum(vs) / 9
+        HF = nh
+    HM = {k: max(1, int(round(v))) for k, v in HF.items()}
+    for (x, z), h in HM.items():                        # 바위섬(속까지 채움: 무너진 굴·빈 속 없음)
+        for y in range(0, h):
+            b.set(x, y, z, M(b, ROCK)() if y > h - 6 else 'stone')
+        if (x, z) not in PH:
+            b.set(x, h, z, 'snow_block' if nz(b, x, z, 14, 9) > 0.15 else M(b, ROCK)())
+    # 길 윗면: 다음 칸이 한 단 높으면 계단(오르는 쪽을 봄), 아니면 돌 포장
+    for k, q in enumerate(pts):
+        nxt = pts[min(k + 3, len(pts) - 1)]; prv = pts[max(k - 3, 0)]
+        ddx, ddz = nxt[0] - prv[0], nxt[1] - prv[1]
+        sx = (ddx > 0) - (ddx < 0); sz = (ddz > 0) - (ddz < 0)
+        for w in range(-4, 5):
+            for w2 in range(-4, 5):
+                c = (q[0] + w, q[1] + w2)
+                if c not in PH or w * w + w2 * w2 > 20:
+                    continue
+                h = HM[c]
+                b.set(c[0], h, c[1], 'stone_bricks' if (c[0] * 3 + c[1]) % 7 else 'polished_andesite')
+                up = [d for d in ((1, 0, 'east'), (-1, 0, 'west'), (0, 1, 'south'), (0, -1, 'north'))
+                      if HM.get((c[0] + d[0], c[1] + d[1]), h) > h and (c[0] + d[0], c[1] + d[1]) in PH]
+                if up:
+                    pref = [d for d in up if (d[0], d[1]) in ((sx, 0), (-sx, 0), (0, sz), (0, -sz))] or up
+                    b.set(c[0], h + 1, c[1], stairs('stone_brick', pref[0][2]))
+        if k % 40 == 20:                                 # 길가 낡은 등 기둥
+            c = (q[0] + 5, q[1])
+            if c in HM and c not in PH:
+                y = HM[c] + 1
+                b.set(c[0], y, c[1], 'stone_brick_wall'); b.set(c[0], y + 1, c[1], 'stone_brick_wall'); b.set(c[0], y + 2, c[1], lantern(False))
+    # 꼭대기 신전(기단 밑은 colonnade_temple이 땅까지 채움)
     yb = colonnade_temple(b, PX, PZ, TOP + 1)
-    # 아래 단(서남) 고딕 교회: 단을 평평하게 만들고 세움
-    CX, CZ, CY = IX - 40, IZ + 40, 18
-    for x in range(CX - 20, CX + 21):
-        for z in range(CZ - 34, CZ + 42):
-            if (x, z) in HM:
-                for y in range(0, CY):
-                    if (x, y, z) not in b.b:
-                        b.set(x, y, z, 'stone') if y >= CY - 2 or x in (CX - 20, CX + 20) or z in (CZ - 34, CZ + 41) else None
-                for y in range(CY, TOP + 2):
-                    b.b.pop((x, y, z), None)
-                b.set(x, CY - 1, z, 'stone_bricks' if (x + z) % 5 else 'polished_andesite')
-                HM[(x, z)] = CY - 1
+    # 아래 단 고딕 교회
     gothic_church(b, CX, CZ, CY)
-    # 무덤 단(동쪽 비탈): 묘비 줄·십자 묘비·석관
+    # 무덤 단(동쪽 비탈): 묘비·십자 묘비·석관(평평한 곳만)
     for _ in range(320):
         x, z = rng.randint(IX, IX + R), rng.randint(IZ - 40, IZ + R)
-        if (x, z) not in HM or HM[(x, z)] >= TOP - 1 or HM[(x, z)] < 3:
+        if (x, z) not in HM or (x, z) in PH or (x, z) in inpad or HM[(x, z)] >= TOP - 1 or HM[(x, z)] < 3:
             continue
         y = HM[(x, z)] + 1
         if (x, y, z) in b.b:
@@ -287,29 +360,33 @@ def snow_mohgwyn(seed=981):
         elif r < 0.8:
             b.set(x, y, z, 'stone_brick_wall'); b.set(x, y + 1, z, 'stone_brick_wall'); b.set(x + 1, y + 1, z, 'stone_button[face=wall,facing=east,powered=false]')
             b.set(x - 1, y + 1, z, 'stone_button[face=wall,facing=west,powered=false]')
-        else:
+        elif HM.get((x + 1, z)) == HM[(x, z)] and HM.get((x + 2, z)) == HM[(x, z)]:
             for k in range(3):
                 b.set(x + k, y, z, 'polished_andesite')
             b.set(x + 1, y + 1, z, slab('stone_brick'))
-    # 작은 영묘 여섯(비탈 여기저기)
+    # 작은 영묘 여섯: 기단 밑을 땅까지 채움(뜬 바닥 없음)
     n = 0
-    for _ in range(400):
+    for _ in range(800):
         if n >= 6:
             break
         x, z = rng.randint(IX - R, IX + R), rng.randint(IZ - R, IZ + R)
         hs = [HM.get((x + dx, z + dz)) for dx in (-6, 0, 6) for dz in (-7, 0, 7)]
-        if None in hs or max(hs) - min(hs) > 3 or max(hs) >= TOP - 1 or math.hypot(x - CX, z - CZ) < 45:
+        if None in hs or max(hs) - min(hs) > 3 or max(hs) >= TOP - 1 or math.hypot(x - CX, z - CZ) < 50 \
+                or any((x + dx, z + dz) in PH or (x + dx, z + dz) in inpad for dx in (-8, 0, 8) for dz in (-9, 0, 9)):
             continue
-        small_mausoleum(b, x, z, max(hs) + 1)
+        y0 = max(hs) + 1
+        for xx in range(x - 7, x + 8):
+            for zz in range(z - 8, z + 9):
+                for y in range(HM.get((xx, zz), y0), y0):
+                    b.set(xx, y, zz, 'stone_bricks' if (xx in (x - 7, x + 7) or zz in (z - 8, z + 8)) else 'stone')
+        small_mausoleum(b, x, z, y0)
         n += 1
-    # 절벽 무덤 문(서쪽 절벽 면): 기둥 둘 + 상인방 + 어두운 굴
+    # 절벽 무덤 문(서쪽 절벽 밑): 기둥 둘 + 상인방 + 어두운 굴
     for _ in range(40):
         x, z = rng.randint(IX - R, IX - 50), rng.randint(IZ - R // 2, IZ + R // 2)
-        if (x, z) not in HM or HM[(x, z)] < 16 or (x - 1, z) in HM and HM[(x - 1, z)] > 8:
+        if (x, z) not in HM or HM[(x, z)] < 16 or HM.get((x - 1, z), 99) > 8 or (x, z) in PH:
             continue
-        y = 2
-        while (x, y, z) in b.b and y < HM[(x, z)] - 8:
-            y += 1
+        y = HM[(x - 1, z)] + 1
         for dz in range(-2, 3):
             for dy in range(0, 5):
                 for dx in range(0, 5):
@@ -319,55 +396,23 @@ def snow_mohgwyn(seed=981):
                 b.set(x - 1, y + dy, z + dz, 'polished_andesite')
         for dz in range(-3, 4):
             b.set(x - 1, y + 6, z + dz, 'chiseled_stone_bricks')
-    # 굽은 큰 계단: 남서 나루 → 교회 단 → 꼭대기 신전
-    shore = None
-    for a in range(0, 360, 3):
-        x, z = int(IX + math.cos(math.radians(130)) * 140), int(IZ + math.sin(math.radians(130)) * 140)
-    path = ruins4.spline([(IX - 110, 0, IZ + 120), (CX - 10, 0, CZ + 60), (CX + 18, 0, CZ + 20), (CX + 40, 0, CZ - 10),
-                          (PX - 40, 0, PZ + 50), (PX - 6, 0, PZ + 58)], 4)
-    ycur = 0
-    seen = set()
-    for (x, _, z) in path:
-        x, z = int(round(x)), int(round(z))
-        if (x, z) in seen:
-            continue
-        seen.add((x, z))
-        want = HM.get((x, z), 0)
-        stp = want > ycur
-        if stp:
-            ycur += 1
-        elif want < ycur - 3:
-            pass
-        for w in range(-4, 5):
-            for w2 in range(-4, 5):
-                if w * w + w2 * w2 > 17:
-                    continue
-                xx, zz = x + w, z + w2
-                for y in range(ycur + 1, ycur + 6):
-                    b.b.pop((xx, y, zz), None)
-                b.set(xx, ycur, zz, 'polished_andesite' if stp else 'stone_bricks')
-                for y in range(max(0, ycur - 6), ycur):
-                    if (xx, y, zz) not in b.b:
-                        b.set(xx, y, zz, 'stone')
-        if len(seen) % 14 == 0:                        # 계단 옆 낡은 등 기둥
-            b.set(x + 5, ycur + 1, z, 'stone_brick_wall'); b.set(x + 5, ycur + 2, z, 'stone_brick_wall'); b.set(x + 5, ycur + 3, z, lantern(False))
     for x in range(IX - 122, IX - 104):                # 나루(얼음 위 돌 부두)
         for z in range(IZ + 116, IZ + 124):
             b.set(x, 0, z, 'stone_bricks' if (x + z) % 3 else 'polished_andesite')
     # 섬 둘레 쓰러진 기둥·잔해·열주 길 흔적
     for _ in range(14):
         x, z = rng.randint(IX - 90, IX + 90), rng.randint(IZ - 90, IZ + 90)
-        if (x, z) in HM:
+        if (x, z) in HM and (x, z) not in PH and (x, z) not in inpad:
             fallen_column(b, x, z, HM[(x, z)] + 1, rng.randint(5, 12), rng.choice(['x', 'z']))
     for _ in range(500):
         x, z = rng.randint(-LR, LR), rng.randint(-LR, LR)
-        if (x, z) in HM:
+        if (x, z) in HM and (x, z) not in PH:
             y = HM[(x, z)] + 1
             if (x, y, z) not in b.b:
                 b.set(x, y, z, rng.choice(RUBBLE))
     # 얇은 눈·고드름
     for (x, y, z), s in list(b.b.items()):
-        if name_of(s) in FULL and (x, y + 1, z) not in b.b and y >= 0 and nz(b, x, z, 12, 10) > -0.05:
+        if name_of(s) in FULL and (x, y + 1, z) not in b.b and y >= 0 and nz(b, x, z, 12, 10) > -0.05 and not ((x, z) in PH and y == HM[(x, z)]):
             b.set(x, y + 1, z, st('snow', layers=rng.choice([1, 1, 2])))
     under = [(x, y, z) for (x, y, z), s in b.b.items() if name_of(s) in FULL and y >= 6 and (x, y - 1, z) not in b.b]
     for _ in range(600):
