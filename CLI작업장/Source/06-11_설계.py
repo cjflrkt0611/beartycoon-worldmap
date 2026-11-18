@@ -35,13 +35,13 @@ LOCKBASE = nd.binary_dilation(road, iterations=3) | nd.binary_dilation(L['art'],
 lavaD = nd.distance_transform_edt(~lava)
 REP = dict(온천=[], 호수={}, 출구=[])
 
-def carve_pool(win, mask, S, kind_pool, kind_rim, depth_max, rim_w=3, seed=0):
+def carve_pool(win, mask, S, kind_pool, kind_rim, depth_max, rim_w=3, seed=0, bank_w=0, ramp=None, lockw=None):
     """win=(z0,x0,h,w). mask: 웅덩이 칸. 바닥 = S − 깊이(가장자리 1 → 안쪽 depth_max), 둑 = 둘레 rim_w칸에서 지면이 S보다 낮으면 S로."""
     z0, x0, h, w = win
     sl = (slice(z0, z0+h), slice(x0, x0+w))
     dist = nd.distance_transform_edt(mask)
     nzf = noise_field((h, w), 6, seed)
-    dep = np.clip(1+(depth_max-1)*ss(dist/max(2.0, depth_max*1.6))+0.6*nzf, 1, depth_max).round().astype(np.int32)
+    dep = np.clip(1+(depth_max-1)*ss(dist/(ramp if ramp else max(2.0, depth_max*1.6)))+0.6*nzf, 1, depth_max).round().astype(np.int32)
     gz = g[sl]
     floor = np.minimum(gz, S-dep)
     ng = NG[sl]; ws = WSA[sl]; kd = KIND[sl]
@@ -52,6 +52,22 @@ def carve_pool(win, mask, S, kind_pool, kind_rim, depth_max, rim_w=3, seed=0):
     ng[low] = S; kd[low] = kind_rim
     keep = rim & ~low & (kd == 0)
     kd[keep] = kind_rim; ng[keep] = np.where(ng[keep] > -999, ng[keep], gz[keep])
+    # 둑 바깥 비탈: 둑을 높인 곳 바깥 10칸까지 1:1.3으로 내려가며 둘레 지면과 이음(벽처럼 선 둑 방지)
+    dout0 = nd.distance_transform_edt(~mask)
+    emb = (dout0 > rim_w) & (dout0 <= rim_w+10) & (ws == -999) & (gz < S-1)
+    if lockw is not None: emb &= ~lockw
+    tgt = np.ceil(S-(dout0-rim_w)/1.3).astype(np.int32)
+    cur = np.where(ng > -999, ng, gz)
+    upd = emb & (tgt > cur)
+    ng[upd] = tgt[upd]; kd[upd & (kd == 0)] = kind_rim
+    if bank_w:
+        dout = nd.distance_transform_edt(~mask)
+        bank = (dout > 0) & (dout <= bank_w) & (ws == -999) & (gz > S+1)
+        if lockw is not None: bank &= ~lockw
+        tgt = (S+1+(gz-S-1)*ss(dout/bank_w)**0.8).round().astype(np.int32)
+        cur = np.where(ng > -999, ng, gz)
+        upd = bank & (tgt < cur)
+        ng[upd] = tgt[upd]; kd[upd & (kd == 0)] = kind_rim
     return int(m.sum())
 
 def connect(win, upmask, S_up, downmask, S_dn):
@@ -107,11 +123,11 @@ for si, sp in enumerate(SPR):
         lab, n = nd.label(m);
         if n > 1:
             keep = set(np.unique(lab[m0]).tolist())-{0}; m = np.isin(lab, list(keep))
-        area_new += carve_pool((z0, x0, h, w), m, S, 1, 2, 3, seed=61300+si*10+li)
+        area_new += carve_pool((z0, x0, h, w), m, S, 1, 2, 3, seed=61300+si*10+li, bank_w=5)
         pools.append((m, S))
-    # 새 단: 가장 낮은 단에서 내리막
-    sm = nd.gaussian_filter(gz, 12); gy_, gx_ = np.gradient(sm)
-    m_last, S_last = pools[-1]
+    # 새 단: 가장 높은 단에서 오르막(가장 낮은 단은 이미 바다 높이 근처라 아래로는 못 감)
+    sm = nd.gaussian_filter(gz, 12); gy_, gx_ = np.gradient(sm); gy_, gx_ = -gy_, -gx_
+    m_last, S_last = pools[0]
     cz_, cx_ = [float(v) for v in nd.center_of_mass(m_last)]
     r_last = float(np.sqrt(m_last.sum()/np.pi))
     made = 0
@@ -119,18 +135,16 @@ for si, sp in enumerate(SPR):
         iz, ix = int(round(cz_)), int(round(cx_))
         dz_, dx_ = -gy_[iz, ix], -gx_[iz, ix]; nn = np.hypot(dz_, dx_)+1e-6; dz_, dx_ = dz_/nn, dx_/nn
         ang = rng.uniform(-0.45, 0.45); cdz = dz_*np.cos(ang)-dx_*np.sin(ang); cdx = dz_*np.sin(ang)+dx_*np.cos(ang)
-        area = rng.uniform(550, 1100); r = np.sqrt(area/np.pi)
+        area = rng.uniform(600, 1000); r = np.sqrt(area/np.pi)
         ncz, ncx = cz_+cdz*(r_last+r+3), cx_+cdx*(r_last+r+3)
         if not (r+8 < ncz < h-r-8 and r+8 < ncx < w-r-8): break
         m = blob(h, w, ncz, ncx, r, rng.uniform(1.2, 1.8), rng.uniform(0, np.pi), 61400+si*10+k) & ~lock
         if m.sum() < 200: break
-        drop = int(rng.integers(2, 6))
-        Sn = int(min(S_last-drop, np.median(gz[m])+1))
-        Sn = max(Sn, S_last-8)
-        if Sn <= 62: break
+        rise = int(rng.integers(3, 6))
+        Sn = int(min(S_last+6, max(S_last+rise, np.median(gz[m])-1)))
         if (lavaD[sl][m] < 16).any(): break
-        area_new += carve_pool((z0, x0, h, w), m, Sn, 1, 2, 3, seed=61500+si*10+k)
-        connect((z0, x0, h, w), m_last, S_last, m, Sn)
+        area_new += carve_pool((z0, x0, h, w), m, Sn, 1, 2, 3, seed=61500+si*10+k, bank_w=5)
+        connect((z0, x0, h, w), m, Sn, m_last, S_last)
         pools.append((m, Sn)); made += 1
         m_last, S_last = m, Sn; cz_, cx_ = ncz, ncx; r_last = r
     # 기존 단 사이도 다시 잇기(넓힌 모양 기준)
@@ -143,15 +157,16 @@ z0, x0, h, w = 1250, 3480, 560, 520
 sl = (slice(z0, z0+h), slice(x0, x0+w))
 gz = g[sl].astype(np.float32)
 S = 76
-lock = LOCKBASE[sl] | (water[sl] & (fl[sl] <= 62))
-# 폐허 섬: 인공 상자 + 둘레 14칸 땅
-ruin = np.zeros((h, w), bool); ruin[1515-z0:1580-z0, 3665-x0:3736-x0] = True
-island = nd.binary_dilation(ruin, iterations=14)
+roadd = nd.distance_transform_edt(~road[sl])
+lock = (roadd <= 7+5*(noise_field((h, w), 20, 61610)+1)) | nd.binary_dilation(L['art'][sl] | L['bone'][sl], iterations=6) | (water[sl] & (fl[sl] <= 62))
+# 폐허 섬: 인공 상자 둘레 10–22칸(노이즈) 땅
+ruin = np.zeros((h, w), bool); ruin[1529-z0:1565-z0, 3680-x0:3722-x0] = True
+island = nd.distance_transform_edt(~ruin) <= 16+6*noise_field((h, w), 14, 61620)
 base = np.zeros((h, w), bool)
 for (cz_, cx_, r, ratio, ang, sd) in [(1500, 3730, 120, 1.7, 1.35, 1), (1420, 3770, 80, 1.5, 0.5, 2), (1610, 3700, 90, 1.4, 0.2, 3), (1560, 3800, 70, 1.3, 2.2, 4)]:
     base |= blob(h, w, cz_-z0, cx_-x0, r, ratio, ang, 61600+sd, warp=0.45)
-lake = base & ~lock & ~island & (gz <= S+34)
-lake = nd.binary_opening(lake, iterations=3)
+lake = base & ~lock & ~island & (gz <= S+20)
+lake = nd.binary_opening(lake, iterations=7)
 lab, n = nd.label(lake); sz = np.bincount(lab.ravel()); sz[0] = 0; lake = lab == sz.argmax()
 # 작은 섬 2–3개(둘레 노이즈 덩어리 중 지면 높은 곳)
 isl2 = np.zeros((h, w), bool)
@@ -159,7 +174,7 @@ for (cz_, cx_, r, sd) in [(1430, 3760, 11, 5), (1640, 3735, 9, 6), (1495, 3850, 
     isl2 |= blob(h, w, cz_-z0, cx_-x0, r, 1.4, 0.7*sd, 61700+sd, warp=0.3)
 lake &= ~isl2
 area = int(lake.sum())
-carve_pool((z0, x0, h, w), lake, S, 3, 4, 14, rim_w=4, seed=61800)
+carve_pool((z0, x0, h, w), lake, S, 3, 4, 14, rim_w=4, seed=61800, bank_w=16, ramp=45.0, lockw=lock)
 # 섬 높이(물 위 2–5칸)
 for m in (isl2 & base, ):
     ii = m & (gz < S+2)
