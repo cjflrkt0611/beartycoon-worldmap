@@ -33,6 +33,7 @@ for w in WOODS:
 for c in COLORS:
     real.setdefault(c + '_wall_banner', real.get('red_wall_banner', [['facing']]))
     real.setdefault(c + '_banner', real.get('light_gray_banner', [['rotation']]))
+    real.setdefault(c + '_bed', [['facing', 'occupied', 'part']])
 props2 = os.path.join(OUT, '_속성기준.json')
 json.dump(real, open(props2, 'w', encoding='utf-8'))
 

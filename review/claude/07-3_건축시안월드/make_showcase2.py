@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.join(HERE, '..', '07-2_마을건축'))
 import b31_io as nbt  # noqa: E402
 from schemlib import name_of, props_of, DATA_VERSION  # noqa: E402
 import make as waymake  # noqa: E402  (07-1 경유 구조물)
-import volcano2, steampunk2, lobby, lobby5  # noqa: E402
+import volcano2, steampunk2, lobby, lobby5, lobby6, waystone2  # noqa: E402
 
 SAVES, NAME, LEVEL_TMPL = sys.argv[1], sys.argv[2], sys.argv[3]
 TITLE = sys.argv[4] if len(sys.argv) > 4 else 'W07 건축물 확인용 2차'
@@ -40,13 +40,13 @@ def norm(b):
 
 
 GROUPS = [
-    ('경유 구조물', [(k, t, f) for k, t, f in waymake.DESIGNS]),
+    ('경유 구조물', [(k, t, f) for k, t, f in waymake.DESIGNS] + list(waystone2.DESIGNS)),
     ('화산 폐마을', volcano2.DESIGNS),
     ('스팀펑크', [d for d in steampunk2.DESIGNS if d[0] != 'sp_p11_base']),
     ('부유 기지', [d for d in steampunk2.DESIGNS if d[0] == 'sp_p11_base']),
     ('로비 모양 건물', [d for d in lobby5.DESIGNS if d[0] not in ('lob5_town', 'lob5_ranch')]),
-    ('로비 시가지 5차', [d for d in lobby5.DESIGNS if d[0] == 'lob5_town']),
-    ('마굿간·밀밭', [d for d in lobby5.DESIGNS if d[0] == 'lob5_ranch'])
+    ('로비 시가지 6차', [d for d in lobby6.DESIGNS if d[0] == 'lob6_town']),
+    ('마굿간·밀밭·진입로', [d for d in lobby6.DESIGNS if d[0] != 'lob6_town']),
 ]
 
 # ---------------- 배치: 묶음마다 동서 한 줄, 묶음 사이 남북 간격 ----------------
