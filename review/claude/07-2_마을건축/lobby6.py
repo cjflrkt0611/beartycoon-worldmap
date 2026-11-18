@@ -40,12 +40,13 @@ def filler(rng, seed, small=False):
     return finish(b, I)
 
 
-def town6(seed=600, HALF=128):
+def town6(seed=600, HALF=128, gaps=(1, 1, 1, 2), copies=2, fill_max=None, bridge_max=26, greens=0,
+          title='로비 시가지 6차'):
     """로비 시가지 6차(257×257): 분수 광장에서 동서남북 사거리 큰길(폭 7). 모든 건물 정문이 가장 가까운 큰길·광장 쪽.
     큰길 밖은 큰 모양 건물이 1–3칸 틈만 두고 얽혀 좁은 골목이 되고, 큰길에서 먼 곳에 숨은 공터 8곳(우물·나무·돌기둥),
     골목 위에는 건물 2층끼리 잇는 나무 다리(벽에 드나드는 구멍)."""
     rng = _random.Random(seed)
-    D_ = Build('로비 시가지 6차', seed)
+    D_ = Build(title, seed)
     RP = 30
     ave = set()
     for x in range(-HALF - 6, HALF + 7):
@@ -114,17 +115,20 @@ def town6(seed=600, HALF=128):
         miss = [s_ for s_ in named if s_[0] in required and not counts.get(s_[0])]
         c = [(s_[0], s_[2]) for s_ in miss]
         c += [(s_[0], s_[2]) for s_ in rng.sample(named, len(named)) if not counts.get(s_[0])]
-        c += [(s_[0], s_[2]) for s_ in rng.sample(named, len(named)) if counts.get(s_[0], 0) == 1]
+        if copies >= 2:
+            c += [(s_[0], s_[2]) for s_ in rng.sample(named, len(named)) if counts.get(s_[0], 0) == 1]
         return c
 
     def cands_fill():
+        if fill_max is not None and counts.get('틈 채움 모양 집', 0) >= fill_max:
+            return []
         return [('fill%d' % i, None) for i in rng.sample(range(len(fills)), len(fills))]
     # 1차: 모양 건물 20종(필수 5종 먼저, 각 2채까지) → 2차: 남은 틈을 모양 집으로
     for cand_fn in (cands_named, cands_fill):
       for (px, pz) in pts:
         if (px, pz) in occ:
             continue
-        g = 1 if rng.random() < 0.7 else 2
+        g = rng.choice(gaps)
         cand = cand_fn()
         if not cand:
             break
@@ -161,7 +165,7 @@ def town6(seed=600, HALF=128):
              and abs(c[0]) <= HALF and abs(c[1]) <= HALF]
     rng.shuffle(alley)
     for (x, z) in alley:
-        if len(bridges) >= 26:
+        if len(bridges) >= bridge_max:
             break
         for (dx, dz) in ((1, 0), (0, 1)):
             # 양쪽 벽까지 거리
@@ -196,6 +200,17 @@ def town6(seed=600, HALF=128):
             D_.b[(mid[0], 3, mid[1])] = lantern(True)
             bridges.append((x, z))
             break
+    # 빈 터 나무·꽃밭(느슨한 시가지)
+    for _ in range(greens):
+        x, z = rng.randint(-HALF + 6, HALF - 6), rng.randint(-HALF + 6, HALF - 6)
+        area = [(x + dx, z + dz) for dx in range(-4, 5) for dz in range(-4, 5)]
+        if math.hypot(x, z) > HALF - 4 or any(c in occ or c in ave for c in area) or any((c[0], 0, c[1]) in D_.b for c in area):
+            continue
+        if rng.random() < 0.55:
+            _tree(D_, x, z, rng)
+        else:
+            _garden(D_, x - 3, z - 2, x + 3, z + 2, rng)
+        occ.update(area)
     # 숨은 공터 꾸미기
     for (x, z, r) in yards:
         for (a, c) in disk(x, z, r):
@@ -610,8 +625,18 @@ def entry_tower(seed=641):
     return b
 
 
+
+def town7(seed=700, HALF=128):
+    """로비 시가지 7차(257×257): 5차처럼 큰 모양 건물 위주(약 30채)로 느슨하게, 길은 6차의 분수 사거리.
+    큰길(동서남북, 폭 7) 가까운 자리부터 채워 정문이 큰길을 보고, 건물 사이는 3–5칸 틈이라 골목이 느슨하게 생긴다.
+    남는 땅은 나무·꽃밭·숨은 공터(8)로, 골목 위 2층 다리는 좁은 곳에만 몇 개."""
+    return town6(seed=seed, HALF=HALF, gaps=(3, 3, 4, 5), copies=1, fill_max=12, bridge_max=8, greens=160,
+                 title='로비 시가지 7차')
+
+
 DESIGNS = [
     ('lob6_town', '로비 시가지 6차(분수 사거리·좁은 골목·숨은 공터)', town6),
+    ('lob7_town', '로비 시가지 7차(5차 건물 수 + 사거리·느슨한 골목)', town7),
     ('lob6_stable', '마굿간(젤다 마굿간 모티브)', stable_zelda),
     ('lob6_terraced_wheat', '계단식 밀밭 시안', terraced_wheat),
     ('lob6_entry_windmill', '로비 진입로 풍차', entry_windmill),
