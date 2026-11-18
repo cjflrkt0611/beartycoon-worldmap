@@ -23,7 +23,8 @@ schemlib.COL.update({
     'brewing_stand': (200, 180, 60), 'smoker': (90, 80, 70), 'blast_furnace': (90, 90, 96), 'furnace': (110, 110, 110),
     'amethyst_cluster': (170, 120, 220), 'water_cauldron': (60, 100, 200), 'lectern': (150, 110, 70),
     'decorated_pot': (170, 100, 70), 'yellow_wool': (240, 200, 60), 'red_wool': (170, 40, 40), 'blue_wool': (60, 70, 170),
-    'green_wool': (80, 110, 40), 'white_wool': (234, 236, 236), 'cyan_wool': (40, 140, 150), 'hay_block': (200, 170, 50),
+    'green_wool': (80, 110, 40), 'poppy': (200, 40, 40), 'dandelion': (240, 220, 60), 'cornflower': (80, 110, 220), 'oxeye_daisy': (236, 236, 220),
+    'azure_bluet': (210, 220, 236), 'short_grass': (90, 140, 60), 'spruce_fence_gate': (100, 74, 42), 'oak_leaves': (60, 110, 40), 'white_wool': (234, 236, 236), 'cyan_wool': (40, 140, 150), 'hay_block': (200, 170, 50),
 })
 
 NESW = ['north', 'east', 'south', 'west']

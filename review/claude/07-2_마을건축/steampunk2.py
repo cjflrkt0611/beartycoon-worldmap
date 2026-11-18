@@ -892,9 +892,121 @@ def p21_arcade(seed=121):
     return done(b, 11, Z1)
 
 
+def command_tower(b):
+    """부유 기지 지휘탑(3차, 높이 약 85 = 1차 탑의 2배): 4단으로 좁아지는 탑.
+    1단 벽돌 15×15(4층, 네 문) + 네 모서리 둥근 망루(구리 원뿔 지붕) → 발코니 → 2단 11×11(네 면 큰 톱니 시계)
+    → 망루에서 2단으로 기대는 구리 버팀대 → 3단 9×9 유리 커튼월 → 전망대(난간·유리방) → 구리 돔 → 등탑·안테나 돛대.
+    가운데 기둥에 꼭대기까지 사다리."""
+    # 1단
+    T1 = 7
+    walls(b, -T1, -T1, T1, T1, 1, 22, BR, corner=TRIM)
+    for y in (6, 12, 18):
+        band(b, -T1, -T1, T1, T1, y, CU); fill(b, -T1 + 1, y, -T1 + 1, T1 - 1, y, T1 - 1, WOOD)
+    for x in (-3, 3):
+        for y in range(1, 23):
+            for z in (-T1, T1):
+                b.set(x, y, z, TRIM)
+            b.set(-T1 if x < 0 else T1, y, x, TRIM)
+    for y in (2, 8, 14, 20):
+        windows(b, -T1, -T1, T1, T1, y, 2, pane=PANE, h=2)
+    for (x0, z0) in ((0, T1), (0, -T1), (T1, 0), (-T1, 0)):
+        if x0 == 0:
+            clear(b, -1, 1, z0, 1, 4, z0)
+        else:
+            clear(b, x0, 1, -1, x0, 4, 1)
+    gear(b, 0, 9, T1 + 1, 2); gear(b, 0, 9, -T1 - 1, 2)
+    # 모서리 망루
+    for sx in (-1, 1):
+        for sz in (-1, 1):
+            cx, cz = sx * T1, sz * T1
+            for y in range(1, 29):
+                cylinder(b, cx, cz, 2, y, y, CU if y % 7 == 0 else BR, hollow=False)
+            for y in (6, 13, 20, 26):
+                b.set(cx + 2 * sx, y, cz, PANE); b.set(cx, y, cz + 2 * sz, PANE)
+            for k, r in enumerate((3, 2, 2, 1)):
+                for (x, z) in ring(cx, cz, r):
+                    b.set(x, 29 + k, z, 'waxed_exposed_cut_copper')
+            b.set(cx, 29, cz, 'waxed_copper_block'); b.set(cx, 30, cz, 'waxed_copper_block'); b.set(cx, 31, cz, 'waxed_copper_block')
+            b.set(cx, 32, cz, 'waxed_copper_block'); b.set(cx, 33, cz, rod())
+            # 2단으로 기대는 버팀대
+            for k in range(0, 4):
+                for dy in (0, 1):
+                    b.set(cx - sx * (k + 1), 23 + 3 * k + dy, cz - sz * (k + 1), 'waxed_copper_block')
+                b.set(cx - sx * (k + 1), 25 + 3 * k, cz - sz * (k + 1), 'waxed_copper_block')
+    # 1단 위 발코니
+    fill(b, -T1 - 1, 23, -T1 - 1, T1 + 1, 23, T1 + 1, 'waxed_cut_copper')
+    for x in range(-T1 - 1, T1 + 2):
+        for z in range(-T1 - 1, T1 + 2):
+            if (x in (-T1 - 1, T1 + 1) or z in (-T1 - 1, T1 + 1)) and (x, 24, z) not in b.b:
+                b.set(x, 24, z, CBARS)
+    # 2단
+    T2 = 5
+    walls(b, -T2, -T2, T2, T2, 24, 44, BR, corner='waxed_copper_block')
+    for y in (29, 34, 39):
+        band(b, -T2, -T2, T2, T2, y, TRIM); fill(b, -T2 + 1, y, -T2 + 1, T2 - 1, y, T2 - 1, WOOD)
+    for y in (25, 30, 40):
+        windows(b, -T2, -T2, T2, T2, y, 2, pane=PANE, h=3)
+    for (P, c) in (('z', T2 + 1), ('z', -T2 - 1), ('x', T2 + 1), ('x', -T2 - 1)):
+        gear(b, 0, 35, c, 3, plane=P)
+        b.set(*((0, 36, c) if P == 'z' else (c, 36, 0)), 'polished_blackstone')
+        b.set(*((1, 35, c) if P == 'z' else (c, 35, 1)), 'polished_blackstone')
+    fill(b, -T2 - 1, 45, -T2 - 1, T2 + 1, 45, T2 + 1, TRIM)
+    # 3단 유리 커튼월
+    T3 = 4
+    for y in range(46, 58):
+        for x in range(-T3, T3 + 1):
+            for z in range(-T3, T3 + 1):
+                if x in (-T3, T3) or z in (-T3, T3):
+                    edge = abs(x) == T3 and abs(z) == T3
+                    b.set(x, y, z, 'waxed_copper_block' if edge or y % 4 == 1 else (TRIM if (x + z) % 4 == 0 else PANE))
+    for y in (49, 53):
+        fill(b, -T3 + 1, y, -T3 + 1, T3 - 1, y, T3 - 1, WOOD)
+    # 전망대
+    fill(b, -7, 58, -7, 7, 58, 7, 'waxed_cut_copper')
+    for x in range(-7, 8):
+        for z in range(-7, 8):
+            if x in (-7, 7) or z in (-7, 7):
+                b.set(x, 59, z, CBARS)
+    for y in range(59, 63):
+        for x in range(-5, 6):
+            for z in range(-5, 6):
+                if x in (-5, 5) or z in (-5, 5):
+                    b.set(x, y, z, PANE if (abs(x), abs(z)) != (5, 5) else 'waxed_copper_block')
+    for (x, z) in ((7, 7), (-7, 7), (7, -7), (-7, -7)):
+        b.set(x, 59, z, 'waxed_copper_block'); b.set(x, 60, z, BULB)
+    fill(b, -5, 63, -5, 5, 63, 5, TRIM)
+    # 돔 + 등탑 + 돛대
+    dome(b, 0, 63, 0, 5, CU2)
+    for y in range(69, 72):
+        for (x, z) in ring(0, 0, 1):
+            b.set(x, y, z, PANE)
+        b.set(0, y, 0, 'sea_lantern')
+    for (x, z) in disk(0, 0, 2):
+        b.set(x, 72, z, 'waxed_cut_copper')
+    for y in range(73, 86):
+        b.set(0, y, 0, 'waxed_copper_block' if y % 4 else 'waxed_chiseled_copper')
+    for yy in (76, 80):
+        for (x, z) in ring(0, 0, 2):
+            b.set(x, yy, z, 'waxed_copper_grate')
+        for (x, z) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            b.set(x, yy, z, 'waxed_cut_copper')
+        for (x, z) in ((2, 0), (-2, 0)):
+            b.set(x, yy - 1, z, cchain()); b.set(x, yy - 2, z, BULB)
+    b.set(0, 86, 0, rod())
+    # 가운데 기둥 + 사다리(꼭대기 돔 밑까지)
+    for y in range(1, 63):
+        b.set(0, y, 0, TRIM)
+        b.set(0, y, 1, st('ladder', facing='south', waterlogged=False))
+    # 바깥 관(동·서 면을 타고 오름)
+    pipe(b, [(T1 + 1, 1, 4), (T1 + 1, 22, 4)], thick='waxed_exposed_copper')
+    pipe(b, [(-T1 - 1, 1, -4), (-T1 - 1, 22, -4)], thick='waxed_exposed_copper')
+    pipe(b, [(T2 + 1, 24, 3), (T2 + 1, 44, 3)])
+    pipe(b, [(-T2 - 1, 24, -3), (-T2 - 1, 44, -3)])
+
+
 def p11_base(seed=111):
     """네 섬 가운데 부유 기지(1차의 2배): 팔각 갑판(반지름 36, 구리 테·난간), 아래 선체 4칸, 둘레 부표 12,
-    가운데 지휘탑(5층·전망층·시계 톱니), 북동 발전 구역(굴뚝 2·탱크 4), 남서 착륙장 둘, 북서 창고 둘,
+    가운데 지휘탑(높이 약 85, 4단·모서리 망루·시계 4면·돔·돛대), 북동 발전 구역(굴뚝 2·탱크 4), 남서 착륙장 둘, 북서 창고 둘,
     남동 크레인 둘, 네 방향 부두(섬 쪽, 길이 18), 갑판 등 기둥."""
     b = Build('부유 기지', seed)
     R = 36
@@ -933,32 +1045,7 @@ def p11_base(seed=111):
             for k in (R - 1, R):
                 x = dx * k + (w if dx == 0 else 0); z = dz * k + (w if dz == 0 else 0)
                 b.set(x, 1, z, None)
-    # 지휘탑
-    T = 7
-    walls(b, -T, -T, T, T, 1, 20, BR, corner=TRIM)
-    for y in (5, 10, 15):
-        band(b, -T, -T, T, T, y, CU); fill(b, -T + 1, y, -T + 1, T - 1, y, T - 1, WOOD)
-    for (x0, z0) in ((0, T), (0, -T), (T, 0), (-T, 0)):
-        clear(b, x0, 1, z0, x0, 3, z0)
-    for y in (2, 7, 12, 17):
-        windows(b, -T, -T, T, T, y, 3, pane=PANE, h=2)
-    for y in range(1, 21):
-        b.set(-T + 1, y, -T + 2, st('ladder', facing='east', waterlogged=False))
-    fill(b, -T - 2, 21, -T - 2, T + 2, 21, T + 2, 'waxed_cut_copper')
-    for y in range(22, 26):
-        for x in range(-5, 6):
-            for z in range(-5, 6):
-                if x in (-5, 5) or z in (-5, 5):
-                    b.set(x, y, z, PANE if (abs(x), abs(z)) != (5, 5) else 'waxed_copper_block')
-    for x in range(-T - 2, T + 3):
-        for z in range(-T - 2, T + 3):
-            if x in (-T - 2, T + 2) or z in (-T - 2, T + 2):
-                b.set(x, 22, z, CBARS)
-    hip(b, -5, -5, 5, 5, 26, CU, corner='waxed_copper_block', over=1)
-    gear(b, 0, 13, T + 1, 3)
-    for y in range(32, 40):
-        b.set(0, y, 0, 'waxed_copper_block' if y < 39 else 'waxed_chiseled_copper')
-    b.set(0, 40, 0, rod())
+    command_tower(b)
     # 발전 구역(북동)
     stack(b, 20, -18, 3, 1, 34)
     stack(b, 26, -11, 3, 1, 30)
@@ -966,7 +1053,7 @@ def p11_base(seed=111):
         tank(b, cx, cz, 3, 1, 8)
     pipe(b, [(15, 6, -22), (17, 6, -22), (17, 6, -18)], thick='waxed_copper_block')
     pipe(b, [(28, 5, -16), (28, 5, -14), (26, 5, -14)], thick='waxed_copper_block')
-    pipe(b, [(17, 9, -18), (T + 1, 9, -18), (T + 1, 9, -T - 1)])
+    pipe(b, [(17, 9, -18), (9, 9, -18), (9, 9, -10)])
     walls(b, 10, -16, 18, -10, 1, 6, BR, corner=TRIM)
     hip(b, 10, -16, 18, -10, 7, ROOF, corner='polished_deepslate', over=1)
     # 착륙장 둘(남서)

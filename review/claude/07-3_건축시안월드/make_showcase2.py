@@ -18,6 +18,7 @@ import make as waymake  # noqa: E402  (07-1 경유 구조물)
 import volcano2, steampunk2, lobby  # noqa: E402
 
 SAVES, NAME, LEVEL_TMPL = sys.argv[1], sys.argv[2], sys.argv[3]
+TITLE = sys.argv[4] if len(sys.argv) > 4 else 'W07 건축물 확인용 2차'
 W = os.path.join(SAVES, NAME)
 if os.path.exists(W):
     raise SystemExit(f'이미 있음: {W} (덮어쓰지 않음)')
@@ -43,8 +44,8 @@ GROUPS = [
     ('화산 폐마을', volcano2.DESIGNS),
     ('스팀펑크', [d for d in steampunk2.DESIGNS if d[0] != 'sp_p11_base']),
     ('부유 기지', [d for d in steampunk2.DESIGNS if d[0] == 'sp_p11_base']),
-    ('로비마을', [d for d in lobby.DESIGNS if d[0] != 'lob_district']),
-    ('로비 골목 구역', [d for d in lobby.DESIGNS if d[0] == 'lob_district']),
+    ('로비마을', [d for d in lobby.DESIGNS if d[0] != 'lob_town']),
+    ('로비 시가지 샘플', [d for d in lobby.DESIGNS if d[0] == 'lob_town']),
 ]
 
 # ---------------- 배치: 묶음마다 동서 한 줄, 묶음 사이 남북 간격 ----------------
@@ -74,7 +75,7 @@ for it in items:
 os.makedirs(os.path.join(W, 'data', 'minecraft'))
 n, r = nbt.parse(gzip.decompress(open(LEVEL_TMPL, 'rb').read()))
 d = r['Data'][1]
-d['LevelName'] = (8, 'W07 건축물 확인용 2차')
+d['LevelName'] = (8, TITLE)
 d['DataPacks'] = (10, {'Enabled': (9, (8, ['vanilla', f'file/{NS}'])), 'Disabled': (9, (8, []))})
 d['GameType'] = I(1); d['allowCommands'] = B(1)
 d['DayTime'] = L(6000)
@@ -220,8 +221,8 @@ clr = []
 for xa in range(minx, maxx + 1, 32):
     for za in range(minz, maxz + 1, 32):
         xb, zb = min(xa + 31, maxx), min(za + 31, maxz)
-        for ya in range(GY - 3, GY + 64, 16):
-            clr.append(f'fill {xa} {ya} {za} {xb} {min(ya + 15, GY + 63)} {zb} air')
+        for ya in range(GY - 3, GY + 96, 16):
+            clr.append(f'fill {xa} {ya} {za} {xb} {min(ya + 15, GY + 95)} {zb} air')
         clr.append(f'fill {xa} {GY - 3} {za} {xb} {GY - 3} {zb} stone')
         clr.append(f'fill {xa} {GY - 2} {za} {xb} {GY - 2} {zb} dirt')
         clr.append(f'fill {xa} {GY - 1} {za} {xb} {GY - 1} {zb} grass_block')
@@ -231,6 +232,6 @@ fn('rebuild2', [*clr, 'scoreboard players set #built bt_show 0', f'schedule func
 summary = [dict(묶음=it['group'], 이름=it['key'], 제목=it['title'], 원점=[it['ox'], GY, it['oz']],
                 크기=[it['mx'][i] - it['mn'][i] + 1 for i in range(3)], 순간이동=tps[it['key']][:3]) for it in items]
 json.dump(dict(세이브=W, 범위=[minx, minz, maxx, maxz], 강제불러오기명령=len(fl_add), 구조물=summary),
-          open(os.path.join(HERE, '확인맵_배치_2차.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          open(os.path.join(HERE, f'확인맵_배치_{NAME.split("_")[-1]}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('구조물', len(items), '범위', (minx, minz, maxx, maxz), '강제불러오기', len(fl_add), '청크',
       ((maxx - minx) // 16 + 1) * ((maxz - minz) // 16 + 1))
