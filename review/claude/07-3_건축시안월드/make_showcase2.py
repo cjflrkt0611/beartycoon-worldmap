@@ -44,8 +44,8 @@ GROUPS = [
     ('화산 폐마을', volcano2.DESIGNS),
     ('스팀펑크', [d for d in steampunk2.DESIGNS if d[0] != 'sp_p11_base']),
     ('부유 기지', [d for d in steampunk2.DESIGNS if d[0] == 'sp_p11_base']),
-    ('로비 모양 건물', [d for d in lobby5.DESIGNS if d[0] not in ('lob5_town', 'lob5_ranch')]),
-    ('로비 시가지 7차', [d for d in lobby6.DESIGNS if d[0] == 'lob7_town']),
+    ('로비 모양 건물', [d for d in lobby5.DESIGNS if d[0].startswith('lob5_s') and d[0][6:7].isdigit()]),
+    ('로비 시가지(5차 확정)', [d for d in lobby5.DESIGNS if d[0] == 'lob5_town']),
     ('마굿간·밀밭·진입로', [d for d in lobby6.DESIGNS if d[0] not in ('lob6_town', 'lob7_town')]),
 ]
 

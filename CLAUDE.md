@@ -22,6 +22,7 @@
 - 게임 확인용 복사본은 `%APPDATA%\.minecraft\saves\BearTycoon_W07_03-1B_검토`(기존 saves 폴더는 건드리지 않음).
 
 ## 폴더 규칙
+- **시안 버전 정리(11/18 사용자)**: 시안 그림·확인용 세계·WorldEdit 설계도의 새 버전을 만들면 **직전 버전만 남기고 그 이전은 지운다**(확정본·사용자 원본 세이브·보호 목록은 지우지 않음, 코드·문서는 git). 지운 것은 보고에 적는다.
 - 원본은 **루트 제자리**에 둔다(`input/`으로 옮기지 않음: CLI 규칙·반영 스크립트·설정이 이 경로를 씀). 보호 목록 `.claude/protected.txt`.
 - 하네스 표준 폴더(`input/ work/ output/ handoff/ review/ prompts/ docs/`)는 새로 받는 자료·이 세션의 검토 보고·다른 AI용 프롬프트에 쓴다.
   - 다른 AI(GPT 등)용 프롬프트 → `prompts/gpt/`, 이 세션의 검토 보고 → `review/claude/`, 인계본 → `handoff/`
