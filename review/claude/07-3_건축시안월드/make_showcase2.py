@@ -16,7 +16,7 @@ import b31_io as nbt  # noqa: E402
 from schemlib import name_of, props_of, DATA_VERSION  # noqa: E402
 import make as waymake  # noqa: E402  (07-1 경유 구조물)
 import volcano2, steampunk2, lobby, lobby5, lobby6, waystone2  # noqa: E402
-import wind2, desert2, desert_pyr, lobby_entry2, wind_original  # noqa: E402
+import wind2, desert2, desert_pyr, lobby_entry2, wind_original, ruins3  # noqa: E402
 
 SAVES, NAME, LEVEL_TMPL = sys.argv[1], sys.argv[2], sys.argv[3]
 TITLE = sys.argv[4] if len(sys.argv) > 4 else 'W07 건축물 확인용 2차'
@@ -56,6 +56,8 @@ WIND_DESERT = [
     ('사막 오아시스 마을', [d for d in desert2.DESIGNS if d[0].startswith('des_d')]),
     ('도적 캠프', [d for d in desert2.DESIGNS if d[0].startswith('des_c')]),
     ('피라미드·오아시스 호수', list(desert_pyr.DESIGNS)),
+    ('성터·버려진 성', [d for d in ruins3.DESIGNS if d[0].startswith('ruin_')]),
+    ('몬스터 야영지', [d for d in ruins3.DESIGNS if d[0].startswith('camp_')]),
 ]
 if SET == '통합':   # 진입로 풍차·망루는 2배판으로 바꿔 넣음
     GROUPS = [(g, [d for d in ds if d[0] not in ('lob6_entry_windmill', 'lob6_entry_tower')]) for g, ds in GROUPS]
