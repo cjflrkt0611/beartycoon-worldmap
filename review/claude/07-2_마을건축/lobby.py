@@ -60,7 +60,7 @@ def roof(b, x0, z0, x1, z1, y, mat, axis='z', ends=1, eaves=0, gable_mat=None):
 
 # ---------------- 기본 집 ----------------
 def townhouse(name, seed, W, D, floors=(5, 4, 4), style=0, jetty=1, ground='planks', roof_axis='z', door_x=None,
-              shop=None, win_every=3, chim=True, back_door=True):
+              shop=None, win_every=3, chim=True, back_door=True, jmax=2, deco=True):
     """붙여 짓는 목조 집. 반환 (b, info). b는 아직 원점 이동 전(땅 x 0..W-1, z 0..D-1, 앞 z=D-1)."""
     b = Build(name, seed)
     frame, plaster, planks, rmat = STYLES[(style + STYLE_SHIFT) % len(STYLES)]
@@ -68,7 +68,7 @@ def townhouse(name, seed, W, D, floors=(5, 4, 4), style=0, jetty=1, ground='plan
     ys, z1s = [], []
     y = 0
     for i, h in enumerate(floors):
-        e = min(i, 2) * jetty
+        e = min(i, jmax) * jetty
         z1 = D - 1 + e
         ys.append(y); z1s.append(z1)
         if i == 0:
@@ -80,7 +80,7 @@ def townhouse(name, seed, W, D, floors=(5, 4, 4), style=0, jetty=1, ground='plan
         else:
             frame_walls(b, 0, 0, W - 1, z1, y, y + h - 1, frame, plaster, every=3, sill=False)
             # 내민 층 받침: 아래층 앞벽 위 들보 끝 + 까치발
-            if e > (min(i - 1, 2) * jetty):
+            if e > (min(i - 1, jmax) * jetty):
                 for x in range(0, W):
                     b.set(x, y - 1, z1, log(frame, 'z'))
                 for x in range(0, W, 3):
@@ -115,7 +115,7 @@ def townhouse(name, seed, W, D, floors=(5, 4, 4), style=0, jetty=1, ground='plan
                 continue
             if (x, wy, z1) in b.b and name_of(b.b[(x, wy, z1)]).endswith('_log'):
                 pass
-            win(b, x, wy, z1, 'south', h=wh, shutter='spruce' if i else None, box=('spruce' if i else None))
+            win(b, x, wy, z1, 'south', h=wh, shutter='spruce' if (i and deco) else None, box=('spruce' if (i and deco) else None))
             if (x, wy, 0) in b.b and not (back_door and abs(x - max(1, W // 2 - 1)) <= 1 and i == 0):
                 win(b, x, wy, 0, 'north', h=wh)
     # 지붕
@@ -894,6 +894,432 @@ def town(seed=250, HALF=94):
     D_.placed = placed
     return D_
 
+
+# ================= 미로형 시가지(4차) =================
+PARAM_FUNCS = ['집', '가게 집', '공방 집']
+
+
+def p_house(rng, W, D, zone, allow, seed):
+    """치수에 맞춰 짓는 목조 집(매번 다른 모양). allow = 앞으로 튀어나와도 되는 칸 수(골목 폭에 맞춤)."""
+    global STYLE_SHIFT
+    nfl = rng.choice(((3, 4, 4), (3, 3, 4), (2, 2, 3), (1, 2, 2))[zone])
+    floors = (5,) + (4,) * (nfl - 1)
+    style = rng.randint(0, 5)
+    jetty = 1 if allow >= 2 else 0
+    jmax = 2 if allow >= 3 else 1
+    deco = allow >= 1 + jetty * min(nfl - 1, jmax)
+    shop = None
+    if allow >= 1 and W >= 8 and rng.random() < (0.45, 0.3, 0.15)[zone]:
+        sx = rng.randint(1, max(1, W - 6))
+        shop = (sx, sx + rng.randint(2, 3))
+    roof_axis = rng.choice(['z', 'x', 'z'])
+    door_x = rng.randint(1, W - 2)
+    if shop and shop[0] - 1 <= door_x <= shop[1] + 1:
+        door_x = W - 2 if shop[0] > 2 else W - 2
+    STYLE_SHIFT = 0
+    b, I = townhouse(rng.choice(PARAM_FUNCS), seed, W, D, floors=floors, style=style, jetty=jetty, jmax=jmax, deco=deco,
+                     roof_axis=roof_axis, door_x=door_x, shop=shop, win_every=rng.choice((3, 3, 4)),
+                     ground=rng.choice(['planks', 'planks', 'stone']), chim=rng.random() < 0.7)
+    # 쓰임새 소품
+    kind = rng.random()
+    if kind < 0.15:
+        b.set(2, 0, 3, st('anvil', facing='east')); b.set(3, 0, 3, 'smithing_table')
+    elif kind < 0.3:
+        cook_spot(b, W - 3, 0, 2)
+    elif kind < 0.4:
+        b.set(2, 0, 3, 'loom[facing=south]'); b.set(3, 0, 3, 'red_wool')
+    elif kind < 0.5:
+        b.set(W - 3, 0, 3, 'bookshelf'); b.set(W - 4, 0, 3, 'lectern[facing=south,has_book=false,powered=false]')
+    if shop and allow >= 2:
+        hang_sign(b, shop[1] + 1 if shop[1] + 1 < W - 1 else shop[0], 4, D - 1, 'south')
+    # 지붕창(처마가 길 쪽일 때)
+    if roof_axis == 'x' and W >= 8 and rng.random() < 0.6:
+        zt = I['z1s'][-1]
+        x0 = rng.randint(2, W - 5)
+        for x in (x0, x0 + 2):
+            for y in (I['top'] + 1, I['top'] + 2):
+                b.set(x, y, zt, log(I['frame']))
+        b.set(x0 + 1, I['top'] + 1, zt, 'glass_pane'); b.set(x0 + 1, I['top'] + 2, zt, 'glass_pane')
+        for x in range(x0, x0 + 3):
+            b.set(x, I['top'] + 3, zt, slab(I['rmat']))
+    return fin(b, I)
+
+
+def chapel(seed=260):
+    """작은 예배당: 돌 신랑(폭 11·길이 19), 앞 종탑(뾰족 지붕), 뾰족 창, 안 의자 줄과 제단."""
+    b = Build('로비 예배당', seed)
+    W, D = 11, 19
+    foundation(b, 0, 0, W - 1, D - 1, 2, STONE, 'stone_bricks')
+    walls(b, 0, 0, W - 1, D - 1, 0, 8, {'stone_bricks': 4, 'cobblestone': 1, 'mossy_stone_bricks': 1}, corner='polished_andesite')
+    for z in range(3, D - 3, 4):
+        for x in (0, W - 1):
+            for y in range(2, 7):
+                b.set(x, y, z, 'glass_pane')
+    roof(b, 0, 0, W - 1, D - 1, 9, 'dark_oak', 'z', ends=1, eaves=0, gable_mat='stone_bricks')
+    for z in range(6, D - 4, 2):
+        for x in list(range(1, 4)) + list(range(6, 9)):
+            b.set(x, 0, z, stairs('spruce', 'north'))
+    fill(b, 3, 0, 2, 7, 0, 3, 'polished_andesite'); b.set(5, 1, 2, candle(4)); b.set(5, 1, 3, candle(3))
+    # 앞 종탑
+    for y in range(0, 20):
+        for (x, z) in ((3, D - 1), (7, D - 1), (3, D - 5), (7, D - 5)):
+            pass
+    walls(b, 3, D - 5, 7, D - 1, 9, 19, 'stone_bricks', corner='polished_andesite')
+    for (x, z) in ((5, D - 1), (5, D - 5), (3, D - 3), (7, D - 3)):
+        b.set(x, 16, z, 'iron_bars'); b.set(x, 17, z, 'iron_bars')
+    b.set(5, 17, D - 3, 'bell[attachment=ceiling,facing=north,powered=false]')
+    fill(b, 3, 18, D - 5, 7, 18, D - 1, 'stone_bricks'); b.set(5, 18, D - 3, 'stone_bricks')
+    y = 20
+    for r in (3, 2, 2, 1, 1, 0):
+        for x in range(5 - r, 6 + r):
+            for z in range(D - 3 - r, D - 2 + r):
+                if r == 0 or x in (5 - r, 5 + r) or z in (D - 3 - r, D - 3 + r):
+                    b.set(x, y, z, 'dark_oak_planks')
+        y += 1
+    b.set(5, y, D - 3, 'lightning_rod[facing=up,powered=false,waterlogged=false]')
+    clear(b, 4, 0, D - 1, 6, 4, D - 1)
+    door(b, 4, 0, D - 1, 'south', 'dark_oak'); door(b, 6, 0, D - 1, 'south', 'dark_oak', hinge='right')
+    b.set(5, 2, D - 1, 'stone_bricks'); b.set(5, 0, D - 1, None); b.set(5, 1, D - 1, None)
+    b.set(5, 3, D - 1, stairs('stone_brick', 'west', 'top')) if False else None
+    b.connect()
+    b.shift(-(W // 2), -D)
+    return b
+
+
+def windmill(seed=261):
+    """풍차: 둥근 돌 몸통(반지름 4, 높이 13) + 원뿔 지붕, 남쪽 면 큰 날개 넷(울타리 뼈대·판자), 옆 곡식 자루."""
+    b = Build('로비 풍차', seed)
+    cx = cz = 0
+    for (x, z) in disk(cx, cz, 4):
+        b.set(x, -2, z, 'cobblestone'); b.set(x, -1, z, 'spruce_planks')
+    for y in range(0, 13):
+        cylinder(b, cx, cz, 4 if y < 6 else 3, y, y, {'cobblestone': 2, 'stone_bricks': 1} if y < 6 else 'white_terracotta')
+    door(b, 0, 0, 4, 'south', 'spruce')
+    for y in (3, 8):
+        b.set(-4 if y < 6 else -3, y, 0, 'glass_pane')
+    yy = 13
+    for r in (4, 3, 2, 1, 0):
+        for (x, z) in (ring(cx, cz, r) if r else [(cx, cz)]):
+            b.set(x, yy, z, 'spruce_planks')
+        yy += 1
+    hub = (0, 10, 4)
+    b.set(0, 10, 4, 'stripped_spruce_log[axis=z]'); b.set(0, 10, 5, 'spruce_log[axis=z]')
+    for (dx, dy) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+        for k in range(1, 9):
+            x, y = dx * k, 10 + dy * k
+            b.set(x, y, 5, 'spruce_fence')
+            if k > 2:
+                ox, oy = (0, 1) if dx else (1, 0)
+                b.set(x + ox, y + oy, 5, 'white_wool' if k % 2 else 'spruce_planks')
+    for (x, z) in ((5, 2), (5, 3), (6, 2)):
+        b.set(x, 0, z, 'hay_block[axis=y]')
+    b.connect()
+    b.shift(0, -5)
+    return b
+
+
+def _field(D_, x0, z0, x1, z1, rng):
+    crop = rng.choice(['wheat[age=7]', 'carrots[age=7]', 'potatoes[age=7]', 'beetroots[age=3]'])
+    for x in range(x0, x1 + 1):
+        for z in range(z0, z1 + 1):
+            if x in (x0, x1) or z in (z0, z1):
+                D_.b[(x, -1, z)] = GRASS
+                D_.b[(x, 0, z)] = 'oak_fence'
+            elif (x - x0) % 5 == 0:
+                D_.b[(x, -1, z)] = WATER
+            else:
+                D_.b[(x, -1, z)] = 'farmland[moisture=7]'
+                D_.b[(x, 0, z)] = crop
+            D_.b[(x, -2, z)] = 'dirt'
+    D_.b[((x0 + x1) // 2, 0, z1)] = st('oak_fence_gate', facing='south', in_wall=False, open=False, powered=False)
+
+
+def _well_square(D_, x0, z0, x1, z1, rng):
+    cx, cz = (x0 + x1) // 2, (z0 + z1) // 2
+    for x in range(x0, x1 + 1):
+        for z in range(z0, z1 + 1):
+            D_.b[(x, -1, z)] = 'polished_andesite' if (x + z) % 5 == 0 else M(D_, PAVE)()
+            D_.b[(x, -2, z)] = 'stone'
+    for (x, z) in ring(cx, cz, 1):
+        D_.b[(x, 0, z)] = 'cobblestone_wall'
+    D_.b[(cx, -1, cz)] = WATER; D_.b[(cx, -2, cz)] = WATER
+    for (x, z) in ((cx - 1, cz - 1), (cx + 1, cz + 1)):
+        D_.b[(x, 1, z)] = 'spruce_fence'; D_.b[(x, 2, z)] = 'spruce_fence'
+    for x in range(cx - 1, cx + 2):
+        D_.b[(x, 3, cz)] = slab('spruce')
+    D_.b[(cx, 2, cz)] = chain()
+    if x1 - x0 > 8:
+        _tree(D_, x0 + 2, z0 + 2, rng)
+    for (x, z) in ((x1 - 1, cz), (cx, z1 - 1)):
+        D_.b[(x, 0, z)] = stairs('spruce', 'north')
+
+
+def _footprint(b):
+    F = [(x, z) for (x, y, z) in b.b if y == -1 and z < 0]
+    xs = [p[0] for p in F]; zs = [p[1] for p in F]
+    front_out = max(z for (x, y, z) in b.b if y >= 0) - max(zs)
+    return min(xs), max(xs), min(zs), max(zs), front_out
+
+
+KFACE = {'s': 0, 'w': 1, 'n': 2, 'e': 3}
+
+
+def _place_rect(D_, b, k, tx0, tz0):
+    F = [rot_xz(x, z, k) for (x, y, z) in b.b if y == -1 and z < 0]
+    mx = min(p[0] for p in F); mz = min(p[1] for p in F)
+    paste(D_, b, tx0 - mx, 0, tz0 - mz, k, replace=True)
+
+
+EXIST = [l1_trade, l2_shop, l3_kitchen, l4_smithy, l5_alchemy, l6_bakery, l7_inn, l8_tavern, l9_tailor, l10_herbalist,
+         l12_passage, l13_row_a, l14_row_b, l15_corner, l16_stairhouse, l17_guard, l18_library, l19_stable]
+
+
+def town_maze(seed=270, HALF=128):
+    """로비 시가지 4차(미로형): 3차의 약 1.7배 넓이(지름 약 257). 가운데 분수 광장·노점 4·종탑은 3차 그대로.
+    - 길: 구역을 들쭉날쭉한 비율로 거듭 나눠 만든 골목망. 나눈 선이 구역마다 어긋나 T자 갈림·꺾인 골목이 생긴다.
+      처음 두 번 나눈 선만 큰길(폭 8), 나머지는 안쪽 골목 2–3, 중간 3–4, 바깥 5.
+    - 막다른 골목(골목 끝을 낮은 돌담으로 막음), 골목 위를 건너지르는 2층 다리 방(지붕 덮인 통로)
+    - 건물: 자리 폭·깊이에 맞춰 매번 새로 짓는 목조 집(층수·지붕 방향·가게·덧문·지붕창·쓰임새 소품이 다름) +
+      기존 18종 + 예배당·풍차, 중간의 우물 광장, 바깥의 밭(물길·작물)·꽃밭·나무
+    - 밀도: 분수에서 멀수록 구역이 커지고 빈 터·밭이 늘어난다."""
+    import random
+    rng = random.Random(seed)
+    D_ = Build('로비 시가지 미로형', seed)
+    RP = 30
+    streets = []      # (x0,z0,x1,z1,폭,큰길)
+    leaves = []
+
+    def zone_of(d):
+        return 0 if d < 64 else 1 if d < 100 else 2
+
+    def split(r, sides, depth):
+        x0, z0, x1, z1 = r
+        cx, cz = (x0 + x1) / 2, (z0 + z1) / 2
+        zn = zone_of(math.hypot(cx, cz))
+        tmax = (26, 34, 46)[zn]
+        Wd, Dp = x1 - x0 + 1, z1 - z0 + 1
+        if max(Wd, Dp) <= tmax and depth >= 2:
+            leaves.append((r, sides, zn))
+            return
+        main = depth < 2
+        g = 8 if main else rng.choice(((2, 2, 3), (3, 3, 4), (5, 5, 5))[zn])
+        if Wd >= Dp:
+            c = int(x0 + Wd * rng.uniform(0.36, 0.64))
+            streets.append((c, z0, c + g - 1, z1, g, main))
+            split((x0, z0, c - 1, z1), dict(sides, e=g), depth + 1)
+            split((c + g, z0, x1, z1), dict(sides, w=g), depth + 1)
+        else:
+            c = int(z0 + Dp * rng.uniform(0.36, 0.64))
+            streets.append((x0, c, x1, c + g - 1, g, main))
+            split((x0, z0, x1, c - 1), dict(sides, s=g), depth + 1)
+            split((x0, c + g, x1, z1), dict(sides, n=g), depth + 1)
+    split((-HALF, -HALF, HALF, HALF), dict(n=8, s=8, e=8, w=8), 0)
+
+    def near_plaza(x0, z0, x1, z1, pad=0):
+        nx = 0 if x0 <= 0 <= x1 else min(abs(x0), abs(x1))
+        nz = 0 if z0 <= 0 <= z1 else min(abs(z0), abs(z1))
+        return math.hypot(nx, nz) < RP + pad
+
+    built = set()       # 건물 몸통 칸
+    counts = {}
+    need = [l1_trade, l2_shop, l3_kitchen, l4_smithy, l5_alchemy]
+    specials = {'chapel': 2, 'windmill': 3}
+    leaves.sort(key=lambda L: math.hypot((L[0][0] + L[0][2]) / 2, (L[0][1] + L[0][3]) / 2))
+    seedn = [1000]
+
+    def place_row(side, a0, a1, d0, d1, zn, gap):
+        """side 쪽 길을 보는 집 줄. 길이 방향 a0..a1, 깊이 방향 d0..d1(구역 안쪽 좌표)."""
+        allow = 3 if gap >= 8 else (gap - 1) // 2
+        depth = d1 - d0 + 1
+        a = a0
+        while a <= a1 - 5:
+            rem = a1 - a + 1
+            if zn and rng.random() < (0, 0.22, 0.45)[zn]:
+                a += rng.randint(5, 10)
+                continue
+            b = None
+            if rem >= 9:
+                cand = [f for f in need if f not in counts.values()] if zn == 0 else []
+                pool = [f for f in need if not counts.get(f.__name__)] if zn == 0 else []
+                if not pool and rng.random() < (0.3, 0.25, 0.15)[zn]:
+                    pool = [rng.choice(EXIST)]
+                for f in pool:
+                    bb = f()
+                    fx0, fx1, fz0, fz1, out = _footprint(bb)
+                    if fx1 - fx0 + 1 <= rem and fz1 - fz0 + 1 <= depth and out <= max(allow, gap // 2 + 1 if gap >= 8 else allow):
+                        b, w = bb, fx1 - fx0 + 1
+                        counts[f.__name__] = counts.get(f.__name__, 0) + 1
+                        break
+            if b is None:
+                wr = ((6, 10), (7, 12), (8, 12))[zn]
+                w = rng.randint(*wr)
+                if rem - w < 6:
+                    w = rem if rem <= 14 else rem - 6
+                w = max(5, min(w, rem))
+                dd = min(depth, rng.randint(9, 15))
+                seedn[0] += 1
+                b = p_house(rng, w, dd, zn, allow, seedn[0])
+                counts['치수 맞춤 집'] = counts.get('치수 맞춤 집', 0) + 1
+            k = KFACE[side]
+            # 몸통 자리(세계 좌표)
+            if side in ('n', 's'):
+                fp = _footprint(b)
+                bd = fp[3] - fp[2] + 1
+                tx0 = a
+                tz0 = d0 if side == 'n' else d1 - bd + 1
+                rect = (tx0, tz0, tx0 + w - 1, tz0 + bd - 1)
+            else:
+                fp = _footprint(b)
+                bd = fp[3] - fp[2] + 1
+                tz0 = a
+                tx0 = d0 if side == 'w' else d1 - bd + 1
+                rect = (tx0, tz0, tx0 + bd - 1, tz0 + w - 1)
+            if near_plaza(*rect, pad=3):
+                a += 3
+                continue
+            _place_rect(D_, b, k, rect[0], rect[1])
+            for x in range(rect[0], rect[2] + 1):
+                for z in range(rect[1], rect[3] + 1):
+                    built.add((x, z))
+            g2 = 0 if zn == 0 else (0 if rng.random() < 0.35 else rng.randint(2, 5)) if zn == 1 else rng.randint(5, 12)
+            a += w + g2
+
+    for (r, sides, zn) in leaves:
+        x0, z0, x1, z1 = r
+        cx, cz = (x0 + x1) / 2, (z0 + z1) / 2
+        d = math.hypot(cx, cz)
+        if d > HALF - 2 or near_plaza(x0, z0, x1, z1, pad=-6) and near_plaza(x0, z0, x1, z1, pad=-30):
+            continue
+        Wd, Dp = x1 - x0 + 1, z1 - z0 + 1
+        if Wd < 6 or Dp < 6:
+            continue
+        roll = rng.random()
+        if zn == 1 and roll < 0.12 and not near_plaza(x0, z0, x1, z1, pad=2):
+            _well_square(D_, x0 + 1, z0 + 1, x1 - 1, z1 - 1, rng)
+            counts['우물 광장'] = counts.get('우물 광장', 0) + 1
+            continue
+        if zn == 2 and roll < 0.35:
+            _field(D_, x0 + 1, z0 + 1, x1 - 1, z1 - 1, rng)
+            counts['밭'] = counts.get('밭', 0) + 1
+            continue
+        if zn == 2 and roll < 0.45 and specials['windmill'] and Wd >= 14 and Dp >= 14:
+            specials['windmill'] -= 1
+            counts['풍차'] = counts.get('풍차', 0) + 1
+            paste(D_, windmill(), int(cx), 0, int(cz) + 4, 0)
+            continue
+        if zn == 1 and roll < 0.2 and specials['chapel'] and Wd >= 13 and Dp >= 21:
+            specials['chapel'] -= 1
+            counts['예배당'] = counts.get('예배당', 0) + 1
+            side = max(('n', 's'), key=lambda s: sides.get(s, 0))
+            b = chapel()
+            _place_rect(D_, b, KFACE[side], int(cx) - 5 if side == 's' else int(cx) - 5, z1 - 18 if side == 's' else z0)
+            continue
+        if Wd >= Dp:
+            short, sa, sb = Dp, 'n', 's'
+            if short >= 18 and not (zn == 1 and rng.random() < 0.4):
+                d1 = min(15, short // 2); d2 = min(15, short - d1)
+                place_row('n', x0, x1, z0, z0 + d1 - 1, zn, sides['n'])
+                place_row('s', x0, x1, z1 - d2 + 1, z1, zn, sides['s'])
+            else:
+                s_ = 'n' if sides['n'] >= sides['s'] else 's'
+                place_row(s_, x0, x1, z0, z1, zn, sides[s_])
+        else:
+            short = Wd
+            if short >= 18 and not (zn == 1 and rng.random() < 0.4):
+                d1 = min(15, short // 2); d2 = min(15, short - d1)
+                place_row('w', z0, z1, x0, x0 + d1 - 1, zn, sides['w'])
+                place_row('e', z0, z1, x1 - d2 + 1, x1, zn, sides['e'])
+            else:
+                s_ = 'w' if sides['w'] >= sides['e'] else 'e'
+                place_row(s_, z0, z1, x0, x1, zn, sides[s_])
+        # 바깥 구역 빈 마당: 나무·꽃밭
+        if zn == 2:
+            for _ in range(2):
+                tx, tz = rng.randint(x0 + 2, x1 - 2), rng.randint(z0 + 2, z1 - 2)
+                if all((tx + dx, tz + dz) not in built for dx in range(-3, 4) for dz in range(-3, 4)):
+                    _tree(D_, tx, tz, rng)
+    # 골목 장치: 막다른 골목(돌담), 2층 다리 방
+    bridges = deads = 0
+    for (x0, z0, x1, z1, g, main) in streets:
+        if main:
+            continue
+        cx, cz = (x0 + x1) / 2, (z0 + z1) / 2
+        zn = zone_of(math.hypot(cx, cz))
+        along_z = (x1 - x0 + 1) == g
+        L = (z1 - z0 + 1) if along_z else (x1 - x0 + 1)
+        if zn <= 1 and g <= 4 and rng.random() < 0.3 and L > 12:
+            # 한쪽 끝 막기
+            end = rng.choice((0, 1))
+            for t in range(g):
+                p = ((x0 + t, z0 if end == 0 else z1) if along_z else (x0 if end == 0 else x1, z0 + t))
+                if not near_plaza(p[0], p[1], p[0], p[1]):
+                    D_.b[(p[0], 0, p[1])] = 'mossy_cobblestone' if rng.random() < 0.3 else 'cobblestone'
+                    D_.b[(p[0], 1, p[1])] = 'cobblestone_wall'
+            deads += 1
+        if zn == 0 and g <= 3:
+            for _ in range(4):
+                if rng.random() > 0.8 or L < 10:
+                    continue
+                s0 = rng.randint(2, L - 5)
+                cells = []
+                for t in range(s0, s0 + 3):
+                    for u in range(g):
+                        cells.append((x0 + u, z0 + t) if along_z else (x0 + t, z0 + u))
+                # 양쪽 벽(y 5–7)이 있어야 함
+                def wall_ok(xx, zz):
+                    return all((xx, y, zz) in D_.b for y in (5, 6, 7))
+                if along_z:
+                    ok = all(wall_ok(x0 - 1, z0 + t) and wall_ok(x1 + 1, z0 + t) for t in range(s0, s0 + 3))
+                else:
+                    ok = all(wall_ok(x0 + t, z0 - 1) and wall_ok(x0 + t, z1 + 1) for t in range(s0, s0 + 3))
+                if not ok or any(near_plaza(c[0], c[1], c[0], c[1], 4) for c in cells):
+                    continue
+                for (cxx, czz) in cells:
+                    D_.b[(cxx, 4, czz)] = 'spruce_planks'
+                    D_.b[(cxx, 8, czz)] = slab('mangrove')
+                for t in (s0, s0 + 2):
+                    for u in range(g):
+                        c = (x0 + u, z0 + t) if along_z else (x0 + t, z0 + u)
+                        for y in (5, 6, 7):
+                            D_.b[(c[0], y, c[1])] = 'white_terracotta' if (y == 6 and u == g // 2) is False else 'glass_pane'
+                        fac = ('north' if t == s0 else 'south') if along_z else ('west' if t == s0 else 'east')
+                        D_.b[(c[0], 3, c[1])] = stairs('spruce', {'north': 'south', 'south': 'north', 'west': 'east', 'east': 'west'}[fac], 'top')
+                bridges += 1
+    # 광장: 분수·노점·종탑(3차 그대로)
+    paste(D_, fountain(), 0, 0, 0, 0)
+    for (px, pz, k) in ((0, -20, 0), (0, 20, 2), (20, 0, 1), (-20, 0, 3)):
+        paste(D_, l20_market(), px, 0, pz, k, replace=False)
+    paste(D_, l11_belltower(), 21, 0, -16, 0, replace=False)
+    # 땅
+    street_cells = set()
+    for (x0, z0, x1, z1, g, main) in streets:
+        for x in range(x0, x1 + 1):
+            for z in range(z0, z1 + 1):
+                street_cells.add((x, z))
+    for x in range(-HALF - 6, HALF + 7):
+        for z in range(-HALF - 6, HALF + 7):
+            if (x, -1, z) in D_.b:
+                continue
+            d = math.hypot(x, z)
+            if d < RP:
+                m = 'polished_andesite' if int(d) % 5 == 0 else M(D_, PAVE)()
+            elif (x, z) in street_cells or (x < -HALF or x > HALF or z < -HALF or z > HALF):
+                m = M(D_, PAVE)() if d < 70 else M(D_, {'cobblestone': 1, 'dirt_path': 3, 'gravel': 1})() if d < 100 else M(D_, {'dirt_path': 4, 'coarse_dirt': 1})()
+                if d > HALF + 2:
+                    m = GRASS
+            elif d < 64:
+                m = M(D_, PAVE)()
+            elif d < 90 and rng.random() < 0.35:
+                m = M(D_, PAVE)()
+            else:
+                m = GRASS
+            D_.b[(x, -1, z)] = m
+            D_.b[(x, -2, z)] = 'dirt' if m == GRASS else 'stone'
+    D_.connect()
+    D_.counts = counts
+    D_.stats = dict(골목=len(streets), 구역=len(leaves), 다리방=bridges, 막다른골목=deads)
+    return D_
+
 DESIGNS = [
     ('lob_l1_trade', '로비 1. 상단 교역관 — 무역', l1_trade),
     ('lob_l2_shop', '로비 2. 잡화점 — 상점', l2_shop),
@@ -916,5 +1342,7 @@ DESIGNS = [
     ('lob_l19_stable', '로비 19. 마구간', l19_stable),
     ('lob_l20_market', '로비 20. 시장 노점', l20_market),
     ('lob_fountain', '로비 광장 분수(개수 밖, 2배)', fountain),
-    ('lob_town', '로비 시가지 샘플(분수에 가까울수록 빽빽)', town),
+    ('lob_chapel', '로비 예배당', chapel),
+    ('lob_windmill', '로비 풍차', windmill),
+    ('lob_town_maze', '로비 시가지 미로형(4차)', town_maze),
 ]

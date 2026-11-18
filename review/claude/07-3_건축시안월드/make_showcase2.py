@@ -44,8 +44,8 @@ GROUPS = [
     ('화산 폐마을', volcano2.DESIGNS),
     ('스팀펑크', [d for d in steampunk2.DESIGNS if d[0] != 'sp_p11_base']),
     ('부유 기지', [d for d in steampunk2.DESIGNS if d[0] == 'sp_p11_base']),
-    ('로비마을', [d for d in lobby.DESIGNS if d[0] != 'lob_town']),
-    ('로비 시가지 샘플', [d for d in lobby.DESIGNS if d[0] == 'lob_town']),
+    ('로비마을', [d for d in lobby.DESIGNS if d[0] != 'lob_town_maze']),
+    ('로비 시가지 미로형', [d for d in lobby.DESIGNS if d[0] == 'lob_town_maze']),
 ]
 
 # ---------------- 배치: 묶음마다 동서 한 줄, 묶음 사이 남북 간격 ----------------

@@ -73,7 +73,7 @@ for key, title, fn in m.DESIGNS:
         if W < need * ow - 0.01 or L < need * ol - 0.01:
             errs.append(f'크기 부족: 가로 {W}/{ow} 세로 {L}/{ol} (목표 {need}배)')
     big = max(W, L)
-    a = 13 if big <= 24 else 10 if big <= 40 else 7 if big <= 70 else 5 if big <= 120 else 3
+    a = 13 if big <= 24 else 10 if big <= 40 else 7 if big <= 70 else 5 if big <= 120 else 3 if big <= 210 else 2
     render(b.b, os.path.join(OUT, key + '.png'), title, a=a)
     report[key] = {'제목': title, '크기(가로X·높이·세로Z)': [W, H, L], '1차대비(가로·세로·높이)': ratio, '땅위높이': y1 + 1,
                    '땅속깊이': -y0, '블록수': len(b.b), '뜬블록수': len(fl), '뜬블록': fl[:8], '이름속성오류': errs, '왕복일치': same}
