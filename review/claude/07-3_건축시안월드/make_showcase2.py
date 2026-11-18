@@ -16,7 +16,7 @@ import b31_io as nbt  # noqa: E402
 from schemlib import name_of, props_of, DATA_VERSION  # noqa: E402
 import make as waymake  # noqa: E402  (07-1 경유 구조물)
 import volcano2, steampunk2, lobby, lobby5, lobby6, waystone2  # noqa: E402
-import wind2, desert2, desert_pyr, lobby_entry2  # noqa: E402
+import wind2, desert2, desert_pyr, lobby_entry2, wind_original  # noqa: E402
 
 SAVES, NAME, LEVEL_TMPL = sys.argv[1], sys.argv[2], sys.argv[3]
 TITLE = sys.argv[4] if len(sys.argv) > 4 else 'W07 건축물 확인용 2차'
@@ -52,7 +52,7 @@ GROUPS = [
 SET = sys.argv[5] if len(sys.argv) > 5 else '확정'
 WIND_DESERT = [
     ('바람마을', [d for d in wind2.DESIGNS if d[0] != 'wind_monastery']),
-    ('바람 큰 수도원', [d for d in wind2.DESIGNS if d[0] == 'wind_monastery']),
+    ('바람 큰 수도원', list(wind_original.DESIGNS)),   # 11/18 사용자: 원본 세이브 그대로
     ('사막 오아시스 마을', [d for d in desert2.DESIGNS if d[0].startswith('des_d')]),
     ('도적 캠프', [d for d in desert2.DESIGNS if d[0].startswith('des_c')]),
     ('피라미드·오아시스 호수', list(desert_pyr.DESIGNS)),
@@ -80,6 +80,9 @@ for gi, (gname, ds) in enumerate(GROUPS):
     built = []
     for key, title, fn in ds:
         b = norm(fn())
+        if key == 'wind_monastery':   # 떠 있는 섬 원본: 아래 암반까지 보이게 통째로 띄움(맨 아래가 땅 높이)
+            lift = -min(p[1] for p in b.b) - 1
+            b.b = {(x, y + lift, z): s for (x, y, z), s in b.b.items()}
         b.b = {p: s for p, s in b.b.items() if GY + p[1] >= -64}
         (x0, y0, z0), (x1, y1, z1) = b.bounds()
         e = (key, title, b, (x0, y0, z0), (x1, y1, z1))
