@@ -92,7 +92,7 @@ def _gallery(b, xc, half, z_start, dz, run, y_start, rise, height, step_face):
                 elif edge:
                     b.set(x, y, z, M(b, BAND)() if y == yb + 3 else M(b, CASE)())
                 elif y >= yb + height - 2 and abs(x - xc) == half and half >= 2:   # 내쌓기
-                    b.set(x, y, z, stairs('cut_sandstone', 'east' if x < xc else 'west', 'top'))
+                    b.set(x, y, z, stairs('smooth_sandstone', 'east' if x < xc else 'west', 'top'))
                 else:
                     b.set(x, y, z, None)
         if k % 10 == 5:

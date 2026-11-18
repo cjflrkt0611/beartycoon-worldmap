@@ -16,7 +16,7 @@ import b31_io as nbt  # noqa: E402
 from schemlib import name_of, props_of, DATA_VERSION  # noqa: E402
 import make as waymake  # noqa: E402  (07-1 경유 구조물)
 import volcano2, steampunk2, lobby, lobby5, lobby6, waystone2  # noqa: E402
-import wind2, desert2, desert_pyr  # noqa: E402
+import wind2, desert2, desert_pyr, lobby_entry2  # noqa: E402
 
 SAVES, NAME, LEVEL_TMPL = sys.argv[1], sys.argv[2], sys.argv[3]
 TITLE = sys.argv[4] if len(sys.argv) > 4 else 'W07 건축물 확인용 2차'
@@ -57,8 +57,9 @@ WIND_DESERT = [
     ('도적 캠프', [d for d in desert2.DESIGNS if d[0].startswith('des_c')]),
     ('피라미드·오아시스 호수', list(desert_pyr.DESIGNS)),
 ]
-if SET == '통합':
-    GROUPS = GROUPS + WIND_DESERT
+if SET == '통합':   # 진입로 풍차·망루는 2배판으로 바꿔 넣음
+    GROUPS = [(g, [d for d in ds if d[0] not in ('lob6_entry_windmill', 'lob6_entry_tower')]) for g, ds in GROUPS]
+    GROUPS = GROUPS + [('로비 진입로(2배)', list(lobby_entry2.DESIGNS))] + WIND_DESERT
 if SET == '바람사막':
     GROUPS = [
         ('바람마을', [d for d in wind2.DESIGNS if d[0] != 'wind_monastery']),
@@ -102,9 +103,9 @@ for gi, (gname, ds) in enumerate(GROUPS):
 xl = row_w + 40
 zc = 0
 for gname, (key, title, b, mn, mx) in large:
-    L = mx[2] - mn[2] + 1
-    items.append(dict(group='큰 건축물', key=key, title=title, b=b, mn=mn, mx=mx, ox=xl - mn[0], oz=zc + L - 1 - mx[2] + 0))
-    zc += L + 30
+    Ld = mx[2] - mn[2] + 1
+    items.append(dict(group='큰 건축물', key=key, title=title, b=b, mn=mn, mx=mx, ox=xl - mn[0], oz=zc + Ld - 1 - mx[2]))
+    zc += Ld + 30
 GROUPS = [(g, ds) for g, ds in GROUPS if any(it['group'] == g for it in items)] + [('큰 건축물', [])]
 # 원점 좌표를 세계 좌표로(가운데 근처 0,0)
 X_SHIFT, Z_SHIFT = 16, 16
