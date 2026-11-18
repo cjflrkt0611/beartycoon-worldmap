@@ -50,6 +50,6 @@ while dt.datetime.now() < end:
         for f in sorted(os.listdir(HOLD)):
             shutil.move(os.path.join(HOLD, f), os.path.join(Q, f)); p('큐로 되돌림', f)
         until = None
-    if until is None and not os.listdir(HOLD) and L and L[-1].startswith('0039_') and ' 종료 코드=0 ' in L[-1] and not os.listdir(Q):
-        p('0039 끝, 지킴이 종료'); break
+    if until is None and not os.listdir(HOLD) and L and L[-1].startswith('0041_') and ' 종료 코드=0 ' in L[-1] and not os.listdir(Q):
+        p('0041 끝, 지킴이 종료'); break
     time.sleep(2)
