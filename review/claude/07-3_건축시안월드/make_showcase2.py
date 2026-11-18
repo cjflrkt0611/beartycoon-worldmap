@@ -1,0 +1,236 @@
+"""건축물 확인용 평지 세계 만들기.
+
+- 새 세이브 폴더(평지 생성) + 데이터팩 bt_show:
+  - 구조물 37개를 마인크래프트 구조물 파일(data/bt_show/structure/*.nbt)로 넣음(공기 칸은 빼서 WorldEdit -a 와 같음)
+  - 처음 들어가면 채팅 메뉴: [건축물 세우기] → 게임이 /place template 로 줄지어 세움 + 이름표(글자 표시)
+  - 묶음별 순간이동 버튼
+- 사용: python -I make_showcase.py <saves폴더> <세이브이름> <틀로 쓸 level.dat>
+"""
+import gzip, json, os, shutil, struct, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
+sys.path.insert(0, os.path.join(ROOT, 'CLI작업장', 'Source'))
+sys.path.insert(0, os.path.join(HERE, '..', '07-1_경유구조물'))
+sys.path.insert(0, os.path.join(HERE, '..', '07-2_마을건축'))
+import b31_io as nbt  # noqa: E402
+from schemlib import name_of, props_of, DATA_VERSION  # noqa: E402
+import make as waymake  # noqa: E402  (07-1 경유 구조물)
+import volcano2, steampunk2, lobby  # noqa: E402
+
+SAVES, NAME, LEVEL_TMPL = sys.argv[1], sys.argv[2], sys.argv[3]
+W = os.path.join(SAVES, NAME)
+if os.path.exists(W):
+    raise SystemExit(f'이미 있음: {W} (덮어쓰지 않음)')
+NS = 'bt_show'
+GY = -60  # 평지 발 칸(풀 윗면 -61)
+
+I = lambda v: (3, struct.pack('>i', v))
+B = lambda v: (1, struct.pack('>b', v))
+D = lambda v: (6, struct.pack('>d', v))
+L = lambda v: (4, struct.pack('>q', v))
+
+
+def norm(b):
+    for k, v in list(b.b.items()):
+        if '[' not in v and (v in ('basalt', 'polished_basalt', 'hay_block', 'bone_block') or v.endswith(('_log', '_wood', '_stem'))):
+            b.b[k] = v + '[axis=y]'
+    b.connect()
+    return b
+
+
+GROUPS = [
+    ('경유 구조물', [(k, t, f) for k, t, f in waymake.DESIGNS]),
+    ('화산 폐마을', volcano2.DESIGNS),
+    ('스팀펑크', [d for d in steampunk2.DESIGNS if d[0] != 'sp_p11_base']),
+    ('부유 기지', [d for d in steampunk2.DESIGNS if d[0] == 'sp_p11_base']),
+    ('로비마을', [d for d in lobby.DESIGNS if d[0] != 'lob_district']),
+    ('로비 골목 구역', [d for d in lobby.DESIGNS if d[0] == 'lob_district']),
+]
+
+# ---------------- 배치: 묶음마다 동서 한 줄, 묶음 사이 남북 간격 ----------------
+items = []
+z_line = 0
+for gi, (gname, ds) in enumerate(GROUPS):
+    built = []
+    for key, title, fn in ds:
+        b = norm(fn())
+        (x0, y0, z0), (x1, y1, z1) = b.bounds()
+        built.append((key, title, b, (x0, y0, z0), (x1, y1, z1)))
+    depth = max(z1 - z0 + 1 for *_, (x0, y0, z0), (x1, y1, z1) in built)
+    x = 0
+    for key, title, b, mn, mx in built:
+        w = mx[0] - mn[0] + 1
+        ox = x - mn[0]                  # 원점 x
+        oz = z_line + depth - mx[2]     # 앞(남쪽) 끝을 줄의 남쪽 끝에 맞춤
+        items.append(dict(group=gname, key=key, title=title, b=b, mn=mn, mx=mx, ox=ox, oz=oz))
+        x += w + 10
+    z_line += depth + 24
+# 원점 좌표를 세계 좌표로(가운데 근처 0,0)
+X_SHIFT, Z_SHIFT = 16, 16
+for it in items:
+    it['ox'] += X_SHIFT; it['oz'] += Z_SHIFT
+
+# ---------------- 세이브 폴더 ----------------
+os.makedirs(os.path.join(W, 'data', 'minecraft'))
+n, r = nbt.parse(gzip.decompress(open(LEVEL_TMPL, 'rb').read()))
+d = r['Data'][1]
+d['LevelName'] = (8, 'W07 건축물 확인용 2차')
+d['DataPacks'] = (10, {'Enabled': (9, (8, ['vanilla', f'file/{NS}'])), 'Disabled': (9, (8, []))})
+d['GameType'] = I(1); d['allowCommands'] = B(1)
+d['DayTime'] = L(6000)
+d['BorderCenterX'] = D(0.0); d['BorderCenterZ'] = D(0.0); d['BorderSize'] = D(59999968.0)
+d['difficulty_settings'] = (10, {'difficulty': (8, 'peaceful'), 'locked': B(0)})
+d['spawn'] = (10, {'pos': (11, struct.pack('>3i', 8, GY, -6)), 'dimension': (8, 'minecraft:overworld'),
+                   'yaw': (5, struct.pack('>f', 0.0)), 'pitch': (5, struct.pack('>f', 0.0))})
+for k in ('LastPlayed',):
+    d[k] = L(0)
+open(os.path.join(W, 'level.dat'), 'wb').write(gzip.compress(nbt.serialize(n, r)))
+
+flat = {'type': (8, 'minecraft:flat'), 'settings': (10, {
+    'biome': (8, 'minecraft:plains'), 'features': B(0), 'lakes': B(0),
+    'structure_overrides': (9, (8, [])),
+    'layers': (9, (10, [{'block': (8, 'minecraft:bedrock'), 'height': I(1)},
+                        {'block': (8, 'minecraft:stone'), 'height': I(1)},
+                        {'block': (8, 'minecraft:dirt'), 'height': I(1)},
+                        {'block': (8, 'minecraft:grass_block'), 'height': I(1)}]))})}
+seed = (4, struct.pack('>q', 20261117))
+wgs = {'data': (10, {
+    'generate_structures': B(0), 'seed': seed,
+    'dimensions': (10, {
+        'minecraft:overworld': (10, {'type': (8, 'minecraft:overworld'), 'generator': (10, flat)}),
+        'minecraft:the_nether': (10, {'type': (8, 'minecraft:the_nether'), 'generator': (10, {
+            'type': (8, 'minecraft:noise'), 'settings': (8, 'minecraft:nether'), 'seed': seed,
+            'biome_source': (10, {'type': (8, 'minecraft:multi_noise'), 'preset': (8, 'minecraft:nether')})})}),
+        'minecraft:the_end': (10, {'type': (8, 'minecraft:the_end'), 'generator': (10, {
+            'type': (8, 'minecraft:noise'), 'settings': (8, 'minecraft:end'), 'seed': seed,
+            'biome_source': (10, {'type': (8, 'minecraft:the_end'), 'seed': seed})})}),
+    })}), 'DataVersion': I(DATA_VERSION)}
+open(os.path.join(W, 'data', 'minecraft', 'world_gen_settings.dat'), 'wb').write(gzip.compress(nbt.serialize('', wgs)))
+
+# ---------------- 데이터팩 ----------------
+DP = os.path.join(W, 'datapacks', NS)
+SD = os.path.join(DP, 'data', NS, 'structure')
+FD = os.path.join(DP, 'data', NS, 'function')
+os.makedirs(SD); os.makedirs(FD); os.makedirs(os.path.join(DP, 'data', 'minecraft', 'tags', 'function'))
+json.dump({'pack': {'description': 'BearTycoon 건축물 확인용', 'min_format': [107, 1], 'max_format': [107, 1]}},
+          open(os.path.join(DP, 'pack.mcmeta'), 'w', encoding='utf-8'), ensure_ascii=False)
+json.dump({'values': [f'{NS}:load']}, open(os.path.join(DP, 'data', 'minecraft', 'tags', 'function', 'load.json'), 'w'))
+json.dump({'values': [f'{NS}:tick']}, open(os.path.join(DP, 'data', 'minecraft', 'tags', 'function', 'tick.json'), 'w'))
+
+
+def write_structure(path, b):
+    (x0, y0, z0), (x1, y1, z1) = b.bounds()
+    pal, blocks = {}, []
+    for (x, y, z), s in sorted(b.b.items()):
+        i = pal.setdefault(s, len(pal))
+        blocks.append({'pos': (9, (3, [struct.pack('>i', x - x0), struct.pack('>i', y - y0), struct.pack('>i', z - z0)])),
+                       'state': I(i)})
+    palette = []
+    for s in sorted(pal, key=pal.get):
+        e = {'Name': (8, 'minecraft:' + name_of(s))}
+        pr = props_of(s)
+        if pr:
+            e['Properties'] = (10, {k: (8, v) for k, v in pr.items()})
+        palette.append(e)
+    root = {'DataVersion': I(DATA_VERSION),
+            'size': (9, (3, [struct.pack('>i', x1 - x0 + 1), struct.pack('>i', y1 - y0 + 1), struct.pack('>i', z1 - z0 + 1)])),
+            'palette': (9, (10, palette)), 'blocks': (9, (10, blocks)), 'entities': (9, (10, []))}
+    open(path, 'wb').write(gzip.compress(nbt.serialize('', root)))
+
+
+def fn(name, lines):
+    p = os.path.join(FD, name + '.mcfunction')
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    open(p, 'w', encoding='utf-8', newline='\n').write('\n'.join(lines) + '\n')
+
+
+J = lambda o: json.dumps(o, ensure_ascii=False)
+place, labels, tps = [], [], {}
+minx = min(it['ox'] + it['mn'][0] for it in items) - 8
+maxx = max(it['ox'] + it['mx'][0] for it in items) + 8
+minz = min(it['oz'] + it['mn'][2] for it in items) - 8
+maxz = max(it['oz'] + it['mx'][2] for it in items) + 8
+for it in items:
+    write_structure(os.path.join(SD, it['key'] + '.nbt'), it['b'])
+    px, py, pz = it['ox'] + it['mn'][0], GY + it['mn'][1], it['oz'] + it['mn'][2]
+    place.append(f'place template {NS}:{it["key"]} {px} {py} {pz}')
+    cx = it['ox']; top = GY + it['mx'][1] + 3
+    front = it['oz'] + it['mx'][2] + 3
+    labels.append(f'summon text_display {cx} {GY + 3} {front} {{billboard:"center",tags:["bt_label"],text:{J(it["title"])},'
+                  f'background:-1442840576,transformation:{{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.6f,1.6f,1.6f]}}}}')
+    dist = max(it['mx'][1] + 6, (it['mx'][0] - it['mn'][0]) + 4, 12)
+    tps[it['key']] = (cx, GY + max(4, it['mx'][1] // 2), it['oz'] + it['mx'][2] + dist, 180.0, 15.0)
+
+# 부유 기지는 물 위에: 기지 둘레 얕은 바다(3칸)를 먼저 만든다
+base = [it for it in items if it['key'] == 'sp_p11_base'][0]
+bx0, bx1 = base['ox'] + base['mn'][0] - 6, base['ox'] + base['mx'][0] + 6
+bz0, bz1 = base['oz'] + base['mn'][2] - 6, base['oz'] + base['mx'][2] + 6
+water = []
+for xa in range(bx0, bx1 + 1, 30):
+    for za in range(bz0, bz1 + 1, 30):
+        xb, zb = min(xa + 29, bx1), min(za + 29, bz1)
+        water.append(f'fill {xa} {GY - 3} {za} {xb} {GY - 1} {zb} water')
+
+# 강제 불러오기(청크 256개씩 나눔)
+fl_add, fl_rem = [], []
+step = 15 * 16
+for xa in range(minx, maxx + 1, step):
+    for za in range(minz, maxz + 1, step):
+        xb, zb = min(xa + step - 1, maxx), min(za + step - 1, maxz)
+        fl_add.append(f'forceload add {xa} {za} {xb} {zb}')
+        fl_rem.append(f'forceload remove {xa} {za} {xb} {zb}')
+
+fn('load', ['scoreboard objectives add bt_show dummy', 'time set noon'])
+fn('tick', [f'execute as @a[tag=!bt_hello] run function {NS}:hello'])
+SP = {'text': ' '}
+
+
+def btn(label, cmd, color, hover):
+    return {'text': f'[{label}]', 'color': color, 'bold': True,
+            'click_event': {'action': 'run_command', 'command': cmd}, 'hover_event': {'action': 'show_text', 'value': hover}}
+
+
+groups = [g for g, _ in GROUPS]
+MENU = J([{'text': '\n━━ 베어타이쿤 건축물 확인용 ━━\n', 'color': 'gold', 'bold': True},
+          btn('1. 건축물 세우기', f'/function {NS}:build', 'yellow', '들어오면 자동으로 세웁니다. 안 보이면 누르세요'), SP,
+          btn('다시 세우기', f'/function {NS}:rebuild', 'red', '지우고 처음 상태로 다시 세움'), {'text': '\n'},
+          *sum([[btn(g, f'/function {NS}:menu_{i}', 'aqua', f'{g} 목록'), SP] for i, g in enumerate(groups)], []),
+          {'text': '\n'}, btn('낮 고정', '/time set noon', 'gray', '낮으로'), SP,
+          btn('메뉴 다시', f'/function {NS}:menu', 'gray', '이 메뉴')])
+AUTO = f'execute unless score #built bt_show matches 1 run function {NS}:build'
+fn('hello', ['tag @s add bt_hello', 'gamemode creative @s', f'tellraw @s {MENU}', AUTO])
+fn('menu', [f'tellraw @s {MENU}'])
+for i, g in enumerate(groups):
+    row = [{'text': f'\n━━ {g} ━━\n', 'color': 'gold', 'bold': True}]
+    for it in [x for x in items if x['group'] == g]:
+        x, y, z, yaw, pitch = tps[it['key']]
+        row += [btn(it['title'].split('(')[0].strip()[:24], f'/tp @s {x} {y} {z} {yaw} {pitch}', 'green', it['title']), {'text': '\n'}]
+    row += [btn('처음 메뉴', f'/function {NS}:menu', 'gray', '메뉴')]
+    fn(f'menu_{i}', [AUTO, f'tellraw @s {J(row)}'])
+fn('build', ['execute if score #built bt_show matches 1 run return run tellraw @s {"text":"이미 세웠습니다. 다시 세우려면 [다시 세우기]","color":"gray"}',
+             *fl_add, 'tellraw @s {"text":"청크를 불러오는 중… 3초 뒤 건축물을 세웁니다. 잠시 기다리세요","color":"yellow"}',
+             f'schedule function {NS}:build2 60t'])
+fn('build2', [*water, *place, 'kill @e[type=text_display,tag=bt_label]', *labels, *fl_rem,
+              'scoreboard players set #built bt_show 1',
+              'tellraw @a {"text":"건축물을 모두 세웠습니다. 묶음 버튼으로 이동하세요.","color":"green"}', f'function {NS}:menu'])
+fn('rebuild', [*fl_add, f'fill {minx} {GY} {minz} {maxx} {GY + 40} {maxz} air strict' if False else '',
+               'tellraw @s {"text":"지우는 중…","color":"yellow"}', f'schedule function {NS}:rebuild2 60t'])
+# 지우기: 높이 40칸씩 나눠 공기로, 땅(풀·흙)은 다시 깔기
+clr = []
+for xa in range(minx, maxx + 1, 32):
+    for za in range(minz, maxz + 1, 32):
+        xb, zb = min(xa + 31, maxx), min(za + 31, maxz)
+        for ya in range(GY - 3, GY + 64, 16):
+            clr.append(f'fill {xa} {ya} {za} {xb} {min(ya + 15, GY + 63)} {zb} air')
+        clr.append(f'fill {xa} {GY - 3} {za} {xb} {GY - 3} {zb} stone')
+        clr.append(f'fill {xa} {GY - 2} {za} {xb} {GY - 2} {zb} dirt')
+        clr.append(f'fill {xa} {GY - 1} {za} {xb} {GY - 1} {zb} grass_block')
+fn('rebuild2', [*clr, 'scoreboard players set #built bt_show 0', f'schedule function {NS}:build 20t'])
+
+# 기록
+summary = [dict(묶음=it['group'], 이름=it['key'], 제목=it['title'], 원점=[it['ox'], GY, it['oz']],
+                크기=[it['mx'][i] - it['mn'][i] + 1 for i in range(3)], 순간이동=tps[it['key']][:3]) for it in items]
+json.dump(dict(세이브=W, 범위=[minx, minz, maxx, maxz], 강제불러오기명령=len(fl_add), 구조물=summary),
+          open(os.path.join(HERE, '확인맵_배치_2차.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print('구조물', len(items), '범위', (minx, minz, maxx, maxz), '강제불러오기', len(fl_add), '청크',
+      ((maxx - minx) // 16 + 1) * ((maxz - minz) // 16 + 1))
