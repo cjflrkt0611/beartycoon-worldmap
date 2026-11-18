@@ -16,6 +16,7 @@ import b31_io as nbt  # noqa: E402
 from schemlib import name_of, props_of, DATA_VERSION  # noqa: E402
 import make as waymake  # noqa: E402  (07-1 경유 구조물)
 import volcano2, steampunk2, lobby, lobby5, lobby6, waystone2  # noqa: E402
+import wind2, desert2  # noqa: E402
 
 SAVES, NAME, LEVEL_TMPL = sys.argv[1], sys.argv[2], sys.argv[3]
 TITLE = sys.argv[4] if len(sys.argv) > 4 else 'W07 건축물 확인용 2차'
@@ -48,6 +49,14 @@ GROUPS = [
     ('로비 시가지(5차 확정)', [d for d in lobby5.DESIGNS if d[0] == 'lob5_town']),
     ('마굿간·밀밭·진입로', [d for d in lobby6.DESIGNS if d[0] not in ('lob6_town', 'lob7_town')]),
 ]
+SET = sys.argv[5] if len(sys.argv) > 5 else '확정'
+if SET == '바람사막':
+    GROUPS = [
+        ('바람마을', [d for d in wind2.DESIGNS if d[0] != 'wind_monastery']),
+        ('바람 큰 수도원', [d for d in wind2.DESIGNS if d[0] == 'wind_monastery']),
+        ('사막 오아시스 마을', [d for d in desert2.DESIGNS if d[0].startswith('des_d')]),
+        ('도적 캠프', [d for d in desert2.DESIGNS if d[0].startswith('des_c')]),
+    ]
 
 # ---------------- 배치: 묶음마다 동서 한 줄, 묶음 사이 남북 간격 ----------------
 items = []
@@ -164,10 +173,14 @@ for it in items:
     tps[it['key']] = (cx, GY + max(4, it['mx'][1] // 2), it['oz'] + it['mx'][2] + dist, 180.0, 15.0)
 
 # 부유 기지는 물 위에: 기지 둘레 얕은 바다(3칸)를 먼저 만든다
-base = [it for it in items if it['key'] == 'sp_p11_base'][0]
-bx0, bx1 = base['ox'] + base['mn'][0] - 6, base['ox'] + base['mx'][0] + 6
-bz0, bz1 = base['oz'] + base['mn'][2] - 6, base['oz'] + base['mx'][2] + 6
+bases = [it for it in items if it['key'] == 'sp_p11_base']
 water = []
+if bases:
+    base = bases[0]
+    bx0, bx1 = base['ox'] + base['mn'][0] - 6, base['ox'] + base['mx'][0] + 6
+    bz0, bz1 = base['oz'] + base['mn'][2] - 6, base['oz'] + base['mx'][2] + 6
+else:
+    bx0, bx1, bz0, bz1 = 0, -1, 0, -1
 for xa in range(bx0, bx1 + 1, 30):
     for za in range(bz0, bz1 + 1, 30):
         xb, zb = min(xa + 29, bx1), min(za + 29, bz1)
