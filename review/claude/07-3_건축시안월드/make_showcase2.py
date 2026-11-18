@@ -16,7 +16,7 @@ import b31_io as nbt  # noqa: E402
 from schemlib import name_of, props_of, DATA_VERSION  # noqa: E402
 import make as waymake  # noqa: E402  (07-1 경유 구조물)
 import volcano2, steampunk2, lobby, lobby5, lobby6, waystone2  # noqa: E402
-import wind2, desert2  # noqa: E402
+import wind2, desert2, desert_pyr  # noqa: E402
 
 SAVES, NAME, LEVEL_TMPL = sys.argv[1], sys.argv[2], sys.argv[3]
 TITLE = sys.argv[4] if len(sys.argv) > 4 else 'W07 건축물 확인용 2차'
@@ -50,6 +50,15 @@ GROUPS = [
     ('마굿간·밀밭·진입로', [d for d in lobby6.DESIGNS if d[0] not in ('lob6_town', 'lob7_town')]),
 ]
 SET = sys.argv[5] if len(sys.argv) > 5 else '확정'
+WIND_DESERT = [
+    ('바람마을', [d for d in wind2.DESIGNS if d[0] != 'wind_monastery']),
+    ('바람 큰 수도원', [d for d in wind2.DESIGNS if d[0] == 'wind_monastery']),
+    ('사막 오아시스 마을', [d for d in desert2.DESIGNS if d[0].startswith('des_d')]),
+    ('도적 캠프', [d for d in desert2.DESIGNS if d[0].startswith('des_c')]),
+    ('피라미드·오아시스 호수', list(desert_pyr.DESIGNS)),
+]
+if SET == '통합':
+    GROUPS = GROUPS + WIND_DESERT
 if SET == '바람사막':
     GROUPS = [
         ('바람마을', [d for d in wind2.DESIGNS if d[0] != 'wind_monastery']),
@@ -235,8 +244,8 @@ clr = []
 for xa in range(minx, maxx + 1, 32):
     for za in range(minz, maxz + 1, 32):
         xb, zb = min(xa + 31, maxx), min(za + 31, maxz)
-        for ya in range(GY - 3, GY + 96, 16):
-            clr.append(f'fill {xa} {ya} {za} {xb} {min(ya + 15, GY + 95)} {zb} air')
+        for ya in range(GY - 3, GY + 161, 16):
+            clr.append(f'fill {xa} {ya} {za} {xb} {min(ya + 15, GY + 160)} {zb} air')
         clr.append(f'fill {xa} {GY - 3} {za} {xb} {GY - 3} {zb} stone')
         clr.append(f'fill {xa} {GY - 2} {za} {xb} {GY - 2} {zb} dirt')
         clr.append(f'fill {xa} {GY - 1} {za} {xb} {GY - 1} {zb} grass_block')

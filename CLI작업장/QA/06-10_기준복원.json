@@ -1,0 +1,23 @@
+{
+ "시각": "2026-11-18 15:54",
+ "설명": "0039 자동 건축 배치 결과(11/18 해시 기록 때 기준에 섞임)를 백업/07-0B로 되돌림. 0039 결과는 백업/06-10/0039자동배치_보관/에 보관, entities/r.3.8.mca도 거기로 옮김",
+ "리전": {
+  "r.10.3.mca": {
+   "전": "fe3de180f048af4026ab66e2c2c8a13288f892c9d2c2a2f478b3afddfaebf88e",
+   "후": "2afa1894eec8d3a9e4a79de8078c2ccac02fe25ce2755baced0cfdb04ed0168b"
+  },
+  "r.3.7.mca": {
+   "전": "a96c7f80471dc073c773ab15377c397690f7da5e6ff36f7ec240be284812f9a0",
+   "후": "7b8fc5b57b8c50d3bcf5bfafdb4c2f1e5e4cf4e4ab872f5670b4be5b06ab23e7"
+  },
+  "r.3.8.mca": {
+   "전": "e7a13092c34a78a66e620420c036cff1149e3e364bb630ad16225806711c9baa",
+   "후": "fd8cb5397d762f50e68099e7ed7d8e788e0196ff57f9ffe4fe955d36d09b5013"
+  },
+  "r.9.3.mca": {
+   "전": "cefb3ad3c8dbdb86925fdad0019383dbebd151015ec8b735ddd8eee4a083adaf",
+   "후": "672da3b9b54862cf6856892b74e5e48fb6d5f7b145de5ba65c566808997fe37d"
+  }
+ },
+ "되돌린뒤_작업장불일치": []
+}

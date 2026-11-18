@@ -224,6 +224,30 @@ def lattice(b, x0, z0, x1, z1, y, h, every=3, bays=2, pane='glass_pane'):
                     b.set(x, y + dy, z, pane)
 
 
+def frame_c(b, cx, cz, hs, y0, y1, wall=WALLW, pane='glass_pane'):
+    """탑 한 층 벽: 기둥을 탑 가운데 기준 3칸마다(층이 바뀌어도 기둥·창이 위아래로 줄 맞음), 위 도리·아래 깔도리 통나무,
+    창은 가운데에서 대칭인 칸에 2칸 폭·2칸 높이."""
+    x0, x1, z0, z1 = cx - hs, cx + hs, cz - hs, cz + hs
+    for x in range(x0, x1 + 1):
+        for z in range(z0, z1 + 1):
+            if not (x in (x0, x1) or z in (z0, z1)):
+                continue
+            alx = z in (z0, z1) and x not in (x0, x1)
+            c = (x - cx) if alx else (z - cz)
+            corner = x in (x0, x1) and z in (z0, z1)
+            post = corner or c % 3 == 0
+            bay = c // 3 if c >= 0 else -(c // 3) - 1 if c % 3 else 0
+            for y in range(y0, y1 + 1):
+                if post:
+                    b.set(x, y, z, log(POST))
+                elif y in (y0, y1):
+                    b.set(x, y, z, log(POST, 'x' if alx else 'z'))
+                elif y in (y0 + 1, y0 + 2) and bay % 2 == 0 and abs(c) < hs - 0 and y1 - y0 >= 4:
+                    b.set(x, y, z, pane)
+                else:
+                    b.set(x, y, z, wall)
+
+
 def tier_tower(b, cx, cz, sizes, y0, fh=5, roof=ROOF, over=2, chimes=True, wall=WALLW, cap=None, balcony=(),
                pane='glass_pane', door_side='south', ladder_core=True, top_pitch=1):
     """겹처마 탑(세이브 탑): sizes = 층마다 반폭. 층 위에 처마 고리, 맨 위는 모임지붕 + 꼭대기 장식.
@@ -232,9 +256,13 @@ def tier_tower(b, cx, cz, sizes, y0, fh=5, roof=ROOF, over=2, chimes=True, wall=
     n = len(sizes)
     for i, hs in enumerate(sizes):
         x0, x1, z0, z1 = cx - hs, cx + hs, cz - hs, cz + hs
-        frame_walls(b, x0, z0, x1, z1, y, y + fh - 1, POST, wall, every=3 if hs > 3 else 2, sill=False)
+        frame_c(b, cx, cz, hs, y, y + fh - 1, wall, pane)
         fill(b, x0 + 1, y - 1, z0 + 1, x1 - 1, y - 1, z1 - 1, 'spruce_planks')
-        lattice(b, x0, z0, x1, z1, y + 1, 2, 3 if hs > 3 else 2, 2 if hs > 4 else 1, pane)
+        if i > 0:   # 아래 처마 반블록 위에 벽이 뜨지 않게: 벽 밑 한 줄을 통나무 깔도리로
+            for x in range(x0, x1 + 1):
+                for z in range(z0, z1 + 1):
+                    if x in (x0, x1) or z in (z0, z1):
+                        b.set(x, y - 1, z, log(POST, 'x' if z in (z0, z1) and x not in (x0, x1) else 'z' if x in (x0, x1) and z not in (z0, z1) else 'y'))
         if i == 0 and door_side:
             door(b, cx, y, z1 if door_side == 'south' else z0, door_side, 'spruce')
             b.set(cx, y + 2, z1 if door_side == 'south' else z0, log(POST, 'x'))

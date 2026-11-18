@@ -1,0 +1,4041 @@
+{
+ "r.0.0.mca": {
+  "st": {
+   "dig": 199,
+   "fill": 1383,
+   "swap": 1886
+  },
+  "box": [
+   468,
+   59,
+   455,
+   511,
+   77,
+   511
+  ],
+  "art_before": {},
+  "new": {
+   "stone": 1643,
+   "gravel": 679,
+   "dirt": 392,
+   "grass_block": 289,
+   "air": 199,
+   "tall_grass": 76,
+   "short_grass": 60,
+   "andesite": 48,
+   "fern": 25,
+   "coarse_dirt": 20,
+   "podzol": 18,
+   "bush": 9,
+   "cobblestone": 6,
+   "short_dry_grass": 3,
+   "tuff": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.0.1.mca": {
+  "st": {
+   "dig": 10120,
+   "fill": 8020,
+   "swap": 24114
+  },
+  "box": [
+   210,
+   57,
+   512,
+   511,
+   92,
+   1023
+  ],
+  "art_before": {
+   "azure_bluet": 3
+  },
+  "new": {
+   "air": 10120,
+   "stone": 8637,
+   "dirt": 7770,
+   "grass_block": 6748,
+   "basalt": 2236,
+   "short_grass": 2022,
+   "gravel": 1820,
+   "tall_grass": 894,
+   "fern": 537,
+   "andesite": 310,
+   "short_dry_grass": 293,
+   "bush": 225,
+   "snow": 184,
+   "coarse_dirt": 177,
+   "podzol": 105,
+   "cobblestone": 82,
+   "blackstone": 70,
+   "dead_bush": 12,
+   "tuff": 7,
+   "azure_bluet": 3,
+   "mossy_cobblestone": 2
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.0.2.mca": {
+  "st": {
+   "dig": 9072,
+   "fill": 13032,
+   "swap": 18086
+  },
+  "box": [
+   201,
+   52,
+   1024,
+   372,
+   78,
+   1535
+  ],
+  "art_before": {},
+  "new": {
+   "stone": 12100,
+   "air": 9072,
+   "basalt": 7808,
+   "grass_block": 7316,
+   "smooth_basalt": 1152,
+   "short_grass": 765,
+   "tall_grass": 620,
+   "gravel": 482,
+   "short_dry_grass": 300,
+   "fern": 285,
+   "bush": 257,
+   "dead_bush": 31,
+   "coarse_dirt": 2
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.0.3.mca": {
+  "st": {
+   "dig": 3467,
+   "fill": 5119,
+   "swap": 12897
+  },
+  "box": [
+   295,
+   55,
+   1536,
+   511,
+   81,
+   1832
+  ],
+  "art_before": {},
+  "new": {
+   "stone": 5126,
+   "grass_block": 4262,
+   "air": 3467,
+   "dirt": 2946,
+   "short_grass": 1516,
+   "gravel": 1413,
+   "basalt": 1007,
+   "tall_grass": 680,
+   "fern": 387,
+   "short_dry_grass": 372,
+   "bush": 282,
+   "dead_bush": 22,
+   "coarse_dirt": 3
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.0.4.mca": {
+  "st": {
+   "dig": 763,
+   "fill": 1304,
+   "swap": 5350
+  },
+  "box": [
+   361,
+   66,
+   2171,
+   511,
+   86,
+   2550
+  ],
+  "art_before": {
+   "leaf_litter": 234
+  },
+  "new": {
+   "dirt": 2079,
+   "grass_block": 1993,
+   "stone": 1291,
+   "air": 763,
+   "short_grass": 308,
+   "fern": 296,
+   "leaf_litter": 234,
+   "tall_grass": 184,
+   "large_fern": 92,
+   "bush": 83,
+   "podzol": 43,
+   "moss_carpet": 37,
+   "moss_block": 11,
+   "dandelion": 1,
+   "andesite": 1,
+   "coarse_dirt": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.0.5.mca": {
+  "st": {
+   "dig": 3381,
+   "fill": 3644,
+   "swap": 18063
+  },
+  "box": [
+   286,
+   62,
+   2599,
+   419,
+   78,
+   3071
+  ],
+  "art_before": {
+   "leaf_litter": 1252
+  },
+  "new": {
+   "dirt": 7025,
+   "grass_block": 6622,
+   "stone": 3644,
+   "air": 3381,
+   "leaf_litter": 1252,
+   "short_grass": 917,
+   "fern": 727,
+   "large_fern": 374,
+   "tall_grass": 314,
+   "podzol": 297,
+   "moss_carpet": 230,
+   "bush": 199,
+   "moss_block": 106
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.0.6.mca": {
+  "st": {
+   "dig": 18255,
+   "fill": 2091,
+   "swap": 41768
+  },
+  "box": [
+   275,
+   60,
+   3072,
+   511,
+   90,
+   3578
+  ],
+  "art_before": {
+   "leaf_litter": 2022
+  },
+  "new": {
+   "dirt": 20030,
+   "air": 18255,
+   "grass_block": 15097,
+   "stone": 2105,
+   "leaf_litter": 2022,
+   "short_grass": 1470,
+   "fern": 844,
+   "andesite": 419,
+   "podzol": 380,
+   "tall_grass": 368,
+   "large_fern": 280,
+   "gravel": 277,
+   "moss_carpet": 228,
+   "bush": 139,
+   "moss_block": 98,
+   "sand": 39,
+   "sandstone": 39,
+   "dandelion": 17,
+   "coarse_dirt": 7
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   3,
+   3
+  ]
+ },
+ "r.1.0.mca": {
+  "st": {
+   "dig": 4469,
+   "fill": 31414,
+   "swap": 40613
+  },
+  "box": [
+   512,
+   51,
+   208,
+   1011,
+   95,
+   511
+  ],
+  "art_before": {},
+  "new": {
+   "stone": 30056,
+   "grass_block": 12154,
+   "dirt": 10795,
+   "basalt": 6254,
+   "air": 4469,
+   "gravel": 2885,
+   "smooth_basalt": 2700,
+   "short_grass": 2390,
+   "fern": 1133,
+   "short_dry_grass": 976,
+   "tall_grass": 826,
+   "bush": 748,
+   "andesite": 284,
+   "blackstone": 234,
+   "podzol": 189,
+   "coarse_dirt": 150,
+   "dead_bush": 147,
+   "cobblestone": 57,
+   "tuff": 47,
+   "snow": 2
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.1.1.mca": {
+  "st": {
+   "dig": 3073,
+   "fill": 1743,
+   "swap": 7296
+  },
+  "box": [
+   512,
+   54,
+   512,
+   611,
+   97,
+   651
+  ],
+  "art_before": {},
+  "new": {
+   "air": 3073,
+   "dirt": 3012,
+   "grass_block": 2721,
+   "stone": 1770,
+   "short_grass": 472,
+   "snow": 274,
+   "fern": 197,
+   "andesite": 105,
+   "tall_grass": 104,
+   "gravel": 89,
+   "short_dry_grass": 81,
+   "bush": 63,
+   "tuff": 46,
+   "cobblestone": 41,
+   "coarse_dirt": 23,
+   "blackstone": 17,
+   "dead_bush": 17,
+   "podzol": 7
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.1.3.mca": {
+  "st": {
+   "dig": 2515,
+   "fill": 5348,
+   "swap": 10778
+  },
+  "box": [
+   512,
+   55,
+   1696,
+   989,
+   79,
+   2038
+  ],
+  "art_before": {
+   "leaf_litter": 5
+  },
+  "new": {
+   "stone": 6772,
+   "basalt": 2589,
+   "air": 2515,
+   "grass_block": 2083,
+   "dirt": 1641,
+   "gravel": 1292,
+   "short_grass": 847,
+   "tall_grass": 446,
+   "coarse_dirt": 190,
+   "fern": 117,
+   "short_dry_grass": 72,
+   "bush": 63,
+   "leaf_litter": 5,
+   "andesite": 3,
+   "dead_bush": 2,
+   "tuff": 2,
+   "cobblestone": 1,
+   "dandelion": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   1,
+   1
+  ]
+ },
+ "r.1.4.mca": {
+  "st": {
+   "dig": 6452,
+   "fill": 4208,
+   "swap": 25831
+  },
+  "box": [
+   512,
+   60,
+   2105,
+   895,
+   80,
+   2276
+  ],
+  "art_before": {
+   "leaf_litter": 3052
+  },
+  "new": {
+   "dirt": 10112,
+   "grass_block": 9925,
+   "air": 6452,
+   "stone": 4206,
+   "leaf_litter": 3052,
+   "short_grass": 809,
+   "podzol": 546,
+   "moss_carpet": 394,
+   "fern": 324,
+   "large_fern": 228,
+   "moss_block": 178,
+   "tall_grass": 134,
+   "bush": 107,
+   "dandelion": 22,
+   "andesite": 2
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   2,
+   2
+  ]
+ },
+ "r.1.6.mca": {
+  "st": {
+   "dig": 740,
+   "fill": 6327,
+   "swap": 18732
+  },
+  "box": [
+   512,
+   58,
+   3372,
+   1014,
+   88,
+   3583
+  ],
+  "art_before": {
+   "leaf_litter": 1318
+  },
+  "new": {
+   "dirt": 7067,
+   "grass_block": 6939,
+   "stone": 4707,
+   "andesite": 1666,
+   "leaf_litter": 1318,
+   "fern": 908,
+   "air": 740,
+   "tall_grass": 704,
+   "large_fern": 598,
+   "short_grass": 541,
+   "bush": 372,
+   "moss_carpet": 111,
+   "podzol": 98,
+   "moss_block": 20,
+   "mud": 10
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   1,
+   1
+  ]
+ },
+ "r.1.7.mca": {
+  "st": {
+   "dig": 1,
+   "fill": 1337,
+   "swap": 3433
+  },
+  "box": [
+   637,
+   61,
+   3584,
+   928,
+   72,
+   3639
+  ],
+  "art_before": {
+   "leaf_litter": 33
+  },
+  "new": {
+   "dirt": 1338,
+   "stone": 1337,
+   "grass_block": 1324,
+   "short_grass": 219,
+   "fern": 203,
+   "large_fern": 118,
+   "tall_grass": 106,
+   "bush": 66,
+   "leaf_litter": 33,
+   "mud": 14,
+   "moss_carpet": 12,
+   "air": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.10.2.mca": {
+  "st": {
+   "dig": 26754,
+   "fill": 350952,
+   "swap": 342031
+  },
+  "box": [
+   5120,
+   68,
+   1223,
+   5631,
+   161,
+   1535
+  ],
+  "art_before": {},
+  "new": {
+   "stone": 339930,
+   "dirt": 247524,
+   "snow_block": 31951,
+   "air": 26754,
+   "grass_block": 25451,
+   "andesite": 13007,
+   "snow": 12100,
+   "packed_ice": 6728,
+   "coarse_dirt": 5414,
+   "short_grass": 2437,
+   "gravel": 2230,
+   "cobblestone": 1907,
+   "podzol": 1877,
+   "ice": 1101,
+   "tuff": 648,
+   "fern": 634,
+   "tall_grass": 40,
+   "mossy_cobblestone": 4
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.10.3.mca": {
+  "st": {
+   "dig": 46401,
+   "fill": 691895,
+   "swap": 455180
+  },
+  "box": [
+   5120,
+   55,
+   1536,
+   5631,
+   167,
+   2047
+  ],
+  "art_before": {
+   "leaf_litter": 3795,
+   "oxeye_daisy": 576,
+   "azure_bluet": 274
+  },
+  "new": {
+   "stone": 576999,
+   "dirt": 272903,
+   "andesite": 149711,
+   "grass_block": 81053,
+   "air": 46401,
+   "tall_grass": 17804,
+   "short_grass": 17525,
+   "fern": 5647,
+   "snow_block": 3964,
+   "leaf_litter": 3429,
+   "snow": 2737,
+   "tuff": 2627,
+   "coarse_dirt": 2296,
+   "bush": 1983,
+   "large_fern": 1900,
+   "gravel": 1500,
+   "podzol": 1392,
+   "cobblestone": 1154,
+   "cornflower": 683,
+   "wildflowers": 580,
+   "oxeye_daisy": 576,
+   "azure_bluet": 274,
+   "dandelion": 242,
+   "poppy": 53,
+   "short_dry_grass": 23
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.10.4.mca": {
+  "st": {
+   "dig": 19879,
+   "fill": 427434,
+   "swap": 303046
+  },
+  "box": [
+   5120,
+   59,
+   2048,
+   5631,
+   155,
+   2559
+  ],
+  "art_before": {
+   "leaf_litter": 1559,
+   "azure_bluet": 1113,
+   "oxeye_daisy": 285
+  },
+  "new": {
+   "stone": 366723,
+   "dirt": 173590,
+   "andesite": 78504,
+   "grass_block": 76156,
+   "air": 19948,
+   "short_grass": 10908,
+   "tall_grass": 10826,
+   "fern": 4524,
+   "large_fern": 1520,
+   "leaf_litter": 1466,
+   "bush": 1454,
+   "short_dry_grass": 1251,
+   "azure_bluet": 1113,
+   "tuff": 777,
+   "wildflowers": 479,
+   "gravel": 422,
+   "cobblestone": 311,
+   "oxeye_daisy": 285,
+   "coarse_dirt": 155,
+   "podzol": 16
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.10.5.mca": {
+  "st": {
+   "dig": 1903,
+   "fill": 109805,
+   "swap": 162716
+  },
+  "box": [
+   5120,
+   61,
+   2560,
+   5631,
+   84,
+   3071
+  ],
+  "art_before": {
+   "leaf_litter": 38
+  },
+  "new": {
+   "stone": 96537,
+   "terracotta": 89017,
+   "grass_block": 23334,
+   "dirt": 19041,
+   "brown_terracotta": 11207,
+   "sand": 11004,
+   "sandstone": 6524,
+   "short_dry_grass": 3417,
+   "red_sand": 3231,
+   "air": 1903,
+   "light_gray_terracotta": 1759,
+   "red_terracotta": 1731,
+   "coarse_dirt": 1530,
+   "short_grass": 950,
+   "white_terracotta": 846,
+   "tall_grass": 810,
+   "gravel": 400,
+   "dead_bush": 399,
+   "bush": 329,
+   "fern": 238,
+   "andesite": 103,
+   "large_fern": 58,
+   "leaf_litter": 38,
+   "orange_terracotta": 18
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.10.6.mca": {
+  "st": {
+   "dig": 0,
+   "fill": 13836,
+   "swap": 8658
+  },
+  "box": [
+   5582,
+   61,
+   3072,
+   5631,
+   84,
+   3201
+  ],
+  "art_before": {},
+  "new": {
+   "terracotta": 12289,
+   "stone": 7451,
+   "grass_block": 1886,
+   "short_dry_grass": 160,
+   "sand": 135,
+   "short_grass": 103,
+   "red_terracotta": 91,
+   "tall_grass": 88,
+   "dead_bush": 72,
+   "bush": 61,
+   "orange_terracotta": 50,
+   "brown_terracotta": 50,
+   "white_terracotta": 48,
+   "coarse_dirt": 6,
+   "fern": 4
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.10.7.mca": {
+  "st": {
+   "dig": 9,
+   "fill": 72932,
+   "swap": 54886
+  },
+  "box": [
+   5162,
+   59,
+   3954,
+   5631,
+   87,
+   4095
+  ],
+  "art_before": {},
+  "new": {
+   "terracotta": 71232,
+   "stone": 50363,
+   "sand": 3211,
+   "brown_terracotta": 1468,
+   "red_sand": 747,
+   "grass_block": 322,
+   "red_terracotta": 225,
+   "coarse_dirt": 123,
+   "short_dry_grass": 48,
+   "white_terracotta": 35,
+   "orange_terracotta": 20,
+   "light_gray_terracotta": 10,
+   "air": 9,
+   "short_grass": 6,
+   "dead_bush": 5,
+   "bush": 3
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.10.8.mca": {
+  "st": {
+   "dig": 382,
+   "fill": 26005,
+   "swap": 23613
+  },
+  "box": [
+   5120,
+   60,
+   4096,
+   5578,
+   86,
+   4190
+  ],
+  "art_before": {},
+  "new": {
+   "stone": 22937,
+   "terracotta": 14882,
+   "grass_block": 4286,
+   "gravel": 2322,
+   "sand": 1691,
+   "tall_grass": 1264,
+   "short_grass": 967,
+   "brown_terracotta": 422,
+   "air": 382,
+   "light_gray_terracotta": 219,
+   "red_terracotta": 158,
+   "red_sand": 105,
+   "short_dry_grass": 79,
+   "white_terracotta": 74,
+   "bush": 68,
+   "coarse_dirt": 65,
+   "fern": 58,
+   "dead_bush": 11,
+   "orange_terracotta": 10
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.11.2.mca": {
+  "st": {
+   "dig": 1264,
+   "fill": 7403,
+   "swap": 14031
+  },
+  "box": [
+   5632,
+   67,
+   1376,
+   5686,
+   86,
+   1535
+  ],
+  "art_before": {},
+  "new": {
+   "dirt": 8808,
+   "stone": 7643,
+   "grass_block": 2943,
+   "air": 1264,
+   "coarse_dirt": 769,
+   "podzol": 470,
+   "short_grass": 367,
+   "snow_block": 261,
+   "fern": 145,
+   "snow": 20,
+   "packed_ice": 7,
+   "ice": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.11.3.mca": {
+  "st": {
+   "dig": 8613,
+   "fill": 13449,
+   "swap": 37404
+  },
+  "box": [
+   5632,
+   65,
+   1536,
+   5726,
+   83,
+   2047
+  ],
+  "art_before": {
+   "leaf_litter": 118
+  },
+  "new": {
+   "dirt": 19405,
+   "stone": 12882,
+   "grass_block": 9706,
+   "air": 8613,
+   "tall_grass": 3276,
+   "short_grass": 2388,
+   "andesite": 796,
+   "fern": 654,
+   "bush": 527,
+   "coarse_dirt": 388,
+   "cornflower": 289,
+   "podzol": 243,
+   "large_fern": 116,
+   "leaf_litter": 107,
+   "poppy": 76
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.11.4.mca": {
+  "st": {
+   "dig": 16863,
+   "fill": 29463,
+   "swap": 69902
+  },
+  "box": [
+   5632,
+   58,
+   2048,
+   5747,
+   85,
+   2346
+  ],
+  "art_before": {
+   "leaf_litter": 312
+  },
+  "new": {
+   "dirt": 36990,
+   "stone": 28556,
+   "grass_block": 19258,
+   "air": 16863,
+   "tall_grass": 5878,
+   "short_grass": 5534,
+   "andesite": 1149,
+   "fern": 991,
+   "bush": 434,
+   "leaf_litter": 293,
+   "large_fern": 280,
+   "podzol": 2
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.11.5.mca": {
+  "st": {
+   "dig": 0,
+   "fill": 814,
+   "swap": 1203
+  },
+  "box": [
+   5632,
+   71,
+   3015,
+   5664,
+   76,
+   3071
+  ],
+  "art_before": {},
+  "new": {
+   "stone": 909,
+   "grass_block": 905,
+   "short_dry_grass": 102,
+   "dead_bush": 35,
+   "short_grass": 34,
+   "bush": 32
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.11.6.mca": {
+  "st": {
+   "dig": 46,
+   "fill": 99206,
+   "swap": 69912
+  },
+  "box": [
+   5632,
+   56,
+   3072,
+   5861,
+   83,
+   3583
+  ],
+  "art_before": {},
+  "new": {
+   "stone": 76705,
+   "terracotta": 37783,
+   "grass_block": 26846,
+   "sand": 7814,
+   "tall_grass": 4594,
+   "short_grass": 3816,
+   "short_dry_grass": 2259,
+   "brown_terracotta": 2242,
+   "red_terracotta": 1270,
+   "fern": 787,
+   "white_terracotta": 757,
+   "dirt": 745,
+   "red_sand": 741,
+   "bush": 644,
+   "light_gray_terracotta": 513,
+   "yellow_terracotta": 401,
+   "large_fern": 340,
+   "orange_terracotta": 321,
+   "gravel": 259,
+   "dead_bush": 246,
+   "air": 46,
+   "coarse_dirt": 35
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.11.7.mca": {
+  "st": {
+   "dig": 0,
+   "fill": 56308,
+   "swap": 62026
+  },
+  "box": [
+   5632,
+   60,
+   3584,
+   5859,
+   85,
+   4043
+  ],
+  "art_before": {},
+  "new": {
+   "terracotta": 57521,
+   "stone": 39313,
+   "brown_terracotta": 8576,
+   "red_sand": 5171,
+   "grass_block": 3942,
+   "red_terracotta": 1007,
+   "coarse_dirt": 907,
+   "sand": 794,
+   "short_dry_grass": 356,
+   "light_gray_terracotta": 342,
+   "bush": 102,
+   "dead_bush": 96,
+   "short_grass": 94,
+   "white_terracotta": 91,
+   "orange_terracotta": 21,
+   "fern": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.2.0.mca": {
+  "st": {
+   "dig": 17408,
+   "fill": 21429,
+   "swap": 42686
+  },
+  "box": [
+   1070,
+   53,
+   155,
+   1535,
+   104,
+   511
+  ],
+  "art_before": {
+   "azure_bluet": 144,
+   "oxeye_daisy": 81
+  },
+  "new": {
+   "stone": 21617,
+   "air": 17408,
+   "grass_block": 13425,
+   "basalt": 11700,
+   "dirt": 6847,
+   "short_grass": 2976,
+   "tall_grass": 2176,
+   "gravel": 1107,
+   "fern": 945,
+   "bush": 662,
+   "cornflower": 558,
+   "short_dry_grass": 514,
+   "tuff": 403,
+   "andesite": 291,
+   "blackstone": 212,
+   "azure_bluet": 144,
+   "cobblestone": 138,
+   "dandelion": 91,
+   "coarse_dirt": 83,
+   "smooth_basalt": 82,
+   "oxeye_daisy": 81,
+   "podzol": 35,
+   "dead_bush": 28
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.2.1.mca": {
+  "st": {
+   "dig": 785,
+   "fill": 0,
+   "swap": 1231
+  },
+  "box": [
+   1479,
+   84,
+   512,
+   1535,
+   101,
+   532
+  ],
+  "art_before": {},
+  "new": {
+   "air": 785,
+   "grass_block": 537,
+   "dirt": 520,
+   "short_grass": 86,
+   "fern": 32,
+   "gravel": 23,
+   "bush": 8,
+   "basalt": 5,
+   "cobblestone": 5,
+   "short_dry_grass": 4,
+   "tall_grass": 4,
+   "tuff": 3,
+   "dead_bush": 2,
+   "stone": 1,
+   "blackstone": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.2.3.mca": {
+  "st": {
+   "dig": 4500,
+   "fill": 17266,
+   "swap": 31715
+  },
+  "box": [
+   1024,
+   57,
+   1762,
+   1535,
+   105,
+   2047
+  ],
+  "art_before": {
+   "leaf_litter": 411
+  },
+  "new": {
+   "stone": 17830,
+   "dirt": 11604,
+   "grass_block": 10407,
+   "air": 4500,
+   "gravel": 2757,
+   "short_grass": 1744,
+   "tall_grass": 1146,
+   "basalt": 967,
+   "fern": 620,
+   "smooth_basalt": 423,
+   "bush": 418,
+   "leaf_litter": 411,
+   "short_dry_grass": 332,
+   "large_fern": 100,
+   "coarse_dirt": 94,
+   "andesite": 73,
+   "tuff": 42,
+   "dandelion": 7,
+   "dead_bush": 6
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.2.4.mca": {
+  "st": {
+   "dig": 4781,
+   "fill": 19183,
+   "swap": 51236
+  },
+  "box": [
+   1124,
+   62,
+   2077,
+   1535,
+   98,
+   2510
+  ],
+  "art_before": {
+   "leaf_litter": 3288
+  },
+  "new": {
+   "dirt": 23754,
+   "stone": 19177,
+   "grass_block": 17864,
+   "air": 4781,
+   "leaf_litter": 3281,
+   "short_grass": 2277,
+   "fern": 1152,
+   "large_fern": 970,
+   "tall_grass": 828,
+   "bush": 472,
+   "podzol": 204,
+   "moss_carpet": 187,
+   "andesite": 104,
+   "moss_block": 71,
+   "dandelion": 54,
+   "coarse_dirt": 16,
+   "gravel": 7,
+   "tuff": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   3,
+   3
+  ]
+ },
+ "r.2.6.mca": {
+  "st": {
+   "dig": 5215,
+   "fill": 5240,
+   "swap": 26897
+  },
+  "box": [
+   1133,
+   54,
+   3416,
+   1535,
+   84,
+   3583
+  ],
+  "art_before": {
+   "leaf_litter": 1125
+  },
+  "new": {
+   "dirt": 11373,
+   "grass_block": 9850,
+   "stone": 5392,
+   "air": 5215,
+   "tall_grass": 1560,
+   "leaf_litter": 1125,
+   "short_grass": 900,
+   "podzol": 676,
+   "fern": 281,
+   "andesite": 183,
+   "mud": 171,
+   "moss_carpet": 138,
+   "large_fern": 128,
+   "bush": 109,
+   "sandstone": 88,
+   "moss_block": 62,
+   "sand": 50,
+   "coarse_dirt": 23,
+   "gravel": 19,
+   "cobblestone": 5,
+   "tuff": 4
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.2.7.mca": {
+  "st": {
+   "dig": 7032,
+   "fill": 3232,
+   "swap": 27764
+  },
+  "box": [
+   1119,
+   55,
+   3584,
+   1494,
+   81,
+   4076
+  ],
+  "art_before": {
+   "leaf_litter": 452
+  },
+  "new": {
+   "grass_block": 10037,
+   "dirt": 10010,
+   "air": 7032,
+   "stone": 3580,
+   "tall_grass": 3226,
+   "short_grass": 1716,
+   "mud": 479,
+   "leaf_litter": 452,
+   "fern": 417,
+   "gravel": 292,
+   "bush": 274,
+   "andesite": 263,
+   "large_fern": 154,
+   "coarse_dirt": 44,
+   "sandstone": 35,
+   "moss_carpet": 8,
+   "tuff": 5,
+   "sand": 3,
+   "dandelion": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.2.8.mca": {
+  "st": {
+   "dig": 5344,
+   "fill": 762,
+   "swap": 12805
+  },
+  "box": [
+   1275,
+   59,
+   4116,
+   1353,
+   77,
+   4527
+  ],
+  "art_before": {
+   "leaf_litter": 179
+  },
+  "new": {
+   "dirt": 5966,
+   "air": 5344,
+   "grass_block": 4825,
+   "stone": 1011,
+   "fern": 471,
+   "short_grass": 464,
+   "leaf_litter": 179,
+   "large_fern": 178,
+   "bush": 168,
+   "tall_grass": 144,
+   "mud": 101,
+   "andesite": 22,
+   "coarse_dirt": 16,
+   "podzol": 8,
+   "tuff": 8,
+   "gravel": 5,
+   "dandelion": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.2.9.mca": {
+  "st": {
+   "dig": 6058,
+   "fill": 1122,
+   "swap": 12173
+  },
+  "box": [
+   1325,
+   58,
+   4670,
+   1479,
+   78,
+   4870
+  ],
+  "art_before": {
+   "leaf_litter": 180
+  },
+  "new": {
+   "dirt": 6324,
+   "air": 6058,
+   "grass_block": 4176,
+   "stone": 1003,
+   "fern": 444,
+   "large_fern": 268,
+   "bush": 245,
+   "andesite": 225,
+   "mud": 215,
+   "short_grass": 199,
+   "leaf_litter": 180,
+   "moss_carpet": 9,
+   "gravel": 4,
+   "coarse_dirt": 1,
+   "firefly_bush": 1,
+   "tuff": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.3.0.mca": {
+  "st": {
+   "dig": 8814,
+   "fill": 5436,
+   "swap": 19719
+  },
+  "box": [
+   1536,
+   55,
+   365,
+   1809,
+   100,
+   511
+  ],
+  "art_before": {},
+  "new": {
+   "air": 8814,
+   "stone": 6477,
+   "dirt": 6327,
+   "grass_block": 5310,
+   "gravel": 2244,
+   "basalt": 1375,
+   "short_grass": 1324,
+   "tall_grass": 728,
+   "fern": 407,
+   "andesite": 297,
+   "bush": 204,
+   "short_dry_grass": 150,
+   "coarse_dirt": 121,
+   "cobblestone": 66,
+   "tuff": 63,
+   "podzol": 50,
+   "dead_bush": 12
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.3.1.mca": {
+  "st": {
+   "dig": 3725,
+   "fill": 10894,
+   "swap": 8872
+  },
+  "box": [
+   1536,
+   55,
+   512,
+   2046,
+   97,
+   1023
+  ],
+  "art_before": {
+   "leaf_litter": 59
+  },
+  "new": {
+   "stone": 11097,
+   "air": 3725,
+   "grass_block": 3610,
+   "dirt": 2700,
+   "basalt": 880,
+   "short_grass": 538,
+   "fern": 336,
+   "tall_grass": 156,
+   "bush": 76,
+   "coarse_dirt": 67,
+   "leaf_litter": 59,
+   "short_dry_grass": 52,
+   "gravel": 49,
+   "podzol": 41,
+   "large_fern": 36,
+   "blackstone": 30,
+   "cobblestone": 15,
+   "andesite": 11,
+   "dead_bush": 9,
+   "sweet_berry_bush": 2,
+   "smooth_basalt": 1,
+   "dandelion": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.3.2.mca": {
+  "st": {
+   "dig": 4368,
+   "fill": 13938,
+   "swap": 24537
+  },
+  "box": [
+   1752,
+   53,
+   1024,
+   2047,
+   98,
+   1535
+  ],
+  "art_before": {
+   "leaf_litter": 474
+  },
+  "new": {
+   "stone": 15037,
+   "grass_block": 8223,
+   "dirt": 6047,
+   "air": 4368,
+   "basalt": 2315,
+   "gravel": 1605,
+   "short_grass": 1222,
+   "smooth_basalt": 880,
+   "fern": 693,
+   "leaf_litter": 474,
+   "tall_grass": 432,
+   "large_fern": 432,
+   "blackstone": 259,
+   "coarse_dirt": 253,
+   "sweet_berry_bush": 216,
+   "short_dry_grass": 185,
+   "bush": 156,
+   "cobblestone": 20,
+   "dandelion": 14,
+   "dead_bush": 11,
+   "tuff": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.3.3.mca": {
+  "st": {
+   "dig": 22878,
+   "fill": 88283,
+   "swap": 132808
+  },
+  "box": [
+   1536,
+   56,
+   1536,
+   2047,
+   104,
+   1959
+  ],
+  "art_before": {
+   "leaf_litter": 956,
+   "potent_sulfur": 1
+  },
+  "new": {
+   "stone": 102029,
+   "dirt": 40278,
+   "grass_block": 30939,
+   "basalt": 28081,
+   "air": 22878,
+   "short_grass": 4752,
+   "gravel": 4257,
+   "tall_grass": 2746,
+   "fern": 2068,
+   "coarse_dirt": 1299,
+   "andesite": 1026,
+   "leaf_litter": 956,
+   "bush": 833,
+   "large_fern": 776,
+   "short_dry_grass": 565,
+   "tuff": 228,
+   "sweet_berry_bush": 194,
+   "dead_bush": 34,
+   "dandelion": 22,
+   "smooth_basalt": 5,
+   "blackstone": 2,
+   "potent_sulfur": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   9,
+   9
+  ]
+ },
+ "r.3.4.mca": {
+  "st": {
+   "dig": 5123,
+   "fill": 1609,
+   "swap": 16062
+  },
+  "box": [
+   1536,
+   72,
+   2124,
+   1714,
+   98,
+   2559
+  ],
+  "art_before": {
+   "leaf_litter": 1130
+  },
+  "new": {
+   "dirt": 6573,
+   "grass_block": 6336,
+   "air": 5123,
+   "stone": 1706,
+   "leaf_litter": 1130,
+   "short_grass": 476,
+   "fern": 393,
+   "podzol": 233,
+   "tall_grass": 222,
+   "large_fern": 168,
+   "moss_carpet": 159,
+   "bush": 140,
+   "moss_block": 65,
+   "coarse_dirt": 45,
+   "andesite": 17,
+   "smooth_basalt": 3,
+   "gravel": 2,
+   "tuff": 2,
+   "dandelion": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   2,
+   2
+  ]
+ },
+ "r.3.5.mca": {
+  "st": {
+   "dig": 1967,
+   "fill": 3419,
+   "swap": 13258
+  },
+  "box": [
+   1572,
+   59,
+   2560,
+   1722,
+   81,
+   3070
+  ],
+  "art_before": {
+   "leaf_litter": 1482
+  },
+  "new": {
+   "dirt": 5389,
+   "grass_block": 4416,
+   "stone": 3198,
+   "air": 1967,
+   "leaf_litter": 1482,
+   "podzol": 574,
+   "short_grass": 392,
+   "fern": 283,
+   "andesite": 213,
+   "moss_carpet": 203,
+   "tall_grass": 128,
+   "large_fern": 108,
+   "moss_block": 94,
+   "rooted_dirt": 88,
+   "bush": 55,
+   "coarse_dirt": 48,
+   "dandelion": 6
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.3.6.mca": {
+  "st": {
+   "dig": 8186,
+   "fill": 5540,
+   "swap": 35984
+  },
+  "box": [
+   1536,
+   61,
+   3105,
+   2033,
+   85,
+   3560
+  ],
+  "art_before": {
+   "leaf_litter": 1256,
+   "azure_bluet": 6,
+   "oxeye_daisy": 3
+  },
+  "new": {
+   "dirt": 13611,
+   "grass_block": 11835,
+   "air": 8186,
+   "stone": 5647,
+   "tall_grass": 4174,
+   "short_grass": 2399,
+   "leaf_litter": 1256,
+   "fern": 885,
+   "large_fern": 560,
+   "bush": 520,
+   "podzol": 170,
+   "moss_carpet": 123,
+   "gravel": 90,
+   "andesite": 72,
+   "moss_block": 48,
+   "cobblestone": 48,
+   "coarse_dirt": 30,
+   "mossy_cobblestone": 24,
+   "tuff": 23,
+   "azure_bluet": 6,
+   "oxeye_daisy": 3
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   1,
+   1
+  ]
+ },
+ "r.3.9.mca": {
+  "st": {
+   "dig": 5978,
+   "fill": 61,
+   "swap": 13094
+  },
+  "box": [
+   1765,
+   58,
+   4763,
+   2027,
+   74,
+   4853
+  ],
+  "art_before": {
+   "leaf_litter": 37
+  },
+  "new": {
+   "air": 5978,
+   "dirt": 5976,
+   "grass_block": 4989,
+   "stone": 565,
+   "fern": 530,
+   "short_grass": 363,
+   "large_fern": 228,
+   "bush": 198,
+   "tall_grass": 128,
+   "firefly_bush": 86,
+   "mud": 53,
+   "leaf_litter": 37,
+   "coarse_dirt": 2
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.4.1.mca": {
+  "st": {
+   "dig": 2151,
+   "fill": 14486,
+   "swap": 31488
+  },
+  "box": [
+   2056,
+   66,
+   874,
+   2559,
+   137,
+   1023
+  ],
+  "art_before": {
+   "leaf_litter": 763,
+   "azure_bluet": 4
+  },
+  "new": {
+   "stone": 14893,
+   "grass_block": 11985,
+   "dirt": 11844,
+   "air": 2151,
+   "snow": 1971,
+   "short_grass": 1668,
+   "fern": 882,
+   "andesite": 860,
+   "leaf_litter": 763,
+   "large_fern": 272,
+   "tall_grass": 232,
+   "bush": 174,
+   "cobblestone": 146,
+   "gravel": 97,
+   "tuff": 84,
+   "snow_block": 42,
+   "coarse_dirt": 26,
+   "dandelion": 17,
+   "sweet_berry_bush": 11,
+   "azure_bluet": 4,
+   "mossy_cobblestone": 2,
+   "podzol": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   1,
+   1
+  ]
+ },
+ "r.4.2.mca": {
+  "st": {
+   "dig": 5915,
+   "fill": 9897,
+   "swap": 36595
+  },
+  "box": [
+   2048,
+   73,
+   1024,
+   2466,
+   149,
+   1535
+  ],
+  "art_before": {
+   "leaf_litter": 6511,
+   "azure_bluet": 40
+  },
+  "new": {
+   "dirt": 14006,
+   "grass_block": 13267,
+   "stone": 10811,
+   "leaf_litter": 6408,
+   "air": 5915,
+   "short_grass": 864,
+   "andesite": 473,
+   "fern": 209,
+   "gravel": 180,
+   "tall_grass": 82,
+   "large_fern": 44,
+   "azure_bluet": 40,
+   "coarse_dirt": 33,
+   "bush": 29,
+   "tuff": 29,
+   "dandelion": 15,
+   "cobblestone": 2
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   5,
+   5
+  ]
+ },
+ "r.4.3.mca": {
+  "st": {
+   "dig": 7665,
+   "fill": 5995,
+   "swap": 32188
+  },
+  "box": [
+   2048,
+   71,
+   1536,
+   2559,
+   142,
+   1969
+  ],
+  "art_before": {
+   "leaf_litter": 5141,
+   "azure_bluet": 25
+  },
+  "new": {
+   "dirt": 12905,
+   "grass_block": 11815,
+   "air": 7665,
+   "stone": 6367,
+   "leaf_litter": 5126,
+   "short_grass": 814,
+   "fern": 318,
+   "andesite": 195,
+   "tall_grass": 176,
+   "large_fern": 168,
+   "bush": 104,
+   "gravel": 82,
+   "tuff": 34,
+   "coarse_dirt": 31,
+   "azure_bluet": 25,
+   "dandelion": 18,
+   "basalt": 5
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   4,
+   4
+  ]
+ },
+ "r.4.5.mca": {
+  "st": {
+   "dig": 3261,
+   "fill": 27729,
+   "swap": 63410
+  },
+  "box": [
+   2348,
+   63,
+   2785,
+   2559,
+   87,
+   3071
+  ],
+  "art_before": {
+   "azure_bluet": 258,
+   "leaf_litter": 73
+  },
+  "new": {
+   "dirt": 29178,
+   "stone": 27729,
+   "grass_block": 17065,
+   "tall_grass": 8880,
+   "short_grass": 6417,
+   "air": 3261,
+   "fern": 539,
+   "bush": 399,
+   "dandelion": 386,
+   "azure_bluet": 258,
+   "cornflower": 102,
+   "poppy": 73,
+   "leaf_litter": 73,
+   "large_fern": 38,
+   "coarse_dirt": 2
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.4.6.mca": {
+  "st": {
+   "dig": 60495,
+   "fill": 106553,
+   "swap": 283491
+  },
+  "box": [
+   2069,
+   60,
+   3072,
+   2559,
+   176,
+   3583
+  ],
+  "art_before": {
+   "leaf_litter": 781,
+   "azure_bluet": 109,
+   "allium": 8,
+   "red_tulip": 6,
+   "orange_tulip": 6,
+   "white_tulip": 5,
+   "blue_orchid": 3,
+   "lilac": 2,
+   "oxeye_daisy": 2
+  },
+  "new": {
+   "dirt": 138598,
+   "stone": 112128,
+   "grass_block": 64735,
+   "air": 60495,
+   "tall_grass": 23020,
+   "short_grass": 15376,
+   "andesite": 10017,
+   "granite": 5676,
+   "diorite": 5008,
+   "gravel": 4443,
+   "fern": 2439,
+   "coal_ore": 1516,
+   "cornflower": 1252,
+   "bush": 1225,
+   "iron_ore": 923,
+   "leaf_litter": 779,
+   "large_fern": 752,
+   "copper_ore": 656,
+   "tuff": 355,
+   "cobblestone": 260,
+   "dandelion": 259,
+   "wildflowers": 225,
+   "emerald_ore": 118,
+   "azure_bluet": 109,
+   "coarse_dirt": 105
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.4.7.mca": {
+  "st": {
+   "dig": 3622,
+   "fill": 10070,
+   "swap": 33921
+  },
+  "box": [
+   2149,
+   62,
+   3584,
+   2559,
+   90,
+   4095
+  ],
+  "art_before": {
+   "leaf_litter": 458,
+   "azure_bluet": 2
+  },
+  "new": {
+   "dirt": 13573,
+   "grass_block": 11270,
+   "stone": 10225,
+   "air": 3622,
+   "short_grass": 3243,
+   "tall_grass": 3096,
+   "fern": 675,
+   "dandelion": 472,
+   "leaf_litter": 458,
+   "mud": 208,
+   "bush": 197,
+   "cornflower": 143,
+   "large_fern": 126,
+   "gravel": 112,
+   "andesite": 82,
+   "diorite": 56,
+   "coarse_dirt": 16,
+   "granite": 16,
+   "coal_ore": 10,
+   "iron_ore": 10,
+   "azure_bluet": 2,
+   "copper_ore": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   1,
+   1
+  ]
+ },
+ "r.4.8.mca": {
+  "st": {
+   "dig": 2658,
+   "fill": 508,
+   "swap": 7461
+  },
+  "box": [
+   2135,
+   57,
+   4096,
+   2306,
+   78,
+   4607
+  ],
+  "art_before": {
+   "leaf_litter": 19
+  },
+  "new": {
+   "dirt": 2880,
+   "grass_block": 2863,
+   "air": 2658,
+   "tall_grass": 522,
+   "short_grass": 508,
+   "stone": 352,
+   "mud": 345,
+   "andesite": 259,
+   "fern": 141,
+   "bush": 40,
+   "large_fern": 28,
+   "leaf_litter": 19,
+   "coarse_dirt": 10,
+   "gravel": 2
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.4.9.mca": {
+  "st": {
+   "dig": 10571,
+   "fill": 2139,
+   "swap": 25549
+  },
+  "box": [
+   2053,
+   61,
+   4608,
+   2239,
+   80,
+   4811
+  ],
+  "art_before": {
+   "leaf_litter": 478
+  },
+  "new": {
+   "dirt": 11543,
+   "air": 10571,
+   "grass_block": 9120,
+   "andesite": 1385,
+   "short_grass": 1094,
+   "mud": 1082,
+   "fern": 1076,
+   "stone": 938,
+   "leaf_litter": 478,
+   "large_fern": 348,
+   "bush": 314,
+   "tall_grass": 268,
+   "coarse_dirt": 23,
+   "podzol": 14,
+   "gravel": 5
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   1,
+   1
+  ]
+ },
+ "r.5.1.mca": {
+  "st": {
+   "dig": 8075,
+   "fill": 18554,
+   "swap": 40698
+  },
+  "box": [
+   2560,
+   61,
+   832,
+   3071,
+   142,
+   1023
+  ],
+  "art_before": {
+   "leaf_litter": 140,
+   "azure_bluet": 2
+  },
+  "new": {
+   "stone": 19077,
+   "grass_block": 15244,
+   "dirt": 13663,
+   "air": 8075,
+   "snow": 4431,
+   "short_grass": 2024,
+   "fern": 1296,
+   "andesite": 705,
+   "snow_block": 598,
+   "large_fern": 482,
+   "tall_grass": 384,
+   "gravel": 343,
+   "cobblestone": 291,
+   "bush": 199,
+   "lily_of_the_valley": 158,
+   "leaf_litter": 140,
+   "tuff": 66,
+   "sweet_berry_bush": 65,
+   "poppy": 38,
+   "coarse_dirt": 35,
+   "mossy_cobblestone": 6,
+   "dandelion": 3,
+   "podzol": 2,
+   "azure_bluet": 2
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.5.2.mca": {
+  "st": {
+   "dig": 48,
+   "fill": 148,
+   "swap": 453
+  },
+  "box": [
+   2573,
+   120,
+   1024,
+   2657,
+   165,
+   1066
+  ],
+  "art_before": {},
+  "new": {
+   "dirt": 191,
+   "stone": 162,
+   "grass_block": 148,
+   "air": 48,
+   "short_grass": 36,
+   "andesite": 32,
+   "large_fern": 10,
+   "fern": 9,
+   "tall_grass": 8,
+   "bush": 3,
+   "coarse_dirt": 2
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.5.3.mca": {
+  "st": {
+   "dig": 5415,
+   "fill": 5044,
+   "swap": 24285
+  },
+  "box": [
+   2560,
+   72,
+   1798,
+   3071,
+   141,
+   2032
+  ],
+  "art_before": {
+   "leaf_litter": 3536,
+   "azure_bluet": 35
+  },
+  "new": {
+   "dirt": 9661,
+   "grass_block": 8609,
+   "stone": 5456,
+   "air": 5415,
+   "leaf_litter": 3520,
+   "short_grass": 737,
+   "andesite": 463,
+   "fern": 296,
+   "coarse_dirt": 255,
+   "tall_grass": 112,
+   "large_fern": 92,
+   "bush": 47,
+   "azure_bluet": 34,
+   "tuff": 21,
+   "gravel": 18,
+   "dandelion": 8
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   3,
+   4
+  ]
+ },
+ "r.5.5.mca": {
+  "st": {
+   "dig": 119547,
+   "fill": 348128,
+   "swap": 444309
+  },
+  "box": [
+   2560,
+   59,
+   2560,
+   3071,
+   180,
+   3071
+  ],
+  "art_before": {
+   "leaf_litter": 3262,
+   "azure_bluet": 291,
+   "oxeye_daisy": 109,
+   "lilac": 18,
+   "allium": 13,
+   "pink_tulip": 6,
+   "peony": 4
+  },
+  "new": {
+   "stone": 334058,
+   "dirt": 242513,
+   "air": 119547,
+   "grass_block": 86027,
+   "tall_grass": 30200,
+   "short_grass": 19927,
+   "andesite": 19386,
+   "diorite": 14341,
+   "granite": 14266,
+   "gravel": 9739,
+   "leaf_litter": 3229,
+   "fern": 2884,
+   "coal_ore": 2557,
+   "cornflower": 2058,
+   "bush": 1678,
+   "iron_ore": 1562,
+   "tuff": 1538,
+   "cobblestone": 1508,
+   "copper_ore": 1352,
+   "large_fern": 880,
+   "wildflowers": 834,
+   "mossy_cobblestone": 433,
+   "dandelion": 414,
+   "poppy": 366,
+   "azure_bluet": 291
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   25,
+   26
+  ]
+ },
+ "r.5.6.mca": {
+  "st": {
+   "dig": 91149,
+   "fill": 85254,
+   "swap": 155252
+  },
+  "box": [
+   2560,
+   61,
+   3072,
+   2971,
+   183,
+   3583
+  ],
+  "art_before": {
+   "leaf_litter": 1110,
+   "azure_bluet": 48,
+   "peony": 12,
+   "oxeye_daisy": 10,
+   "red_tulip": 1
+  },
+  "new": {
+   "air": 91149,
+   "stone": 88803,
+   "dirt": 70831,
+   "grass_block": 27185,
+   "tall_grass": 19388,
+   "andesite": 9696,
+   "short_grass": 7555,
+   "gravel": 4037,
+   "diorite": 3559,
+   "granite": 2372,
+   "tuff": 1628,
+   "leaf_litter": 1108,
+   "bush": 969,
+   "coal_ore": 669,
+   "cobblestone": 560,
+   "poppy": 498,
+   "iron_ore": 386,
+   "fern": 333,
+   "dandelion": 291,
+   "copper_ore": 180,
+   "large_fern": 120,
+   "mossy_cobblestone": 114,
+   "wildflowers": 62,
+   "emerald_ore": 56,
+   "azure_bluet": 48
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   5,
+   11
+  ]
+ },
+ "r.5.7.mca": {
+  "st": {
+   "dig": 40104,
+   "fill": 167531,
+   "swap": 192393
+  },
+  "box": [
+   2560,
+   61,
+   3584,
+   3071,
+   179,
+   3799
+  ],
+  "art_before": {
+   "leaf_litter": 1487,
+   "oxeye_daisy": 329,
+   "peony": 2,
+   "pink_tulip": 2
+  },
+  "new": {
+   "stone": 171243,
+   "dirt": 100594,
+   "grass_block": 43089,
+   "air": 40104,
+   "tall_grass": 17090,
+   "short_grass": 10627,
+   "andesite": 5098,
+   "granite": 1891,
+   "diorite": 1551,
+   "gravel": 1425,
+   "leaf_litter": 1403,
+   "fern": 964,
+   "bush": 908,
+   "cornflower": 784,
+   "tuff": 574,
+   "coarse_dirt": 469,
+   "poppy": 406,
+   "coal_ore": 345,
+   "oxeye_daisy": 329,
+   "cobblestone": 310,
+   "iron_ore": 232,
+   "dandelion": 197,
+   "large_fern": 178,
+   "copper_ore": 140,
+   "wildflowers": 37
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   1,
+   1
+  ]
+ },
+ "r.6.0.mca": {
+  "st": {
+   "dig": 41130,
+   "fill": 16310,
+   "swap": 48130
+  },
+  "box": [
+   3443,
+   61,
+   194,
+   3583,
+   170,
+   511
+  ],
+  "art_before": {},
+  "new": {
+   "air": 41130,
+   "dirt": 21528,
+   "stone": 18334,
+   "grass_block": 8869,
+   "andesite": 5780,
+   "snow": 4514,
+   "snow_block": 2811,
+   "gravel": 807,
+   "short_grass": 599,
+   "tuff": 432,
+   "cobblestone": 307,
+   "coarse_dirt": 198,
+   "fern": 85,
+   "sandstone": 52,
+   "sand": 47,
+   "dandelion": 37,
+   "large_fern": 18,
+   "bush": 15,
+   "tall_grass": 6,
+   "sweet_berry_bush": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   2,
+   2
+  ]
+ },
+ "r.6.1.mca": {
+  "st": {
+   "dig": 73012,
+   "fill": 20163,
+   "swap": 87605
+  },
+  "box": [
+   3072,
+   71,
+   512,
+   3583,
+   183,
+   1023
+  ],
+  "art_before": {
+   "leaf_litter": 1288,
+   "azure_bluet": 99,
+   "oxeye_daisy": 19
+  },
+  "new": {
+   "air": 73012,
+   "dirt": 31909,
+   "grass_block": 25719,
+   "stone": 21805,
+   "snow_block": 8568,
+   "snow": 5182,
+   "short_grass": 3592,
+   "andesite": 2322,
+   "tall_grass": 2072,
+   "fern": 1822,
+   "leaf_litter": 1288,
+   "tuff": 998,
+   "cobblestone": 808,
+   "large_fern": 652,
+   "gravel": 365,
+   "bush": 246,
+   "sweet_berry_bush": 151,
+   "azure_bluet": 99,
+   "dandelion": 61,
+   "poppy": 47,
+   "coarse_dirt": 43,
+   "oxeye_daisy": 19
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   1,
+   1
+  ]
+ },
+ "r.6.2.mca": {
+  "st": {
+   "dig": 8921,
+   "fill": 25261,
+   "swap": 75238
+  },
+  "box": [
+   3269,
+   65,
+   1024,
+   3583,
+   113,
+   1535
+  ],
+  "art_before": {
+   "leaf_litter": 5906,
+   "azure_bluet": 40
+  },
+  "new": {
+   "dirt": 30019,
+   "grass_block": 26496,
+   "stone": 25736,
+   "air": 8921,
+   "leaf_litter": 5862,
+   "short_grass": 4432,
+   "snow": 2303,
+   "fern": 1978,
+   "tall_grass": 1078,
+   "snow_block": 959,
+   "large_fern": 702,
+   "bush": 400,
+   "andesite": 226,
+   "gravel": 90,
+   "sweet_berry_bush": 54,
+   "cobblestone": 46,
+   "azure_bluet": 40,
+   "tuff": 37,
+   "coarse_dirt": 33,
+   "dandelion": 8
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.6.3.mca": {
+  "st": {
+   "dig": 5678,
+   "fill": 36473,
+   "swap": 86835
+  },
+  "box": [
+   3072,
+   67,
+   1536,
+   3572,
+   137,
+   2041
+  ],
+  "art_before": {
+   "leaf_litter": 8374,
+   "azure_bluet": 43
+  },
+  "new": {
+   "dirt": 38764,
+   "stone": 37371,
+   "grass_block": 31702,
+   "leaf_litter": 8291,
+   "air": 5678,
+   "short_grass": 3252,
+   "fern": 1448,
+   "tall_grass": 756,
+   "large_fern": 696,
+   "andesite": 394,
+   "bush": 327,
+   "gravel": 175,
+   "tuff": 61,
+   "azure_bluet": 42,
+   "coarse_dirt": 19,
+   "dandelion": 10
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   11,
+   11
+  ]
+ },
+ "r.6.5.mca": {
+  "st": {
+   "dig": 100807,
+   "fill": 292113,
+   "swap": 389989
+  },
+  "box": [
+   3072,
+   62,
+   2560,
+   3583,
+   190,
+   3071
+  ],
+  "art_before": {
+   "leaf_litter": 881,
+   "azure_bluet": 763,
+   "oxeye_daisy": 39,
+   "pink_tulip": 4,
+   "white_tulip": 3,
+   "lilac": 2
+  },
+  "new": {
+   "stone": 289224,
+   "dirt": 210500,
+   "air": 100807,
+   "grass_block": 76981,
+   "tall_grass": 28616,
+   "short_grass": 17809,
+   "andesite": 16412,
+   "granite": 9736,
+   "diorite": 9561,
+   "gravel": 7024,
+   "dandelion": 2164,
+   "coal_ore": 2097,
+   "fern": 1739,
+   "tuff": 1699,
+   "bush": 1541,
+   "iron_ore": 1372,
+   "cornflower": 1253,
+   "copper_ore": 1142,
+   "leaf_litter": 881,
+   "azure_bluet": 763,
+   "cobblestone": 578,
+   "large_fern": 386,
+   "mossy_cobblestone": 145,
+   "poppy": 140,
+   "short_dry_grass": 127
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   12,
+   12
+  ]
+ },
+ "r.6.6.mca": {
+  "st": {
+   "dig": 79292,
+   "fill": 87374,
+   "swap": 141756
+  },
+  "box": [
+   3151,
+   61,
+   3072,
+   3583,
+   181,
+   3583
+  ],
+  "art_before": {
+   "allium": 568,
+   "leaf_litter": 296,
+   "red_tulip": 3,
+   "peony": 2,
+   "orange_tulip": 1,
+   "blue_orchid": 1,
+   "white_tulip": 1
+  },
+  "new": {
+   "stone": 84279,
+   "air": 79292,
+   "dirt": 74669,
+   "grass_block": 26122,
+   "tall_grass": 11096,
+   "short_grass": 7156,
+   "diorite": 5792,
+   "andesite": 5685,
+   "granite": 3721,
+   "gravel": 2951,
+   "tuff": 1702,
+   "poppy": 1307,
+   "coal_ore": 856,
+   "allium": 568,
+   "fern": 520,
+   "cobblestone": 497,
+   "bush": 465,
+   "iron_ore": 453,
+   "copper_ore": 351,
+   "leaf_litter": 296,
+   "cornflower": 291,
+   "large_fern": 194,
+   "mossy_cobblestone": 116,
+   "emerald_ore": 32,
+   "coarse_dirt": 3
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   1,
+   1
+  ]
+ },
+ "r.6.7.mca": {
+  "st": {
+   "dig": 43306,
+   "fill": 151199,
+   "swap": 215803
+  },
+  "box": [
+   3072,
+   59,
+   3584,
+   3583,
+   177,
+   3791
+  ],
+  "art_before": {
+   "leaf_litter": 600,
+   "oxeye_daisy": 55,
+   "azure_bluet": 18,
+   "orange_tulip": 5,
+   "peony": 4,
+   "lilac": 2,
+   "red_tulip": 2
+  },
+  "new": {
+   "stone": 149614,
+   "dirt": 114592,
+   "grass_block": 45493,
+   "air": 43306,
+   "tall_grass": 20524,
+   "short_grass": 13322,
+   "andesite": 6687,
+   "gravel": 3545,
+   "granite": 3138,
+   "diorite": 2358,
+   "fern": 1229,
+   "bush": 1167,
+   "tuff": 925,
+   "coarse_dirt": 796,
+   "coal_ore": 726,
+   "wildflowers": 671,
+   "leaf_litter": 577,
+   "cobblestone": 456,
+   "iron_ore": 454,
+   "copper_ore": 334,
+   "large_fern": 230,
+   "oxeye_daisy": 55,
+   "emerald_ore": 38,
+   "dandelion": 23,
+   "azure_bluet": 18
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   1
+  ]
+ },
+ "r.7.0.mca": {
+  "st": {
+   "dig": 100237,
+   "fill": 54977,
+   "swap": 95478
+  },
+  "box": [
+   3584,
+   59,
+   141,
+   4095,
+   316,
+   511
+  ],
+  "art_before": {},
+  "new": {
+   "air": 100237,
+   "stone": 55716,
+   "snow_block": 44536,
+   "snow": 20139,
+   "andesite": 12413,
+   "dirt": 7769,
+   "grass_block": 4114,
+   "tuff": 2137,
+   "gravel": 1040,
+   "packed_ice": 954,
+   "cobblestone": 543,
+   "blue_ice": 508,
+   "fern": 152,
+   "ice": 146,
+   "short_grass": 82,
+   "sand": 73,
+   "sandstone": 73,
+   "coarse_dirt": 22,
+   "tall_grass": 16,
+   "bush": 10,
+   "large_fern": 10,
+   "sweet_berry_bush": 1,
+   "dandelion": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   2,
+   2
+  ]
+ },
+ "r.7.1.mca": {
+  "st": {
+   "dig": 30246,
+   "fill": 40578,
+   "swap": 42853
+  },
+  "box": [
+   3584,
+   90,
+   512,
+   3725,
+   195,
+   1023
+  ],
+  "art_before": {},
+  "new": {
+   "stone": 42281,
+   "air": 30246,
+   "snow_block": 23955,
+   "snow": 7468,
+   "andesite": 4343,
+   "tuff": 2144,
+   "grass_block": 1271,
+   "dirt": 1267,
+   "gravel": 469,
+   "cobblestone": 118,
+   "short_grass": 58,
+   "fern": 46,
+   "coarse_dirt": 6,
+   "bush": 3,
+   "large_fern": 2
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   1,
+   1
+  ]
+ },
+ "r.7.2.mca": {
+  "st": {
+   "dig": 16393,
+   "fill": 31297,
+   "swap": 68923
+  },
+  "box": [
+   3584,
+   65,
+   1024,
+   4095,
+   120,
+   1504
+  ],
+  "art_before": {
+   "azure_bluet": 27,
+   "leaf_litter": 9
+  },
+  "new": {
+   "stone": 32154,
+   "dirt": 17843,
+   "grass_block": 17723,
+   "snow_block": 16658,
+   "air": 16393,
+   "snow": 6342,
+   "short_grass": 2903,
+   "tall_grass": 1830,
+   "fern": 1211,
+   "cornflower": 771,
+   "andesite": 673,
+   "large_fern": 594,
+   "wildflowers": 340,
+   "gravel": 308,
+   "sweet_berry_bush": 193,
+   "bush": 165,
+   "cobblestone": 122,
+   "coarse_dirt": 108,
+   "poppy": 73,
+   "packed_ice": 56,
+   "podzol": 42,
+   "dandelion": 38,
+   "tuff": 37,
+   "azure_bluet": 27,
+   "leaf_litter": 9
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   6,
+   6
+  ]
+ },
+ "r.7.4.mca": {
+  "st": {
+   "dig": 2838,
+   "fill": 5026,
+   "swap": 20467
+  },
+  "box": [
+   3613,
+   61,
+   2450,
+   3919,
+   87,
+   2559
+  ],
+  "art_before": {
+   "oxeye_daisy": 174,
+   "azure_bluet": 114,
+   "leaf_litter": 74
+  },
+  "new": {
+   "dirt": 7785,
+   "grass_block": 7119,
+   "stone": 5032,
+   "air": 2838,
+   "tall_grass": 2500,
+   "short_grass": 1887,
+   "short_dry_grass": 232,
+   "fern": 185,
+   "oxeye_daisy": 174,
+   "andesite": 117,
+   "azure_bluet": 114,
+   "wildflowers": 87,
+   "leaf_litter": 74,
+   "bush": 67,
+   "cornflower": 60,
+   "coal_ore": 15,
+   "large_fern": 12,
+   "iron_ore": 9,
+   "granite": 9,
+   "copper_ore": 8,
+   "coarse_dirt": 7
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.7.5.mca": {
+  "st": {
+   "dig": 37419,
+   "fill": 97447,
+   "swap": 228081
+  },
+  "box": [
+   3584,
+   60,
+   2560,
+   3966,
+   169,
+   3071
+  ],
+  "art_before": {
+   "oxeye_daisy": 763,
+   "azure_bluet": 340,
+   "leaf_litter": 199,
+   "orange_tulip": 6,
+   "red_tulip": 4,
+   "white_tulip": 3,
+   "peony": 2
+  },
+  "new": {
+   "dirt": 103004,
+   "stone": 102063,
+   "grass_block": 52721,
+   "air": 37419,
+   "tall_grass": 22542,
+   "short_grass": 14465,
+   "andesite": 6749,
+   "gravel": 4685,
+   "granite": 4225,
+   "diorite": 3841,
+   "fern": 1916,
+   "cornflower": 1444,
+   "coal_ore": 1384,
+   "bush": 1039,
+   "short_dry_grass": 804,
+   "oxeye_daisy": 763,
+   "iron_ore": 681,
+   "large_fern": 618,
+   "tuff": 550,
+   "copper_ore": 487,
+   "poppy": 345,
+   "azure_bluet": 340,
+   "leaf_litter": 199,
+   "dandelion": 173,
+   "cobblestone": 148
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.7.6.mca": {
+  "st": {
+   "dig": 141410,
+   "fill": 381211,
+   "swap": 444208
+  },
+  "box": [
+   3584,
+   53,
+   3072,
+   4095,
+   182,
+   3583
+  ],
+  "art_before": {
+   "leaf_litter": 1698,
+   "azure_bluet": 283,
+   "orange_tulip": 8,
+   "white_tulip": 5,
+   "lilac": 4,
+   "red_tulip": 2,
+   "pink_tulip": 2,
+   "blue_orchid": 1,
+   "oxeye_daisy": 1,
+   "allium": 1
+  },
+  "new": {
+   "stone": 369068,
+   "dirt": 229863,
+   "air": 141410,
+   "grass_block": 86436,
+   "tall_grass": 32602,
+   "short_grass": 19536,
+   "andesite": 18415,
+   "terracotta": 12150,
+   "granite": 9608,
+   "diorite": 9576,
+   "gravel": 8920,
+   "tuff": 3674,
+   "sandstone": 2485,
+   "coal_ore": 2276,
+   "bush": 2019,
+   "fern": 1954,
+   "short_dry_grass": 1893,
+   "leaf_litter": 1698,
+   "iron_ore": 1562,
+   "sand": 1450,
+   "light_gray_terracotta": 1447,
+   "copper_ore": 1237,
+   "brown_terracotta": 1237,
+   "cobblestone": 1060,
+   "wildflowers": 901
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   12,
+   15
+  ]
+ },
+ "r.7.7.mca": {
+  "st": {
+   "dig": 1296,
+   "fill": 4475,
+   "swap": 10913
+  },
+  "box": [
+   3584,
+   55,
+   3584,
+   4095,
+   90,
+   3692
+  ],
+  "art_before": {
+   "leaf_litter": 13
+  },
+  "new": {
+   "stone": 4782,
+   "dirt": 3809,
+   "grass_block": 2436,
+   "air": 1296,
+   "tall_grass": 740,
+   "short_grass": 724,
+   "light_gray_terracotta": 672,
+   "terracotta": 587,
+   "white_terracotta": 399,
+   "gravel": 251,
+   "red_terracotta": 243,
+   "red_sand": 220,
+   "short_dry_grass": 139,
+   "fern": 86,
+   "bush": 71,
+   "yellow_terracotta": 70,
+   "brown_terracotta": 44,
+   "cobblestone": 23,
+   "andesite": 22,
+   "dandelion": 21,
+   "leaf_litter": 13,
+   "sand": 13,
+   "sandstone": 13,
+   "orange_terracotta": 8,
+   "wildflowers": 2
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.8.0.mca": {
+  "st": {
+   "dig": 134813,
+   "fill": 28697,
+   "swap": 139832
+  },
+  "box": [
+   4096,
+   58,
+   140,
+   4607,
+   226,
+   409
+  ],
+  "art_before": {},
+  "new": {
+   "air": 134813,
+   "snow_block": 41022,
+   "stone": 37604,
+   "andesite": 28213,
+   "snow": 21885,
+   "dirt": 21491,
+   "sandstone": 5969,
+   "grass_block": 3876,
+   "sand": 2484,
+   "packed_ice": 1603,
+   "gravel": 1587,
+   "cobblestone": 910,
+   "tuff": 709,
+   "blue_ice": 567,
+   "ice": 314,
+   "short_grass": 112,
+   "fern": 93,
+   "mossy_cobblestone": 62,
+   "coarse_dirt": 27,
+   "sweet_berry_bush": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   1,
+   2
+  ]
+ },
+ "r.8.2.mca": {
+  "st": {
+   "dig": 31192,
+   "fill": 78263,
+   "swap": 122744
+  },
+  "box": [
+   4096,
+   56,
+   1160,
+   4607,
+   135,
+   1535
+  ],
+  "art_before": {
+   "leaf_litter": 611
+  },
+  "new": {
+   "stone": 80007,
+   "dirt": 46507,
+   "air": 31192,
+   "grass_block": 29683,
+   "snow_block": 17154,
+   "snow": 7098,
+   "short_grass": 5785,
+   "tall_grass": 5550,
+   "andesite": 2789,
+   "fern": 2162,
+   "large_fern": 1074,
+   "bush": 838,
+   "coarse_dirt": 650,
+   "leaf_litter": 590,
+   "tuff": 392,
+   "gravel": 320,
+   "cobblestone": 232,
+   "sweet_berry_bush": 130,
+   "dandelion": 46
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   11,
+   12
+  ]
+ },
+ "r.8.3.mca": {
+  "st": {
+   "dig": 35008,
+   "fill": 218482,
+   "swap": 209818
+  },
+  "box": [
+   4171,
+   55,
+   1536,
+   4607,
+   154,
+   2047
+  ],
+  "art_before": {
+   "leaf_litter": 3937,
+   "oxeye_daisy": 109
+  },
+  "new": {
+   "stone": 209315,
+   "dirt": 100963,
+   "grass_block": 53132,
+   "air": 35100,
+   "andesite": 25438,
+   "short_grass": 13482,
+   "fern": 6844,
+   "tall_grass": 6498,
+   "leaf_litter": 3679,
+   "large_fern": 2154,
+   "bush": 1885,
+   "tuff": 1465,
+   "coarse_dirt": 1245,
+   "gravel": 604,
+   "snow_block": 592,
+   "cobblestone": 403,
+   "short_dry_grass": 240,
+   "snow": 150,
+   "oxeye_daisy": 109,
+   "sweet_berry_bush": 44,
+   "dandelion": 42,
+   "cornflower": 15,
+   "glow_lichen": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   21,
+   18
+  ]
+ },
+ "r.8.4.mca": {
+  "st": {
+   "dig": 9777,
+   "fill": 113866,
+   "swap": 118353
+  },
+  "box": [
+   4191,
+   61,
+   2048,
+   4607,
+   120,
+   2549
+  ],
+  "art_before": {
+   "leaf_litter": 830,
+   "oxeye_daisy": 411,
+   "azure_bluet": 16
+  },
+  "new": {
+   "stone": 114134,
+   "dirt": 59689,
+   "grass_block": 34550,
+   "air": 9777,
+   "short_grass": 5942,
+   "tall_grass": 5710,
+   "andesite": 3180,
+   "fern": 2584,
+   "coarse_dirt": 1411,
+   "large_fern": 1140,
+   "bush": 847,
+   "leaf_litter": 786,
+   "poppy": 617,
+   "oxeye_daisy": 411,
+   "cobblestone": 262,
+   "gravel": 248,
+   "wildflowers": 213,
+   "lily_of_the_valley": 160,
+   "short_dry_grass": 158,
+   "tuff": 119,
+   "dandelion": 39,
+   "azure_bluet": 16,
+   "cornflower": 2,
+   "podzol": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.8.5.mca": {
+  "st": {
+   "dig": 15180,
+   "fill": 102872,
+   "swap": 203619
+  },
+  "box": [
+   4105,
+   54,
+   2565,
+   4607,
+   85,
+   3071
+  ],
+  "art_before": {},
+  "new": {
+   "terracotta": 91617,
+   "stone": 73439,
+   "sand": 52062,
+   "dirt": 21670,
+   "grass_block": 17510,
+   "brown_terracotta": 16100,
+   "air": 15180,
+   "red_sand": 8176,
+   "coarse_dirt": 5988,
+   "red_terracotta": 3716,
+   "short_dry_grass": 3637,
+   "light_gray_terracotta": 3393,
+   "sandstone": 3210,
+   "tall_grass": 1372,
+   "gravel": 1246,
+   "short_grass": 1099,
+   "white_terracotta": 1069,
+   "dead_bush": 361,
+   "bush": 309,
+   "fern": 282,
+   "andesite": 93,
+   "smooth_sandstone": 73,
+   "large_fern": 50,
+   "orange_terracotta": 18,
+   "dandelion": 1
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.8.6.mca": {
+  "st": {
+   "dig": 488,
+   "fill": 76062,
+   "swap": 119394
+  },
+  "box": [
+   4096,
+   62,
+   3072,
+   4344,
+   85,
+   3583
+  ],
+  "art_before": {},
+  "new": {
+   "stone": 65707,
+   "terracotta": 63596,
+   "brown_terracotta": 17619,
+   "dirt": 14904,
+   "red_sand": 7506,
+   "grass_block": 7327,
+   "sand": 4073,
+   "red_terracotta": 3967,
+   "coarse_dirt": 3146,
+   "light_gray_terracotta": 2270,
+   "short_dry_grass": 2093,
+   "white_terracotta": 1073,
+   "sandstone": 878,
+   "air": 488,
+   "orange_terracotta": 339,
+   "gravel": 306,
+   "short_grass": 254,
+   "dead_bush": 217,
+   "bush": 181
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.8.7.mca": {
+  "st": {
+   "dig": 311,
+   "fill": 63219,
+   "swap": 82435
+  },
+  "box": [
+   4096,
+   54,
+   3584,
+   4441,
+   85,
+   4095
+  ],
+  "art_before": {
+   "leaf_litter": 5
+  },
+  "new": {
+   "stone": 43601,
+   "terracotta": 31690,
+   "brown_terracotta": 15372,
+   "dirt": 9584,
+   "grass_block": 8484,
+   "red_terracotta": 7462,
+   "sand": 5469,
+   "red_sand": 4651,
+   "sandstone": 4519,
+   "white_terracotta": 2549,
+   "light_gray_terracotta": 2517,
+   "coarse_dirt": 2507,
+   "gravel": 2345,
+   "orange_terracotta": 1585,
+   "tall_grass": 1098,
+   "short_grass": 977,
+   "short_dry_grass": 688,
+   "air": 311,
+   "yellow_terracotta": 210,
+   "bush": 94,
+   "dead_bush": 89,
+   "fern": 64,
+   "cobblestone": 50,
+   "andesite": 39,
+   "leaf_litter": 5
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.8.8.mca": {
+  "st": {
+   "dig": 358,
+   "fill": 31506,
+   "swap": 30882
+  },
+  "box": [
+   4304,
+   63,
+   4096,
+   4607,
+   84,
+   4236
+  ],
+  "art_before": {},
+  "new": {
+   "terracotta": 30130,
+   "stone": 22317,
+   "dirt": 4839,
+   "brown_terracotta": 1454,
+   "red_sand": 1130,
+   "grass_block": 911,
+   "red_terracotta": 554,
+   "tall_grass": 428,
+   "air": 358,
+   "short_grass": 158,
+   "sand": 138,
+   "orange_terracotta": 91,
+   "white_terracotta": 79,
+   "fern": 40,
+   "coarse_dirt": 38,
+   "short_dry_grass": 32,
+   "bush": 29,
+   "dandelion": 13,
+   "dead_bush": 7
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.9.0.mca": {
+  "st": {
+   "dig": 135128,
+   "fill": 49950,
+   "swap": 190359
+  },
+  "box": [
+   4608,
+   57,
+   204,
+   4939,
+   175,
+   511
+  ],
+  "art_before": {},
+  "new": {
+   "air": 135128,
+   "dirt": 104914,
+   "stone": 55136,
+   "snow_block": 46170,
+   "snow": 11269,
+   "andesite": 7794,
+   "grass_block": 3746,
+   "sandstone": 3136,
+   "cobblestone": 2787,
+   "gravel": 2682,
+   "sand": 1311,
+   "tuff": 589,
+   "mossy_cobblestone": 273,
+   "coarse_dirt": 229,
+   "fern": 89,
+   "packed_ice": 86,
+   "short_grass": 61,
+   "blue_ice": 26,
+   "ice": 11
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.9.1.mca": {
+  "st": {
+   "dig": 116149,
+   "fill": 19591,
+   "swap": 189480
+  },
+  "box": [
+   4636,
+   72,
+   512,
+   4922,
+   238,
+   1023
+  ],
+  "art_before": {},
+  "new": {
+   "air": 116149,
+   "dirt": 96836,
+   "snow_block": 53349,
+   "stone": 26937,
+   "snow": 17268,
+   "andesite": 6578,
+   "gravel": 3729,
+   "cobblestone": 3322,
+   "tuff": 532,
+   "mossy_cobblestone": 426,
+   "packed_ice": 76,
+   "ice": 18
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.9.2.mca": {
+  "st": {
+   "dig": 105408,
+   "fill": 314280,
+   "swap": 247794
+  },
+  "box": [
+   4608,
+   63,
+   1024,
+   5119,
+   237,
+   1535
+  ],
+  "art_before": {
+   "leaf_litter": 7
+  },
+  "new": {
+   "stone": 316736,
+   "dirt": 147119,
+   "air": 105408,
+   "grass_block": 25520,
+   "snow": 17354,
+   "snow_block": 17173,
+   "andesite": 16556,
+   "gravel": 6471,
+   "cobblestone": 5200,
+   "coarse_dirt": 3921,
+   "short_grass": 1789,
+   "podzol": 1656,
+   "tuff": 940,
+   "fern": 646,
+   "mossy_cobblestone": 449,
+   "packed_ice": 249,
+   "tall_grass": 192,
+   "ice": 43,
+   "bush": 21,
+   "blue_ice": 15,
+   "cornflower": 9,
+   "leaf_litter": 7,
+   "dandelion": 4,
+   "large_fern": 4
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.9.3.mca": {
+  "st": {
+   "dig": 2846,
+   "fill": 532896,
+   "swap": 206713
+  },
+  "box": [
+   4608,
+   56,
+   1536,
+   5119,
+   161,
+   2047
+  ],
+  "art_before": {
+   "leaf_litter": 1362
+  },
+  "new": {
+   "stone": 454302,
+   "dirt": 122584,
+   "andesite": 107355,
+   "grass_block": 33306,
+   "short_grass": 4897,
+   "coarse_dirt": 3557,
+   "tuff": 3045,
+   "air": 2846,
+   "fern": 1977,
+   "gravel": 1747,
+   "cobblestone": 1355,
+   "leaf_litter": 1243,
+   "tall_grass": 1142,
+   "large_fern": 950,
+   "snow": 812,
+   "podzol": 709,
+   "bush": 451,
+   "lily_of_the_valley": 130,
+   "poppy": 24,
+   "dandelion": 23
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   3,
+   2
+  ]
+ },
+ "r.9.4.mca": {
+  "st": {
+   "dig": 56599,
+   "fill": 362930,
+   "swap": 351652
+  },
+  "box": [
+   4608,
+   51,
+   2048,
+   5119,
+   149,
+   2558
+  ],
+  "art_before": {
+   "leaf_litter": 930,
+   "azure_bluet": 27
+  },
+  "new": {
+   "stone": 339444,
+   "dirt": 199476,
+   "grass_block": 91846,
+   "air": 56599,
+   "andesite": 33778,
+   "short_grass": 18817,
+   "tall_grass": 13598,
+   "fern": 7968,
+   "large_fern": 2230,
+   "bush": 1988,
+   "short_dry_grass": 1606,
+   "leaf_litter": 854,
+   "tuff": 688,
+   "gravel": 557,
+   "wildflowers": 462,
+   "coarse_dirt": 436,
+   "cobblestone": 395,
+   "dandelion": 214,
+   "podzol": 98,
+   "cornflower": 87,
+   "azure_bluet": 27,
+   "lily_of_the_valley": 13
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.9.5.mca": {
+  "st": {
+   "dig": 3083,
+   "fill": 98019,
+   "swap": 143111
+  },
+  "box": [
+   4608,
+   60,
+   2560,
+   5119,
+   86,
+   2748
+  ],
+  "art_before": {
+   "oxeye_daisy": 31,
+   "leaf_litter": 13
+  },
+  "new": {
+   "stone": 86198,
+   "terracotta": 52404,
+   "dirt": 38659,
+   "grass_block": 28687,
+   "sandstone": 7523,
+   "short_dry_grass": 6008,
+   "short_grass": 5470,
+   "tall_grass": 5122,
+   "sand": 3176,
+   "air": 3083,
+   "coarse_dirt": 1992,
+   "brown_terracotta": 1558,
+   "red_terracotta": 1174,
+   "bush": 624,
+   "dead_bush": 492,
+   "fern": 445,
+   "white_terracotta": 400,
+   "poppy": 320,
+   "red_sand": 289,
+   "orange_terracotta": 253,
+   "gravel": 219,
+   "large_fern": 48,
+   "oxeye_daisy": 31,
+   "andesite": 21,
+   "leaf_litter": 13
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ },
+ "r.9.8.mca": {
+  "st": {
+   "dig": 4,
+   "fill": 57459,
+   "swap": 60369
+  },
+  "box": [
+   4608,
+   59,
+   4116,
+   5119,
+   85,
+   4294
+  ],
+  "art_before": {},
+  "new": {
+   "stone": 38587,
+   "terracotta": 27101,
+   "grass_block": 14286,
+   "dirt": 9157,
+   "brown_terracotta": 6280,
+   "tall_grass": 4838,
+   "sand": 4173,
+   "red_sand": 3314,
+   "short_grass": 2519,
+   "gravel": 2409,
+   "red_terracotta": 2098,
+   "white_terracotta": 556,
+   "short_dry_grass": 520,
+   "coarse_dirt": 499,
+   "bush": 460,
+   "fern": 327,
+   "orange_terracotta": 326,
+   "sandstone": 247,
+   "light_gray_terracotta": 57,
+   "dead_bush": 52,
+   "dandelion": 22,
+   "air": 4
+  },
+  "water_air_below": [
+   0,
+   0
+  ],
+  "float_solid": [
+   0,
+   0
+  ]
+ }
+}
