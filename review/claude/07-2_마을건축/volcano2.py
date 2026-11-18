@@ -1,6 +1,6 @@
-"""화산 폐마을 2차(모티브: 폼페이 + 중세) 20종. 1차보다 가로·세로 1.5배 이상, 벽돌 블록 없음.
+"""화산 폐마을 2차(모티브: 폼페이 + 중세) 20종. 1차보다 가로·세로 1.5배 이상, 붉은 벽돌 없음(사용자 11/18 "붉은 벽돌만 빼").
 
-재질: 응회암 + 금 간 심층암 타일(석재·금 간 석재 섞기), 흑암·현무암 기둥, 붉은 칠 띠(폼페이 벽화색),
+재질: 석재 벽돌 + 금 간 석재 벽돌(1차 지침) + 응회암·금 간 심층암 타일 조금, 흑암·현무암 기둥, 붉은 칠 띠(폼페이 벽화색),
 검게 그을린 흑암 지붕, 바닥 틈 마그마, 화산재(회색 가루). → 건물만 봐도 화산 지역으로 읽히게.
 중턱 마을 10종(무역·상점2·대장간·연금술 연구소·요리 공간 포함) + 화산 곳곳 10종.
 모두 남쪽(+Z)이 앞, 원점 = 앞쪽 가운데 땅 위.
@@ -11,8 +11,8 @@ from kit2 import (Build, st, stairs, slab, log, lantern, chain, candle, name_of,
                   collapse_above, ash, ground_ash, M, win, banner, cook_spot, forge, smith_tools, alchemy_table,
                   barrels, crates, chimney, ladder_up)
 
-WALL = {'tuff': 5, 'cracked_deepslate_tiles': 3, 'deepslate_tiles': 1, 'cobbled_deepslate': 1}
-WALL2 = {'cracked_deepslate_tiles': 4, 'tuff': 3, 'cobbled_deepslate': 2, 'blackstone': 1}
+WALL = {'stone_bricks': 4, 'cracked_stone_bricks': 4, 'tuff': 1, 'cracked_deepslate_tiles': 1}
+WALL2 = {'cracked_stone_bricks': 5, 'stone_bricks': 2, 'cobbled_deepslate': 2, 'blackstone': 1}
 RED = {'red_terracotta': 4, 'terracotta': 1}
 FLOOR = {'polished_tuff': 3, 'smooth_basalt': 2, 'polished_deepslate': 1}
 FOUND = {'cobbled_deepslate': 3, 'blackstone': 1}
@@ -20,10 +20,10 @@ ROOF = 'polished_blackstone'          # 그을린 검은 지붕
 SHAFT = {'polished_basalt': 3, 'basalt': 1}
 CAP = 'chiseled_tuff'
 BASE = 'polished_blackstone'
-ARCH = 'tuff'                         # 아치 계단
+ARCH = 'stone_brick'                  # 아치 계단
 SLAB = 'polished_tuff'
 SCORCH = {'blackstone': 3, 'basalt': 2, 'cobbled_deepslate': 1}
-DEBRIS = ['cracked_deepslate_tiles', slab('tuff'), stairs('tuff', 'north'), 'blackstone', slab('cobbled_deepslate'),
+DEBRIS = ['cracked_stone_bricks', slab('stone_brick'), stairs('stone_brick', 'north'), 'blackstone', slab('cobbled_deepslate'),
           'cobbled_deepslate', 'tuff']
 ASHM = {'gray_concrete_powder': 3, 'light_gray_concrete_powder': 2, 'tuff': 2}
 WATER = st('water', level=0)

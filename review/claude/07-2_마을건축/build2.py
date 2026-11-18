@@ -5,7 +5,7 @@
 - 26.2 블록 이름·속성(jar + 실제 팔레트, 나무 종류·색만 다른 블록은 같은 틀로 봄)
 - 뜬 블록, .schem 왕복
 - 크기: 1차(out/volcano·out/steampunk 검사.json)와 같은 이름이면 가로·세로가 1.5배(부유 기지 2배) 이상인지
-- 화산(volcano2): 이름에 brick 이 들어간 블록 0
+- 화산(volcano2): 붉은 벽돌(bricks·brick_stairs·brick_slab·brick_wall) 0
 """
 import importlib, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

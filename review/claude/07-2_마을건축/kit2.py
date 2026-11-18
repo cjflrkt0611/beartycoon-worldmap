@@ -213,5 +213,6 @@ def crates(b, x, z, y=0, n=4, mats=('barrel', 'hay_block', 'spruce_planks', 'che
 
 
 def no_brick(b, label):
-    bad = sorted({name_of(s) for s in b.b.values() if 'brick' in name_of(s)})
-    assert not bad, f'{label}: 벽돌 블록이 남음 {bad}'
+    red = {'bricks', 'brick_stairs', 'brick_slab', 'brick_wall'}
+    bad = sorted({name_of(s) for s in b.b.values() if name_of(s) in red})
+    assert not bad, f'{label}: 붉은 벽돌이 남음 {bad}'
