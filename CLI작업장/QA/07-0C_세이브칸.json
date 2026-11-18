@@ -1,0 +1,123 @@
+{
+ "A칸": 1198802,
+ "B칸": 33423,
+ "C칸": 149051,
+ "C열": 13856,
+ "C자르는높이_세이브": 89,
+ "C땅높이_세이브": [
+  89,
+  99,
+  154
+ ],
+ "블록엔티티": 1030,
+ "블록엔티티종류": {
+  "minecraft:hanging_sign": 1,
+  "minecraft:decorated_pot": 11,
+  "minecraft:barrel": 34,
+  "minecraft:sign": 10,
+  "minecraft:skull": 12,
+  "minecraft:chest": 5,
+  "minecraft:banner": 12,
+  "minecraft:dispenser": 7,
+  "minecraft:chiseled_bookshelf": 825,
+  "minecraft:beehive": 92,
+  "minecraft:bell": 2,
+  "minecraft:lectern": 12,
+  "minecraft:enchanting_table": 1,
+  "minecraft:brewing_stand": 1,
+  "minecraft:furnace": 4,
+  "minecraft:campfire": 1
+ },
+ "명령블록": [
+  [
+   725,
+   117,
+   1067,
+   "tp @p 603.448 129.00000 1237.863"
+  ],
+  [
+   600,
+   127,
+   1239,
+   "/tp @p 725.505 119.00000 1066.365"
+  ]
+ ],
+ "표지판": [
+  [
+   727,
+   119,
+   1064,
+   "black     minecraft:sign black Step on p-plate  for teleportation   to entrance "
+  ],
+  [
+   600,
+   129,
+   1238,
+   "black     minecraft:sign black Step on p-plate  to go back  "
+  ]
+ ],
+ "지운칸": {
+  "(725, 117, 1067)": [
+   "minecraft:command_block[conditional=false,facing=north]",
+   "minecraft:stone"
+  ],
+  "(725, 119, 1067)": [
+   "minecraft:stone_pressure_plate[powered=false]",
+   "minecraft:air"
+  ],
+  "(600, 127, 1239)": [
+   "minecraft:command_block[conditional=false,facing=south]",
+   "minecraft:stone_bricks"
+  ],
+  "(600, 129, 1239)": [
+   "minecraft:stone_pressure_plate[powered=false]",
+   "minecraft:air"
+  ],
+  "(727, 119, 1064)": [
+   "minecraft:spruce_sign[rotation=6,waterlogged=false]",
+   "minecraft:air"
+  ],
+  "(600, 129, 1238)": [
+   "minecraft:spruce_sign[rotation=0,waterlogged=false]",
+   "minecraft:air"
+  ]
+ },
+ "엔티티_범위안": {
+  "minecraft:pig": 10,
+  "minecraft:chicken": 22,
+  "minecraft:bat": 6,
+  "minecraft:item": 19,
+  "minecraft:sheep": 20,
+  "minecraft:cow": 26,
+  "minecraft:bee": 1,
+  "minecraft:armor_stand": 12,
+  "minecraft:donkey": 1,
+  "minecraft:rabbit": 8
+ },
+ "엔티티_옮김": 4,
+ "칸": 1381276,
+ "맵상자": {
+  "X": [
+   1656,
+   1975
+  ],
+  "Y": [
+   51,
+   289
+  ],
+  "Z": [
+   4685,
+   5075
+  ]
+ },
+ "열통째_맵": {
+  "X": [
+   1818,
+   1975
+  ],
+  "Z": [
+   4685,
+   5075
+  ]
+ }
+}
