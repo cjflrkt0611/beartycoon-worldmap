@@ -16,7 +16,7 @@ import b31_io as nbt  # noqa: E402
 from schemlib import name_of, props_of, DATA_VERSION  # noqa: E402
 import make as waymake  # noqa: E402  (07-1 경유 구조물)
 import volcano2, steampunk2, lobby, lobby5, lobby6, waystone2  # noqa: E402
-import lobby8, wind3, desert_pyr3, ruins8, desert_camp3, steam3, lobby_entry3, camps4  # noqa: E402
+import lobby8, lobby9, wind3, desert_pyr3, ruins8, desert_camp3, steam3, lobby_entry3, camps4  # noqa: E402
 import wind2, desert2, desert3, desert_pyr, lobby_entry2, wind_original, ruins6, ruins7  # noqa: E402
 
 SAVES, NAME, LEVEL_TMPL = sys.argv[1], sys.argv[2], sys.argv[3]
@@ -67,6 +67,8 @@ if SET == '통합':   # 진입로 풍차·망루는 2배판으로 바꿔 넣음
     # 11/19 로비 8차: 모양 건물 20종을 곡선 지붕·내민 층판으로 바꾸고, 8차 시가지 추가(5차 확정 시가지는 비교용으로 둠)
     GROUPS = [(g, ds) if g != '로비 모양 건물' else ('로비 모양 건물 8차(곡선 지붕·내민 층)', [d for d in lobby8.DESIGNS if d[0] != 'lob8_town']) for g, ds in GROUPS]
     GROUPS.insert(next(i for i, (g, _) in enumerate(GROUPS) if g.startswith('로비 시가지')) + 1, ('로비 시가지 8차', [d for d in lobby8.DESIGNS if d[0] == 'lob8_town']))
+    # 11/19 로비 9차: 사용자 참고 설계도(중세 저택) 스타일 집 8종(통합 17차부터)
+    GROUPS.insert(next(i for i, (g, _) in enumerate(GROUPS) if g.startswith('로비 모양 건물 8차')) + 1, ('로비 9차 집(참고 설계도 스타일)', list(lobby9.DESIGNS)))
 if SET == '바람사막':
     GROUPS = [
         ('바람마을', [d for d in wind2.DESIGNS if d[0] != 'wind_monastery']),
