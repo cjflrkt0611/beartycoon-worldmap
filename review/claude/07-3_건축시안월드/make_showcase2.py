@@ -16,7 +16,7 @@ import b31_io as nbt  # noqa: E402
 from schemlib import name_of, props_of, DATA_VERSION  # noqa: E402
 import make as waymake  # noqa: E402  (07-1 경유 구조물)
 import volcano2, steampunk2, lobby, lobby5, lobby6, waystone2  # noqa: E402
-import lobby8, wind3, desert_pyr3, ruins8  # noqa: E402
+import lobby8, wind3, desert_pyr3, ruins8, desert_camp3  # noqa: E402
 import wind2, desert2, desert3, desert_pyr, lobby_entry2, wind_original, ruins6, ruins7  # noqa: E402
 
 SAVES, NAME, LEVEL_TMPL = sys.argv[1], sys.argv[2], sys.argv[3]
@@ -55,7 +55,7 @@ WIND_DESERT = [
     ('바람마을', list(wind3.DESIGNS)),   # 3차 부탄 종 외장(11/19, 통합 12차부터)
     ('바람 큰 수도원', list(wind_original.DESIGNS)),   # 11/18 사용자: 원본 세이브 그대로
     ('사막 오아시스 마을', desert3.DESIGNS),   # 3차 외장(11/19, 통합 11차부터)
-    ('도적 캠프', [d for d in desert2.DESIGNS if d[0].startswith('des_c')]),
+    ('도적 캠프', [d for d in desert2.DESIGNS if d[0].startswith('des_c')] + list(desert_camp3.DESIGNS)),   # 3차 협곡 은신처 추가(11/19, 통합 15차부터)
     ('피라미드·오아시스 호수', list(desert_pyr3.DESIGNS)),   # 3차: 단지·계단 피라미드(11/19, 통합 13차부터)
     ('성터·버려진 성', list(ruins8.DESIGNS)),   # 5차: 무너진 만큼 잔해·고목·바위 무덤(11/19, 통합 14차부터)
     ('몬스터 야영지', [d for d in ruins6.DESIGNS if d[0].startswith('camp_')]),
