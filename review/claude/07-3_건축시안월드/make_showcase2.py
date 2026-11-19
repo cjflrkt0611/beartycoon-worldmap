@@ -16,6 +16,7 @@ import b31_io as nbt  # noqa: E402
 from schemlib import name_of, props_of, DATA_VERSION  # noqa: E402
 import make as waymake  # noqa: E402  (07-1 경유 구조물)
 import volcano2, steampunk2, lobby, lobby5, lobby6, waystone2  # noqa: E402
+import lobby8  # noqa: E402
 import wind2, desert2, desert3, desert_pyr, lobby_entry2, wind_original, ruins6, ruins7  # noqa: E402
 
 SAVES, NAME, LEVEL_TMPL = sys.argv[1], sys.argv[2], sys.argv[3]
@@ -53,7 +54,7 @@ SET = sys.argv[5] if len(sys.argv) > 5 else '확정'
 WIND_DESERT = [
     ('바람마을', [d for d in wind2.DESIGNS if d[0] != 'wind_monastery']),
     ('바람 큰 수도원', list(wind_original.DESIGNS)),   # 11/18 사용자: 원본 세이브 그대로
-    ('사막 오아시스 마을', [d for d in desert2.DESIGNS if d[0].startswith('des_d')]),
+    ('사막 오아시스 마을', desert3.DESIGNS),   # 3차 외장(11/19, 통합 11차부터)
     ('도적 캠프', [d for d in desert2.DESIGNS if d[0].startswith('des_c')]),
     ('피라미드·오아시스 호수', list(desert_pyr.DESIGNS)),
     ('성터·버려진 성', [d for d in ruins6.DESIGNS if d[0] == 'ruin_hyrule'] + list(ruins7.DESIGNS)),
@@ -62,6 +63,9 @@ WIND_DESERT = [
 if SET == '통합':   # 진입로 풍차·망루는 2배판으로 바꿔 넣음
     GROUPS = [(g, [d for d in ds if d[0] not in ('lob6_entry_windmill', 'lob6_entry_tower')]) for g, ds in GROUPS]
     GROUPS = GROUPS + [('로비 진입로(2배)', list(lobby_entry2.DESIGNS))] + WIND_DESERT
+    # 11/19 로비 8차: 모양 건물 20종을 곡선 지붕·내민 층판으로 바꾸고, 8차 시가지 추가(5차 확정 시가지는 비교용으로 둠)
+    GROUPS = [(g, ds) if g != '로비 모양 건물' else ('로비 모양 건물 8차(곡선 지붕·내민 층)', [d for d in lobby8.DESIGNS if d[0] != 'lob8_town']) for g, ds in GROUPS]
+    GROUPS.insert(next(i for i, (g, _) in enumerate(GROUPS) if g.startswith('로비 시가지')) + 1, ('로비 시가지 8차', [d for d in lobby8.DESIGNS if d[0] == 'lob8_town']))
 if SET == '바람사막':
     GROUPS = [
         ('바람마을', [d for d in wind2.DESIGNS if d[0] != 'wind_monastery']),
