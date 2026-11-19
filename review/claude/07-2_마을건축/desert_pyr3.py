@@ -508,42 +508,42 @@ def settle(b):
 
 def complex_(seed=11):
     b = Build('피라미드 단지', seed)
-    W, H = 121, 77
+    W, H = 85, 54                                       # 11/19 사용자: 규모 0.7배(121·77 → 85·54)
     cx, cz = 0, 0
     Hw = W // 2
     top = true_pyramid(b, cx, cz, W, H)
     zs = entrance(b, cx, cz, W, H, top)
     tomb(b, cx, cz)
     # 둘레 담(피라미드에서 10칸), 남쪽 장제전 자리 비움
-    e0, e1 = -Hw - 12, Hw + 12
-    enclosure(b, e0, e1, e0, e1, h=7, gaps=[(-19, 19)])
+    e0, e1 = -Hw - 9, Hw + 9
+    enclosure(b, e0, e1, e0, e1, h=6, gaps=[(-15, 15)])
     # 장제전: 담 남쪽 문 자리, 기둥 마당(가로 37 × 세로 26)
-    t0 = e1 - 8; t1 = t0 + 26
-    for x in range(-18, 19):
+    t0 = e1 - 6; t1 = t0 + 20
+    for x in range(-14, 15):
         for z in range(t0, t1 + 1):
             b.set(x, -1, z, M(b, PAVE)())
-            edge = abs(x) in (17, 18) or z in (t1 - 1, t1)
+            edge = abs(x) in (13, 14) or z in (t1 - 1, t1)
             if edge and not (abs(x) <= 3 and z >= t1 - 1):
-                for y in range(0, 10):
-                    b.set(x, y, z, MURAL[(x + z) % 5] if y in (5, 6) and (x + z) % 3 == 0 else 'cut_sandstone')
-                b.set(x, 10, z, 'chiseled_sandstone' if (x + z) % 4 == 0 else SS)
-    for x in range(-15, 16, 5):                         # 마당 둘레 네모 기둥 + 지붕(회랑)
+                for y in range(0, 8):
+                    b.set(x, y, z, MURAL[(x + z) % 5] if y in (4, 5) and (x + z) % 3 == 0 else 'cut_sandstone')
+                b.set(x, 8, z, 'chiseled_sandstone' if (x + z) % 4 == 0 else SS)
+    for x in range(-11, 12, 5):                         # 마당 둘레 네모 기둥 + 지붕(회랑)
         for z in (t0 + 3, t1 - 4):
-            box(b, x, x + 1, 0, 8, z, z + 1, 'cut_sandstone')
+            box(b, x, x + 1, 0, 6, z, z + 1, 'cut_sandstone')
             b.set(x, 4, z, MURAL[x % 5]); b.set(x + 1, 4, z + 1, MURAL[(x + 2) % 5])
-    for x in range(-16, 17):
+    for x in range(-12, 13):
         for z in list(range(t0, t0 + 6)) + list(range(t1 - 6, t1)):
-            if (x, 9, z) not in b.b and nz(b, x * 1.0, z * 1.0, 6, 12) < 0.5:
-                b.set(x, 9, z, 'cut_sandstone' if (x + z) % 3 else slab('cut_sandstone', 'top'))
+            if (x, 7, z) not in b.b and nz(b, x * 1.0, z * 1.0, 6, 12) < 0.5:
+                b.set(x, 7, z, 'cut_sandstone' if (x + z) % 3 else slab('cut_sandstone', 'top'))
     for x in (-3, 3):                                   # 남쪽 문 기둥 + 상인방
-        for y in range(0, 12):
+        for y in range(0, 10):
             b.set(x, y, t1 + 1, 'chiseled_sandstone' if y % 4 == 0 else 'cut_sandstone')
     for x in range(-4, 5):
-        b.set(x, 12, t1 + 1, 'cut_sandstone'); b.set(x, 13, t1 + 1, M(b, BAND)())
-    box(b, -1, 1, 0, 1, t0 + 10, t0 + 12, 'polished_blackstone')                     # 제단
-    b.set(0, 2, t0 + 11, 'gold_block')
+        b.set(x, 10, t1 + 1, 'cut_sandstone'); b.set(x, 11, t1 + 1, M(b, BAND)())
+    box(b, -1, 1, 0, 1, t0 + 8, t0 + 10, 'polished_blackstone')                      # 제단
+    b.set(0, 2, t0 + 9, 'gold_block')
     # 둑길(남쪽, 길이 70, 폭 9: 벽 둘 + 지붕돌 일부, 위로 빛 틈)
-    c0, c1 = t1 + 2, t1 + 72
+    c0, c1 = t1 + 2, t1 + 51
     for z in range(c0, c1 + 1):
         for x in range(-4, 5):
             b.set(x, -1, z, M(b, PAVE)())
@@ -557,32 +557,32 @@ def complex_(seed=11):
             b.set(0, 5, z, lantern(True)) if (0, 6, z) in b.b else None
     # 열주실(둑길 남쪽 끝) + 탑문 + 오벨리스크
     h0 = c1 + 1
-    hypostyle(b, 0, h0 + 2, h0 + 40)
-    pz = h0 + 48
-    pylon(b, 0, pz, f=1.0)
+    hypostyle(b, 0, h0 + 2, h0 + 32, rows=((4, 13), (9, 10), (14, 10)), step=5)
+    pz = h0 + 39
+    pylon(b, 0, pz, f=0.8)
     for x in range(-6, 7):                              # 탑문 문 바닥
-        for z in range(h0 + 40, pz + 12):
+        for z in range(h0 + 32, pz + 12):
             b.set(x, -1, z, M(b, PAVE)())
-    obelisk(b, -11, pz + 14, 24)
-    obelisk(b, 11, pz + 14, 22, broken=True)
+    obelisk(b, -10, pz + 12, 18)
+    obelisk(b, 10, pz + 12, 16, broken=True)
     for x in range(-9, 10):                             # 탑문 앞 광장 + 숫양 스핑크스 길(작은 받침 줄)
-        for z in range(pz + 6, pz + 40):
+        for z in range(pz + 6, pz + 32):
             if b.rng.random() < 0.85 and (x, -1, z) not in b.b:
                 b.set(x, -1, z, M(b, PAVE)())
-    for z in range(pz + 20, pz + 40, 5):
+    for z in range(pz + 17, pz + 32, 5):
         for x in (-8, 8):
             box(b, x - 1, x + 1, 0, 0, z - 1, z + 1, 'cut_sandstone')
             box(b, x - 1, x + 1, 1, 2, z, z + 1, 'sandstone')
             b.set(x, 3, z + 1, 'chiseled_sandstone')
     # 스핑크스(둑길 동쪽, 남쪽을 봄)
-    sphinx(b, 34, c0 + 4)
+    sphinx(b, 26, c0 + 3, L=34)
     # 왕비 피라미드 셋(동쪽 담 밖, 남북 줄)
-    qx = e1 + 26
-    for i, (qz, coll) in enumerate(((-40, False), (0, True), (40, False))):
-        small_true(b, qx, qz, 27, collapse=coll)
+    qx = e1 + 19
+    for i, (qz, coll) in enumerate(((-28, False), (0, True), (28, False))):
+        small_true(b, qx, qz, 19, collapse=coll)
     # 서쪽 모래 바다: 담 너머에서 물결 언덕이 줄지어 오고, 피라미드 서쪽 면 아래를 높이 16까지 묻음
     base = dict(top)
-    sand_sea(b, -Hw - 100, -Hw + 22, -Hw - 40, Hw + 60, 16, base, span=(-Hw, Hw - 10))
+    sand_sea(b, -Hw - 70, -Hw + 15, -Hw - 28, Hw + 42, 11, base, span=(-Hw, Hw - 7))
     # 장제전·둑길 서쪽 발치 모래
     for z in range(t0, c1 + 40):
         for x in range(-30, -4):
@@ -603,7 +603,7 @@ def complex_(seed=11):
 def step_pyramid(seed=12):
     b = Build('계단 피라미드', seed)
     # 6단: 남북으로 조금 긴 직사각(조세르처럼), 단마다 비탈진 벽(바깥 쪽 계단돌로 기울기)
-    tiers = [(41, 35, 10), (35, 29, 9), (29, 23, 9), (23, 17, 8), (17, 12, 8), (11, 7, 7)]   # (반폭 x, 반폭 z, 높이)
+    tiers = [(29, 25, 7), (25, 21, 7), (21, 17, 6), (17, 13, 6), (13, 9, 6), (9, 6, 5)]     # (반폭 x, 반폭 z, 높이) 11/19 0.7배
     y = 0
     for i, (hx, hz, th) in enumerate(tiers):
         for yy in range(y, y + th):
@@ -643,7 +643,7 @@ def step_pyramid(seed=12):
             b.set(x, ytop + 5, z, slab('cut_sandstone') if abs(x) < 4 or abs(z) < 2 else 'chiseled_sandstone')
     b.set(0, ytop + 1, 0, 'gold_block'); b.set(0, ytop + 2, 0, 'raw_gold_block')
     # 남쪽 가운데 문 + 굴 + 방
-    for z in range(0, 36):
+    for z in range(0, 27):
         for x in range(-1, 2):
             for yy in range(0, 4):
                 b.b.pop((x, yy, z), None)
@@ -672,7 +672,7 @@ def step_pyramid(seed=12):
         b.set(dx, 0, dz, 'decorated_pot[facing=south,waterlogged=false,cracked=false]')
     b.set(0, 6, 0, lantern(True)); b.set(0, 7, 0, chain())
     # 오목·볼록 무늬 둘레 담(조세르): 3칸마다 한 칸 들어간 홈, 남쪽 열주 입구
-    X0, X1, Z0, Z1 = -62, 62, -56, 80
+    X0, X1, Z0, Z1 = -44, 44, -40, 58
     for x in range(X0, X1 + 1):
         for z in range(Z0, Z1 + 1):
             if not (x in (X0, X1) or z in (Z0, Z1)):
@@ -694,7 +694,7 @@ def step_pyramid(seed=12):
             if hh < 9 and b.rng.random() < 0.3:
                 b.set(x - ox * 2, 0, z - oz * 2, b.rng.choice([slab('smooth_sandstone'), 'smooth_sandstone', slab('sandstone')]))
     # 남쪽 열주 입구(지붕 덮인 통로, 붙은 기둥 두 줄)
-    for z in range(Z1 - 24, Z1 + 1):
+    for z in range(Z1 - 17, Z1 + 1):
         for x in range(-6, 7):
             b.set(x, -1, z, M(b, PAVE)())
         for x in (-6, 6):
@@ -709,13 +709,13 @@ def step_pyramid(seed=12):
             if nz(b, x * 1.0, z * 1.0, 5, 17) < 0.5:
                 b.set(x, 8, z, slab('smooth_sandstone') if abs(x) < 6 else 'chiseled_sandstone')
     # 안뜰: 남쪽 마당 + 제단 + 작은 신전(동쪽)
-    for (ax, az) in ((-20, 55), (20, 55)):
+    for (ax, az) in ((-16, 40), (16, 40)):
         box(b, ax - 2, ax + 2, -1, -1, az - 2, az + 2, 'chiseled_sandstone')
         box(b, ax - 1, ax + 1, 0, 1, az - 1, az + 1, 'smooth_sandstone')
         b.set(ax, 2, az, st('campfire', facing='north', lit=False, signal_fire=False, waterlogged=False))
-    for x in range(42, 56):
-        for z in range(-20, 10):
-            edge = x in (42, 55) or z in (-20, 9)
+    for x in range(31, 41):
+        for z in range(-14, 8):
+            edge = x in (31, 40) or z in (-14, 7)
             for yy in range(0, 8 if edge else 0):
                 b.set(x, yy, z, 'smooth_sandstone' if yy < 7 else 'chiseled_sandstone')
             b.set(x, -1, z, M(b, PAVE)())
@@ -723,15 +723,15 @@ def step_pyramid(seed=12):
                 b.set(x, 8, z, slab('smooth_sandstone'))
     for z in range(-3, 0):
         for yy in range(0, 4):
-            b.b.pop((42, yy, z), None)
-    for z in range(-17, 7, 5):
-        box(b, 46, 46, 0, 6, z, z, 'cut_sandstone'); box(b, 51, 51, 0, 6, z, z, 'cut_sandstone')
+            b.b.pop((31, yy, z), None)
+    for z in range(-12, 6, 4):
+        box(b, 34, 34, 0, 6, z, z, 'cut_sandstone'); box(b, 37, 37, 0, 6, z, z, 'cut_sandstone')
     # 모래: 서쪽 언덕 + 담 안 서쪽 쌓임
     top = {}
     for (x, yy, z) in b.b:
         if yy > top.get((x, z), -1):
             top[(x, z)] = yy
-    sand_sea(b, X0 - 80, -20, Z0 - 30, Z1 - 10, 11, top, span=(-35, 35))
+    sand_sea(b, X0 - 56, -14, Z0 - 21, Z1 - 7, 8, top, span=(-25, 25))
     settle(b)
     fl = b.floating()
     for p in fl:

@@ -7,6 +7,7 @@
 - 지붕: 평지붕 위 생활 소품(항아리·말리는 천·물통) 조금.
 """
 import desert2 as D
+from leakcheck import repair_half_gaps
 from kit2 import stairs, slab, name_of, trapdoor, log
 from ruins3 import nz
 import schemlib as _sl
@@ -148,6 +149,7 @@ _orig_done = D.done
 
 def _done(b):
     adobe_pass(b)
+    repair_half_gaps(b)                                 # 11/19 반블록 틈 자동 보수
     return _orig_done(b)
 
 

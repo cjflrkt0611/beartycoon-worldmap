@@ -10,8 +10,9 @@
 """
 import math
 import random as _random
-from kit2 import (Build, st, stairs, slab, log, lantern, M, win, door, disk, ring, banner, hang_sign)
+from kit2 import (Build, st, stairs, slab, log, lantern, M, win, door, disk, ring, banner, hang_sign, name_of)
 import lobby5 as L5
+from leakcheck import repair_half_gaps
 from lobby5 import DIR4, STYLES, STONE, PAVE
 
 JET = [0, 1, 2, 2, 2, 2]          # 층별 내민 칸(누적): 2층 +1, 3층부터 +2
@@ -29,28 +30,39 @@ def _cum(steps, d):
 
 
 def place_roof(b, S, rmat, keep=lambda c: True):
-    """S: (x,z) -> 지붕 윗면 높이(반 칸 단위). 홀수면 아래 반블록, 짝수면 계단(오르막 쪽)/블록. 가파른 곳은 밑을 채움."""
+    """S: (x,z) -> 지붕 윗면 높이(반 칸 단위). 홀수면 아래 반블록, 짝수면 계단(오르막 쪽)/블록.
+    11/19 틈 막기: 칸마다 '가장 낮은 이웃 면'(계단은 낮은 쪽 반 칸으로 침)까지 빈틈없이 채운다.
+    이웃 면이 반 칸에서 끝나면 그 칸은 위쪽 반블록으로 메워, 아래 반블록과 위 칸 사이 반 칸 틈이 남지 않게 한다."""
     full = f'{rmat}_planks'
-    top = {}
-    for c, s in S.items():
-        top[c] = (s // 2) if s % 2 else (s // 2 - 1)
+    top, kind = {}, {}
+    for (x, z), s in S.items():
+        top[(x, z)] = (s // 2) if s % 2 else (s // 2 - 1)
+        nb = {d: S.get((x + dx, z + dz), -999) for d, (dx, dz) in DIR4.items()}
+        up = max(nb, key=nb.get)
+        kind[(x, z)] = 'slab' if s % 2 else (('stairs', up) if nb[up] > s else 'full')
+    eff = {c: (S[c] - 1 if kind[c] != 'full' and kind[c] != 'slab' else S[c]) for c in S}
     for (x, z), s in S.items():
         if not keep((x, z)):
             continue
         y = top[(x, z)]
-        nb = {d: S.get((x + dx, z + dz), -999) for d, (dx, dz) in DIR4.items()}
-        up = max(nb, key=nb.get)
-        if s % 2:
+        k = kind[(x, z)]
+        if k == 'slab':
             b.set(x, y, z, slab(rmat))
-        elif nb[up] > s:
-            b.set(x, y, z, stairs(rmat, up))
-        else:
+        elif k == 'full':
             b.set(x, y, z, full)
-        lows = [top[(x + dx, z + dz)] for (dx, dz) in DIR4.values() if (x + dx, z + dz) in top]
-        if lows:
-            for yy in range(min(lows) + 1, y):
-                if (x, yy, z) not in b.b:
-                    b.set(x, yy, z, full)
+        else:
+            b.set(x, y, z, stairs(rmat, k[1]))
+        ns = [eff[(x + dx, z + dz)] for (dx, dz) in DIR4.values() if (x + dx, z + dz) in eff]
+        if not ns:
+            continue
+        sn = min(ns)
+        ylo = sn // 2
+        if sn % 2 and ylo < y and (x, ylo, z) not in b.b:
+            b.set(x, ylo, z, slab(rmat, 'top'))
+            ylo += 1
+        for yy in range(ylo, y):
+            if (x, yy, z) not in b.b or name_of(b.b[(x, yy, z)]).endswith('_slab') and 'top' not in b.b[(x, yy, z)]:
+                b.set(x, yy, z, full)
     return top
 
 
@@ -279,7 +291,7 @@ def shaped8(name, seed, rects, style=0, ground='stone', towers=(), arcades=(), p
         FLt, Pt = perim_all[n - 1]
         if (x, z) in Pt:
             for y in range(ys[n], yt):
-                if (x, y, z) not in b.b:
+                if (x, y, z) not in b.b or name_of(b.b[(x, y, z)]).endswith('_slab'):   # 반블록 자리도 꽉 채움(반 칸 틈 방지)
                     b.set(x, y, z, plaster)
     # 박공 끝 들보 장식: 처마 가장 낮은 줄 밑에 거꾸로 계단(지붕 끝이 두툼하게 말려 보이게)
     for (x, z), s in S.items():
@@ -363,6 +375,8 @@ def shaped8(name, seed, rects, style=0, ground='stone', towers=(), arcades=(), p
     pts = sorted(F)
     for i in range(chim):
         x, z = rng.choice(pts)
+        if any(math.hypot(x - tcx, z - tcz) < tr + 3 for (tcx, tcz, tr, _) in towers):   # 탑 둘레엔 굴뚝 없음
+            continue
         if all((x + dx, z + dz) in F for dx, dz in N8) and (x, 0, z) not in b.b:
             tp = top.get((x, z), 10) + 3
             for y in range(0, tp):
@@ -377,14 +391,22 @@ def shaped8(name, seed, rects, style=0, ground='stone', towers=(), arcades=(), p
     return b, info
 
 
+def _finish8(b, info):
+    repair_half_gaps(b)                                 # 11/19 반블록 틈 자동 보수
+    return _orig_finish(b, info)
+
+
+_orig_finish = L5.finish
+
+
 def _wrap(fn):
     def g(*a, **k):
-        old = L5.shaped
-        L5.shaped = shaped8
+        old, oldf = L5.shaped, L5.finish
+        L5.shaped, L5.finish = shaped8, _finish8
         try:
             return fn(*a, **k)
         finally:
-            L5.shaped = old
+            L5.shaped, L5.finish = old, oldf
     return g
 
 

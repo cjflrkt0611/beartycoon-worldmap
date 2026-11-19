@@ -7,6 +7,7 @@
 - 처마 밑 색 칠한 들보 끝이 줄지어 나옴 → 처마 밑 받침(거꾸로 계단) 줄, 처마 끝 한 줄 색 바꿈.
 """
 import wind2 as W
+from leakcheck import repair_half_gaps
 from kit2 import stairs, slab, name_of, st
 import schemlib as _sl
 _sl.COL.update({'polished_diorite_stairs': (200, 200, 200), 'dark_oak_trapdoor': (70, 50, 30), 'dark_oak_slab': (70, 50, 30),
@@ -156,6 +157,7 @@ def _wrap(fn, key):
 
     def _done(b):
         dzong_pass(b, sacred)
+        repair_half_gaps(b)                             # 11/19 반블록 틈 자동 보수
         return W._orig_done(b)
 
     def g(*a, **k):

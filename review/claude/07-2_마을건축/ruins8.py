@@ -317,17 +317,158 @@ def _mog_done(b):
     return _orig_done(b)
 
 
+# ---------------- 고딕 교회 6차(11/19 사용자 "교회 지붕 쪽 틈") ----------------
+def gothic_church2(b, cx, cz, y0, rot=False, hole=True):
+    """ruins7.gothic_church 와 같은 자리·크기. 바뀐 점: 지붕을 빈틈없이(경사 1.5를 기둥처럼 이어 쌓고 윗면은 계단),
+    박공 삼각벽(북쪽 장미창), 창은 유리·돌 창살로 채움, 첨탑 온전. 무너짐은 동쪽 비탈 한 곳 큰 구멍 하나(서까래·잔해)."""
+    from ruins7 import STONE, COLM
+    from kit2 import column
+    rng = b.rng
+    W, L, H = 22, 52, 22
+    x0, x1, z0, z1 = cx - W // 2, cx + W // 2, cz - L // 2, cz + L // 2
+    PANE = ['light_blue_stained_glass_pane', 'light_blue_stained_glass_pane', 'glass_pane', 'gray_stained_glass_pane']
+    for y in range(y0, y0 + H):
+        for x in range(x0, x1 + 1):
+            for z in range(z0, z1 + 1):
+                if not (x in (x0, x1) or z in (z0, z1)):
+                    continue
+                wz = (z - z0) % 8
+                win = wz in (3, 4) and y0 + 5 <= y <= y0 + 15 and x in (x0, x1)
+                if win:
+                    if y >= y0 + 15:                       # 창머리: 다듬은 돌(반 칸 틈 없게)
+                        b.set(x, y, z, 'chiseled_stone_bricks')
+                    else:
+                        b.set(x, y, z, 'iron_bars' if y in (y0 + 9, y0 + 10) else rng.choice(PANE))
+                elif z == z1 and abs(x - cx) <= 2 and y < y0 + 8:
+                    b.set(x, y, z, None)
+                else:
+                    b.set(x, y, z, M(b, STONE)())
+    for x in range(x0 + 1, x1):
+        for z in range(z0 + 1, z1):
+            b.set(x, y0 - 1, z, 'polished_andesite' if (x + z) % 3 else 'stone_bricks')
+    for z in range(z0, z1 + 1, 8):                         # 버팀벽 + 계단 갓돌
+        for side in (-1, 1):
+            for k in range(1, 5):
+                for y in range(y0, y0 + H - 2 - k * 3):
+                    b.set(cx + side * (W // 2 + k), y, z, M(b, STONE)())
+                b.set(cx + side * (W // 2 + k), y0 + H - 2 - k * 3, z, stairs('stone_brick', 'west' if side > 0 else 'east'))
+    # 지붕: 처마 한 칸 + 경사 1.5. 칸마다 바로 바깥 칸 높이부터 이어 쌓아 대각선 틈 없음, 윗면은 안쪽을 보는 계단
+    K = W // 2 + 1
+    ys_ = [y0 + H - 1 + int(round(k * 1.5)) for k in range(K + 1)]
+    hc, hz_, hr = 6, cz - 12, 5.5                          # 구멍(동쪽 비탈 한 곳)
+    for k in range(K + 1):
+        yt = ys_[k]
+        yb = ys_[k - 1] if k else yt - 1
+        for side in (-1, 1):
+            x = (x0 - 1 + k) if side < 0 else (x1 + 1 - k)
+            if side > 0 and x <= cx:
+                continue
+            for z in range(z0 - 1, z1 + 2):
+                inhole = hole and side > 0 and math.hypot((k - hc) * 1.2, z - hz_) < hr + nz(b, k * 1.0, z * 1.0, 3, 41)
+                if inhole:
+                    if z % 3 == 0 and k < K - 1:            # 드러난 서까래
+                        b.set(x, yt - 1, z, log('stripped_dark_oak_log', 'x'))
+                    continue
+                for y in range(yb, yt):
+                    b.set(x, y, z, 'deepslate_tiles')
+                if x == cx:
+                    b.set(x, yt, z, 'deepslate_tiles')
+                else:
+                    b.set(x, yt, z, stairs('deepslate_tile', 'east' if side < 0 else 'west'))
+    yr = ys_[K]
+    for z in range(z0 - 1, z1 + 2):                        # 용마루 볏
+        b.set(cx, yr + 1, z, 'deepslate_tile_wall' if z % 6 else 'chiseled_stone_bricks')
+    for z in range(int(hz_ - hr - 2), int(hz_ + hr + 3)):  # 구멍 가장자리 깨진 기와
+        for k in range(max(1, hc - 6), min(K, hc + 7)):
+            x = x1 + 1 - k
+            yt = ys_[k]
+            if (x, yt, z) in b.b and any((x, yt, z + d) not in b.b for d in (-1, 1)) and rng.random() < 0.6:
+                b.set(x, yt, z, slab('deepslate_tile'))
+    for _ in range(70):                                    # 구멍 아래 본당 바닥 잔해
+        a_ = rng.uniform(0, 6.28); r = rng.uniform(0, hr)
+        x = int(x1 - hc + math.cos(a_) * r * 0.6); z = int(hz_ + math.sin(a_) * r)
+        if x0 < x < x1 and z0 < z < z1:
+            yy = y0
+            while (x, yy, z) in b.b and yy < y0 + 3:
+                yy += 1
+            b.set(x, yy, z, rng.choice(['deepslate_tiles', 'cobbled_deepslate', slab('deepslate_tile'), 'stone_bricks', 'cracked_stone_bricks']))
+    # 박공 삼각벽(남·북) + 북쪽 장미창
+    for zz in (z0, z1):
+        for x in range(x0, x1 + 1):
+            k = min(min(x - x0, x1 - x) + 1, K)
+            for y in range(y0 + H, ys_[k]):
+                b.set(x, y, zz, M(b, STONE)())
+    rcy = y0 + H + 5
+    for x in range(cx - 4, cx + 5):
+        for y in range(rcy - 4, rcy + 5):
+            d = math.hypot(x - cx, y - rcy)
+            if d <= 4.2:
+                b.set(x, y, z0, 'stone_bricks' if d > 3.3 or x == cx or y == rcy else rng.choice(PANE[:3]))
+    # 속: 기둥 두 줄·궁륭·긴 의자·제단
+    for z in range(z0 + 4, z1 - 3, 6):
+        for x in (cx - 5, cx + 5):
+            column(b, x, z, y0, H - 1, COLM, base='chiseled_stone_bricks', cap='chiseled_stone_bricks')
+    for z in range(z0 + 1, z1):
+        for k in range(4):
+            b.set(x0 + 1 + k, y0 + H - 2 - k, z, stairs('stone_brick', 'east', 'top'))
+            b.set(x1 - 1 - k, y0 + H - 2 - k, z, stairs('stone_brick', 'west', 'top'))
+    for z in range(cz - 6, z1 - 4, 2):
+        for x in list(range(x0 + 2, cx - 6)) + list(range(cx + 7, x1 - 1)):
+            if rng.random() < 0.85 and (x, y0, z) not in b.b:
+                b.set(x, y0, z, stairs('spruce', 'south'))
+    for x in range(cx - 4, cx + 5):
+        for z in range(z0 + 2, z0 + 6):
+            b.set(x, y0, z, 'polished_andesite')
+    b.set(cx, y0 + 1, z0 + 3, 'chiseled_stone_bricks'); b.set(cx, y0 + 2, z0 + 3, st('candle', candles=4, lit=False, waterlogged=False))
+    for (x, z) in ((cx - 3, z0 + 4), (cx + 3, z0 + 4)):
+        b.set(x, y0 + 1, z, 'stone_brick_wall'); b.set(x, y0 + 2, z, st('candle', candles=3, lit=False, waterlogged=False))
+    # 앞 종탑(11×11, 높이 46) + 온전한 첨탑(네 면 계단), 종 칸 창은 쇠창살
+    tx0, tz0 = cx - 5, z1 + 1
+    for y in range(y0, y0 + 46):
+        for x in range(tx0, tx0 + 11):
+            for z in range(tz0, tz0 + 11):
+                if x in (tx0, tx0 + 10) or z in (tz0, tz0 + 10):
+                    if (y - y0) % 12 in (8, 9, 10) and (x == tx0 + 5 or z == tz0 + 5):
+                        b.set(x, y, z, 'iron_bars')
+                        continue
+                    if z == tz0 + 10 and abs(x - (tx0 + 5)) <= 1 and y < y0 + 6:
+                        continue
+                    b.set(x, y, z, M(b, STONE)())
+    for x in range(tx0, tx0 + 11):                         # 종탑 지붕 바닥(첨탑 밑)
+        for z in range(tz0, tz0 + 11):
+            b.set(x, y0 + 46, z, 'stone_bricks')
+    for k in range(6):
+        for x in range(tx0 + k, tx0 + 11 - k):
+            for z in range(tz0 + k, tz0 + 11 - k):
+                if x in (tx0 + k, tx0 + 10 - k) or z in (tz0 + k, tz0 + 10 - k):
+                    yb = y0 + 47 + 2 * k
+                    b.set(x, yb, z, 'deepslate_tiles')
+                    if x in (tx0 + k, tx0 + 10 - k) and z in (tz0 + k, tz0 + 10 - k):
+                        b.set(x, yb + 1, z, 'deepslate_tiles')
+                    else:
+                        f = 'east' if x == tx0 + k else 'west' if x == tx0 + 10 - k else 'south' if z == tz0 + k else 'north'
+                        b.set(x, yb + 1, z, stairs('deepslate_tile', f))
+    for y in range(y0 + 59, y0 + 63):
+        b.set(tx0 + 5, y, tz0 + 5, 'deepslate_tiles' if y < y0 + 61 else 'stone_brick_wall')
+    b.set(tx0 + 5, y0 + 40, tz0 + 5, 'bell[attachment=ceiling,facing=north,powered=false]')
+    for x in range(tx0 + 1, tx0 + 10):
+        b.set(x, y0 + 41, tz0 + 5, 'stone_bricks')
+
+
 def _wrap(fn, d):
     def g(*a, **k):
         ruins3.done = d
+        old_church = ruins7.gothic_church
+        ruins7.gothic_church = gothic_church2
         try:
             return fn(*a, **k)
         finally:
             ruins3.done = _orig_done
+            ruins7.gothic_church = old_church
     return g
 
 
 DESIGNS = [
     ('ruin5_hyrule', '평야 성터 5차(무너진 만큼 잔해·가운데 큰 고목)', _wrap(ruins6.hyrule_ruin, _hyrule_done)),
-    ('ruin5_snow_mohgwyn', '설원 모그윈 5차(절벽 바위 무덤·무너진 만큼 잔해)', _wrap(ruins7.snow_mohgwyn, _mog_done)),
+    ('ruin5_snow_mohgwyn', '설원 모그윈 6차(절벽 바위 무덤·무너진 만큼 잔해·교회 틈 정리)', _wrap(ruins7.snow_mohgwyn, _mog_done)),
 ]
