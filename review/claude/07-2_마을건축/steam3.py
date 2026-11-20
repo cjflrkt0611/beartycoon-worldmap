@@ -177,3 +177,9 @@ def _wrap(fn):
 
 
 DESIGNS = [(n.replace('sp_', 'sp3_', 1), t + ' (3차 외장)', _wrap(f)) for (n, t, f) in S2.DESIGNS if n != 'sp_p11_base']
+
+
+# 11/21 증기 대장간 4차(개방형 철골·구리 원통 지붕) — 다른 대장간과 다른 방식으로
+import steam_smithy4 as _SS4
+DESIGNS = [(('sp3_p12_smithy', '스팀 11. 증기 대장간 — 대장간 (4차 개방형 철골·구리 원통 지붕)', _SS4.p12_smithy4)
+            if d[0] == 'sp3_p12_smithy' else d) for d in DESIGNS]

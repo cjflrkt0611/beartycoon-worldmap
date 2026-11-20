@@ -244,6 +244,7 @@ ROLE_MARK = {'상점': ('yellow', 'barrel[facing=up,open=true]'),
              '연금술': ('purple', 'brewing_stand[has_bottle_0=true,has_bottle_1=false,has_bottle_2=true]'),
              '요리': ('orange', 'campfire[facing=north,lit=true,signal_fire=false,waterlogged=false]'),
              '무역': ('lime', 'barrel[facing=up,open=false]')}
+EMBLEM_MODE = 'front'      # 'front' = 입구를 바라보고 오른쪽 건물 앞, 'roof' = 지붕 위(11/21 사용자 예시 두 가지)
 ROT = {(0, 1): 0, (-1, 0): 4, (0, -1): 8, (1, 0): 12}
 
 
@@ -294,13 +295,25 @@ def role_rule(b, title=''):
     foot = {(x, z) for (x, y, z), v in B.items() if y >= 1 and not passable(v)}
     # 기준점: 바깥에서 닿는 문 앞(가장 낮은 문) → 없으면 역할 블록 옆 바깥 칸 → 없으면 건물 가운데에서 가장 먼 쪽 땅
     anchors = []
+    # 바깥 칸 = 문을 모두 닫았다고 보고(벽 취급) 바깥 땅에서 걸어서 닿는 칸 → 문 한쪽이 바깥이면 바깥 문
+    outdoor = PC.walk_reach({p_: ('stone' if v is not None and '_door' in v else v) for p_, v in B.items()})
     for (x, y, z, f) in doors(B):
         dx, dz = {'north': (0, -1), 'south': (0, 1), 'east': (1, 0), 'west': (-1, 0)}[f]
         for k in (1, -1):
             q = (x + dx * k, y, z + dz * k)
-            if q in reach and (q[0], q[2]) not in foot:
-                anchors.append((y, q, (dx * k, dz * k)))
+            if q in outdoor:
+                anchors.append((y, q, (dx * k, dz * k), (x, y, z)))
     anchors_from_door = bool(anchors)
+    if not anchors:                                    # 문 없는 열린 건물: 입구 위 매단 간판 밑을 입구로
+        for (x, y, z), v in B.items():
+            if v is not None and 'hanging_sign' in v:
+                gy = y
+                while gy > 0 and not PC.stand(B, x, gy, z):
+                    gy -= 1
+                if (x, gy, z) in reach or gy == 0:
+                    dx_, dz_ = x - cx, z - cz
+                    o_ = ((1 if dx_ > 0 else -1), 0) if abs(dx_) > abs(dz_) else (0, (1 if dz_ > 0 else -1))
+                    anchors.append((gy, (x, gy, z), o_, None))
     if not anchors:
         words = ROLE_MARK[role][1].split('[')[0], 'anvil', 'brewing_stand', 'cauldron', 'smoker', 'campfire', 'barrel', 'furnace'
         for (x, y, z), v in B.items():
@@ -308,7 +321,7 @@ def role_rule(b, title=''):
                 for (dx, dz) in ((0, 1), (0, -1), (1, 0), (-1, 0)):
                     q = (x + dx, y, z + dz)
                     if q in reach:
-                        anchors.append((y, q, (dx, dz)))
+                        anchors.append((y, q, (dx, dz), None))
     if not anchors:                                    # 문·역할 블록이 없으면 벽 앞 땅 칸 중 가장 낮고 면 가운데에 가까운 곳
         ymin = min((y for (x, y, z) in reach), default=0)
         for (x, y, z) in reach:
@@ -316,7 +329,7 @@ def role_rule(b, title=''):
                 continue
             for (dx, dz) in ((0, 1), (0, -1), (1, 0), (-1, 0)):
                 if (x - dx, z - dz) in foot and (x, z) not in foot:
-                    anchors.append((y, (x, y, z), (dx, dz)))
+                    anchors.append((y, (x, y, z), (dx, dz), None))
         anchors.sort(key=lambda a: (a[0], min(abs(a[1][0] - cx), abs(a[1][2] - cz))))
         anchors = anchors[:1]
     if not anchors:
@@ -325,7 +338,26 @@ def role_rule(b, title=''):
     from_door = anchors_from_door
     # 가장 낮은 문 중 면 가운데(정문)에 가까운 문
     anchors.sort(key=lambda a: (a[0], min(abs(a[1][0] - cx), abs(a[1][2] - cz))))
-    _, (ax, ay, az), (ox, oz) = anchors[0]
+    _, (ax, ay, az), (ox, oz), main_door = anchors[0]
+    if from_door:                                                       # 입구 1개(11/21): 정문만 두고 바깥 문은 벽으로
+        n_before = len(reach)
+        for (_, _, _, dp) in anchors[1:]:
+            if dp is None or dp == main_door or dp not in B:
+                continue
+            x, y, z = dp
+            for (sx, sz) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                w_ = B.get((x + sx, y, z + sz))
+                if w_ and not passable(w_) and 'glass' not in w_ and '_door' not in w_ and 'stairs' not in w_:
+                    break
+            else:
+                w_ = 'stone_bricks'
+            w_up = B.get((x + sx, y + 1, z + sz)) or w_
+            if passable(w_up) or 'glass' in w_up or '_door' in w_up:
+                w_up = w_
+            B[(x, y, z)] = w_; B[(x, y + 1, z)] = w_up
+        reach = PC.walk_reach(B)
+        if len(reach) < n_before * 0.85:
+            print('  입구 1개로 줄여 닿는 칸 줄어듦', getattr(b, 'name', ''), n_before, '→', len(reach))
     lane = {(ax + ox * t, az + oz * t) for t in range(-1, 5)}          # 문 앞 길(비워 둠)
     lane |= {(x + oz * w, z + ox * w) for (x, z) in list(lane) for w in (-1, 1)}
     import emblems
@@ -333,6 +365,11 @@ def role_rule(b, title=''):
     lx, lz = oz, ox                                                    # 옆(면을 따라) 방향
     umax = max(abs(c[0]) for c in shape)
     base_uv = {(c[0], c[2]) for c in shape if c[1] == 0}
+    if EMBLEM_MODE == 'roof':
+        done_ = _roof_emblem(B, shape, base_uv, ax, az, ox, oz, lx, lz, foot)
+        if done_:
+            _door_banners(B, from_door, ax, ay, az, ox, oz, color)
+            return role
     best = None
     x0b, x1b, z0b, z1b = min(xs), max(xs), min(zs), max(zs)
     cands = set(p_ for p_ in reach if abs(p_[1] - ay) <= 2)
@@ -358,8 +395,10 @@ def role_rule(b, title=''):
         if not all(PC.stand(B, x + u * lx + v * ox, y, z + u * lz + v * oz) for (u, v) in base_uv):
             continue
         out = (x - ax) * ox + (z - az) * oz
-        side = abs((x - ax) * oz) + abs((z - az) * ox)
-        score = abs(side - (umax + 3)) * 2 + abs(out - 3) + abs(y - ay) + max(0, dist - umax - 8) * 2
+        right = (x - ax) * oz - (z - az) * ox                            # 입구를 바라볼 때 오른쪽(+)
+        if right < umax + 2 or out < -1:
+            continue
+        score = abs(right - (umax + 3)) * 2 + abs(out - 3) + abs(y - ay) + max(0, dist - umax - 8) * 2
         if best is None or score < best[0]:
             best = (score, x, y, z, cl)
     if best is None:
@@ -368,15 +407,54 @@ def role_rule(b, title=''):
     _, px, py, pz, cl = best
     for (x, y, z), st_ in cl:
         B[(x, y, z)] = st_
-    # 문 양옆 벽 깃발(역할 색, 문 위 높이, 벽이 꽉 찬 곳만) — 기준점이 문일 때
-    if from_door:
-        f = {(0, 1): 'south', (0, -1): 'north', (1, 0): 'east', (-1, 0): 'west'}[(ox, oz)]
-        for w in (-1, 1):
-            q = (ax + oz * w * 2, ay + 2, az + ox * w * 2)
-            wall = (q[0] - ox, q[1], q[2] - oz)
-            if q not in B and wall in B and not passable(B[wall]) and 'glass' not in B[wall] and 'stairs' not in B[wall]:
-                B[q] = f'{color}_wall_banner[facing={f}]'
+    _door_banners(B, from_door, ax, ay, az, ox, oz, color)
     return role
+
+
+def _door_banners(B, from_door, ax, ay, az, ox, oz, color):
+    """문 양옆 벽 깃발(역할 색, 문 위 높이, 벽이 꽉 찬 곳만) — 기준점이 문일 때."""
+    from entrycheck import passable
+    if not from_door:
+        return
+    f = {(0, 1): 'south', (0, -1): 'north', (1, 0): 'east', (-1, 0): 'west'}[(ox, oz)]
+    for w in (-1, 1):
+        q = (ax + oz * w * 2, ay + 2, az + ox * w * 2)
+        wall = (q[0] - ox, q[1], q[2] - oz)
+        if q not in B and wall in B and not passable(B[wall]) and 'glass' not in B[wall] and 'stairs' not in B[wall]:
+            B[q] = f'{color}_wall_banner[facing={f}]'
+
+
+def _roof_emblem(B, shape, base_uv, ax, az, ox, oz, lx, lz, foot):
+    """지붕 위 오브제: 정문에서 안쪽으로 들어간 지붕 마루(가장 높은 곳) 위에 받침째 올리고, 받침 밑을 지붕까지 돌로 채움."""
+    tops = {}
+    for (x, y, z), v in B.items():
+        if y > tops.get((x, z), -99):
+            tops[(x, z)] = y
+    best = None
+    for k in range(2, 30):
+        for lat in range(-6, 7):
+            x = ax - ox * k + lx * lat; z = az - oz * k + lz * lat
+            cols = [(x + u * lx + v * ox, z + u * lz + v * oz) for (u, v) in base_uv]
+            if not all(c in foot for c in cols):
+                continue
+            tv = [tops.get(c, -99) for c in cols]
+            if max(tv) - min(tv) > 4:                                    # 받침이 지붕 마루를 타고 앉게(높이 차 4칸까지만 돌로 받침)
+                continue
+            base = max(tv) + 1
+            if any((x + u * lx + v * ox, base + yy, z + u * lz + v * oz) in B for (u, yy, v, st_) in shape):
+                continue
+            score = -base + abs(lat) * 0.5 + k * 0.15
+            if best is None or score < best[0]:
+                best = (score, x, base, z, cols)
+    if best is None:
+        return False
+    _, x, base, z, cols = best
+    for c in cols:                                                       # 받침 밑을 지붕까지 채움
+        for yy in range(tops.get(c, base) + 1, base):
+            B[(c[0], yy, c[1])] = 'stone_bricks'
+    for (u, yy, v, st_) in shape:
+        B[(x + u * lx + v * ox, base + yy, z + u * lz + v * oz)] = st_
+    return True
 
 
 

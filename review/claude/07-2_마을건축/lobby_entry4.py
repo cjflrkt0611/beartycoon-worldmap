@@ -9,7 +9,7 @@
 - 안: 바닥 0·8층은 벽 따라 도는 나선 계단, 16층부터는 사다리(좁은 위층) — 계단과 사다리를 섞음
 """
 import math
-from kit2 import Build, st, stairs, slab, log, M, disk, ring, banner
+from kit2 import Build, st, stairs, slab, log, M, disk, ring, banner, paste
 from lobby import PAVE
 import lobby8 as L8
 import lobby_entry3 as E3
@@ -166,10 +166,40 @@ def watchtower4(seed=662):
     L8.corbel_ring(b, 0, 0, RT + 1, TOP + 7, 'spruce')
     L8.witch_hat(b, 0, 0, TOP + 8, RT + 2, 'dark_oak')        # 꼭대기 피뢰침 포함
     b.set(0, TOP + 1, 0, 'lantern[hanging=false,waterlogged=false]')
+    guard_and_palisade(b, seed)
     repair_half_gaps(b)
     b.connect()
     b.shift(0, -(R + 6))
     return b
+
+
+def guard_and_palisade(b, seed):
+    """3차 망루의 경비 초소·목책·문루·횃불 기둥을 같은 자리(탑 가운데 기준)에 다시(11/21 사용자 "이전 망루의 경비초소와 목책 포함")."""
+    g, _ = L8.shaped8('망루 경비 초소', seed + 1, [(0, 0, 13, 11, 2)], style=5, ground='stone', chim=1)
+    paste(b, g, 16, 0, -5, 0, replace=False)
+    Z = 4                                                     # 목책 줄(탑 서쪽)
+    for x in range(-28, -10):
+        if x in (-20, -19, -18):
+            continue
+        for y in range(0, 5):
+            b.set(x, y, Z, log('spruce_log', 'y') if y < 4 else 'spruce_fence')
+        b.set(x, -1, Z, 'dirt'); b.set(x, -2, Z, 'dirt')
+    for x in (-21, -17):                                       # 문루 기둥 + 들보
+        for y in range(0, 8):
+            b.set(x, y, Z, log('dark_oak_log', 'y'))
+    for x in range(-22, -15):
+        b.set(x, 8, Z, log('dark_oak_log', 'x'))
+    Sg = {}
+    for x in range(-23, -14):
+        for z in range(Z - 2, Z + 3):
+            d = min(z - (Z - 2), (Z + 2) - z)
+            Sg[(x, z)] = 2 * 9 + 1 + L8._cum(L8.EAVE_STEPS, d)
+    L8.place_roof(b, Sg, 'dark_oak')
+    for (x, z) in ((-14, 16), (14, 17), (-24, 7), (-14, 7)):  # 횃불 기둥
+        b.set(x, -1, z, 'cobblestone')
+        for y in range(0, 5):
+            b.set(x, y, z, 'cobblestone_wall')
+        b.set(x, 5, z, 'campfire[facing=north,lit=true,signal_fire=false,waterlogged=false]')
 
 
 def windmill3(seed=660):
@@ -178,5 +208,5 @@ def windmill3(seed=660):
 
 DESIGNS = [
     ('lob7_entry_windmill3', '로비 진입로 풍차 3차(마녀 모자 지붕·버팀 발코니·X자 날개)', windmill3),
-    ('lob7_entry_tower4', '로비 진입로 망루 4차(둥근 돌탑·내민 흉벽·고깔 지붕, 4방향 대칭, 나선 계단+사다리)', watchtower4),
+    ('lob7_entry_tower4', '로비 진입로 망루 4차(둥근 돌탑·내민 흉벽·고깔 지붕 + 경비 초소·목책 문루, 나선 계단+사다리)', watchtower4),
 ]

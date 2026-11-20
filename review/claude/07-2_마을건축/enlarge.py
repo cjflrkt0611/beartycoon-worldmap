@@ -1,4 +1,4 @@
-"""특수 건축물 증축(11/21 사용자 "특수 건축물은 지금 크기의 2배로 증축").
+"""특수 건축물 증축(11/21 사용자 "2배 증축" → 2차 "기존의 1.5배로", "한 건물에 같은 장식·양식 반복 지양").
 
 통째로 블록을 2배로 키우면 문·창·계단이 거인용이 되므로, 건물의 되풀이되는 마디(창 한 칸 + 기둥 같은 같은 모양의
 세로 띠)를 찾아 그 마디를 이어 붙여 늘린다(지붕 마루 방향이면 지붕도 그대로 이어짐).
@@ -11,6 +11,8 @@
 import math
 from entrycheck import passable, nm
 
+DECOR = ('lantern', 'flower_pot', 'potted_', 'banner', 'candle', 'skull', 'head', 'end_rod', 'lightning_rod', 'iron_chain',
+         'bell', 'decorated_pot', 'item_frame', 'armor_stand', 'campfire', 'cobweb', 'vine', 'sea_pickle')
 SPECIAL = ('_door', 'ladder', 'anvil', 'brewing_stand', 'cauldron', 'smoker', 'campfire', 'banner', 'bell', 'grindstone',
            'smithing_table', 'lectern', 'blast_furnace', 'chest', 'barrel', '_sign')
 
@@ -64,6 +66,23 @@ def best_seam(B, axis, tol=0.06):
         if s is not None and any(t in s for t in SPECIAL):
             u = x if axis == 'x' else z
             special[u] = special.get(u, 0) + 1
+    # 지붕 위로 튀어나온 장식(뾰족 장식·지붕창 꼭대기·굴뚝): 옆 칸보다 2칸 이상 높은 꼭대기
+    spikes = {}
+    tops = {}
+    for (x, y, z), s_ in B.items():
+        if s_ is None:
+            continue
+        u, w = (x, z) if axis == 'x' else (z, x)
+        if y > tops.get((u, w), -99):
+            tops[(u, w)] = y
+    for (u, w), t in tops.items():
+        if t > max(tops.get((u, w - 1), -99), tops.get((u, w + 1), -99), tops.get((u - 1, w), -99), tops.get((u + 1, w), -99)) + 1:
+            spikes[u] = spikes.get(u, 0) + 1
+    decor = {}
+    for (x, y, z), s_ in B.items():
+        if s_ is not None and any(t in s_ for t in DECOR):
+            u = x if axis == 'x' else z
+            decor[u] = decor.get(u, 0) + 1
     best = None
     for p in range(3, 10):
         for a in range(u0 + 3, u1 - 3 - p + 1):
@@ -73,7 +92,8 @@ def best_seam(B, axis, tol=0.06):
             if d > tol:
                 continue
             sp = sum(special.get(u, 0) for u in range(a, a + p))
-            score = d + sp * 0.05 + abs((a + p / 2) - (u0 + u1) / 2) / L * 0.02
+            orn = sum(spikes.get(u, 0) + decor.get(u, 0) for u in range(a, a + p))   # 되풀이되면 눈에 띄는 장식
+            score = d + sp * 0.5 + orn * 0.1 + abs((a + p / 2) - (u0 + u1) / 2) / L * 0.02
             if best is None or score < best[0]:
                 best = (score, a, p, d, sp)
     return (best, L) if best else (None, L)
@@ -91,6 +111,8 @@ def stretch(B, axis, a, p, reps):
         else:
             out[(x, y, z)] = s
         if a <= u < a + p:
+            if s is not None and (any(t in s for t in DECOR) or '_sign' in s):
+                continue                                   # 이어 붙인 마디에는 장식을 되풀이하지 않음(11/21 "같은 장식 반복 지양")
             for j in range(1, reps + 1):
                 u2 = u + j * p
                 out[(u2, y, z) if axis == 'x' else (x, y, u2)] = s
@@ -99,7 +121,7 @@ def stretch(B, axis, a, p, reps):
     return {((x - h, y, z) if axis == 'x' else (x, y, z - h)): s for (x, y, z), s in out.items()}
 
 
-def enlarge(b, factor=2.0):
+def enlarge(b, factor=1.5):
     B = b.b
     seams = {}
     tol = 0.06
@@ -114,11 +136,17 @@ def enlarge(b, factor=2.0):
     if not good:
         return None
     done = []
-    if len(good) == 2:
+    # 한 축만 늘려 목표 배율에 가장 가까운 축(마디 길이 때문에 맞지 않으면 두 축을 나눠서)
+    def got(ax, f):
+        r_, L_ = seams[ax]
+        reps_ = max(1, int(round(L_ * (f - 1) / r_[2])))
+        return 1 + reps_ * r_[2] / L_
+    one = min(good, key=lambda ax: abs(got(ax, factor) - factor))
+    if abs(got(one, factor) - factor) <= 0.1 or len(good) < 2:
+        plan = [(one, factor)]
+    else:
         f_each = math.sqrt(factor)
         plan = [(ax, f_each) for ax in good]
-    else:
-        plan = [(good[0], factor)]
     for ax, f in plan:
         r, L = best_seam(B, ax, tol)
         if not r:
