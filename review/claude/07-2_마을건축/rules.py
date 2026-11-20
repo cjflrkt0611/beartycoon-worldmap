@@ -96,5 +96,119 @@ def chimney_rule(b, title):
     return len(tops) - 1
 
 
-def apply_rules(b, title=''):
-    return {'굴뚝 걷음': chimney_rule(b, title or getattr(b, 'name', ''))}
+# ---------------- 광원 규칙(11/20 사용자 "경유지 빼고 모든 건축물 모든 층에 광원, 이미 있으면 더 넣지 말 것") ----------------
+WAY_KEYS = ('way2_', 'waystone_', 'shrine_', 'watchtower_', 'brokenbridge_', 'sluice_')
+LIGHTS = ('lantern', 'torch', 'glowstone', 'shroomlight', 'campfire', 'candle', 'copper_bulb', 'froglight', 'redstone_lamp',
+          'end_rod', 'beacon', 'lava', 'magma_block', 'glow_lichen', 'respawn_anchor', 'sea_pickle')
+PASS = ('_carpet', 'ladder', 'vine', 'rail', 'button', 'pressure_plate', 'snow[', 'banner', 'sign', 'flower', 'potted', 'grass',
+        'fern', 'bush', 'cobweb', 'chain', 'tripwire', 'lever', 'torch', 'candle', 'lantern', 'water', 'rod')
+
+
+def _is_light(s):
+    n = name_of(s)
+    if n in ('light', 'fire', 'soul_fire'):
+        return True
+    return any(t in n for t in LIGHTS) and 'lit=false' not in s
+
+
+def floors(b):
+    """지붕 덮인 바깥 아닌 '설 수 있는 빈칸'을 같은 높이끼리 이어 묶은 층(방) 목록."""
+    occ = {p for p, s in b.b.items() if not any(t in s for t in PASS)}
+    cols = {}
+    for (x, y, z) in occ:
+        cols.setdefault((x, z), []).append(y)
+    top = {k: max(v) for k, v in cols.items()}
+    for k in cols:
+        cols[k].sort()
+    import bisect
+    cand = set()
+    for (x, y, z) in occ:
+        c = (x, y + 1, z)
+        if c in occ or (x, y + 2, z) in occ:
+            continue
+        ys = cols[(x, z)]
+        i = bisect.bisect_right(ys, y + 1)
+        if i >= len(ys) or ys[i] - (y + 1) > 14:
+            continue                                      # 위가 안 덮임
+        if any(y + 1 > top.get((x + a, z + c2), -99) for a in range(-2, 3) for c2 in range(-2, 3)):
+            continue                                      # 2칸 안에 하늘(처마 밑·바깥)
+        cand.add(c)
+    seen = set(); out = []
+    for c in cand:
+        if c in seen:
+            continue
+        stack = [c]; seen.add(c); comp = []
+        while stack:
+            p = stack.pop(); comp.append(p)
+            x, y, z = p
+            for dx, dz in DIR4:
+                n = (x + dx, y, z + dz)
+                if n in cand and n not in seen:
+                    seen.add(n); stack.append(n)
+        if len(comp) >= 4:
+            out.append(comp)
+    return out, occ, cols
+
+
+def light_rule(b, key=''):
+    if key.startswith(WAY_KEYS):
+        return 0
+    comps, occ, cols = floors(b)
+    lights = [p for p, s in b.b.items() if _is_light(s)]
+    lcol = {}
+    for (x, y, z) in lights:
+        lcol.setdefault((x, z), []).append(y)
+    import bisect
+    added = 0
+    for comp in comps:
+        y = comp[0][1]
+        has = False
+        for (x, _, z) in comp:
+            for a in (-1, 0, 1):
+                for c2 in (-1, 0, 1):
+                    for ly in lcol.get((x + a, z + c2), ()):
+                        if y - 1 <= ly <= y + 8:
+                            has = True
+                            break
+                    if has:
+                        break
+                if has:
+                    break
+            if has:
+                break
+        if has:
+            continue                                      # 이미 광원 있음 → 더 넣지 않음
+        n = max(1, len(comp) // 90)                       # 넓은 방은 90칸마다 하나
+        comp.sort()
+        picks = []
+        cx = sum(p[0] for p in comp) / len(comp); cz = sum(p[2] for p in comp) / len(comp)
+        if n == 1:
+            picks = [min(comp, key=lambda p: (p[0] - cx) ** 2 + (p[2] - cz) ** 2)]
+        else:
+            step = max(1, len(comp) // n)
+            picks = comp[step // 2::step][:n]
+        for (x, _, z) in picks:
+            ys = cols.get((x, z), [])
+            i = bisect.bisect_right(ys, y)
+            ceil = ys[i] if i < len(ys) else None
+            if ceil is not None and ceil - y >= 3 and (x, ceil - 1, z) not in b.b:
+                ly = max(y + 2, min(ceil - 1, y + 5))             # 천장이 높으면 사슬로 늘어뜨려 바닥 위 5칸에
+                if all((x, yy, z) not in b.b for yy in range(ly, ceil)):
+                    for yy in range(ly + 1, ceil):
+                        b.b[(x, yy, z)] = 'iron_chain[axis=y,waterlogged=false]'
+                    b.b[(x, ly, z)] = 'lantern[hanging=true,waterlogged=false]'
+                else:
+                    b.b[(x, ceil - 1, z)] = 'lantern[hanging=true,waterlogged=false]'
+            else:                                         # 천장 낮음: 벽 가까운 바닥에
+                best = max(comp, key=lambda p: sum((p[0] + a, y, p[2] + c2) in occ for a, c2 in DIR4) * 100
+                           - (p[0] - x) ** 2 - (p[2] - z) ** 2)
+                if best not in b.b:
+                    b.b[best] = 'lantern[hanging=false,waterlogged=false]'
+            added += 1
+    return added
+
+
+def apply_rules(b, title='', key=''):
+    r = {'굴뚝 걷음': chimney_rule(b, title or getattr(b, 'name', ''))}
+    r['광원 추가'] = light_rule(b, key)
+    return r

@@ -6,7 +6,7 @@
 - 위: 목조 회벽 탑(반지름 10→8로 좁아짐), 16방향 기둥·층 들보 노출, 덧문 창
 - 둘레 발코니(높이 16): 대각선 버팀목으로 받침, 난간
 - 지붕: 내민 받침 위 오목한 마녀 모자(처마가 휘어 나감), 꼭대기 피뢰침
-- 날개: X자로 기운 4날개(길이 30), 격자 뼈대 + 둘은 천, 둘은 뼈대만, 굵은 축·바퀴통
+- 날개(11/20 수정): 십자형 4날개(길이 27), 네 날개 모두 천 + 이어진 울타리 테두리 + 4칸마다 가로대, 굵은 축·바퀴통, 날개 면은 발코니 앞
 - 옆 곡식 창고: 로비 8차 몸체(내민 층·곡선 지붕), 건초 더미·통
 망루(참고: 중세 성탑의 목조 전투 회랑(hoarding)·모서리 작은 탑)
 - 밑동이 벌어진 돌 네모 탑(17×17, 높이 40), 모서리 귀돌, 화살 창
@@ -107,33 +107,38 @@ def windmill3(seed=660):
     # 지붕: 내민 받침 + 오목한 마녀 모자
     L8.corbel_ring(b, cx, cz, 9, 43, 'spruce')
     L8.witch_hat(b, cx, cz, 44, 11, 'dark_oak')
-    # 날개(앞면, X자): 축·바퀴통 + 4날개
-    hy, hz = 38, cz + 11
-    for dz in range(-2, 4):
-        b.set(cx, hy, hz + dz, log('dark_oak_log', 'z'))
-    for dx in (-1, 0, 1):
+    # 날개(11/20 사용자 "풍차 날 부분 확인해서 수정"): 십자형(+) 4날개, 모두 같은 회전 쪽 뒤편에 천,
+    # 바깥 테두리 이어진 울타리 + 4칸마다 가로대, 날개 면은 발코니(반지름 15)보다 앞(z = 17)
+    hy, hz = 38, cz + 13
+    PZ = hz + 4
+    for z in range(cz + 7, PZ):                               # 굵은 축(탑 속 → 날개 면)
+        b.set(cx, hy, z, log('dark_oak_log', 'z'))
+    for dx in (-1, 0, 1):                                     # 바퀴통
         for dy in (-1, 0, 1):
-            b.set(cx + dx, hy + dy, hz + 4, 'dark_oak_planks' if dx or dy else log('dark_oak_log', 'z'))
-    for k, ang in enumerate((45, 135, 225, 315)):
-        a = math.radians(ang)
-        ex, ey = cx + math.cos(a) * 30, hy + math.sin(a) * 30
-        stock = _line(cx, hy, ex, ey)
-        px, py = -math.sin(a), math.cos(a)                    # 날개판은 한쪽으로
-        for i, (x, y) in enumerate(stock):
-            if y < 2:
+            b.set(cx + dx, hy + dy, PZ, 'dark_oak_planks' if dx or dy else log('dark_oak_log', 'z'))
+    b.set(cx, hy, PZ + 1, 'dark_oak_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]')
+    L = 27
+    for (dx, dy) in ((0, 1), (1, 0), (0, -1), (-1, 0)):
+        ox, oy = -dy, dx                                      # 회전 쪽 뒤편(시계 반대 방향 기준 같은 쪽)
+        for kk in range(2, L + 1):
+            x, y = cx + dx * kk, hy + dy * kk
+            b.set(x, y, PZ, log('stripped_spruce_log', 'y' if dy else 'x'))
+            if kk < 6:
                 continue
-            b.set(x, y, hz + 4, log('stripped_spruce_log', 'y'))
-            if i < 6:
-                continue
-            for s in range(1, 6):
-                q = (int(round(x + px * s)), int(round(y + py * s)))
-                if q[1] < 2:
+            for s_ in range(1, 6):
+                q = (x + ox * s_, y + oy * s_)
+                if q[1] < 3:
                     continue
-                frame = s == 5 or i % 4 == 0
-                if k % 2 == 0:
-                    b.set(q[0], q[1], hz + 4, 'spruce_fence' if frame else 'white_wool')
-                elif frame:
-                    b.set(q[0], q[1], hz + 4, 'spruce_fence')
+                if kk % 4 == 2 or kk == L:                       # 가로대(살)
+                    b.set(q[0], q[1], PZ, log('stripped_spruce_log', 'x' if dy else 'y'))
+                elif s_ == 5:                                  # 바깥 테두리
+                    b.set(q[0], q[1], PZ, 'spruce_fence')
+                else:
+                    b.set(q[0], q[1], PZ, 'white_wool')
+            for s_ in (-1,):                                   # 앞쪽 가는 날(판 한 줄)
+                q = (x + ox * s_, y + oy * s_)
+                if kk % 4 == 2 and q[1] >= 3:
+                    b.set(q[0], q[1], PZ, 'spruce_fence')
     # 옆 곡식 창고(로비 8차 몸체)
     g, _ = L8.shaped8('풍차 곡식 창고', seed + 1, [(0, 0, 17, 11, 2)], style=0, ground='stone', chim=0)
     paste(b, g, 22, 0, -6, 0, replace=False)

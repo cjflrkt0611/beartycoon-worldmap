@@ -53,7 +53,8 @@ for key, title, fn in m.DESIGNS:
     if only and key not in only:
         continue
     b = fn()
-    _rules.apply_rules(b, title)      # 11/20 공통 규칙(굴뚝 0–1개 등)
+    _rr = _rules.apply_rules(b, title, key)      # 11/20 공통 규칙(굴뚝 0–1개, 층마다 광원)
+    print('  규칙', key, _rr)
     for k_, v_ in list(b.b.items()):  # 축이 필요한 블록에 기본 축
         if '[' not in v_ and (v_ in ('basalt', 'polished_basalt', 'hay_block', 'bone_block') or v_.endswith(('_log', '_wood', '_stem'))):
             b.b[k_] = v_ + '[axis=y]'

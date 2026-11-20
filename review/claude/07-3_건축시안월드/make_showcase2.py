@@ -17,7 +17,7 @@ from schemlib import name_of, props_of, DATA_VERSION  # noqa: E402
 import make as waymake  # noqa: E402  (07-1 경유 구조물)
 import volcano2, steampunk2, lobby, lobby5, lobby6, waystone2  # noqa: E402
 import rules  # noqa: E402
-import desert_pyr4, wind_ground, hero_statue  # noqa: E402
+import desert_pyr4, wind_ground, hero_statue, island_houses, lobby11  # noqa: E402
 import lobby8, lobby9, lobby10, wind3, desert_pyr3, ruins8, desert_camp3, steam3, lobby_entry3, camps4  # noqa: E402
 import wind2, desert2, desert3, desert_pyr, lobby_entry2, wind_original, ruins6, ruins7  # noqa: E402
 
@@ -60,6 +60,8 @@ WIND_DESERT = [
     ('도적 캠프', [d for d in desert2.DESIGNS if d[0].startswith('des_c')] + list(desert_camp3.DESIGNS)),   # 3차 협곡 은신처 추가(11/19, 통합 15차부터)
     ('피라미드·오아시스 호수', list(desert_pyr4.DESIGNS)),   # 4차: 기존 0.9배·참고 설계도 구조(11/20, 통합 19차부터)
     ('용사의 동상(4방향)', list(hero_statue.DESIGNS)),   # 11/20 새로
+    ('멜레멜레 고상가옥(6)', [d for d in island_houses.DESIGNS if d[0].startswith('mel_')]),   # 11/20 새로
+    ('아칼라 낚시터 고상가옥(4)', [d for d in island_houses.DESIGNS if d[0].startswith('aka_')]),   # 11/20 새로
     ('성터·버려진 성', list(ruins8.DESIGNS)),   # 5차: 무너진 만큼 잔해·고목·바위 무덤(11/19, 통합 14차부터)
     # 11/20 사용자: 몬스터 야영지 전부 폐지(통합 19차부터 뺌)
 ]
@@ -74,6 +76,8 @@ if SET == '통합':   # 진입로 풍차·망루는 2배판으로 바꿔 넣음
     # 11/19 로비 10차: 로비 건축물 전부 참고 설계도 양식으로 통일(통합 18차부터). 8차 모양 건물·8차 시가지·9차 집을 10차로 바꿈
     GROUPS = [(g, ds) if g != '로비 모양 건물 8차(곡선 지붕·내민 층)' else ('로비 모양 건물 10차(참고 설계도 양식)', [d for d in lobby10.DESIGNS if d[0].startswith('lob10_s')]) for g, ds in GROUPS]
     GROUPS = [(g, ds) if g != '로비 시가지 8차' else ('로비 시가지 10차', [d for d in lobby10.DESIGNS if d[0] == 'lob10_town']) for g, ds in GROUPS]
+    # 11/20 로비 11차: 2배 분수(광장 노점·종탑 뺌), 통합 20차부터
+    GROUPS = [(g, ds) if g != '로비 시가지 10차' else ('로비 시가지 11차(콰트로 피우미 분수)', list(lobby11.DESIGNS)) for g, ds in GROUPS]
     GROUPS.insert(next(i for i, (g, _) in enumerate(GROUPS) if g.startswith('로비 모양 건물 10차')) + 1, ('로비 집 10차(참고 설계도 양식)', [d for d in lobby10.DESIGNS if d[0].startswith('lob10_h')]))
 if SET == '바람사막':
     GROUPS = [
@@ -95,7 +99,7 @@ for gi, (gname, ds) in enumerate(GROUPS):
     built = []
     for key, title, fn in ds:
         b = fn()
-        rules.apply_rules(b, title)      # 11/20 공통 규칙(굴뚝 0–1개 등)
+        rules.apply_rules(b, title, key)      # 11/20 공통 규칙(굴뚝 0–1개, 층마다 광원)
         b = norm(b)
         if key == 'wind_monastery':   # 떠 있는 섬 원본: 아래 암반까지 보이게 통째로 띄움(맨 아래가 땅 높이)
             lift = -min(p[1] for p in b.b) - 1
