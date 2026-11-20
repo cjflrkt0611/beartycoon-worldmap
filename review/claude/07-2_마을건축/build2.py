@@ -13,6 +13,7 @@ sys.path.insert(0, HERE)
 from kit import read_schem, validate, render  # noqa: E402
 from kit2 import no_brick  # noqa: E402
 
+import rules as _rules  # noqa: E402
 jar, props, mod = sys.argv[1], sys.argv[2], sys.argv[3]
 only = set(sys.argv[4:])
 m = importlib.import_module(mod)
@@ -52,6 +53,7 @@ for key, title, fn in m.DESIGNS:
     if only and key not in only:
         continue
     b = fn()
+    _rules.apply_rules(b, title)      # 11/20 공통 규칙(굴뚝 0–1개 등)
     for k_, v_ in list(b.b.items()):  # 축이 필요한 블록에 기본 축
         if '[' not in v_ and (v_ in ('basalt', 'polished_basalt', 'hay_block', 'bone_block') or v_.endswith(('_log', '_wood', '_stem'))):
             b.b[k_] = v_ + '[axis=y]'

@@ -97,8 +97,54 @@ def full_of(state):
     return base
 
 
-def repair_half_gaps(b, rounds=6):
-    """밖↔안을 반 칸 빈 부분으로 실제로 잇는 반블록·계단만 꽉 찬 블록으로 바꾼다. 반환: (바꾼 수, 남은 틈 칸 수)."""
+def repair_half_gaps(b, rounds=8):
+    """반블록·계단 틈 보수(11/20 사용자 "막기만 했고 통일성 없음 → 지붕·박공 블록을 보고 자연스럽게").
+    겉의 반블록·계단은 그대로 두고, 그 빈 반 칸 너머 '안쪽 빈칸'(다락·벽 속)을 같은 재질의 꽉 찬 블록으로 채운다.
+    밖에서는 지붕·박공 두께로 보여 겉모양이 바뀌지 않는다. 그래도 남으면 마지막에만 예전 방식(겉 블록 바꿈).
+    반환: (채운 수, 남은 틈 칸 수)."""
+    from kit2 import name_of
+    fixed = 0
+    for rd in range(rounds):
+        blocks = b.b
+        solid_blocks = {p for p, s in blocks.items() if not (any(t in s for t in SKIP) or name_of(s) in ('snow', 'air', 'water', 'light'))}
+        out = outside_reach(solid_blocks, None)
+        xs = [p[0] for p in solid_blocks]; ys = [p[1] for p in solid_blocks]; zs = [p[2] for p in solid_blocks]
+        inner = {(x, y, z) for x in range(min(xs), max(xs) + 1) for y in range(min(ys), max(ys) + 1)
+                 for z in range(min(zs), max(zs) + 1) if (x, y, z) not in solid_blocks and (x, y, z) not in out}
+        if not inner:
+            return fixed, 0
+        solid = sub_solid(blocks)
+        R = set(outside_reach(solid, None))
+        fill = {}
+        for (x, y, z), s in blocks.items():
+            nm = name_of(s)
+            if not (nm.endswith('_slab') or nm.endswith('_stairs')):
+                continue
+            X, Y, Z = 2 * x, 2 * y, 2 * z
+            for i in (0, 1):
+                for j in (0, 1):
+                    for k in (0, 1):
+                        e = (X + i, Y + j, Z + k)
+                        if e in solid or e not in R:
+                            continue
+                        for d in ((1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1)):
+                            n = (e[0] + d[0], e[1] + d[1], e[2] + d[2])
+                            nb = (n[0] // 2, n[1] // 2, n[2] // 2)
+                            if nb in inner and n not in solid and nb != (x, y, z):
+                                fill.setdefault(nb, full_of(s))
+        if not fill:
+            break
+        for p, s in fill.items():
+            b.b[p] = s
+        fixed += len(fill)
+    left = half_gaps(b.b)
+    if left:
+        fixed += _repair_replace(b)
+    return fixed, len(half_gaps(b.b))
+
+
+def _repair_replace(b, rounds=4):
+    """(예비) 빈칸 채우기로 안 닫히는 틈만 겉 반블록·계단을 꽉 찬 블록으로."""
     from kit2 import name_of
     fixed = 0
     for _ in range(rounds):
@@ -133,4 +179,4 @@ def repair_half_gaps(b, rounds=6):
         for p in bad:
             b.b[p] = full_of(b.b[p])
         fixed += len(bad)
-    return fixed, len(half_gaps(b.b))
+    return fixed

@@ -16,6 +16,8 @@ import b31_io as nbt  # noqa: E402
 from schemlib import name_of, props_of, DATA_VERSION  # noqa: E402
 import make as waymake  # noqa: E402  (07-1 경유 구조물)
 import volcano2, steampunk2, lobby, lobby5, lobby6, waystone2  # noqa: E402
+import rules  # noqa: E402
+import desert_pyr4, wind_ground, hero_statue  # noqa: E402
 import lobby8, lobby9, lobby10, wind3, desert_pyr3, ruins8, desert_camp3, steam3, lobby_entry3, camps4  # noqa: E402
 import wind2, desert2, desert3, desert_pyr, lobby_entry2, wind_original, ruins6, ruins7  # noqa: E402
 
@@ -53,12 +55,13 @@ GROUPS = [
 SET = sys.argv[5] if len(sys.argv) > 5 else '확정'
 WIND_DESERT = [
     ('바람마을', list(wind3.DESIGNS)),   # 3차 부탄 종 외장(11/19, 통합 12차부터)
-    ('바람 큰 수도원', list(wind_original.DESIGNS)),   # 11/18 사용자: 원본 세이브 그대로
+    ('바람 큰 수도원 지면형', list(wind_ground.DESIGNS)),   # 11/20 사용자: 부유섬 아닌 지면 설치형(원본 세이브는 wind_original 그대로 보관)
     ('사막 오아시스 마을', desert3.DESIGNS),   # 3차 외장(11/19, 통합 11차부터)
     ('도적 캠프', [d for d in desert2.DESIGNS if d[0].startswith('des_c')] + list(desert_camp3.DESIGNS)),   # 3차 협곡 은신처 추가(11/19, 통합 15차부터)
-    ('피라미드·오아시스 호수', list(desert_pyr3.DESIGNS)),   # 3차: 단지·계단 피라미드(11/19, 통합 13차부터)
+    ('피라미드·오아시스 호수', list(desert_pyr4.DESIGNS)),   # 4차: 기존 0.9배·참고 설계도 구조(11/20, 통합 19차부터)
+    ('용사의 동상(4방향)', list(hero_statue.DESIGNS)),   # 11/20 새로
     ('성터·버려진 성', list(ruins8.DESIGNS)),   # 5차: 무너진 만큼 잔해·고목·바위 무덤(11/19, 통합 14차부터)
-    ('몬스터 야영지', list(camps4.DESIGNS)),   # 4차 자연스러운 목책·바닥(11/19, 통합 16차부터)
+    # 11/20 사용자: 몬스터 야영지 전부 폐지(통합 19차부터 뺌)
 ]
 if SET == '통합':   # 진입로 풍차·망루는 2배판으로 바꿔 넣음
     GROUPS = [(g, [d for d in ds if d[0] not in ('lob6_entry_windmill', 'lob6_entry_tower')]) for g, ds in GROUPS]
@@ -91,7 +94,9 @@ row_w = 0
 for gi, (gname, ds) in enumerate(GROUPS):
     built = []
     for key, title, fn in ds:
-        b = norm(fn())
+        b = fn()
+        rules.apply_rules(b, title)      # 11/20 공통 규칙(굴뚝 0–1개 등)
+        b = norm(b)
         if key == 'wind_monastery':   # 떠 있는 섬 원본: 아래 암반까지 보이게 통째로 띄움(맨 아래가 땅 높이)
             lift = -min(p[1] for p in b.b) - 1
             b.b = {(x, y + lift, z): s for (x, y, z), s in b.b.items()}
