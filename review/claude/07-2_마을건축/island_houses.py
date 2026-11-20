@@ -311,6 +311,16 @@ def shore(b, x0, x1, zw, z_end, z_back):
     water(b, x0, zw, x1, z_end)
 
 
+def back_door(b, x, y, z, P):
+    """뒤 사다리로 오른 마루 끝에서 바로 들어가는 뒷문(북쪽 벽). 문 앞뒤 두 칸 높이를 비움."""
+    for yy in (y, y + 1):
+        for zz in (z - 1, z + 1):
+            v = b.b.get((x, yy, zz))
+            if v is not None and 'ladder' not in v:
+                b.b.pop((x, yy, zz))
+    door(b, x, y, z, 'north', P['wood'])
+
+
 def a1(seed=1201):
     """어부의 집: 8×7 오두막(3칸 띄움, 반은 물 위) + 앞 긴 잔교 + 나룻배 + 통발 통."""
     b = Build('아칼라 1. 어부의 집', seed); P = AKA; R = 3
@@ -327,6 +337,7 @@ def a1(seed=1201):
         b.set(2, k, -2, st('ladder', facing='north', waterlogged=False))
     b.b.pop((2, R, -1), None)
     furnish(b, 0, 0, 9, 7, R, P)
+    back_door(b, 2, R, 0, P)                               # 사다리로 올라온 뒤쪽 마루 → 뒷문(11/21 통행 검토)
     return finish(b)
 
 
@@ -391,6 +402,7 @@ def a4(seed=1204):
             b.set(3, k, -1, st(P['stilt'], axis='y'))
         b.set(3, k, -2, st('ladder', facing='north', waterlogged=False))
     b.b.pop((3, R, -1), None)
+    back_door(b, 3, R, 0, P)
     return finish(b)
 
 

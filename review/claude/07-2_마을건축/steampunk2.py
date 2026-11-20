@@ -240,14 +240,13 @@ def p5_lighthouse(seed=105):
     clear(b, 0, 0, 5, 0, 1, 5); door(b, 0, 0, 5, 'south', 'waxed_copper')
     for y in (6, 12, 18, 24, 30):
         round_window(b, 0, y, 5 if y < 14 else 4 if y < 26 else 3)
+    # 사다리 한 줄(z=-2, 뒤 벽 z=-3) — 탑이 좁아지는 26층에서 꺾이던 사다리를 곧게(11/21 통행 검토)
+    fill(b, 0, 0, -3, 0, 35, -3, 'bricks')
     for y in range(0, 36):
-        b.set(0, y, -2 if y < 26 else -1, st('ladder', facing='south', waterlogged=False))
-    for y in range(0, 36):
-        b.set(0, y, -3 if y < 26 else -2, 'bricks') if (0, y, -3 if y < 26 else -2) not in b.b else None
-    fill(b, 0, 0, -3, 0, 25, -3, 'bricks'); fill(b, 0, 26, -2, 0, 35, -2, 'bricks')
+        b.set(0, y, -2, st('ladder', facing='south', waterlogged=False))
     for (x, z) in disk(0, 0, 6):
         b.set(x, 36, z, 'waxed_cut_copper')
-    b.set(0, 36, -1, st('ladder', facing='south', waterlogged=False))
+    b.set(0, 36, -2, st('ladder', facing='south', waterlogged=False))
     for (x, z) in ring(0, 0, 6):
         b.set(x, 37, z, CBARS)
     for y in range(37, 42):

@@ -905,6 +905,20 @@ def w7_pagoda(seed=7):
             b.set(c + s, y + 3, c + hw - 1, stairs('tuff_brick', 'south'))
         y += 2
     top = tier_tower(b, c, c, [5, 5, 4, 3, 2], y, fh=5, over=2, chimes=True, cap=FINIAL + [])
+    # 탑 벽 밑 한 칸 띠(벽이 기단 위에 떠 있던 틈) 채우기 + 문 앞 계단(11/21 통행 검토)
+    for (x, yy, z), v in list(b.b.items()):
+        if yy == y and (x, y - 1, z) not in b.b and (x, y - 2, z) in b.b:
+            b.set(x, y - 1, z, 'polished_tuff')
+    # 남쪽 계단을 한 칸 바깥으로 옮겨 탑 문턱(y-1 윗면)까지 한 줄로 이어 오름(계단 밑은 꽉 채움)
+    zd = c + 5 + 1                                       # 문 앞 칸
+    for w in range(-2, 3):
+        for k in range(-1, y):
+            zz = zd + (y - 1 - k)
+            b.set(c + w, k, zz, stairs('tuff_brick', 'north'))
+            for yy in range(-2, k):
+                v = b.b.get((c + w, yy, zz))
+                if v is None or 'stairs' in v:
+                    b.set(c + w, yy, zz, 'polished_tuff')
     flags(b, c, 0, c, c - 6, 1, top - 8, sag=0, poles=True) if False else None
     for s in (-1, 1):
         flags(b, c + s * (c - 1), c + c - 1, c + s * 6, c + c - 1, 4, 4, sag=0, poles=True) if False else None

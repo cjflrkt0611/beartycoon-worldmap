@@ -37,7 +37,8 @@ def pyramid4(name, seed, P, H, podium_h, gallery_h):
     rng = b.rng
     Ytop_pod = podium_h                        # 받침 윗면 y(이 높이가 회랑 바닥)
     G = P - podium_h - 1                       # 받침 윗면 반폭
-    B = G - max(14, int(G * 0.18))             # 피라미드 밑변 반폭(회랑 안쪽 벽)
+    W = int(round(max(14, int(G * 0.18)) * 1.5))   # 회랑(계단 위 1층 베란다) 깊이 — 11/21 사용자 "지금의 1.5배"
+    B = G - W                                  # 피라미드 밑변 반폭(회랑 안쪽 벽)
     Yr = Ytop_pod + gallery_h                  # 회랑 지붕(테라스) 높이
     top_half = max(8, B - (H - Yr))            # 꼭대기 평평한 면 반폭
     SH = 10                                    # 껍질 두께
@@ -81,8 +82,8 @@ def pyramid4(name, seed, P, H, podium_h, gallery_h):
                 b.set(x, y0 - 1, z, M(b, PAVE)())
                 if d in (B + 3, B + 4) and (abs(x) > 14 and abs(z) > 14 or min(abs(x), abs(z)) > 14):
                     b.set(x, y0 - 1, z, st('water', level=0)); b.set(x, y0 - 2, z, 'cut_sandstone')
-    rows = [G - 1, G - 8, B + 7]
-    col_h = gallery_h - 3
+    rows = [G - 1, G - 1 - round(W * 0.31), B + round(W * 0.3)]   # 깊어진 회랑에 맞춰 기둥 줄 간격도 1.5배
+    col_h = gallery_h - 2                      # 기둥머리가 회랑 지붕 밑면(Yr-2)에 바로 닿게(11/21 "천장과 맞닿지 않음")
     for x in range(-G, G + 1):
         for z in range(-G, G + 1):
             d = max(abs(x), abs(z))
@@ -273,7 +274,10 @@ def pyramid4(name, seed, P, H, podium_h, gallery_h):
         for x in range(-2, 3):
             for z in range(-2, 3):
                 b.b.pop((x, y, z), None)
-        b.set(0, y, -3, 'cut_sandstone'); b.set(0, y, -2, st('ladder', facing='south', waterlogged=False))
+    # 홀 바닥 → 위층 사다리: 갱도 구멍(가운데 ±4) 밖 z=-6 에 바닥부터 위층 바닥까지 한 줄(뒤 받침 기둥 z=-7)
+    # (예전엔 갱도 구멍 위 천장에 매달려 바닥에서 닿지 않음 — 11/21 통행 검토)
+    for y in range(y0, cy0):
+        b.set(0, y, -7, 'cut_sandstone'); b.set(0, y, -6, st('ladder', facing='south', waterlogged=False))
     sy = -min(60, int(H * 0.45))                              # 갱도(땅속) + 보물방
     for y in range(sy, y0):
         for x in range(-5, 6):
@@ -303,6 +307,8 @@ def pyramid4(name, seed, P, H, podium_h, gallery_h):
     for x in range(-4, 5):
         for z in range(-4, 5):
             b.b.pop((x, sy, z), None)
+    for y in range(sy - 9, sy + 1):                           # 갱도 사다리를 보물방 바닥까지(뒤 받침 기둥)
+        b.set(0, y, 5, 'cut_sandstone'); b.set(0, y, 4, st('ladder', facing='north', waterlogged=False))
     for (x, z) in [(a, c) for a in range(-tr + 2, tr - 1, 3) for c in (-tr + 2, tr - 2)]:
         b.set(x, sy - 9, z, 'gold_block' if (x + z) % 2 else 'raw_gold_block')
         if (x // 3) % 2:

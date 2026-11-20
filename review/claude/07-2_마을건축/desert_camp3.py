@@ -133,13 +133,21 @@ def walkway(b, s, z0, z1, y, width=3):
 
 
 def ladder_up(b, s, z, y0, y1):
-    """벽면에 붙은 사다리(y0 → y1)."""
+    """벽면에 붙은 사다리(y0 → y1). 울퉁불퉁한 벽을 따라 지그재그로 꺾이면 오를 수 없어서(11/21 통행 검토)
+    가장 튀어나온 벽 면에 맞춘 곧은 한 줄로 세우고, 그보다 들어간 벽 틈은 그 높이 벽 블록으로 메워 뒤를 받친다."""
+    inners = {}
     for y in range(y0, y1 + 1):
         f = face(b, z, y, s)
         inner = int(math.ceil(f)) - 1
         while (s * (inner + 1), y, z) not in b.b and inner < 60:
             inner += 1
-        b.set(s * inner, y, z, st('ladder', facing='west' if s > 0 else 'east', waterlogged=False))
+        inners[y] = inner
+    col = min(inners.values())
+    for y in range(y0, y1 + 1):
+        wall = b.b.get((s * (inners[y] + 1), y, z), 'terracotta')
+        for k in range(col + 1, inners[y] + 1):
+            b.set(s * k, y, z, wall)
+        b.set(s * col, y, z, st('ladder', facing='west' if s > 0 else 'east', waterlogged=False))
 
 
 def cave_room(b, s, z, y):
