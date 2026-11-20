@@ -421,14 +421,16 @@ def build10(name, seed, wings, sq_tower=None, round_towers=(), turrets=(), porch
         for (f_, plane, a, b_, w, p) in rs:
             if b_ - a < 3:
                 continue
-            cand = [q for q in range(a + 1, b_) if q not in w and q not in p]
+            # 11/21 "창문과 출입문의 열을 맞출 것": 문은 창 기둥 줄(위층 창 바로 아래)에 먼저 놓고, 안 되면 예전처럼 빈 벽
+            cand_w = [q for q in w if a < q < b_]
+            cand_o = [q for q in range(a + 1, b_) if q not in w and q not in p]
             mid = (a + b_) / 2
             if need == 2:
                 targets = [a + (b_ - a) / 4, b_ - (b_ - a) / 4]
             else:
                 targets = [mid]
             for tg in targets:
-                for q in sorted(cand, key=lambda q: abs(q - tg)):
+                for q in sorted(cand_w, key=lambda q: abs(q - tg)) + sorted(cand_o, key=lambda q: abs(q - tg)):
                     x, z = _cell(f, plane, q)
                     if door_ok(x, z, f) and all(abs(x - u) + abs(z - v) > 4 for (u, v, _) in door_list):
                         door_list.append((x, z, f)); got += 1
@@ -506,8 +508,9 @@ def build10(name, seed, wings, sq_tower=None, round_towers=(), turrets=(), porch
         b.set(ox, 4, oz, stairs('deepslate_tile', st_opp(f)) if abs(o) < 2 else slab('stone_brick'))
         winset.pop((0, (x, z)), None)
     # ---------- 창(층마다 같은 줄, 다른 날개 지붕 밑·탑 속은 만들지 않음) ----------
+    door_cells = {(x, z) for (x, z, f) in door_list}
     for (lv, (x, z)), f in winset.items():
-        if (x, z) in reserved or (x, z) in opened or (x, z) in tw or (x, z) in rtw or (x, z) in bay_cells:
+        if ((x, z) in reserved and not (lv > 0 and (x, z) in door_cells)) or (x, z) in opened or (x, z) in tw or (x, z) in rtw or (x, z) in bay_cells:
             continue
         if lv == 0 and ((x, z) in shop_cells or (x, z) in arc_faces):
             continue

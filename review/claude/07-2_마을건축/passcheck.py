@@ -22,7 +22,7 @@ FACING_IN = {'north': (0, 1), 'south': (0, -1), 'east': (-1, 0), 'west': (1, 0)}
 def ladders(blocks):
     cols = {}
     for (x, y, z), s in blocks.items():
-        if nm(s) == 'ladder':
+        if s is not None and nm(s) == 'ladder':
             f = s.split('facing=')[1].split(',')[0].split(']')[0] if 'facing=' in s else 'north'
             cols.setdefault((x, z, f), []).append(y)
     out = []
@@ -105,6 +105,20 @@ def ladder_issues(blocks):
     return bad
 
 
+def trapdoor_issues(blocks):
+    """문 앞뒤 칸(문 높이 + 문 위 한 칸)에 걸린 뚜껑문(덧문·다락문)은 열려 있어도 문을 가림(11/21 "다락문이 문을 막는 경우")."""
+    from entrycheck import doors
+    bad = []
+    for (x, y, z, f) in doors(blocks):
+        dx, dz = D4[f]
+        for k in (1, -1):
+            for yy in (y, y + 1, y + 2):
+                q = (x + dx * k, yy, z + dz * k)
+                if 'trapdoor' in blocks.get(q, ''):
+                    bad.append(((x, y, z), '문 앞 뚜껑문', q, blocks[q]))
+    return bad
+
+
 def _is_decor(s):
     return s is not None and any(t in s for t in DECOR)
 
@@ -113,12 +127,14 @@ def fix_passage(b, rounds=3):
     fixed = 0
     for _ in range(rounds):
         reach = walk_reach(b.b)
-        issues = door_issues(b.b, reach) + ladder_issues(b.b)
+        issues = door_issues(b.b, reach) + ladder_issues(b.b) + trapdoor_issues(b.b)
         if not issues:
             return fixed, []
         changed = 0
         for (where, what, cell, s) in issues:
-            if '막힘' in what:
+            if '뚜껑문' in what:
+                b.b.pop(cell, None); changed += 1
+            elif '막힘' in what:
                 if cell in b.b:
                     b.b.pop(cell); changed += 1           # 문 앞뒤·사다리 위: 장식이든 구조든 그 칸만 비움
             elif '꼭대기' in what:
@@ -143,4 +159,4 @@ def fix_passage(b, rounds=3):
         if not changed:
             break
     reach = walk_reach(b.b)
-    return fixed, door_issues(b.b, reach) + ladder_issues(b.b)
+    return fixed, door_issues(b.b, reach) + ladder_issues(b.b) + trapdoor_issues(b.b)

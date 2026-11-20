@@ -18,7 +18,7 @@ import make as waymake  # noqa: E402  (07-1 경유 구조물)
 import volcano2, steampunk2, lobby, lobby5, lobby6, waystone2  # noqa: E402
 import rules  # noqa: E402
 import desert_pyr4, wind_ground, hero_statue, island_houses, lobby11  # noqa: E402
-import lobby8, lobby9, lobby10, wind3, desert_pyr3, ruins8, desert_camp3, steam3, lobby_entry3, camps4  # noqa: E402
+import lobby8, lobby9, lobby10, wind3, desert_pyr3, ruins8, desert_camp3, steam3, lobby_entry3, lobby_entry4, camps4  # noqa: E402
 import wind2, desert2, desert3, desert_pyr, lobby_entry2, wind_original, ruins6, ruins7  # noqa: E402
 
 SAVES, NAME, LEVEL_TMPL = sys.argv[1], sys.argv[2], sys.argv[3]
@@ -67,7 +67,7 @@ WIND_DESERT = [
 ]
 if SET == '통합':   # 진입로 풍차·망루는 2배판으로 바꿔 넣음
     GROUPS = [(g, [d for d in ds if d[0] not in ('lob6_entry_windmill', 'lob6_entry_tower')]) for g, ds in GROUPS]
-    GROUPS = GROUPS + [('로비 진입로 3차', list(lobby_entry3.DESIGNS))] + WIND_DESERT   # 11/19 3차(통합 16차부터)
+    GROUPS = GROUPS + [('로비 진입로 4차(망루 둥근 돌탑)', list(lobby_entry4.DESIGNS))] + WIND_DESERT   # 11/19 3차(통합 16차부터)
     GROUPS = [(g, ds) if g != '스팀펑크' else ('바다마을 스팀펑크 3차', list(steam3.DESIGNS)) for g, ds in GROUPS]
     # 11/19 로비 8차: 모양 건물 20종을 곡선 지붕·내민 층판으로 바꾸고, 8차 시가지 추가(5차 확정 시가지는 비교용으로 둠)
     GROUPS = [(g, ds) if g != '로비 모양 건물' else ('로비 모양 건물 8차(곡선 지붕·내민 층)', [d for d in lobby8.DESIGNS if d[0] != 'lob8_town']) for g, ds in GROUPS]

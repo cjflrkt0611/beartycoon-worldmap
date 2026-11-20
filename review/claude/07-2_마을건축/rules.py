@@ -218,8 +218,11 @@ def per_building_chimneys(mod):
 
     def p(dst, src, *a, **k):
         if id(src) not in done_ids and len(src.b) > 200:
+            _drop_none(src)
             chimney_rule(src, getattr(src, 'name', ''))
-            role_rule(src)
+            _drop_none(src)
+            symmetry_rule(src)
+            stair_rule(src)                    # 시가지 배치 샘플은 자리(필지)가 정해져 있어 증축·오브제는 개별 설계도에만
             passage_rule(src)
             done_ids.add(id(src))
         return orig(dst, src, *a, **k)
@@ -228,9 +231,9 @@ def per_building_chimneys(mod):
 
 
 # ---------------------------------------------------------------------
-# 역할 건물 표식(11/21 사용자 "상점·대장간·연금술 연구소·요리 공간을 유저가 잘 찾아 알아볼 수 있게")
-# 마을마다 건축 양식은 달라도 표식은 하나로: 입구 옆 깃대(울타리 4칸 + 역할 색 깃발) + 팔에 매단 등불
-# + 깃대 발치 역할 블록. 색: 상점 노랑·대장간 빨강·연금술 보라·요리 주황.
+# 특수 건축물 오브제(11/21 2차: "특수 건축물마다 한 가지 오브제를 입구나 지붕에, 보자마자 특징이 떠오르게")
+# 입구 옆 돌 받침 위 큰 조형물(emblems.py): 대장간 모루+망치, 연금술 물약 병, 요리 김 나는 솥, 상점 에메랄드 돈 자루,
+# 무역 금 천칭. 문 양옆 벽 깃발 색: 상점 노랑·대장간 빨강·연금술 보라·요리 주황·무역 연두.
 # ---------------------------------------------------------------------
 ROLE_WORDS = [('연금술', ('연금술', '약초 연구소', '증류 연구소')),
               ('대장간', ('대장간',)),
@@ -239,8 +242,26 @@ ROLE_WORDS = [('연금술', ('연금술', '약초 연구소', '증류 연구소'
 ROLE_MARK = {'상점': ('yellow', 'barrel[facing=up,open=true]'),
              '대장간': ('red', 'anvil[facing=north]'),
              '연금술': ('purple', 'brewing_stand[has_bottle_0=true,has_bottle_1=false,has_bottle_2=true]'),
-             '요리': ('orange', 'campfire[facing=north,lit=true,signal_fire=false,waterlogged=false]')}
+             '요리': ('orange', 'campfire[facing=north,lit=true,signal_fire=false,waterlogged=false]'),
+             '무역': ('lime', 'barrel[facing=up,open=false]')}
 ROT = {(0, 1): 0, (-1, 0): 4, (0, -1): 8, (1, 0): 12}
+
+
+def special_of(title):
+    """제목 '— 역할' 로 특수 건축물(무역·상점·대장간·연금술·요리) 판정."""
+    if not title or '—' not in title:
+        return None
+    t = title.split('—', 1)[1]
+    if '무역' in t:
+        return '무역'
+    return role_of(title)
+
+
+def name_role(name):
+    """시가지 배치용 건물 이름으로 역할(교역관 = 무역)."""
+    if any(w in (name or '') for w in ('교역관', '교역소', '거래소')):
+        return '무역'
+    return role_of(name)
 
 
 def role_of(text):
@@ -261,12 +282,10 @@ def role_rule(b, title=''):
     import passcheck as PC
     from entrycheck import doors, passable
     # 제목이 있으면 '— 역할' 이 붙은 마을 기능 건물만(집 안 '미끼 가게' 등은 제외), 제목 없으면(시가지 배치) 건물 이름으로
-    role = role_of(title) if title else role_of(getattr(b, 'name', ''))
-    if title and '—' not in title:
-        role = None
-    if not role or any(v.startswith(ROLE_MARK[role][0] + '_banner[rotation') and b.b.get((x, y - 1, z), '').startswith('spruce_fence')
-                       for (x, y, z), v in b.b.items()):
+    role = special_of(title) if title else name_role(getattr(b, 'name', ''))
+    if not role or getattr(b, '_emblem', False):
         return None
+    b._emblem = True
     color, item = ROLE_MARK[role]
     B = b.b
     reach = PC.walk_reach(B)
@@ -285,7 +304,7 @@ def role_rule(b, title=''):
     if not anchors:
         words = ROLE_MARK[role][1].split('[')[0], 'anvil', 'brewing_stand', 'cauldron', 'smoker', 'campfire', 'barrel', 'furnace'
         for (x, y, z), v in B.items():
-            if any(w in v for w in words):
+            if v is not None and any(w in v for w in words):
                 for (dx, dz) in ((0, 1), (0, -1), (1, 0), (-1, 0)):
                     q = (x + dx, y, z + dz)
                     if q in reach:
@@ -304,46 +323,52 @@ def role_rule(b, title=''):
         print('  표식 못 세움(입구 못 찾음)', getattr(b, 'name', ''))
         return None
     from_door = anchors_from_door
-    anchors.sort(key=lambda a: (a[0], -abs(a[1][0] - cx) - abs(a[1][2] - cz)))
+    # 가장 낮은 문 중 면 가운데(정문)에 가까운 문
+    anchors.sort(key=lambda a: (a[0], min(abs(a[1][0] - cx), abs(a[1][2] - cz))))
     _, (ax, ay, az), (ox, oz) = anchors[0]
     lane = {(ax + ox * t, az + oz * t) for t in range(-1, 5)}          # 문 앞 길(비워 둠)
     lane |= {(x + oz * w, z + ox * w) for (x, z) in list(lane) for w in (-1, 1)}
+    import emblems
+    shape = emblems.cells(role)
+    lx, lz = oz, ox                                                    # 옆(면을 따라) 방향
+    umax = max(abs(c[0]) for c in shape)
+    base_uv = {(c[0], c[2]) for c in shape if c[1] == 0}
     best = None
-    for (x, y, z) in reach:
-        if abs(y - ay) > 2 or (x, z) in lane or (x, z) in foot:
+    x0b, x1b, z0b, z1b = min(xs), max(xs), min(zs), max(zs)
+    cands = set(p_ for p_ in reach if abs(p_[1] - ay) <= 2)
+    for x in range(ax - 30, ax + 31):                                 # 건물 밖 맨땅(y=0)도 후보
+        for z in range(az - 30, az + 31):
+            if not (x0b <= x <= x1b and z0b <= z <= z1b):
+                cands.add((x, 0, z))
+    for (x, y, z) in cands:
+        if (x, z) in foot:
             continue
         dist = max(abs(x - ax), abs(z - az))
-        if not 2 <= dist <= 9:
+        if not 3 <= dist <= 30:
             continue
-        if any((x, yy, z) in B for yy in range(y, y + 8)) or not PC.stand(B, x, y, z):
+        cl = []
+        ok = True
+        for (u, yy, v, st_) in shape:
+            q = (x + u * lx + v * ox, y + yy, z + u * lz + v * oz)
+            if q in B or (q[0], q[2]) in lane:
+                ok = False; break
+            cl.append((q, st_))
+        if not ok:
             continue
-        out = (x - ax) * ox + (z - az) * oz                              # 문 앞쪽으로 나온 정도
-        side = abs((x - ax) * oz) + abs((z - az) * ox)                  # 옆으로 비킨 정도
-        score = abs(side - 3) * 2 + abs(out - 1) + abs(y - ay) * 3 + max(0, dist - 6) * 2
+        if not all(PC.stand(B, x + u * lx + v * ox, y, z + u * lz + v * oz) for (u, v) in base_uv):
+            continue
+        out = (x - ax) * ox + (z - az) * oz
+        side = abs((x - ax) * oz) + abs((z - az) * ox)
+        score = abs(side - (umax + 3)) * 2 + abs(out - 3) + abs(y - ay) + max(0, dist - umax - 8) * 2
         if best is None or score < best[0]:
-            best = (score, x, y, z)
+            best = (score, x, y, z, cl)
     if best is None:
-        print('  표식 못 세움(깃대 자리 없음)', getattr(b, 'name', ''), (ax, ay, az), (ox, oz))
+        print('  오브제 못 세움(자리 없음)', getattr(b, 'name', ''), (ax, ay, az), (ox, oz))
         return None
-    _, px, py, pz = best
-    def fence(**on):
-        d = {k: 'true' if on.get(k) else 'false' for k in ('east', 'north', 'south', 'west')}
-        return 'spruce_fence[east={east},north={north},south={south},waterlogged=false,west={west}]'.format(**d)
-    for yy in range(py, py + 6):                                       # 깃대 6칸(깃발 끝 약 8.5칸 높이 — 지붕 사이로 보이게)
-        B[(px, yy, pz)] = fence()
-    B[(px, py + 6, pz)] = f'{color}_banner[rotation={ROT[(ox, oz)]}]'
-    # 팔 + 매단 등불(문 쪽으로), 발치 역할 블록(반대쪽)
-    sx, sz = (1 if ax > px else -1, 0) if oz else (0, 1 if az > pz else -1)
-    arm = (px + sx, py + 4, pz + sz)
-    if arm not in B and (px + sx, py + 3, pz + sz) not in B:
-        dn = {(1, 0): 'east', (-1, 0): 'west', (0, 1): 'south', (0, -1): 'north'}
-        B[(px, py + 4, pz)] = fence(**{dn[(sx, sz)]: True})
-        B[arm] = fence(**{dn[(-sx, -sz)]: True}); B[(px + sx, py + 3, pz + sz)] = 'lantern[hanging=true,waterlogged=false]'
-    base = (px - sx, py, pz - sz)
-    below = B.get((base[0], py - 1, base[2]))
-    if base not in B and (base[0], base[2]) not in lane and ((py == 0 and below is None) or not passable(below)):
-        B[base] = item
-    # 문 양옆 벽 깃발(문 위 높이, 벽이 꽉 찬 곳만) — 기준점이 문일 때
+    _, px, py, pz, cl = best
+    for (x, y, z), st_ in cl:
+        B[(x, y, z)] = st_
+    # 문 양옆 벽 깃발(역할 색, 문 위 높이, 벽이 꽉 찬 곳만) — 기준점이 문일 때
     if from_door:
         f = {(0, 1): 'south', (0, -1): 'north', (1, 0): 'east', (-1, 0): 'west'}[(ox, oz)]
         for w in (-1, 1):
@@ -355,6 +380,18 @@ def role_rule(b, title=''):
 
 
 
+def symmetry_rule(b):
+    """대칭 면이면 창·문도 대칭으로(11/21 사용자 "대칭 구조물은 창·문 대칭"). 반환: 고친 수."""
+    import symcheck
+    return symcheck.fix_symmetry(b)[0]
+
+
+def stair_rule(b):
+    """건물 안 윗층 길: 아래층 큰 오르막은 계단, 다락·좁은 위층은 사다리(11/21 사용자 "사다리와 계단을 적절히 섞어서")."""
+    import stairmix
+    return stairmix.mix(b)
+
+
 def passage_rule(b):
     """문 앞뒤·사다리 위아래 통행 보수(11/21 사용자 "입구와 사다리를 통한 통행을 방해하지 않게"). 광원·굴뚝 규칙 뒤에 건다."""
     import passcheck
@@ -364,11 +401,25 @@ def passage_rule(b):
     return fixed
 
 
+def _drop_none(b):
+    for k_ in [k_ for k_, v in b.b.items() if v is None]:   # 빈칸(None)으로 지운 자리는 그냥 공기
+        del b.b[k_]
+
+
 def apply_rules(b, title='', key=''):
     layout = any(k in key for k in LAYOUT_KEYS)
-    r = {'굴뚝 걷음': 0 if layout else chimney_rule(b, title or getattr(b, 'name', ''))}
+    _drop_none(b)
+    r = {}
+    if not layout and special_of(title):
+        import enlarge
+        r['증축'] = enlarge.enlarge(b)                     # 특수 건축물 2배(11/21)
+    r['굴뚝 걷음'] = 0 if layout else chimney_rule(b, title or getattr(b, 'name', ''))
+    _drop_none(b)
     if not layout:
+        r['대칭 창·문'] = symmetry_rule(b)
         r['역할 표식'] = role_rule(b, title)
+        r['계단·사다리'] = stair_rule(b)
+    _drop_none(b)
     r['광원 추가'] = light_rule(b, key)
     if not layout:
         r['통행 보수'] = passage_rule(b)

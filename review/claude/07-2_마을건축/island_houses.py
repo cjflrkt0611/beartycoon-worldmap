@@ -101,6 +101,8 @@ def cabin(b, x0, z0, x1, z1, y0, h, P, door_at, roof_axis='x', pitch=2, chimney=
                 b.set(x, y, z, 'glass_pane')
             oz = -1 if face == 'north' else 1
             for sx in (-1, 1):
+                if (x + sx, z) == (door_at[0], door_at[1]):          # 덧문이 문 앞을 가리지 않게(11/21)
+                    continue
                 if (x + sx, y0 + 1, z + oz) not in b.b:
                     b.set(x + sx, y0 + 1, z + oz, st(f"{P['wood']}_trapdoor", facing=face, half='bottom', open=True, powered=False, waterlogged=False))
                     b.set(x + sx, y0 + 2, z + oz, st(f"{P['wood']}_trapdoor", facing=face, half='bottom', open=True, powered=False, waterlogged=False))
