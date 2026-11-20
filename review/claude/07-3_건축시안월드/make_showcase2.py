@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.join(ROOT, 'CLI작업장', 'Source'))
 sys.path.insert(0, os.path.join(HERE, '..', '07-1_경유구조물'))
 sys.path.insert(0, os.path.join(HERE, '..', '07-2_마을건축'))
 import b31_io as nbt  # noqa: E402
-from schemlib import name_of, props_of, DATA_VERSION  # noqa: E402
+from schemlib import name_of, props_of, DATA_VERSION, sign_text, sign_nbt  # noqa: E402
 import make as waymake  # noqa: E402  (07-1 경유 구조물)
 import volcano2, steampunk2, lobby, lobby5, lobby6, waystone2  # noqa: E402
 import rules  # noqa: E402
@@ -189,9 +189,16 @@ def write_structure(path, b):
     (x0, y0, z0), (x1, y1, z1) = b.bounds()
     pal, blocks = {}, []
     for (x, y, z), s in sorted(b.b.items()):
-        i = pal.setdefault(s, len(pal))
-        blocks.append({'pos': (9, (3, [struct.pack('>i', x - x0), struct.pack('>i', y - y0), struct.pack('>i', z - z0)])),
-                       'state': I(i)})
+        base = s.split('{')[0]
+        i = pal.setdefault(base, len(pal))
+        e = {'pos': (9, (3, [struct.pack('>i', x - x0), struct.pack('>i', y - y0), struct.pack('>i', z - z0)])),
+             'state': I(i)}
+        t = sign_text(s)
+        if t:                                                # 매단 간판 글(블록 엔티티)
+            d = sign_nbt(t)
+            d['id'] = (8, 'minecraft:' + ('hanging_sign' if 'hanging_sign' in s else 'sign'))
+            e['nbt'] = (10, d)
+        blocks.append(e)
     palette = []
     for s in sorted(pal, key=pal.get):
         e = {'Name': (8, 'minecraft:' + name_of(s))}

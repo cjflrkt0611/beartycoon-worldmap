@@ -58,13 +58,33 @@ ATTACHED = _Att()
 
 
 def name_of(state):
-    return state.split('[')[0]
+    return state.split('{')[0].split('[')[0]
 
 
 def props_of(state):
+    state = state.split('{')[0]
     if '[' not in state:
         return {}
     return dict(kv.split('=') for kv in state[state.index('[') + 1:-1].split(','))
+
+
+# 표지판 글(11/21 매단 간판): 블록 상태 끝에 '{T=첫줄|둘째줄|...}' 를 붙여 두면 저장할 때 블록 엔티티 글로 씀
+def sign_text(state):
+    if '{T=' not in state:
+        return None
+    return state.split('{T=', 1)[1].rstrip('}').split('|')
+
+
+def bare(state):
+    return state.split('{')[0]
+
+
+def sign_nbt(lines, with_id=False):
+    """표지판(일반·매단) 블록 엔티티 NBT: 앞뒤 같은 글, 글자 빛남(밤에도 보임)."""
+    msgs = (lines + ['', '', '', ''])[:4]
+    face = lambda: (10, {'messages': (9, (8, list(msgs))), 'color': (8, 'black'), 'has_glowing_text': (1, b'')})
+    d = {'front_text': face(), 'back_text': face(), 'is_waxed': (1, b'')}
+    return d
 
 
 def st(name, **p):
@@ -345,7 +365,7 @@ class Build:
             for z in range(z0, z1 + 1):
                 for x in range(x0, x1 + 1):
                     s = self.b.get((x, y, z))
-                    key = 'minecraft:' + s if s else 'minecraft:air'
+                    key = 'minecraft:' + bare(s) if s else 'minecraft:air'
                     i = pal.setdefault(key, len(pal))
                     while True:  # varint
                         b7 = i & 0x7F
@@ -355,6 +375,14 @@ class Build:
                             break
         I = lambda v: (3, struct.pack('>i', v))
         S = lambda v: (2, struct.pack('>h', v))
+        bes = []
+        for (x, y, z), s in self.b.items():
+            t = s and sign_text(s)
+            if t:
+                e = sign_nbt(t)
+                e['Pos'] = (11, struct.pack('>3i', x - x0, y - y0, z - z0))
+                e['Id'] = (8, 'minecraft:' + ('hanging_sign' if 'hanging_sign' in s else 'sign'))
+                bes.append(e)
         root = {
             'Version': I(2), 'DataVersion': I(DATA_VERSION),
             'Width': S(W), 'Height': S(H), 'Length': S(L),
@@ -364,7 +392,7 @@ class Build:
             'PaletteMax': I(len(pal)),
             'Palette': (10, {k: I(v) for k, v in pal.items()}),
             'BlockData': (7, bytes(data)),
-            'BlockEntities': (9, (10, [])),
+            'BlockEntities': (9, (10, bes)),
         }
         raw = nbt.serialize('Schematic', root)
         with open(path, 'wb') as f:
@@ -396,6 +424,15 @@ def read_schem(path):
             out[(x + off[0], y + off[1], z + off[2])] = k.split(':', 1)[1]
         i += 1
     assert i == W * H * L, (i, W * H * L)
+    for e in r.get('BlockEntities', (10, []))[1][1]:                # 표지판 글 되살림(왕복 확인용)
+        if 'front_text' in e:
+            px, py, pz = struct.unpack('>3i', e['Pos'][1])
+            p = (px + off[0], py + off[1], pz + off[2])
+            msgs = list(e['front_text'][1]['messages'][1][1])
+            while msgs and msgs[-1] == '':
+                msgs.pop()
+            if p in out and any(msgs):
+                out[p] = out[p] + '{T=' + '|'.join(msgs) + '}'
     return out
 
 

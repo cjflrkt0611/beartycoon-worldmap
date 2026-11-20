@@ -365,6 +365,7 @@ def role_rule(b, title=''):
     lx, lz = oz, ox                                                    # 옆(면을 따라) 방향
     umax = max(abs(c[0]) for c in shape)
     base_uv = {(c[0], c[2]) for c in shape if c[1] == 0}
+    door_sign(B, role, main_door, (ox, oz), anchors[0][1])
     if EMBLEM_MODE == 'roof':
         done_ = _roof_emblem(B, shape, base_uv, ax, az, ox, oz, lx, lz, foot)
         if done_:
@@ -409,6 +410,67 @@ def role_rule(b, title=''):
         B[(x, y, z)] = st_
     _door_banners(B, from_door, ax, ay, az, ox, oz, color)
     return role
+
+
+SIGN_TEXT = {'대장간': ['⚒', '대장간', '수리·제작'], '연금술': ['⚗', '연금술', '연구소'], '요리': ['♨', '요리', '식당'],
+             '상점': ['◆', '상점', '잡화'], '무역': ['⚖', '교역소', '사고팔기']}
+
+
+def door_sign(B, role, main_door, o, anchor):
+    """정문 위 매단 간판(11/21 사용자 "정문 위 매단 간판"): 문 위 벽에서 밖으로 2칸 나온 통나무 들보 끝에 매단 간판
+    (역할 기호 + 이름 + 한 줄 설명, 앞뒤 같은 글, 빛나는 글씨), 들보 밑 등불. 문 없는 열린 건물은 입구 위 기존 매단 간판에 글만 넣음."""
+    from entrycheck import passable
+    text = '{T=' + '|'.join(SIGN_TEXT[role]) + '}'
+    ox, oz = o
+    if main_door is None:
+        for p_, v in list(B.items()):
+            if v is not None and 'hanging_sign' in v and '{T=' not in v and abs(p_[0] - anchor[0]) + abs(p_[2] - anchor[2]) <= 2:
+                B[p_] = v + text
+                return True
+        main_door = (anchor[0] - ox, anchor[1], anchor[2] - oz)      # 문 없는 입구: 입구 칸 바로 안쪽 벽 위에 매단다
+    x, y, z = main_door
+    rot = {(0, 1): 0, (-1, 0): 4, (0, -1): 8, (1, 0): 12}[(ox, oz)]
+    ax_ = 'z' if oz else 'x'
+    for dy in (3, 2, 4):
+        wall = B.get((x, y + dy, z))
+        b1, b2, sg = (x + ox, y + dy, z + oz), (x + 2 * ox, y + dy, z + 2 * oz), (x + 2 * ox, y + dy - 1, z + 2 * oz)
+        if wall is None or passable(wall) or 'glass' in wall:
+            continue
+        if any(c in B for c in (b1, b2, sg)):
+            continue
+        B[b1] = f'stripped_dark_oak_log[axis={ax_}]'
+        B[b2] = f'stripped_dark_oak_log[axis={ax_}]'
+        B[sg] = f'oak_hanging_sign[attached=false,rotation={rot},waterlogged=false]' + text
+        lt = (x + ox, y + dy - 1, z + oz)
+        if lt not in B and dy >= 3:
+            B[lt] = 'lantern[hanging=true,waterlogged=false]'
+        return True
+    return sign_post(B, anchor, o, rot, text)
+
+
+def sign_post(B, anchor, o, rot, text):
+    """문 위에 매달 벽이 없으면(열린 노점·회랑): 입구 왼쪽에 기둥 + 팔 + 매단 간판(오브제는 오른쪽)."""
+    import passcheck as PC
+    ax, ay, az = anchor
+    ox, oz = o
+    lx, lz = -oz, ox                                                   # 입구를 바라볼 때 왼쪽
+    for k in (2, 3, 4, 5, 6, 7, 8, -2, -3, -4):                         # 왼쪽 먼저, 안 되면 오른쪽(오브제 너머)
+        for out in (0, 1, 2, -1, 3, 4):
+            px, pz = ax + lx * k + ox * out, az + lz * k + oz * out
+            for py in (ay, ay - 1, ay + 1, 0):
+                cells = [(px, py + h, pz) for h in range(0, 5)]
+                arm = (px - lx, py + 4, pz - lz)
+                sg = (px - lx, py + 3, pz - lz)
+                if any(c in B for c in cells + [arm, sg]) or not PC.stand(B, px, py, pz):
+                    continue
+                ax_ = 'x' if lx else 'z'
+                for c in cells:
+                    B[c] = 'stripped_dark_oak_log[axis=y]'
+                B[arm] = f'stripped_dark_oak_log[axis={ax_}]'
+                B[sg] = f'oak_hanging_sign[attached=false,rotation={rot},waterlogged=false]' + text
+                B[(px, py + 5, pz)] = 'lantern[hanging=false,waterlogged=false]'
+                return True
+    return False
 
 
 def _door_banners(B, from_door, ax, ay, az, ox, oz, color):
