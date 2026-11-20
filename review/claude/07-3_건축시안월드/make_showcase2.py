@@ -77,7 +77,7 @@ if SET == '통합':   # 진입로 풍차·망루는 2배판으로 바꿔 넣음
     GROUPS = [(g, ds) if g != '로비 모양 건물 8차(곡선 지붕·내민 층)' else ('로비 모양 건물 10차(참고 설계도 양식)', [d for d in lobby10.DESIGNS if d[0].startswith('lob10_s')]) for g, ds in GROUPS]
     GROUPS = [(g, ds) if g != '로비 시가지 8차' else ('로비 시가지 10차', [d for d in lobby10.DESIGNS if d[0] == 'lob10_town']) for g, ds in GROUPS]
     # 11/20 로비 11차: 2배 분수(광장 노점·종탑 뺌), 통합 20차부터
-    GROUPS = [(g, ds) if g != '로비 시가지 10차' else ('로비 시가지 11차(콰트로 피우미+판테온 분수)', list(lobby11.DESIGNS)) for g, ds in GROUPS]
+    GROUPS = [(g, ds) if g != '로비 시가지 10차' else ('로비 시가지 11차(이끼 낀 돌 분수탑)', list(lobby11.DESIGNS)) for g, ds in GROUPS]
     GROUPS.insert(next(i for i, (g, _) in enumerate(GROUPS) if g.startswith('로비 모양 건물 10차')) + 1, ('로비 집 10차(참고 설계도 양식)', [d for d in lobby10.DESIGNS if d[0].startswith('lob10_h')]))
 if SET == '바람사막':
     GROUPS = [
