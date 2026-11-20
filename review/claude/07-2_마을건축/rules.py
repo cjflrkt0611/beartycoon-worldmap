@@ -208,7 +208,25 @@ def light_rule(b, key=''):
     return added
 
 
+LAYOUT_KEYS = ('town', 'ranch')                           # 여러 건물을 늘어놓은 배치 샘플: 굴뚝은 건물마다(per_building_chimneys)
+
+
+def per_building_chimneys(mod):
+    """배치 샘플을 만들 때 mod.paste 를 감싸, 붙이는 건물마다 굴뚝 규칙을 건다(건물 이름으로 허용 여부 판단)."""
+    orig = mod.paste
+    done_ids = set()
+
+    def p(dst, src, *a, **k):
+        if id(src) not in done_ids and len(src.b) > 200:
+            chimney_rule(src, getattr(src, 'name', ''))
+            done_ids.add(id(src))
+        return orig(dst, src, *a, **k)
+    mod.paste = p
+    return orig
+
+
 def apply_rules(b, title='', key=''):
-    r = {'굴뚝 걷음': chimney_rule(b, title or getattr(b, 'name', ''))}
+    layout = any(k in key for k in LAYOUT_KEYS)
+    r = {'굴뚝 걷음': 0 if layout else chimney_rule(b, title or getattr(b, 'name', ''))}
     r['광원 추가'] = light_rule(b, key)
     return r

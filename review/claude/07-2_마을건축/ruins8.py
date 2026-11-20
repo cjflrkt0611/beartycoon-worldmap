@@ -14,7 +14,7 @@
 import math
 import numpy as np
 from kit2 import st, stairs, slab, log, lantern, name_of, FULL, M
-import ruins3, ruins6, ruins7
+import ruins3, ruins6, ruins7, ruins9
 from ruins3 import nz
 import schemlib as _sl
 _sl.COL.update({'rooted_dirt': (144, 104, 76), 'moss_block': (89, 109, 45), 'moss_carpet': (89, 109, 45), 'oak_wood': (109, 85, 50)})
@@ -469,6 +469,6 @@ def _wrap(fn, d):
 
 
 DESIGNS = [
-    ('ruin5_hyrule', '평야 성터 5차(무너진 만큼 잔해·가운데 큰 고목)', _wrap(ruins6.hyrule_ruin, _hyrule_done)),
+    ('ruin5_hyrule', '평야 성터 9차(아랫마을·안뜰 불규칙·길 위 건물 없음 + 무너진 만큼 잔해·큰 고목)', _wrap(ruins9.hyrule_ruin9, _hyrule_done)),
     ('ruin5_snow_mohgwyn', '설원 모그윈 6차(절벽 바위 무덤·무너진 만큼 잔해·교회 틈 정리)', _wrap(ruins7.snow_mohgwyn, _mog_done)),
 ]
