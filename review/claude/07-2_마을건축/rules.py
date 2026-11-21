@@ -246,6 +246,7 @@ ROLE_MARK = {'상점': ('yellow', 'barrel[facing=up,open=true]'),
              '무역': ('lime', 'barrel[facing=up,open=false]')}
 EMBLEM_ATTACH = False      # 11/21 사용자 "오브제는 건물에 붙이지 말고 따로": 오브제는 emblem_set.py 설계도로 따로(설치 때 고름)
 DOOR_SIGN = False          # 11/21 사용자 "간판은 폐기"
+DOOR_BANNERS = False       # 11/21 사용자 "깃발도 빼줘"(문 양옆 역할 색 깃발)
 EMBLEM_MODE = 'front'      # 'front' = 입구를 바라보고 오른쪽 건물 앞, 'roof' = 지붕 위(11/21 사용자 예시 두 가지)
 ROT = {(0, 1): 0, (-1, 0): 4, (0, -1): 8, (1, 0): 12}
 
@@ -482,7 +483,7 @@ def sign_post(B, anchor, o, rot, text):
 def _door_banners(B, from_door, ax, ay, az, ox, oz, color):
     """문 양옆 벽 깃발(역할 색, 문 위 높이, 벽이 꽉 찬 곳만) — 기준점이 문일 때."""
     from entrycheck import passable
-    if not from_door:
+    if not from_door or not DOOR_BANNERS:
         return
     f = {(0, 1): 'south', (0, -1): 'north', (1, 0): 'east', (-1, 0): 'west'}[(ox, oz)]
     for w in (-1, 1):
