@@ -1,0 +1,114 @@
+<title>BearTycoon 건물 도감</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* 레이아웃: 위 묶음 칩·검색 → 카드 격자(그림 + 메뉴에 뜨는 이름 + 크기). 그림을 누르면 크게 */
+:root {
+  --bg: #f3f2ee; --panel: #ffffff; --ink: #23241f; --muted: #6c6e64; --line: #dcdbd3;
+  --accent: #b8860b; --accent-ink: #ffffff; --chip: #e9e7df;
+  --f-body: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #17181a; --panel: #212226; --ink: #ecebe6; --muted: #a2a39b; --line: #34353a;
+  --accent: #e0b23c; --accent-ink: #17181a; --chip: #2b2c31; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #17181a; --panel: #212226; --ink: #ecebe6; --muted: #a2a39b; --line: #34353a;
+  --accent: #e0b23c; --accent-ink: #17181a; --chip: #2b2c31; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 28px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 20px; }
+header { display: grid; gap: 6px; }
+h1 { margin: 0; font-size: clamp(24px, 4vw, 34px); font-weight: 900; letter-spacing: -0.01em; text-wrap: balance; }
+.sub { margin: 0; color: var(--muted); max-width: 68ch; }
+.sub b { color: var(--ink); font-weight: 500; }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 10px; display: grid; gap: 10px; border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border: 1px solid var(--line); background: var(--chip); color: var(--ink); border-radius: 999px; padding: 5px 12px; font: 500 13px var(--f-body); cursor: pointer; }
+.chip span { font-family: var(--f-mono); color: var(--muted); margin-left: 4px; }
+.chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.chip[aria-pressed="true"] span { color: inherit; opacity: .8; }
+.chip:focus-visible, .card button:focus-visible, #q:focus-visible, .lb button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+#q { flex: 1 1 220px; min-width: 0; border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 8px; padding: 8px 12px; font: 15px var(--f-body); }
+.count { color: var(--muted); font-family: var(--f-mono); font-size: 13px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; min-width: 0; }
+.card button { all: unset; cursor: zoom-in; display: grid; place-items: center; aspect-ratio: 4 / 3; background: #f7f6f2; border-bottom: 1px solid var(--line); }
+.card img { max-width: 92%; max-height: 92%; object-fit: contain; image-rendering: pixelated; }
+.meta { padding: 10px 12px 12px; display: grid; gap: 4px; min-width: 0; }
+.name { font-weight: 700; font-size: 15px; overflow-wrap: anywhere; }
+.path { color: var(--muted); font-size: 12.5px; }
+.dims { font-family: var(--f-mono); font-size: 12.5px; color: var(--ink); font-variant-numeric: tabular-nums; }
+.dims i { font-style: normal; color: var(--muted); }
+.empty { color: var(--muted); padding: 40px 0; text-align: center; }
+.lb { position: fixed; inset: 0; z-index: 20; background: rgba(15,15,14,.82); display: grid; place-items: center;
+  padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.lb figure { margin: 0; display: grid; gap: 10px; max-width: min(1100px, 100%); }
+.lb .img { background: #f7f6f2; border-radius: 10px; padding: 12px; display: grid; place-items: center; max-height: 78vh; overflow: auto; }
+.lb img { max-width: 100%; max-height: 74vh; image-rendering: pixelated; }
+.lb figcaption { color: #f1f0ea; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.lb figcaption .dims { color: #f1f0ea; }
+.lb button { all: unset; cursor: pointer; color: #f1f0ea; border: 1px solid rgba(255,255,255,.4); border-radius: 8px; padding: 4px 12px; }
+@media (prefers-reduced-motion: no-preference) { .card { transition: transform .12s ease; } .card:hover { transform: translateY(-2px); } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>BearTycoon 건물 도감</h1>
+    <p class="sub">게임 안 설치 메뉴(<b>건축물 설치</b>)와 같은 이름·같은 묶음입니다. 메뉴에서 <b>묶음 → 이름</b>을 누르면 이 건물이 표시됩니다. 크기는 블록 칸 수(가로 × 세로 × 높이), 그림은 설계도 블록으로 비스듬히 내려다본 모습입니다.</p>
+  </header>
+  <div class="bar">
+    <div class="chips" id="chips" role="group" aria-label="묶음"></div>
+    <div class="row">
+      <input id="q" type="search" placeholder="이름으로 찾기 (예: 피라미드, 망루, 분수)" aria-label="이름으로 찾기">
+      <span class="count" id="count"></span>
+    </div>
+  </div>
+  <main class="grid" id="grid" aria-live="polite"><p class="empty">건물 목록을 불러오는 중…</p></main>
+</div>
+<div class="lb" id="lb" hidden>
+  <figure>
+    <div class="img"><img id="lbimg" alt=""></div>
+    <figcaption><span><b id="lbname"></b> <span class="dims" id="lbdims"></span></span><button id="lbclose" type="button">닫기</button></figcaption>
+  </figure>
+</div>
+<script>
+const ORDER = ['로비','화산','바다','스팀(부유 기지)','바람','사막','유적','경유 구조물','오브제','레아루카리아'];
+let ALL = [], cat = '전체', q = '';
+const $ = id => document.getElementById(id);
+function chips() {
+  const cnt = {}; ALL.forEach(b => cnt[b.g] = (cnt[b.g] || 0) + 1);
+  const cats = ['전체', ...ORDER.filter(c => cnt[c])];
+  $('chips').innerHTML = cats.map(c => `<button class="chip" type="button" aria-pressed="${c === cat}" data-c="${c}">${c}<span>${c === '전체' ? ALL.length : cnt[c]}</span></button>`).join('');
+}
+function render() {
+  const list = ALL.filter(b => (cat === '전체' || b.g === cat) && (!q || b.label.toLowerCase().includes(q)));
+  $('count').textContent = `${list.length}개`;
+  $('grid').innerHTML = list.length ? list.map(b => `
+    <article class="card">
+      <button type="button" data-n="${b.n}" aria-label="${b.label} 크게 보기"><img src="${b.img}" alt="${b.label}" loading="lazy"></button>
+      <div class="meta">
+        <div class="name">${b.label}</div>
+        <div class="path">메뉴: ${b.g} → ${b.label}</div>
+        <div class="dims">${b.W} × ${b.L} <i>× 높이</i> ${b.H}</div>
+      </div>
+    </article>`).join('') : '<p class="empty">찾는 이름의 건물이 없습니다. 다른 낱말로 찾아보세요.</p>';
+}
+$('chips').addEventListener('click', e => { const t = e.target.closest('.chip'); if (!t) return; cat = t.dataset.c; chips(); render(); });
+$('q').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); render(); });
+$('grid').addEventListener('click', e => {
+  const t = e.target.closest('button[data-n]'); if (!t) return;
+  const b = ALL.find(x => x.n === t.dataset.n);
+  $('lbimg').src = b.img; $('lbimg').alt = b.label; $('lbname').textContent = b.label;
+  $('lbdims').textContent = `${b.W} × ${b.L} × 높이 ${b.H} · ${b.g}`; $('lb').hidden = false; $('lbclose').focus();
+});
+const close = () => { $('lb').hidden = true; };
+$('lbclose').addEventListener('click', close);
+$('lb').addEventListener('click', e => { if (e.target === $('lb')) close(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+fetch('buildings.json').then(r => r.json()).then(d => {
+  ALL = d.sort((a, b) => ORDER.indexOf(a.g) - ORDER.indexOf(b.g) || a.n.localeCompare(b.n)); chips(); render();
+}).catch(() => { $('grid').innerHTML = '<p class="empty">건물 목록을 불러오지 못했습니다. 페이지를 새로 고쳐 보세요.</p>'; });
+</script>

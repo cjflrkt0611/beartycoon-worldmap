@@ -170,7 +170,7 @@ for bi, (stem, f) in enumerate(BL):
             size = [int(sub.shape[2]), int(sub.shape[0]), int(sub.shape[1])]
             tn = f'{n}_t{len(tiles):02d}'
             write_structure(STR/f'{tn}.nbt', size, pal, pos, inv.astype(np.int32), bent, ents)
-            tiles.append(dict(t=tn, o=(tx, ty0, tz), cells=int(len(sv)))); ncell += len(sv)
+            tiles.append(dict(t=tn, o=(tx, ty0, tz), size=size, cells=int(len(sv)))); ncell += len(sv)
     # 윤곽·모서리·가운데
     Fp = solid.any(0)
     edge = Fp & ~nd.binary_erosion(Fp)
@@ -200,16 +200,16 @@ MENU = [{'text': '\n━━ 건축물 설치 (bt_place) ━━\n', 'color': 'gold
         {'text': '묶음을 고르세요. 건물을 고르면 바라보는 쪽 2칸 앞에 자리가 표시됩니다.\n', 'color': 'gray'}]
 for ci, c in enumerate(CATS):
     if CAT_OF[c]: MENU += [btn(f'{c} {len(CAT_OF[c])}', 100+ci, 'aqua', f'{c} 건물 목록'), SP]
-MENU += [{'text': '\n'}, btn('설치 기록', 2, 'gray', '이 세계에서 설치한 건물 목록'), SP, btn('도움말', 3, 'gray', '표시 읽는 법')]
+MENU += [{'text': '\n'}, btn('설치 기록', 2, 'gray', '이 세계에서 설치한 건물 목록'), SP, btn('↶ 마지막 설치 되돌리기', 4, 'light_purple', '가장 최근 설치를 설치 전 모습으로(최근 5개까지, 누를 때마다 하나씩)'), SP, btn('도움말', 3, 'gray', '표시 읽는 법')]
 HELP = [{'text': '\n표시 읽는 법\n', 'color': 'gold', 'bold': True},
         {'text': '노란 점 = 건물 바닥 윤곽(이 높이가 땅 높이)\n흰 점 기둥 = 건물 상자 네 모서리(높이·지하 깊이)\n초록 점 = 정면(입구 쪽). 정면은 처음 고를 때 나를 향합니다\n', 'color': 'white'},
-        {'text': '설치하면 건물 자리의 땅·나무·길은 걷히고 건물이 들어섭니다. 둘레 지형 다듬기는 게임을 닫고 검토 세션에 "설치 끝"이라고 알려 주시면 자동으로 합니다.\n되돌리기는 게임 안에서 안 되니, 설치 전에 충분히 옮겨 보세요(잘못 놓으면 검토 세션이 파일에서 되돌림).\n', 'color': 'gray'}]
+        {'text': '설치하면 건물 자리의 땅·나무·길은 걷히고 건물이 들어섭니다. 둘레 지형 다듬기는 게임을 닫고 검토 세션에 "설치 끝"이라고 알려 주시면 자동으로 합니다.\n[↶ 마지막 설치 되돌리기]: 가장 최근 설치부터 하나씩, 최근 5개까지 설치 전 모습으로 돌아갑니다(설치 직전에 그 자리를 저장해 둠). 둘레 지형 다듬기를 한 뒤에는 검토 세션이 파일에서 되돌립니다.\n', 'color': 'gray'}]
 CTRL = [{'text': '\n'}, btn('앞 1', 11, 'aqua', '건물을 앞(건물 쪽)으로 1칸'), btn('뒤 1', 12, 'aqua', '내 쪽으로 1칸'), btn('왼 1', 13, 'aqua', '왼쪽 1칸'), btn('오 1', 14, 'aqua', '오른쪽 1칸'), SP,
         btn('앞 5', 15, 'dark_aqua', '앞 5칸'), btn('뒤 5', 16, 'dark_aqua', '뒤 5칸'), btn('왼 5', 17, 'dark_aqua', '왼쪽 5칸'), btn('오 5', 18, 'dark_aqua', '오른쪽 5칸'), SP,
         btn('위 1', 19, 'green', '1칸 위로'), btn('아래 1', 20, 'green', '1칸 아래로'), {'text': '\n'},
         btn('↻ 돌리기', 21, 'yellow', '가운데를 축으로 시계 방향 90°'), SP, btn('내 앞으로', 22, 'yellow', '지금 바라보는 쪽 2칸 앞으로 다시(방향도 다시)'), SP,
         btn('설치', 23, 'red', '설치 확인을 묻습니다'), SP, btn('취소', 25, 'gray', '표시 지우기'), SP, btn('목록', 1, 'gray', '묶음 목록')]
-w('load.mcfunction', ['scoreboard objectives add bt_p trigger', 'scoreboard objectives add bt_pt dummy'])
+w('load.mcfunction', ['scoreboard objectives add bt_p trigger', 'scoreboard objectives add bt_pt dummy', 'scoreboard players set #5 bt_pt 5', 'scoreboard players add #n bt_pt 0'])
 w('tick.mcfunction', ['scoreboard players enable @a bt_p', f'execute as @a[scores={{bt_p=1..}}] run function {NS}:act',
                       f'execute as @a[tag=!bt_place_seen] run function {NS}:hello',
                       'scoreboard players add #t bt_pt 1', f'execute if score #t bt_pt matches 10.. run function {NS}:show'])
@@ -221,9 +221,9 @@ w('pvm.mcfunction', ['$function ' + NS + ':pv/$(n)_r$(r)'])
 w('hello.mcfunction', ['tag @s add bt_place_seen', f'function {NS}:menu'])
 w('menu.mcfunction', ['tellraw @s '+J(MENU)])
 w('help.mcfunction', ['tellraw @s '+J(HELP)])
-BUSY = f'execute if entity @e[type=minecraft:marker,tag=bt_busy] run return run tellraw @s ' + J({'text': '설치 중입니다. 끝나면 다시 눌러 주세요.', 'color': 'red'})
+BUSY = f'execute if entity @e[type=minecraft:marker,tag=bt_busy] run return run tellraw @s ' + J({'text': '설치(또는 되돌리기) 중입니다. 끝나면 다시 눌러 주세요.', 'color': 'red'})
 w('act.mcfunction', [f'execute if score @s bt_p matches 1 run function {NS}:menu', f'execute if score @s bt_p matches 2 run function {NS}:showlog',
-                     f'execute if score @s bt_p matches 3 run function {NS}:help',
+                     f'execute if score @s bt_p matches 3 run function {NS}:help', f'execute if score @s bt_p matches 4 run function {NS}:undo',
                      f'execute if score @s bt_p matches 11..22 run function {NS}:ctl', f'execute if score @s bt_p matches 23 run function {NS}:ask',
                      f'execute if score @s bt_p matches 24 run function {NS}:install', f'execute if score @s bt_p matches 25 run function {NS}:cancel',
                      f'execute if score @s bt_p matches 100..999 run function {NS}:catq', f'execute if score @s bt_p matches 1000.. run function {NS}:selq',
@@ -255,6 +255,8 @@ w('ask.mcfunction', [BUSY, NOSEL, 'tellraw @s ' + J([{'text': '\n정말 설치�
                                                    {'text': '\n게임 안에서는 되돌릴 수 없습니다. 자리의 땅·나무·길은 걷힙니다.\n', 'color': 'gray'},
                                                    btn('설치 확정', 24, 'red', '지금 설치'), SP, btn('아니요', 0, 'gray', '계속 옮기기')])])
 w('install.mcfunction', [BUSY, NOSEL, f'execute unless entity {ANCH} run return run tellraw @s ' + J({'text': '표시가 없습니다. 건물을 다시 고르세요.', 'color': 'red'}),
+                         'scoreboard players add #n bt_pt 1', 'scoreboard players operation #s bt_pt = #n bt_pt', 'scoreboard players operation #s bt_pt %= #5 bt_pt',
+                         f'execute store result storage {ST} sel.slot int 1 run scoreboard players get #s bt_pt', f'execute store result storage {ST} sel.u int 1 run scoreboard players get #n bt_pt',
                          f'function {NS}:insm with storage {ST} sel'])
 w('insm.mcfunction', ['$function ' + NS + ':ins/$(n)_r$(r)'])
 w('cancel.mcfunction', ['kill @e[type=minecraft:marker,tag=bt_anchor,tag=!bt_busy]', f'data remove storage {ST} sel', 'title @s actionbar ""',
@@ -262,12 +264,22 @@ w('cancel.mcfunction', ['kill @e[type=minecraft:marker,tag=bt_anchor,tag=!bt_bus
 w('showlog.mcfunction', ['tellraw @s ' + J([{'text': '\n── 설치 기록 ──\n', 'color': 'gold'}, {'nbt': 'log[].label', 'storage': ST, 'separator': {'text': '\n', 'color': 'white'}, 'color': 'white'}])])
 w('rec.mcfunction', [f'data modify storage {ST} cur set value {{}}', f'data modify storage {ST} cur.n set from storage {ST} sel.n',
                      f'data modify storage {ST} cur.r set from storage {ST} sel.r', f'data modify storage {ST} cur.label set from storage {ST} sel.label',
+                     f'data modify storage {ST} cur.slot set from storage {ST} sel.slot', f'data modify storage {ST} cur.u set from storage {ST} sel.u',
                      f'execute store result storage {ST} cur.x int 1 run data get entity @s Pos[0]', f'execute store result storage {ST} cur.y int 1 run data get entity @s Pos[1]',
                      f'execute store result storage {ST} cur.z int 1 run data get entity @s Pos[2]', f'execute store result storage {ST} cur.t int 1 run time query gametime',
                      f'data modify storage {ST} log append from storage {ST} cur',
                      'tellraw @a ' + J([{'text': '설치 끝: ', 'color': 'green', 'bold': True}, {'nbt': 'cur.label', 'storage': ST, 'color': 'yellow'},
                                         {'text': '  (', 'color': 'gray'}, {'nbt': 'cur.x', 'storage': ST}, {'text': ' '}, {'nbt': 'cur.y', 'storage': ST}, {'text': ' '},
-                                        {'nbt': 'cur.z', 'storage': ST}, {'text': ')  BTPLACE ', 'color': 'gray'}, {'nbt': 'cur', 'storage': ST, 'color': 'dark_gray'}])])
+                                        {'nbt': 'cur.z', 'storage': ST}, {'text': ')  ', 'color': 'gray'}, btn('↶ 되돌리기', 4, 'light_purple', '방금 설치를 설치 전 모습으로'),
+                                        {'text': '  BTPLACE ', 'color': 'gray'}, {'nbt': 'cur', 'storage': ST, 'color': 'dark_gray'}])])
+UNDO_NO = lambda msg: 'return run tellraw @s ' + J({'text': msg, 'color': 'red'})
+w('undo.mcfunction', [BUSY, f'execute unless data storage {ST} log[-1] run ' + UNDO_NO('되돌릴 설치가 없습니다.'),
+                      f'execute unless data storage {ST} log[-1].slot run ' + UNDO_NO('이 설치는 저장본이 없어 게임 안에서 못 되돌립니다. 검토 세션에 알려 주세요.'),
+                      f'execute if data storage {ST} log[-1].blended run ' + UNDO_NO('지형 다듬기를 한 설치라 게임 안에서 못 되돌립니다. 검토 세션에 알려 주세요.'),
+                      f'execute store result score #lu bt_pt run data get storage {ST} log[-1].u', 'scoreboard players operation #d bt_pt = #n bt_pt', 'scoreboard players operation #d bt_pt -= #lu bt_pt',
+                      'execute if score #d bt_pt matches 5.. run ' + UNDO_NO('최근 5개보다 오래된 설치입니다. 검토 세션에 알려 주세요.'),
+                      f'data modify storage {ST} ucur set from storage {ST} log[-1]', f'function {NS}:undom with storage {ST} ucur'])
+w('undom.mcfunction', ['$summon minecraft:marker $(x) $(y) $(z) {Tags:["bt_busy","bt_undo"]}', '$function ' + NS + ':und/$(n)_r$(r)'])
 DIRN = ['북쪽', '동쪽', '남쪽', '서쪽']
 for ci, c in enumerate(CATS):
     items = [m for m in MAN if m['g'] == c]
@@ -339,6 +351,47 @@ for mi, m in enumerate(MAN):
             w(f'st/{n}_r{r}_{si}.mcfunction', lines+[prog, nxt])
         w(f'fin/{n}_r{r}.mcfunction', [f'execute as {BUSYA} run function {NS}:rec'] + [f'execute at {BUSYA} run forceload remove ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl] +
           ['kill @e[type=minecraft:marker,tag=bt_busy]', f'data remove storage {ST} sel'])
+        # 되돌리기: 저장 상자(조각별 실제 칸 상자를 높이 48씩) → 설치 전에 구조물 블록으로 저장, 되돌릴 때 같은 자리에 놓음
+        boxes = []
+        for t in m['tiles']:
+            ox, oy, oz = t['o']; sx, sy, sz = t['size']
+            c1 = rot(ox-ax, oz-az, R); c2 = rot(ox+sx-1-ax, oz+sz-1-az, R)
+            bx0, bz0 = min(c1[0], c2[0]), min(c1[1], c2[1]); wx, wz = abs(c1[0]-c2[0])+1, abs(c1[1]-c2[1])+1
+            for y0_ in range(oy, oy+sy, 48):
+                boxes.append((bx0, y0_-ay, bz0, wx, min(48, oy+sy-y0_), wz))
+        svsteps = [boxes[i:i+8] for i in range(0, len(boxes), 8)]
+        for si, bs in enumerate(svsteps):
+            L_ = []
+            for j0, (X_, Y_, Z_, wx, wy, wz) in enumerate(bs):
+                j = si*8+j0
+                L_ += [f'execute at {BUSYA} run clone ~{X_} ~{Y_-2} ~{Z_} ~{X_} ~{Y_-1} ~{Z_} ~{X_} 316 ~{Z_}',
+                       f'$execute at {BUSYA} run setblock ~{X_} ~{Y_-1} ~{Z_} minecraft:structure_block[mode=save]{{mode:"SAVE",name:"{NS}:u$(slot)_{j:04d}",posX:0,posY:1,posZ:0,sizeX:{wx},sizeY:{wy},sizeZ:{wz},ignoreEntities:1b,showboundingbox:0b}}',
+                       f'execute at {BUSYA} run setblock ~{X_} ~{Y_-2} ~{Z_} minecraft:redstone_block',
+                       f'execute at {BUSYA} run clone ~{X_} 316 ~{Z_} ~{X_} 317 ~{Z_} ~{X_} ~{Y_-2} ~{Z_}',
+                       f'execute at {BUSYA} run fill ~{X_} 316 ~{Z_} ~{X_} 317 ~{Z_} minecraft:air']
+            w(f'svm/{n}_r{r}_{si}.mcfunction', L_)
+        allsteps = [('sv', si) for si in range(len(svsteps))] + [('st', si) for si in range(len(steps))]
+        w(f'ins/{n}_r{r}.mcfunction', ins[:-1] + [f'schedule function {NS}:q/{n}_r{r}_0 30t replace'])
+        for k, (kind, si) in enumerate(allsteps):
+            nxt = f'schedule function {NS}:q/{n}_r{r}_{k+1} 3t replace' if k+1 < len(allsteps) else f'schedule function {NS}:fin/{n}_r{r} 5t replace'
+            if kind == 'sv':
+                body = [f'function {NS}:svm/{n}_r{r}_{si} with storage {ST} sel', 'title @a actionbar ' + J({'text': f"설치 전 자리 저장 {si+1}/{len(svsteps)}", 'color': 'gray'})]
+            else:
+                body = steps[si] + ['title @a actionbar ' + J({'text': f"설치 중 {si+1}/{len(steps)}", 'color': 'gold'})]
+            w(f'q/{n}_r{r}_{k}.mcfunction', body+[nxt])
+        UNDA = '@e[type=minecraft:marker,tag=bt_undo,limit=1]'
+        usteps = [boxes[i:i+12] for i in range(0, len(boxes), 12)]
+        w(f'und/{n}_r{r}.mcfunction', [f'execute at {UNDA} run forceload add ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl] +
+          ['tellraw @a ' + J([{'text': '되돌리기 시작: ', 'color': 'light_purple'}, {'nbt': 'ucur.label', 'storage': ST, 'color': 'yellow'}]),
+           f'schedule function {NS}:uq/{n}_r{r}_0 30t replace'])
+        for k, bs in enumerate(usteps):
+            nxt = f'schedule function {NS}:uq/{n}_r{r}_{k+1} 3t replace' if k+1 < len(usteps) else f'schedule function {NS}:ufin/{n}_r{r} 5t replace'
+            w(f'uq/{n}_r{r}_{k}.mcfunction', [f'function {NS}:uqm/{n}_r{r}_{k} with storage {ST} ucur', 'title @a actionbar ' + J({'text': f"되돌리는 중 {k+1}/{len(usteps)}", 'color': 'light_purple'}), nxt])
+            w(f'uqm/{n}_r{r}_{k}.mcfunction', [f'$execute at {UNDA} run place template {NS}:u$(slot)_{k*12+j0:04d} ~{X_} ~{Y_} ~{Z_}' for j0, (X_, Y_, Z_, wx, wy, wz) in enumerate(bs)])
+        w(f'ufin/{n}_r{r}.mcfunction', [f'execute at {UNDA} run forceload remove ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl] +
+          ['kill @e[type=minecraft:marker,tag=bt_undo]', f'data remove storage {ST} log[-1]',
+           'tellraw @a ' + J([{'text': '되돌리기 끝: ', 'color': 'light_purple', 'bold': True}, {'nbt': 'ucur.label', 'storage': ST, 'color': 'yellow'},
+                              {'text': ' — 설치 전 모습으로 돌아갔습니다.', 'color': 'gray'}])])
 json.dump([{k: v for k, v in m.items() if k not in ('outline', 'foot')} for m in MAN], open(OUT.parent/'목록.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=int)
 sz = sum(p.stat().st_size for p in OUT.rglob('*') if p.is_file())
 log('건물', len(MAN), '구조물 조각', sum(len(m['tiles']) for m in MAN), '용량 MB', round(sz/1e6, 1))
