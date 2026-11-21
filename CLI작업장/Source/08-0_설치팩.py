@@ -137,7 +137,8 @@ def fmt(v): return ('%.2f' % v).rstrip('0').rstrip('.') if isinstance(v, float) 
 # ---------------------------------------------------------------- 건물 목록
 files = sorted(f for f in SCH.glob('bt_*.schem'))
 BL = [('raya', None)]+[(f.stem, f) for f in files]
-if OUT.parent.exists(): shutil.rmtree(OUT.parent)
+if OUT.exists(): shutil.rmtree(OUT)
+for _f in OUT.parent.glob('b*_발자국.npz'): _f.unlink()
 FN = OUT/'data'/NS/'function'; STR = OUT/'data'/NS/'structure'
 def w(path, lines):
     p = FN/path; p.parent.mkdir(parents=True, exist_ok=True)
@@ -200,23 +201,26 @@ MENU = [{'text': '\n━━ 건축물 설치 (bt_place) ━━\n', 'color': 'gold
         {'text': '묶음을 고르세요. 건물을 고르면 바라보는 쪽 2칸 앞에 자리가 표시됩니다.\n', 'color': 'gray'}]
 for ci, c in enumerate(CATS):
     if CAT_OF[c]: MENU += [btn(f'{c} {len(CAT_OF[c])}', 100+ci, 'aqua', f'{c} 건물 목록'), SP]
-MENU += [{'text': '\n'}, btn('설치 기록', 2, 'gray', '이 세계에서 설치한 건물 목록'), SP, btn('↶ 마지막 설치 되돌리기', 4, 'light_purple', '가장 최근 설치를 설치 전 모습으로(최근 5개까지, 누를 때마다 하나씩)'), SP, btn('도움말', 3, 'gray', '표시 읽는 법')]
+MENU += [{'text': '\n'}, btn('설치 기록', 2, 'gray', '이 세계에서 설치한 건물 목록'), SP, btn('↶ 마지막 설치 되돌리기', 4, 'light_purple', '가장 최근 설치를 설치 전 모습으로(최근 5개까지, 누를 때마다 하나씩)'), SP, btn('건축 지팡이', 26, 'gold', '좌클릭: 바라보는 곳으로 옮기기 / 우클릭: 돌리기 / 웅크리고 좌·우클릭: 1칸 위·아래'), SP, btn('도움말', 3, 'gray', '표시 읽는 법')]
 HELP = [{'text': '\n표시 읽는 법\n', 'color': 'gold', 'bold': True},
         {'text': '노란 점 = 건물 바닥 윤곽(이 높이가 땅 높이)\n흰 점 기둥 = 건물 상자 네 모서리(높이·지하 깊이)\n초록 점 = 정면(입구 쪽). 정면은 처음 고를 때 나를 향합니다\n', 'color': 'white'},
+        {'text': '건축 지팡이(건물을 고르면 손에 들어옴): 좌클릭 = 바라보는 블록 위로 옮기기(파란 점이 겨냥 자리, 120칸 안), 우클릭 = 시계 방향 90° 돌리기, 웅크리고 좌클릭 = 1칸 위, 웅크리고 우클릭 = 1칸 아래. 지팡이를 든 동안에는 블록을 부수거나 놓지 않습니다. 설치·취소는 채팅 버튼으로.\n', 'color': 'aqua'},
         {'text': '설치하면 건물 자리의 땅·나무·길은 걷히고 건물이 들어섭니다. 둘레 지형 다듬기는 게임을 닫고 검토 세션에 "설치 끝"이라고 알려 주시면 자동으로 합니다.\n[↶ 마지막 설치 되돌리기]: 가장 최근 설치부터 하나씩, 최근 5개까지 설치 전 모습으로 돌아갑니다(설치 직전에 그 자리를 보관용 차원에 복사해 둠). 둘레 지형 다듬기를 한 뒤에는 검토 세션이 파일에서 되돌립니다.\n', 'color': 'gray'}]
 CTRL = [{'text': '\n'}, btn('앞 1', 11, 'aqua', '건물을 앞(건물 쪽)으로 1칸'), btn('뒤 1', 12, 'aqua', '내 쪽으로 1칸'), btn('왼 1', 13, 'aqua', '왼쪽 1칸'), btn('오 1', 14, 'aqua', '오른쪽 1칸'), SP,
         btn('앞 5', 15, 'dark_aqua', '앞 5칸'), btn('뒤 5', 16, 'dark_aqua', '뒤 5칸'), btn('왼 5', 17, 'dark_aqua', '왼쪽 5칸'), btn('오 5', 18, 'dark_aqua', '오른쪽 5칸'), SP,
         btn('위 1', 19, 'green', '1칸 위로'), btn('아래 1', 20, 'green', '1칸 아래로'), {'text': '\n'},
         btn('↻ 돌리기', 21, 'yellow', '가운데를 축으로 시계 방향 90°'), SP, btn('내 앞으로', 22, 'yellow', '지금 바라보는 쪽 2칸 앞으로 다시(방향도 다시)'), SP,
-        btn('설치', 23, 'red', '설치 확인을 묻습니다'), SP, btn('취소', 25, 'gray', '표시 지우기'), SP, btn('목록', 1, 'gray', '묶음 목록')]
-w('load.mcfunction', ['scoreboard objectives add bt_p trigger', 'scoreboard objectives add bt_pt dummy', 'scoreboard players set #5 bt_pt 5', 'scoreboard players add #n bt_pt 0'])
+        btn('설치', 23, 'red', '설치 확인을 묻습니다'), SP, btn('취소', 25, 'gray', '표시 지우기'), SP, btn('목록', 1, 'gray', '묶음 목록'), SP, btn('지팡이', 26, 'gold', '건축 지팡이 받기(좌클릭 옮기기·우클릭 돌리기)')]
+w('load.mcfunction', ['scoreboard objectives add bt_p trigger', 'scoreboard objectives add bt_pt dummy', 'scoreboard players set #5 bt_pt 5', 'scoreboard players add #n bt_pt 0',
+                      'scoreboard objectives add bt_use minecraft.used:minecraft.carrot_on_a_stick', 'scoreboard objectives add bt_id dummy', 'scoreboard players add #ids bt_pt 0'])
 w('tick.mcfunction', ['scoreboard players enable @a bt_p', f'execute as @a[scores={{bt_p=1..}}] run function {NS}:act',
                       f'execute as @a[tag=!bt_place_seen] run function {NS}:hello',
+                      f'function {NS}:wand/tick',
                       'scoreboard players add #t bt_pt 1', f'execute if score #t bt_pt matches 10.. run function {NS}:show'])
 w('show.mcfunction', ['scoreboard players set #t bt_pt 0',
                       f'execute if data storage {ST} sel.n unless entity @e[type=minecraft:marker,tag=bt_busy] as @e[type=minecraft:marker,tag=bt_anchor,limit=1] at @s run function {NS}:pvm with storage {ST} sel',
                       f'execute if data storage {ST} sel.n unless entity @e[type=minecraft:marker,tag=bt_busy] run title @a actionbar ' +
-                      J([{'text': '미리보기 ', 'color': 'gold'}, {'nbt': 'sel.label', 'storage': ST, 'color': 'yellow'}, {'text': '  — 채팅 버튼으로 옮기기·돌리기·설치', 'color': 'gray'}])])
+                      J([{'text': '미리보기 ', 'color': 'gold'}, {'nbt': 'sel.label', 'storage': ST, 'color': 'yellow'}, {'text': '  — 지팡이 좌클릭 옮기기·우클릭 돌리기, 채팅 버튼으로 설치', 'color': 'gray'}])])
 w('pvm.mcfunction', ['$function ' + NS + ':pv/$(n)_r$(r)'])
 w('hello.mcfunction', ['tag @s add bt_place_seen', f'function {NS}:menu'])
 w('menu.mcfunction', ['tellraw @s '+J(MENU)])
@@ -226,6 +230,7 @@ w('act.mcfunction', [f'execute if score @s bt_p matches 1 run function {NS}:menu
                      f'execute if score @s bt_p matches 3 run function {NS}:help', f'execute if score @s bt_p matches 4 run function {NS}:undo',
                      f'execute if score @s bt_p matches 11..22 run function {NS}:ctl', f'execute if score @s bt_p matches 23 run function {NS}:ask',
                      f'execute if score @s bt_p matches 24 run function {NS}:install', f'execute if score @s bt_p matches 25 run function {NS}:cancel',
+                     f'execute if score @s bt_p matches 26 run function {NS}:wand/give',
                      f'execute if score @s bt_p matches 100..999 run function {NS}:catq', f'execute if score @s bt_p matches 1000.. run function {NS}:selq',
                      'scoreboard players set @s bt_p 0'])
 w('catq.mcfunction', [f'execute store result storage {ST} req.i int 1 run scoreboard players get @s bt_p', f'function {NS}:catm with storage {ST} req'])
@@ -261,6 +266,75 @@ w('install.mcfunction', [BUSY, NOSEL, f'execute unless entity {ANCH} run return 
 w('insm.mcfunction', ['$function ' + NS + ':ins/$(n)_r$(r) with storage ' + ST + ' sel'])
 w('cancel.mcfunction', ['kill @e[type=minecraft:marker,tag=bt_anchor,tag=!bt_busy]', f'data remove storage {ST} sel', 'title @s actionbar ""',
                         'tellraw @s ' + J({'text': '표시를 지웠습니다.', 'color': 'gray'})])
+# ---------------------------------------------------------------- 건축 지팡이(11/21)
+# 아이템: 당근 낚싯대(WorldEdit 도끼·나침반과 다른 종류) + 표시 custom_data bt_wand, 창작 모드에서도 블록을 부수지 않음(tool.can_destroy_blocks_in_creative=false)
+# 클릭 받기: 지팡이를 손에 든 사람의 눈을 감싸는 보이지 않는 상호작용 개체(interaction 2.5×2.5) — 좌클릭 = attack, 우클릭 = interaction.
+#           놓쳐서 허공·블록을 우클릭하면 당근 낚싯대 사용 횟수(bt_use)로 받음. 지팡이를 내려놓으면 그 틱에 개체를 지움.
+WITEM = 'minecraft:carrot_on_a_stick[minecraft:custom_data~{bt_wand:1b}]'
+WGIVE = ('give @s minecraft:carrot_on_a_stick[minecraft:custom_data={bt_wand:1b},minecraft:item_name={text:"건축 지팡이",color:"gold"},'
+         'minecraft:lore=[{text:"좌클릭: 바라보는 블록 위로 옮기기",color:"gray",italic:false},{text:"우클릭: 시계 방향 90° 돌리기",color:"gray",italic:false},'
+         '{text:"웅크리고 좌클릭 / 우클릭: 1칸 위 / 아래",color:"gray",italic:false},{text:"설치·취소는 채팅 버튼",color:"dark_gray",italic:false}],'
+         'minecraft:item_model="minecraft:breeze_rod",minecraft:enchantment_glint_override=true,minecraft:unbreakable={},'
+         'minecraft:tool={rules:[],can_destroy_blocks_in_creative:false}] 1')
+HAS = f'items entity @s container.* {WITEM}'
+w('wand/give.mcfunction', [f'execute if {HAS} run return run tellraw @s ' + J({'text': '건축 지팡이가 이미 가방에 있습니다.', 'color': 'gray'}),
+                           f'execute if items entity @s weapon.offhand {WITEM} run return run tellraw @s ' + J({'text': '건축 지팡이가 이미 왼손에 있습니다.', 'color': 'gray'}),
+                           WGIVE, 'tellraw @s ' + J({'text': '건축 지팡이를 받았습니다. 좌클릭 옮기기 · 우클릭 돌리기 · 웅크리고 좌/우클릭 1칸 위/아래', 'color': 'gold'})])
+w('wand/givem.mcfunction', [f'execute if {HAS} run return 0', f'execute if items entity @s weapon.offhand {WITEM} run return 0', WGIVE])
+pdir = OUT/'data'/NS/'predicate'; pdir.mkdir(parents=True, exist_ok=True)
+json.dump({'condition': 'minecraft:entity_properties', 'entity': 'this', 'predicate': {'flags': {'is_sneaking': True}}}, open(pdir/'sneak.json', 'w'))
+btag = OUT/'data'/NS/'tags'/'block'; btag.mkdir(parents=True, exist_ok=True)
+PASS = ['#minecraft:air'] + [{'id': t, 'required': False} for t in ('#minecraft:leaves', '#minecraft:flowers', '#minecraft:saplings')] + \
+       [{'id': f'minecraft:{b}', 'required': False} for b in ('short_grass', 'tall_grass', 'fern', 'large_fern', 'dead_bush', 'bush', 'firefly_bush', 'short_dry_grass',
+                                                                'tall_dry_grass', 'leaf_litter', 'snow', 'vine', 'glow_lichen', 'light', 'structure_void', 'barrier',
+                                                                'sweet_berry_bush', 'cobweb', 'hanging_roots', 'pale_hanging_moss', 'resin_clump', 'moss_carpet', 'pale_moss_carpet')]
+json.dump({'values': PASS}, open(btag/'wand_pass.json', 'w'))
+ME = '@a[tag=bt_me,limit=1]'
+IA = 'minecraft:interaction'
+w('wand/tick.mcfunction', ['scoreboard players add #wa bt_pt 1', 'execute if score #wa bt_pt matches 2.. run scoreboard players set #wa bt_pt 0',
+                           f'execute as @a at @s run function {NS}:wand/player',
+                           f'kill @e[type={IA},tag=bt_click,tag=!bt_seen]', f'tag @e[type={IA},tag=bt_click] remove bt_seen'])
+w('wand/player.mcfunction', [f'execute unless items entity @s weapon.mainhand {WITEM} run return run scoreboard players reset @s bt_use',
+                             f'execute unless score @s bt_id matches 1.. run function {NS}:wand/newid',
+                             'scoreboard players operation #id bt_pt = @s bt_id', 'tag @s add bt_me',
+                             'scoreboard players set #found bt_pt 0', 'scoreboard players set #rc bt_pt 0',
+                             f'execute as @e[type={IA},tag=bt_click] if score @s bt_id = #id bt_pt run function {NS}:wand/own',
+                             f'execute if score #found bt_pt matches 0 run function {NS}:wand/spawn',
+                             f'execute if score #rc bt_pt matches 0 if score @s bt_use matches 1.. run function {NS}:wand/right',
+                             'scoreboard players reset @s bt_use',
+                             f'execute if score #wa bt_pt matches 0 if data storage {ST} sel.n unless entity @e[type=minecraft:marker,tag=bt_busy] run function {NS}:wand/aim',
+                             'tag @s remove bt_me'])
+w('wand/newid.mcfunction', ['scoreboard players add #ids bt_pt 1', 'scoreboard players operation @s bt_id = #ids bt_pt'])
+w('wand/spawn.mcfunction', [f'execute anchored eyes positioned ^ ^ ^ run summon {IA} ~ ~-1.25 ~ {{Tags:["bt_click","bt_new","bt_seen"],width:2.5f,height:2.5f,response:0b}}',
+                            f'scoreboard players operation @e[type={IA},tag=bt_new] bt_id = #id bt_pt', f'tag @e[type={IA},tag=bt_new] remove bt_new'])
+w('wand/own.mcfunction', ['scoreboard players set #found bt_pt 1', 'tag @s add bt_seen',
+                          f'execute at {ME} anchored eyes positioned ^ ^ ^ run tp @s ~ ~-1.25 ~',
+                          f'execute if data entity @s attack on attacker if entity @s[tag=bt_me] at @s run function {NS}:wand/left',
+                          f'execute if data entity @s interaction on target if entity @s[tag=bt_me] at @s run function {NS}:wand/right',
+                          f'execute if data entity @s interaction run scoreboard players set #rc bt_pt 1',
+                          'data remove entity @s attack', 'data remove entity @s interaction'])
+WNO = lambda msg: 'return run title @s actionbar ' + J({'text': msg, 'color': 'red'})
+WCHK = [f'execute if entity @e[type=minecraft:marker,tag=bt_busy] run ' + WNO('설치(또는 되돌리기) 중입니다.'),
+        f'execute unless data storage {ST} sel.n run ' + WNO('먼저 메뉴에서 건물을 고르세요 (채팅 /trigger bt_p set 1)')]
+WPOS = ['title @s actionbar ' + J([{'text': '표시 자리 ', 'color': 'gray'}, {'nbt': 'Pos', 'entity': ANCH, 'color': 'white'}, {'text': '  ', 'color': 'gray'},
+                                   {'nbt': 'sel.dir', 'storage': ST, 'color': 'yellow'}]), f'function {NS}:show']
+w('wand/left.mcfunction', WCHK + [f'execute if predicate {NS}:sneak as {ANCH} at @s run tp @s ~ ~1 ~',
+                                  f'execute unless predicate {NS}:sneak run function {NS}:wand/move'] + WPOS)
+w('wand/right.mcfunction', WCHK + [f'execute unless entity {ANCH} run ' + WNO('표시가 없습니다. 좌클릭으로 자리를 정하세요.'),
+                                   f'execute if predicate {NS}:sneak as {ANCH} at @s run tp @s ~ ~-1 ~',
+                                   f'execute unless predicate {NS}:sneak as {ANCH} at @s run function {NS}:rotm with storage {ST} sel'] + WPOS)
+# 바라보는 곳 찾기: 눈에서 0.25칸씩 최대 120칸, 공기·풀·꽃·잎·눈 덮개는 지나감
+w('wand/move.mcfunction', ['scoreboard players set #mode bt_pt 1', 'scoreboard players set #hit bt_pt 0', 'scoreboard players set #r bt_pt 0',
+                           f'execute anchored eyes positioned ^ ^ ^ anchored feet run function {NS}:wand/ray',
+                           'execute if score #hit bt_pt matches 0 run ' + WNO('바라보는 곳에 땅이 없습니다(120칸 안).')])
+w('wand/aim.mcfunction', ['scoreboard players set #mode bt_pt 0', 'scoreboard players set #hit bt_pt 0', 'scoreboard players set #r bt_pt 0',
+                          f'execute anchored eyes positioned ^ ^ ^ anchored feet run function {NS}:wand/ray'])
+w('wand/ray.mcfunction', [f'execute unless block ~ ~ ~ #{NS}:wand_pass run return run function {NS}:wand/hit',
+                          'scoreboard players add #r bt_pt 1', f'execute if score #r bt_pt matches ..479 positioned ^ ^ ^0.25 run function {NS}:wand/ray'])
+w('wand/hit.mcfunction', ['scoreboard players set #hit bt_pt 1',
+                          'execute if score #mode bt_pt matches 0 align xyz run return run particle minecraft:dust{color:[0.2,0.75,1.0],scale:1.3} ~0.5 ~1.1 ~0.5 0.2 0 0.2 0 4 force @s',
+                          f'execute unless entity {ANCH} align xyz run summon minecraft:marker ~ ~1 ~ {{Tags:["bt_anchor"]}}',
+                          f'execute align xyz run tp {ANCH} ~ ~1 ~'])
 w('showlog.mcfunction', ['tellraw @s ' + J([{'text': '\n── 설치 기록 ──\n', 'color': 'gold'}, {'nbt': 'log[].label', 'storage': ST, 'separator': {'text': '\n', 'color': 'white'}, 'color': 'white'}])])
 w('rec.mcfunction', [f'data modify storage {ST} cur set value {{}}', f'data modify storage {ST} cur.n set from storage {ST} sel.n',
                      f'data modify storage {ST} cur.r set from storage {ST} sel.r', f'data modify storage {ST} cur.label set from storage {ST} sel.label',
@@ -302,7 +376,7 @@ for mi, m in enumerate(MAN):
         lab = m['label'].replace('"', "'")
         w(f's/{n}_r{r}.mcfunction', [f'execute at @s align xyz positioned ~{fx} ~ ~{fz} run summon minecraft:marker ~ ~ ~ {{Tags:["bt_anchor"]}}',
                                        f'data modify storage {ST} sel set value {{n:"{n}",r:{r},i:{1000+mi},label:"{lab}",dir:"정면 {DIRN[(r+2) % 4]}"}}',
-                                       'title @s times 5 40 10', 'title @s title ' + J({'text': m['label'], 'color': 'gold'}),
+                                       f'function {NS}:wand/givem', 'title @s times 5 40 10', 'title @s title ' + J({'text': m['label'], 'color': 'gold'}),
                                        'title @s subtitle ' + J({'text': f"{m['W']}×{m['L']}, 높이 {m['H']}", 'color': 'gray'}),
                                        'tellraw @s ' + J([{'text': f"\n▶ {m['label']}", 'color': 'gold', 'bold': True},
                                                           {'text': f"  {m['W']}×{m['L']}×{m['H']}  노란 점=바닥 윤곽, 흰 기둥=모서리, 초록=정면", 'color': 'gray'}] + CTRL)])
