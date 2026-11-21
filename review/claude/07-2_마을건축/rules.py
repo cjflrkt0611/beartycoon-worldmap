@@ -244,6 +244,8 @@ ROLE_MARK = {'상점': ('yellow', 'barrel[facing=up,open=true]'),
              '연금술': ('purple', 'brewing_stand[has_bottle_0=true,has_bottle_1=false,has_bottle_2=true]'),
              '요리': ('orange', 'campfire[facing=north,lit=true,signal_fire=false,waterlogged=false]'),
              '무역': ('lime', 'barrel[facing=up,open=false]')}
+EMBLEM_ATTACH = False      # 11/21 사용자 "오브제는 건물에 붙이지 말고 따로": 오브제는 emblem_set.py 설계도로 따로(설치 때 고름)
+DOOR_SIGN = False          # 11/21 사용자 "간판은 폐기"
 EMBLEM_MODE = 'front'      # 'front' = 입구를 바라보고 오른쪽 건물 앞, 'roof' = 지붕 위(11/21 사용자 예시 두 가지)
 ROT = {(0, 1): 0, (-1, 0): 4, (0, -1): 8, (1, 0): 12}
 
@@ -365,7 +367,11 @@ def role_rule(b, title=''):
     lx, lz = oz, ox                                                    # 옆(면을 따라) 방향
     umax = max(abs(c[0]) for c in shape)
     base_uv = {(c[0], c[2]) for c in shape if c[1] == 0}
-    door_sign(B, role, main_door, (ox, oz), anchors[0][1])
+    if DOOR_SIGN:
+        door_sign(B, role, main_door, (ox, oz), anchors[0][1])
+    if not EMBLEM_ATTACH:                                              # 오브제는 따로(emblem_set.py), 건물에는 입구 1개·문 옆 깃발만
+        _door_banners(B, from_door, ax, ay, az, ox, oz, color)
+        return role
     if EMBLEM_MODE == 'roof':
         done_ = _roof_emblem(B, shape, base_uv, ax, az, ox, oz, lx, lz, foot)
         if done_:
@@ -547,6 +553,9 @@ def _drop_none(b):
 
 
 def apply_rules(b, title='', key=''):
+    if key.startswith('emblem_'):                         # 따로 놓는 오브제 설계도는 규칙 없이 그대로
+        _drop_none(b)
+        return {}
     layout = any(k in key for k in LAYOUT_KEYS)
     _drop_none(b)
     r = {}

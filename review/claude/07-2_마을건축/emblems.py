@@ -4,7 +4,7 @@
 - 대장간: 모루 + 위에 세운 망치 + 달군 쇳덩이
 - 연금술: 둥근 물약 병(아래 보라 물약, 위 맑은 유리, 안에서 빛남) + 코르크(엔드 막대 뺌)
 - 요리: 세 발 무쇠 솥 + 국물 + 솥에서 오르는 김(모닥불 연기) + 국자
-- 상점: 돈 자루(삼베) + 묶은 끈 + 밑에 금화(11/21 에메랄드 뺌)
+- 상점: 돈 자루(삼베) + 묶은 끈만(11/21 에메랄드·금화 뺌)
 - 무역: 금 천칭 저울(양 접시에 상자와 에메랄드)
 """
 import math
@@ -52,7 +52,7 @@ def alchemy():
     for y in (7, 8):
         out.append((0, y, 0, 'glass'))                                                # 목
     for (u, v) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-        out.append((u, 8, v, 'glass_pane'))                                           # 입술
+        out.append((u, 8, v, 'glass_pane[east=false,north=false,south=false,waterlogged=false,west=false]'))                                           # 입술
     out.append((0, 9, 0, 'stripped_oak_wood[axis=y]'))                                 # 코르크(11/21 엔드 막대 뺌)
     return out
 
@@ -93,8 +93,6 @@ def shop():
         out.append((u, 7, v, 'yellow_wool'))                                          # 묶은 끈
     for (u, v) in ((1, 1), (-1, 1), (1, -1), (-1, -1), (0, 0)):
         out.append((u, 8, v, 'brown_wool'))                                           # 자루 주둥이
-    for (u, v) in ((2, 1), (-2, -1)):                                                 # 자루 밑 금화 몇 닢(11/21 에메랄드 뺌)
-        out.append((u, 2, v, 'gold_block'))
     return out
 
 
