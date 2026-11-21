@@ -31,6 +31,7 @@
 | `//schem delete 이름` | 파일 지우기 |
 
 파일 위치: `%APPDATA%\.minecraft\shader-instance-26.2\config\worldedit\schematics\`
+(11/21부터 "BearTycoon 26.2 (에센셜+월드에딧)" 프로필의 `%APPDATA%\.minecraft\config\worldedit\schematics\`도 같은 폴더에 연결돼 있어 어느 판에서든 같은 목록이 보임)
 
 ## 3. 방향 바꾸기
 | 명령 | 하는 일 |
