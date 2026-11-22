@@ -1,7 +1,7 @@
 """월드 리전 해시 목록을 만든다(깃에는 월드 대신 이 목록을 올린다).
 
 python -I Source\리전해시기록.py
-결과: QA\리전해시_작업장월드.txt, QA\리전해시_원본W07.txt  (파일명 · 크기 · sha256)
+결과: QA\리전해시_작업장월드.txt, QA\리전해시_원본W07.txt, QA\리전해시_건축배치.txt  (파일명 · 크기 · sha256)
 """
 import hashlib, os, pathlib
 
@@ -9,6 +9,7 @@ WS = pathlib.Path(__file__).resolve().parents[1]
 TARGETS = {
     '작업장월드': WS / '월드' / 'BearTycoon_W07_6000',
     '원본W07': WS.parent / '통합월드_W07' / 'Minecraft' / 'BearTycoon_W07_6000',
+    '건축배치': pathlib.Path(os.path.expandvars(r'%APPDATA%\.minecraft\saves\BearTycoon_W07_건축배치')),   # 09-2 추가
 }
 
 for name, world in TARGETS.items():
