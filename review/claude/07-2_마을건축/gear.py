@@ -92,12 +92,13 @@ def draw(b, center, r, plane, mats=None, teeth=None, spokes=None, phase=0.0, axl
             continue
         b.b[p] = mats[part]
         put.append(p)
-    if axle_back:
+    if axle_back:                                                       # 축: 벽 속으로 박고(벽 칸을 축 블록으로) 앞에 마개 1칸
         sgn, n = axle_back
         for k in range(1, n + 1):
-            p = _P(plane, center, 0, 0, sgn * k)
-            if p not in b.b:
-                b.b[p] = mats['axle']
+            b.b[_P(plane, center, 0, 0, sgn * k)] = mats['axle']
+        cap = _P(plane, center, 0, 0, -sgn)
+        if cap not in b.b:
+            b.b[cap] = mats['axle']
     return put
 
 
@@ -110,29 +111,69 @@ def mesh_phase(r1, phase1, r2, ang):
     return back + math.pi / n2                                        # 바퀴2 는 골이 접점에
 
 
-def train(b, center, plane, sizes, mats_list=None, angle0=-0.6, phase0=0.0, axle_back=None):
-    """기어열: sizes[0] 큰 바퀴를 center 에, 다음 바퀴들을 차례로 이전 바퀴의 둘레에 맞물려 붙인다(방향을 엇갈려 지그재그).
+def train(b, center, plane, sizes, mats_list=None, angle0=-0.6, phase0=0.0, axle_back=None, ok=None):
+    """기어열: sizes[0] 큰 바퀴를 center 에, 다음 바퀴들을 이전 바퀴 둘레에 맞물려 붙인다.
+    ok(a, b, r) 가 있으면 그 자리(면 안 좌표)가 벽 안쪽일 때만 놓고, 아니면 각도를 바꿔 찾고 끝내 없으면 거기서 멈춘다.
     반환: [(중심, 반지름)]"""
     mats_list = mats_list or [COPPER(0)] * len(sizes)
     out = []
-    cx, cy, cz = center
     a0, b0 = 0.0, 0.0
     r_prev, ph_prev = sizes[0], phase0
     draw(b, center, sizes[0], plane, mats_list[0], phase=phase0, axle_back=axle_back)
     out.append((center, sizes[0]))
     ang = angle0
+    used = [(0.0, 0.0, sizes[0])]
     for i, r in enumerate(sizes[1:], 1):
         d = (r_prev + 1) + (r + 1)
-        a1 = a0 + d * math.cos(ang); b1 = b0 + d * math.sin(ang)
-        a1r, b1r = round(a1), round(b1)
+        pick = None
+        for k in [0] + [s_ * t for t in range(1, 10) for s_ in (1, -1)]:
+            aa = ang + 0.35 * k
+            a1r, b1r = round(a0 + d * math.cos(aa)), round(b0 + d * math.sin(aa))
+            if any(math.hypot(a1r - ua, b1r - ub) < (r + ur + 2) - 0.01 and (ua, ub) != (a0, b0) for ua, ub, ur in used):
+                continue                                                # 다른 바퀴와 겹침
+            if ok is None or ok(a1r, b1r, r):
+                pick = (a1r, b1r)
+                break
+        if pick is None:
+            break
+        a1r, b1r = pick
         ang_real = math.atan2(b1r - b0, a1r - a0)
         ph = mesh_phase(r_prev, ph_prev, r, ang_real)
         c = _P(plane, center, a1r, b1r)
         draw(b, c, r, plane, mats_list[i % len(mats_list)], phase=ph, axle_back=axle_back)
         out.append((c, r))
+        used.append((a1r, b1r, r))
         a0, b0, r_prev, ph_prev = a1r, b1r, r, ph
-        ang += 1.4 if i % 2 else -2.2
+        ang = ang_real + (1.4 if i % 2 else -2.2)
     return out
+
+
+def facade(b, f):
+    """면 f 의 정면도 {(u, y): (깊이, 블록)} (가장 앞 블록)."""
+    from entrycheck import passable
+    dx, dz = FACE_D[f]
+    F = {}
+    for (x, y, z), st in b.b.items():
+        if y < 0 or st is None or passable(st):
+            continue
+        u = x if dz else z
+        d = x * dx + z * dz
+        if (u, y) not in F or d > F[(u, y)][0]:
+            F[(u, y)] = (d, st)
+    return F
+
+
+def backed(F, D, u, y, R, rough=1):
+    """중심 (u, y), 반지름 R(톱니 끝 R+1)의 바퀴가 깊이 D 평면에서 모두 벽(바로 뒤 1–2칸)에 기대는지."""
+    RR = R + 1
+    for a in range(-RR, RR + 1):
+        for c in range(-RR, RR + 1):
+            if a * a + c * c > (RR + 0.5) ** 2:
+                continue
+            v = F.get((u + a, y + c))
+            if v is None or not (D - 1 - rough <= v[0] <= D - 1) or 'glass' in v[1] or '_door' in v[1] or 'leaves' in v[1]:
+                return False
+    return True
 
 
 def toothed_ring(b, center, r, plane, mat, teeth=None, phase=0.0):
@@ -151,7 +192,7 @@ def toothed_ring(b, center, r, plane, mat, teeth=None, phase=0.0):
 FACE_D = {'south': (0, 1), 'north': (0, -1), 'east': (1, 0), 'west': (-1, 0)}
 
 
-def wall_spots(b, R, avoid=None, min_y=1, step=1):
+def wall_spots(b, R, avoid=None, min_y=1, step=1, rough=1):
     """반지름 R(톱니 포함 R+1) 바퀴를 붙일 바깥벽 자리. 면마다 정면도(가장 앞 블록 깊이)를 만들고, 바퀴 원 안이
     모두 벽(유리·문 아님)이며 앞뒤 깊이 차 1칸 이하인 곳. 바퀴는 가장 앞 블록 바로 앞 평면에 붙는다.
     반환 [(높이, 면, 바퀴 중심, 평면, 면 가운데에서 거리)]."""
@@ -185,7 +226,7 @@ def wall_spots(b, R, avoid=None, min_y=1, step=1):
                     ok = False
                     break
                 ds.append(v[0])
-            if not ok or max(ds) - min(ds) > 1:
+            if not ok or max(ds) - min(ds) > rough:
                 continue
             D = max(ds) + 1
             if dz:

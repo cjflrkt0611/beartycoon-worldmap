@@ -8,7 +8,7 @@
 """
 import random
 from collections import Counter
-from gear import (FACE_D, COPPER, IRON, gear_cells, draw, train, toothed_ring, wall_spots, _P)
+from gear import (FACE_D, COPPER, IRON, gear_cells, draw, train, toothed_ring, wall_spots, _P, facade, backed)
 import schemlib as _sl
 
 BIG = ('p1_powerplant', 'p8_foundry', 'p12_smithy')
@@ -17,6 +17,12 @@ _sl.COL.update({'gold_block': (240, 200, 60), 'iron_block': (214, 214, 214), 'wa
                 'waxed_oxidized_cut_copper': (80, 160, 140), 'waxed_copper_block': (196, 108, 76),
                 'waxed_exposed_copper_block': (160, 120, 100), 'waxed_weathered_copper_block': (100, 150, 110),
                 'waxed_oxidized_copper_block': (80, 160, 140), 'polished_blackstone_bricks': (48, 42, 54)})
+
+
+def _sgn(f):
+    """바퀴 평면에서 벽 쪽 깊이 부호."""
+    dx, dz = FACE_D[f]
+    return -(dx + dz)
 
 
 def is_steam(key):
@@ -56,30 +62,29 @@ def decorate(b, key, title=''):
     front, doors = _front_face(b)
     stage = rng.choice([0, 1, 2])
     if any(k in key for k in BIG):
-        for r in (9, 8, 7):
-            pick = _pick(wall_spots(b, r + 5), None) or _pick(wall_spots(b, r + 1), None)
+        # 11/22 사용자 "톱니가 건물 밖으로 튀어나가면 안 됨, 축은 건물과 연결": 벽에 붙인 기어열만(작은 바퀴도 톱니 끝까지 벽 안쪽),
+        # 땅에 따로 세우지 않음, 축은 벽 속으로
+        for r in (9, 8, 7, 6, 5, 4, 3):                                 # 벽 기둥·띠가 1–2칸 나와도 그 앞에 붙임(뒤 틈 2칸까지)
+            pick = _pick(wall_spots(b, r, rough=2), None)
             if not pick:
                 continue
             _, f, c, plane, _ = pick
             dx, dz = FACE_D[f]
+            F = facade(b, f)
+            D = c[0] * dx + c[2] * dz
+            u0 = c[0] if dz else c[2]
+            ok = lambda a_, b_, rr, F=F, D=D, u0=u0, y0=c[1]: backed(F, D, u0 + a_, y0 + b_, rr, rough=2)
             tr = train(b, c, plane, [r, max(3, r // 2), 3], [COPPER(stage), IRON, COPPER(min(3, stage + 1))],
-                       angle0=-0.5, axle_back=(-1 if (dx + dz) > 0 else 1, 1))
+                       angle0=-0.5, axle_back=(_sgn(f), 1), ok=ok)
             done += [('기어열', 2 * rr + 3, f, cc) for (cc, rr) in tr]
             avoid = [cc for cc, _ in tr]
-            sp3 = [s for s in wall_spots(b, 6, avoid=avoid) if s[1] != f] or wall_spots(b, 6, avoid=avoid) or wall_spots(b, 5, avoid=avoid)
+            sp3 = [s_ for s_ in wall_spots(b, 5, avoid=avoid, rough=2) if s_[1] != f] or wall_spots(b, 5, avoid=avoid, rough=2)
             p3 = _pick(sp3, None)
             if p3:
                 _, f3, c3, pl3, _ = p3
-                draw(b, c3, 5, pl3, IRON, spokes=6)
+                draw(b, c3, 5, pl3, IRON, spokes=6, axle_back=(_sgn(f3), 1))
                 done.append(('플라이휠', 13, f3, c3))
             break
-        if not done:
-            st_ = stand_gear(b, [7, 4, 3], [COPPER(stage), IRON, COPPER(min(3, stage + 1))], prefer=front)
-            done += [('세운 기어열', 2 * rr + 3, f, cc) for (cc, rr, f) in st_]
-        if not any(t == '플라이휠' for t, *_ in done):
-            used = done[0][2] if done else None
-            fw = stand_gear(b, [5], [dict(IRON)], avoid_face=used)
-            done += [('플라이휠', 13, f, cc) for (cc, rr, f) in fw]
     elif 'p7_clock' in key:
         cent = []
         for (x, y, z), s in b.b.items():
@@ -97,7 +102,7 @@ def decorate(b, key, title=''):
             p = _pick(sp, None)
             if p:
                 _, f_, c_, pl, _ = p
-                draw(b, c_, 3, pl, COPPER(1))
+                draw(b, c_, 3, pl, COPPER(1), axle_back=(_sgn(f_), 1))
                 done.append(('작은 기어', 9, f_, c_))
     elif key.startswith('sp_p11_base'):
         cols = {}
@@ -110,8 +115,8 @@ def decorate(b, key, title=''):
         if sec:
             rr = max(max(abs(x - tx), abs(z - tz)) for (x, z) in sec) + 2
             rr = min(16, max(6, rr))
-            for (a, c), part in gear_cells(rr, spokes=1).items():
-                if part in ('rim', 'tooth', 'edge') and (tx + a, ym, tz + c) not in b.b:
+            for (a, c), part in gear_cells(rr, spokes=4).items():          # 바퀴살 4개로 몸체에 이음
+                if part in ('rim', 'tooth', 'edge', 'spoke') and (tx + a, ym, tz + c) not in b.b:
                     b.b[(tx + a, ym, tz + c)] = COPPER(1)[part]
             done.append(('몸체 톱니 고리', 2 * rr + 3, 'y', (tx, ym, tz)))
         used = []
@@ -121,7 +126,7 @@ def decorate(b, key, title=''):
             if any(abs(s[2][0] - u[0]) + abs(s[2][2] - u[2]) < 20 for u in used):
                 continue
             _, f, c, pl, _ = s
-            draw(b, c, 3, pl, COPPER(2))
+            draw(b, c, 3, pl, COPPER(2), axle_back=(_sgn(f), 1))
             used.append(c)
             done.append(('축 기어', 9, f, c))
     else:
@@ -130,7 +135,7 @@ def decorate(b, key, title=''):
             p = _pick(sp, front) if sp else None
             if p:
                 _, f, c, pl, _ = p
-                draw(b, c, r_, pl, COPPER(stage))
+                draw(b, c, r_, pl, COPPER(stage), axle_back=(_sgn(f), 1))
                 done.append(('작은 기어', 2 * r_ + 3, f, c))
                 break
         # 11/22 사용자 "모든 건축물에 포함될 필요는 없어": 벽에 자연스러운 자리가 없으면 넣지 않음(땅에 따로 세우지 않음),
