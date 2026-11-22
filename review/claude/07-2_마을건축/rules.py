@@ -223,6 +223,7 @@ def per_building_chimneys(mod):
             _drop_none(src)
             symmetry_rule(src)
             stair_rule(src)                    # 시가지 배치 샘플은 자리(필지)가 정해져 있어 증축·오브제는 개별 설계도에만
+            window_rule(src, getattr(src, 'name', ''), '')     # 09-1 창 다시 내기(건물마다)
             passage_rule(src)
             done_ids.add(id(src))
         return orig(dst, src, *a, **k)
@@ -548,6 +549,16 @@ def passage_rule(b):
     return fixed
 
 
+def window_rule(b, title='', key=''):
+    """09-1(11/22 사용자 "창이 있어야 할 곳엔 없고 없어야 할 곳에 있음, 원형 구조물 창 오류, 스팀 톱니바퀴 없음"):
+    windowplan.plan 으로 창을 걷고 다시 낸다. 스팀 묶음은 창을 걷은 뒤 톱니바퀴(steamgear)를 먼저 붙여 창이 톱니 뒤로 나지 않게."""
+    import windowplan
+    import steamgear
+    pre = (lambda bb: steamgear.decorate(bb, key, title)) if steamgear.is_steam(key) else None
+    r = windowplan.plan(b, title, key, pre_place=pre)
+    return {k: v for k, v in r.items() if k in ('앞단계', '메움', '새 창 칸', '창', '보충', '창 없는 방(9칸↑)', '건너뜀')}
+
+
 def _drop_none(b):
     for k_ in [k_ for k_, v in b.b.items() if v is None]:   # 빈칸(None)으로 지운 자리는 그냥 공기
         del b.b[k_]
@@ -557,7 +568,7 @@ def apply_rules(b, title='', key=''):
     if key.startswith('emblem_'):                         # 따로 놓는 오브제 설계도는 규칙 없이 그대로
         _drop_none(b)
         return {}
-    layout = any(k in key for k in LAYOUT_KEYS)
+    layout = key.endswith('_town') or 'ranch' in key       # 09-1: 'townhouse'(집)가 배치로 잘못 잡히던 것 고침
     _drop_none(b)
     r = {}
     if not layout and special_of(title):
@@ -569,6 +580,9 @@ def apply_rules(b, title='', key=''):
         r['대칭 창·문'] = symmetry_rule(b)
         r['역할 표식'] = role_rule(b, title)
         r['계단·사다리'] = stair_rule(b)
+    _drop_none(b)
+    if not layout:
+        r['창·톱니'] = window_rule(b, title, key)          # 09-1: 창을 걷고 규칙으로 다시 냄(스팀은 톱니바퀴 먼저)
     _drop_none(b)
     r['광원 추가'] = light_rule(b, key)
     if not layout:

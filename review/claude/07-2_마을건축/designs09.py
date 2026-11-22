@@ -1,0 +1,64 @@
+"""09-1 전체 설계도 목록: WorldEdit 설계도 bt_<key>.schem 과 생성기 함수를 잇는다.
+
+ALL = [(묶음, key, 제목, 함수)] — 확인용 세계(make_showcase2 '통합')와 같은 구성 + 엘프 묶음.
+설계도 폴더에 있는데 여기 없는 것(사용자 원본 세이브 wind_monastery·_자작3차 등)은 다시 만들지 않는다.
+"""
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(HERE, '..', '07-1_경유구조물'))
+
+
+def groups():
+    import make as waymake
+    import volcano2, steampunk2, lobby6, waystone2, lobby10, lobby11, lobby_entry4, steam3
+    import wind3, wind_ground, desert3, desert2, desert_camp3, desert_pyr4, hero_statue, island_houses, ruins8, emblem_set
+    import elf
+    G = [
+        ('경유 구조물', [(k, t, f) for k, t, f in waymake.DESIGNS] + list(waystone2.DESIGNS)),
+        ('화산', list(volcano2.DESIGNS)),
+        ('스팀', list(steam3.DESIGNS) + [d for d in steampunk2.DESIGNS if d[0] == 'sp_p11_base']),
+        ('로비', [d for d in lobby10.DESIGNS if d[0].startswith(('lob10_s', 'lob10_h', 'lob10_town'))] + list(lobby11.DESIGNS)
+         + [d for d in lobby6.DESIGNS if d[0] in ('lob6_stable', 'lob6_terraced_wheat')] + list(lobby_entry4.DESIGNS)),
+        ('바람', list(wind3.DESIGNS) + list(wind_ground.DESIGNS)),
+        ('사막', list(desert3.DESIGNS) + [d for d in desert2.DESIGNS if d[0].startswith('des_c')] + list(desert_camp3.DESIGNS)
+         + list(desert_pyr4.DESIGNS)),
+        ('오브제', list(hero_statue.DESIGNS)),
+        ('바다', list(island_houses.DESIGNS)),
+        ('유적', list(ruins8.DESIGNS)),
+        ('오브제(특수)', list(emblem_set.DESIGNS)),
+        ('엘프', list(elf.DESIGNS)),
+    ]
+    # 로비 시가지 10차도 11차처럼 놓이는 건물마다 규칙(굴뚝·대칭·계단·창·통행)
+    import lobby5 as L5
+
+    def town10_rules(seed=506, HALF=128):
+        import rules
+        op = rules.per_building_chimneys(L5)
+        try:
+            return lobby10.town10(seed, HALF)
+        finally:
+            L5.paste = op
+    G = [(g, [(k, t, town10_rules if k == 'lob10_town' else f) for (k, t, f) in ds]) for g, ds in G]
+    return G
+
+
+def all_designs():
+    out = []
+    seen = set()
+    for g, ds in groups():
+        for key, title, fn in ds:
+            if key in seen:
+                continue
+            seen.add(key)
+            out.append((g, key, title, fn))
+    return out
+
+
+if __name__ == '__main__':
+    SCH = os.path.expandvars(r'%APPDATA%\.minecraft\shader-instance-26.2\config\worldedit\schematics')
+    have = {f[3:-6] for f in os.listdir(SCH) if f.startswith('bt_') and f.endswith('.schem')}
+    mine = {k for _, k, _, _ in all_designs()}
+    print('목록', len(mine), '폴더', len(have))
+    print('폴더에만', sorted(have - mine))
+    print('목록에만', sorted(mine - have))

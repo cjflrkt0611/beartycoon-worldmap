@@ -1,0 +1,41 @@
+"""09-1 설계도 일괄 만들기·스냅숏.
+
+python -I pipe09.py snapshot <폴더> [key...]   : 지금 규칙으로 만든 블록을 <폴더>/<key>.pkl 로(전/후 비교용)
+python -I pipe09.py schem <폴더> [key...]      : bt_<key>.schem 을 <폴더>에 쓰기 + 검사 줄
+"""
+import os, pickle, sys, time
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import designs09  # noqa: E402
+import rules  # noqa: E402
+
+
+def norm(b):
+    for k_, v_ in list(b.b.items()):
+        if '[' not in v_ and (v_ in ('basalt', 'polished_basalt', 'hay_block', 'bone_block') or v_.endswith(('_log', '_wood', '_stem'))):
+            b.b[k_] = v_ + '[axis=y]'
+    return b
+
+
+def build(entry):
+    g, key, title, fn = entry
+    b = fn()
+    rr = rules.apply_rules(b, title, key)
+    norm(b)
+    return b, rr
+
+
+if __name__ == '__main__':
+    mode, out = sys.argv[1], sys.argv[2]
+    only = set(sys.argv[3:])
+    os.makedirs(out, exist_ok=True)
+    for e in designs09.all_designs():
+        if only and e[1] not in only:
+            continue
+        t = time.time()
+        b, rr = build(e)
+        if mode == 'snapshot':
+            pickle.dump({'g': e[0], 'key': e[1], 'title': e[2], 'b': dict(b.b), 'rules': rr}, open(os.path.join(out, e[1] + '.pkl'), 'wb'))
+        elif mode == 'schem':
+            b.save_schem(os.path.join(out, 'bt_' + e[1] + '.schem'))
+        print(e[1], len(b.b), f'{time.time() - t:.1f}s', rr, flush=True)
