@@ -422,7 +422,8 @@ HUDW = [{'text': '⚠ 이미 설치한 건물과 겹침 · ', 'color': 'red', 'b
 w('show.mcfunction', ['scoreboard players set #t bt_pt 0',
                       f'execute unless data storage {ST} sel.n run return run kill {GH}',
                       f'execute if entity @e[type=minecraft:marker,tag=bt_busy] run return 0',
-                      f'execute unless entity {ANCH} run return 0',
+                      f'execute unless entity {ANCH} run return run title @a actionbar ' + J([{'text': '설치 끝 · ', 'color': 'green'}, {'nbt': 'sel.label', 'storage': ST, 'color': 'yellow'},
+                                                                                              {'text': ' — 지팡이 좌클릭 = 다음 자리 · [옆에 또 놓기] · F = 다른 건물', 'color': 'gray'}]),
                       f'execute as {ANCH} at @s unless entity {PROBE} run summon minecraft:marker ~ ~ ~ {{Tags:["bt_probe"]}}',
                       f'execute unless entity @e[type=minecraft:block_display,tag=bt_ghost,limit=1] run function {NS}:gspawn',
                       f'execute as {ANCH} at @s run function {NS}:pvm with storage {ST} sel',
@@ -587,12 +588,20 @@ w('favdel.mcfunction', ['$data remove storage ' + ST + ' fav[{action:{command:"/
 w('recent.mcfunction', ['$data remove storage ' + ST + ' recent[{action:{command:"/trigger bt_p set $(i)"}}]',
                         f'data modify storage {ST} recent prepend from storage {ST} sel.rbt', f'data remove storage {ST} recent[5]'])
 # 옆에 또 놓기: 건물 폭 + 간격 만큼 (건물 기준) 오른쪽으로
-w('next.mcfunction', [BUSY, NOSEL, f'execute store result score #d bt_pt run data get storage {ST} sel.W', f'execute store result score #g bt_pt run data get storage {ST} opt.gap',
+w('next.mcfunction', [BUSY, NOSEL, f'execute unless entity {ANCH} unless data storage {ST} last.x run return run tellraw @s ' + J({'text': '먼저 지팡이 좌클릭으로 자리를 정하세요.', 'color': 'red'}),
+                      f'execute unless entity {ANCH} run function {NS}:lastm with storage {ST} last',
+                      f'execute store result score #d bt_pt run data get storage {ST} sel.W', f'execute store result score #g bt_pt run data get storage {ST} opt.gap',
                       'scoreboard players operation #d bt_pt += #g bt_pt', f'execute store result storage {ST} nx.d int 1 run scoreboard players get #d bt_pt',
                       'scoreboard players operation #d bt_pt *= #-1 bt_pt', f'execute store result storage {ST} nx.nd int 1 run scoreboard players get #d bt_pt',
                       f'data modify storage {ST} nx.R set from storage {ST} sel.R',
                       f'execute as {ANCH} at @s run function {NS}:nxm with storage {ST} nx', f'function {NS}:moved',
                       'title @s actionbar ' + J([{'text': '옆에 또 놓기: 간격 ', 'color': 'gold'}, {'nbt': 'opt.gap', 'storage': ST, 'color': 'white'}, {'text': '칸', 'color': 'gold'}])])
+# 설치 끝(11/23 사용자 "설치한 건물 자리에 남아 불편"): 유령·표시를 바로 지우고 마지막 자리만 기억 → 지팡이 좌클릭으로 다음 자리, [옆에 또 놓기]는 기억한 자리 옆
+w('after.mcfunction', [f'execute as {ANCH} store result storage {ST} last.x int 1 run data get entity @s Pos[0]',
+                       f'execute as {ANCH} store result storage {ST} last.y int 1 run data get entity @s Pos[1]',
+                       f'execute as {ANCH} store result storage {ST} last.z int 1 run data get entity @s Pos[2]',
+                       f'kill @e[type=minecraft:marker,tag=bt_anchor,tag=!bt_busy]', f'kill {GH}', f'kill @e[type=minecraft:marker,tag=bt_probe]'])
+w('lastm.mcfunction', ['$summon minecraft:marker $(x).0 $(y).0 $(z).0 {Tags:["bt_anchor"]}'])
 w('nxm.mcfunction', ['$function ' + NS + ':nx/r$(R) with storage ' + ST + ' nx'])
 for R in range(4):
     w(f'nx/r{R}.mcfunction', [['$tp @s ~$(d) ~ ~', '$tp @s ~ ~ ~$(d)', '$tp @s ~$(nd) ~ ~', '$tp @s ~ ~ ~$(nd)'][R]])
@@ -664,7 +673,7 @@ w('dctlm.mcfunction', ['$dialog show @s ' + ctl_snbt()])
 # 겹침이면 한 번 더 묻기
 CONF = {'type': 'minecraft:confirmation', 'title': '겹칩니다', 'body': {'type': 'minecraft:plain_message', 'contents': '이미 설치한 건물과 겹칩니다. 그래도 설치할까요?\n(겹친 칸은 새 건물로 덮입니다. 둘레 정리는 기존 건물 상자를 건너뜁니다.)', 'width': 360},
         'pause': False, 'after_action': 'close', 'yes': dbtn('그래도 설치', 24, None, 140), 'no': dbtn('아니요', 6, None, 140)}
-w('ask.mcfunction', [BUSY, NOSEL, f'execute unless entity {ANCH} run return run tellraw @s ' + J({'text': '표시가 없습니다. 건물을 다시 고르세요.', 'color': 'red'}),
+w('ask.mcfunction', [BUSY, NOSEL, f'execute unless entity {ANCH} run return run tellraw @s ' + J({'text': '표시가 없습니다. 지팡이 좌클릭으로 자리를 정하세요.', 'color': 'red'}),
                      f'execute as {ANCH} at @s run function {NS}:ov',
                      'execute if score #ov bt_pt matches 1 run return run dialog show @s ' + snbt(CONF), f'function {NS}:install'])
 w('askc.mcfunction', [BUSY, NOSEL, f'execute as {ANCH} at @s run function {NS}:ov',
@@ -675,7 +684,7 @@ w('askc.mcfunction', [BUSY, NOSEL, f'execute as {ANCH} at @s run function {NS}:o
 w('cancel.mcfunction', ['kill @e[type=minecraft:marker,tag=bt_anchor,tag=!bt_busy]', f'kill {GH}', f'kill @e[type=minecraft:marker,tag=bt_probe]', f'data remove storage {ST} sel', 'title @s actionbar ""',
                         'tellraw @s ' + J({'text': '표시를 지웠습니다.', 'color': 'gray'})])
 # 설치: 겹침 검사 없이 바로(23·40에서 이미 물음)
-w('install.mcfunction', [BUSY, NOSEL, f'execute unless entity {ANCH} run return run tellraw @s ' + J({'text': '표시가 없습니다. 건물을 다시 고르세요.', 'color': 'red'}),
+w('install.mcfunction', [BUSY, NOSEL, f'execute unless entity {ANCH} run return run tellraw @s ' + J({'text': '표시가 없습니다. 지팡이 좌클릭으로 자리를 정하세요.', 'color': 'red'}),
                          'scoreboard players add #n bt_pt 1', 'scoreboard players operation #s bt_pt = #n bt_pt', 'scoreboard players operation #s bt_pt %= #5 bt_pt',
                          f'execute store result storage {ST} sel.slot int 1 run scoreboard players get #s bt_pt', f'execute store result storage {ST} sel.u int 1 run scoreboard players get #n bt_pt',
                          f'data modify storage {ST} sel.ym set from storage {ST} opt.ym', f'execute store result score #ym bt_pt run data get storage {ST} opt.ym',
@@ -926,7 +935,7 @@ for mi, m in enumerate(MAN):
         fx, fz = rot(0, -2, r)
         dv = DIRW[rot(0, 1, R)]
         selv = {'n': n, 'r': r, 'R': R, 'gm': 'a', 'm': 0, 'i': 1000 + mi, 'label': lab, 'dir': f'정면 {dv}', 'mtxt': '그대로', 'yaw': 90 * R, 'sym': m['sym'], 'W': W, 'fb': fb, 'rbt': rbt}
-        w(f's/{n}_r{r}.mcfunction', [f'execute at @s align xyz positioned ~{fx} ~ ~{fz} run summon minecraft:marker ~ ~ ~ {{Tags:["bt_anchor"]}}',
+        w(f's/{n}_r{r}.mcfunction', [f'execute at @s align xyz positioned ~{fx} ~ ~{fz} run summon minecraft:marker ~ ~ ~ {{Tags:["bt_anchor"]}}', f'data remove storage {ST} last',
                                      f'data modify storage {ST} sel set value {snbt(selv)}',
                                      f'function {NS}:recent with storage {ST} sel', f'function {NS}:gspawn', 'scoreboard players set #t bt_pt 10',
                                      f'function {NS}:wand/givem', 'title @s times 5 40 10', 'title @s title ' + J({'text': m['label'], 'color': 'gold'}),
@@ -1084,7 +1093,7 @@ for mi, m in enumerate(MAN):
                 w(f'q/{n}_r{r}_{gm}_{k_}.mcfunction', body + [nxt])
             # 끝: 기록, 강제 로드 풀기, 같은 건물 선택 유지(표지는 다시 보통 표시로)
             w(f'fin/{n}_r{r}_{gm}.mcfunction', [f'execute as {BUSYA} run function {NS}:rec'] + [f'execute at {BUSYA} run forceload remove ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl] +
-              [f'function {NS}:finm/{n}_r{r} with storage {ST} sel', f'tag @e[type=minecraft:marker,tag=bt_busy] remove bt_busy',
+              [f'function {NS}:finm/{n}_r{r} with storage {ST} sel', f'tag @e[type=minecraft:marker,tag=bt_busy] remove bt_busy', f'function {NS}:after',
                f'data remove storage {ST} sel.slot', f'data remove storage {ST} sel.u', f'function {NS}:grdown', 'scoreboard players set #ovp bt_pt 0', 'scoreboard players set #t bt_pt 10'])
         UNDA = '@e[type=minecraft:marker,tag=bt_undo,limit=1]'
         usteps = [boxes[i:i + 4] for i in range(0, len(boxes), 4)]
