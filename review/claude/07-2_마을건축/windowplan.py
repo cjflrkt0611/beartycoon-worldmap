@@ -24,7 +24,7 @@ from kit2 import name_of
 from entrycheck import passable
 
 D4 = ((1, 0), (-1, 0), (0, 1), (0, -1))
-SKIP_KEYS = ('emblem_', 'hero_statue', 'way2_', 'waystone_', 'shrine_', 'watchtower_', 'brokenbridge_', 'sluice_',
+SKIP_KEYS = ('emblem_', 'hero_statue', 'kd_', 'way2_', 'waystone_', 'shrine_', 'watchtower_', 'brokenbridge_', 'sluice_',
              'des_oasis_lake', 'lob6_terraced_wheat', 'des4_pyr', 'ruin5_')
 KEEP_BIG = 13
 POSTS = ('_log', '_wood', '_stem', '_hyphae', 'pillar', 'basalt', 'bone_block', 'chain', 'copper_grate')

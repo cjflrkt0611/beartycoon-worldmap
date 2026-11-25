@@ -97,7 +97,7 @@ def chimney_rule(b, title):
 
 
 # ---------------- 광원 규칙(11/20 사용자 "경유지 빼고 모든 건축물 모든 층에 광원, 이미 있으면 더 넣지 말 것") ----------------
-WAY_KEYS = ('way2_', 'waystone_', 'shrine_', 'watchtower_', 'brokenbridge_', 'sluice_')
+WAY_KEYS = ('way2_', 'waystone_', 'shrine_', 'watchtower_', 'brokenbridge_', 'sluice_', 'kd_')   # kd_ = 10-2 옛 왕국 흔적(경유지)
 LIGHTS = ('lantern', 'torch', 'glowstone', 'shroomlight', 'campfire', 'candle', 'copper_bulb', 'froglight', 'redstone_lamp',
           'end_rod', 'beacon', 'lava', 'magma_block', 'glow_lichen', 'respawn_anchor', 'sea_pickle')
 PASS = ('_carpet', 'ladder', 'vine', 'rail', 'button', 'pressure_plate', 'snow[', 'banner', 'sign', 'flower', 'potted', 'grass',
