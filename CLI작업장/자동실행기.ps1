@@ -60,6 +60,10 @@ function Get-LastSession {
   $f = Get-ChildItem "$ws\로그" -Filter "*.session" -File | Sort-Object LastWriteTime | Select-Object -Last 1
   if ($f) { return (Get-Content $f.FullName -Raw).Trim() } else { return $null }
 }
+# 진행 보기 창(진행률·예상 종료·최근 동작)을 함께 띄운다. 이미 떠 있으면 그대로 둔다.
+if (-not (Get-Process -ErrorAction SilentlyContinue | Where-Object { $_.MainWindowTitle -eq "베어타이쿤 자동실행기 진행" })) {
+  Start-Process powershell -ArgumentList @("-NoProfile","-ExecutionPolicy","Bypass","-File","`"$ws\Max계정\진행보기.ps1`"") -WorkingDirectory $ws
+}
 "자동 실행기 시작 $(Get-Date)  (큐: $ws\큐, 계정 폴더: $env:CLAUDE_CONFIG_DIR, 모델: opus, $((Get-MaxLoginState).text))"
 while ($true) {
   "대기 중 $(Get-Date -Format 'HH:mm:ss') · Max $((Get-MaxLoginState).text)" | Set-Content "$ws\로그\_상태.txt" -Encoding UTF8
