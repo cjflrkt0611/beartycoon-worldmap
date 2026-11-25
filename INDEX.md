@@ -3,6 +3,7 @@
 
 ## 먼저 볼 파일 (순서대로)
 1. `handoff/START_HERE.md` — 대화를 모르는 새 세션용 인계(지금 상태·규칙·입출력 형식·할 일)
+   - `handoff/두계정_운영.md` — 두 계정 앱(A 관리·검토 / B 제작) 운영, 쪽지 폴더 `handoff/교신/`, 시작 프롬프트 `prompts/claude/두계정_시작프롬프트.md`
 2. `PROGRESS.md` — 단계별 기록(길다. "다음 할 일" 절 위쪽이 최신)
 3. `docs/INDEX_하네스.md` — 규칙·스킬·훅·프롬프트·재료·도구 구분 색인
 4. `docs/좋은결과물_작업방식.md`, `docs/QUALITY_BAR.md`

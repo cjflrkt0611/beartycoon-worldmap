@@ -25,7 +25,7 @@
 | `building-qa` | 건축물(설계도)을 만들거나 고친 뒤 보내기 전 — 검사 묶음·그림·보고 표 |
 | `terrain-qa` | 지형·지면·바이옴·물 작업 끝·실행자 결과 검토 — 모양·덮개·보존·그림·투어 |
 | `world-ops` | 세계 파일 복사·교체·백업·삭제, 게임 확인 부탁, 정본 지도 |
-| `queue-dispatch` | 무거운 일을 Max CLI 큐로 넘기기·받기 |
+| `relay` | 두 계정 앱(A 관리·검토 / B 제작) 사이 쪽지·세계 잠금·"교신 확인해" 처리 |
 ### 전역 (`~/.claude/skills/`, Max 계정과 정션으로 공유)
 | 스킬 | 언제 |
 |---|---|
@@ -43,7 +43,6 @@
 | `guard.py` | `~/.claude/hooks/local-harness/` (전역) | 파일 쓰기·셸 전 | 보호 원본 쓰기 차단, 위험 명령 확인 |
 | `session_restore.py` | 같은 곳 | 세션 시작 | PROGRESS.md를 첫 문맥에 넣음 |
 | `world_guard.py` | `.claude/hooks/` (프로젝트) | 쓰기·셸 전 | 게임 켜짐 + saves 쓰기 거부, 월드·백업 삭제 확인, 큐 번호 겹침 거부 |
-| `runner_shell.py` | 같은 곳 | 셸 전, **Max 실행자만** | 권한 검사에 막히는 셸 꼴(heredoc·여러 줄 python -c·cd 잇기·PS 스크립트 블록)을 미리 거부하고 대신 쓸 법 안내 |
 | `korean_stop.py` | 같은 곳 | 턴 끝 | 마지막 답이 영어면 한 번 막고 한국어로 다시 쓰게 함 |
 등록: `.claude/settings.json`(프로젝트), `~/.claude/settings.json`(전역).
 
@@ -52,7 +51,8 @@
 |---|---|
 | `CLI작업장/지시서/_틀.md` | **새 지시서는 이것을 복사** |
 | `CLI작업장/지시서/*.md` | 단계별 지시서(03-1 … 11-1) — 완료된 것도 근거로 남김 |
-| `CLI작업장/큐/`, `큐/완료/` | 실행 대기·완료 큐 파일 |
+| `handoff/교신/` | 두 계정 사이 쪽지(A→B·B→A), 세계잠금, B 진행 기록 — 운영 규칙 `handoff/두계정_운영.md` |
+| `CLI작업장/큐/완료/` | 폐기된 큐의 지난 기록(근거로만) |
 | `prompts/claude/` | 새 Claude 세션용 프롬프트(09 세 작업 등) |
 | `prompts/gpt/` | 다른 AI용 프롬프트 |
 | `제작프롬프트/` (보호) | 프로젝트 초기 제작 프롬프트 원본 |
@@ -73,7 +73,7 @@
 | `CLI작업장/Source/` | 지형 단계별 설계·적용·검수 스크립트(`NN-N_설계/적용/검수.py`), `08-0_설치팩.py`(게임 안 설치 도구), `08-0_도감그림.py`, `리전해시기록.py` |
 | `review/claude/07-2_마을건축/` | 건축물 생성기(`designs09.py`·`pipe09.py`·`rules.py`), 검사기(`check09.py`·`climbcheck.py`·`entrycheck.py`·`passcheck.py`·`symcheck.py`·`roundcheck.py`·`leakcheck.py`), 그림(`pics09.py`·`render09.py`) |
 | `review/claude/07-1_경유구조물/schemlib.py` | 설계도 읽기·쓰기·그림 공통 |
-| `CLI작업장/자동실행기.ps1`, `CLI작업장/Max계정/` | 큐 무인 실행기, Max 대화형 실행 |
+| `CLI작업장/자동실행기.ps1` | **폐기(11/26)** — 켜도 바로 끝남. `CLI작업장/Max계정/claude-max.ps1`은 B 앱을 못 쓸 때 예비 |
 | `CLI작업장/반영.ps1` | 승인된 리전을 원본에 반영 |
 
 ## 7. 결과물 (산출)
