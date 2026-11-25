@@ -231,33 +231,78 @@ def short_name(stem, old):
 GCAP = 1500
 NOVOTE = ('chest', 'sign', 'banner', 'head', 'skull', 'bed', 'water', 'lava', 'decorated_pot', 'conduit', 'shulker_box', 'barrier', 'light', 'structure_void',
           'bubble_column', 'end_gateway', 'end_portal', 'moving_piston', 'fire')
+GCAP1 = 5000      # 1칸 그대로(블록 모양·방향까지) 띄울 겉면 칸 상한(11/25 사용자 "블럭 비율·집 형태가 잘 안 보임")
+PARTIAL = ('_stairs', '_slab', '_fence', '_pane', '_wall', '_door', '_trapdoor', '_carpet', '_button', '_pressure_plate', '_sign', 'torch', 'lantern', 'chain', 'bars', 'rod', 'candle')
+def mirror_props(props):
+    """좌우(x) 뒤집기에 맞춘 블록 상태"""
+    sw = {'east': 'west', 'west': 'east'}
+    out = {}
+    for k, v in props.items():
+        if k == 'facing': v = sw.get(v, v)
+        elif k == 'rotation': v = str((16 - int(v)) % 16)
+        elif k == 'shape':
+            v = {'inner_left': 'inner_right', 'inner_right': 'inner_left', 'outer_left': 'outer_right', 'outer_right': 'outer_left',
+                 'ascending_east': 'ascending_west', 'ascending_west': 'ascending_east', 'north_east': 'north_west', 'north_west': 'north_east',
+                 'south_east': 'south_west', 'south_west': 'south_east'}.get(v, v)
+        elif k == 'hinge': v = {'left': 'right', 'right': 'left'}.get(v, v)
+        elif k == 'type' and v in ('left', 'right'): v = {'left': 'right', 'right': 'left'}[v]
+        if k in ('east', 'west'): k = sw[k]
+        out[k] = v
+    return out
+def bstate(name, props):
+    n = name.replace('minecraft:', '')
+    return '{Name:"' + n + '"' + (',Properties:{' + ','.join(f'{k}:"{v}"' for k, v in sorted(props.items())) + '}' if props else '') + '}'
+def outside_air(occ):
+    pad = np.pad(~occ, 1, constant_values=True)
+    lab, _ = nd.label(pad)
+    o = np.isin(lab, np.unique(np.r_[lab[0].ravel(), lab[-1].ravel(), lab[:, 0].ravel(), lab[:, -1].ravel(), lab[:, :, 0].ravel(), lab[:, :, -1].ravel()]))
+    return o[1:-1, 1:-1, 1:-1] & ~occ
 def ghost(B, solid):
+    """겉면 블록 → [(상태, 뒤집은 상태, lx, ly, lz, 종류 0보통/1묻힘/2문)], 묶음 크기 s, 문 [(lx, ly, lz, 바깥 방향 dx, dz)]"""
     V = B['V']; keys = B['keys']; H, L, W = V.shape; ax, ay, az = B['a']
     base = [k.split('[')[0].replace('minecraft:', '') for k in keys]
     vote_ok = np.array([not any(t in b for t in NOVOTE) for b in base])
+    full = np.array([not any(t in b for t in PARTIAL) for b in base])
+    isdoor = np.array([('_door' in b) for b in base])
+    lower = np.array([('half=lower' in k) for k in keys])
+    out1 = outside_air(solid)
+    shell1 = solid & nd.binary_dilation(out1, structure=nd.generate_binary_structure(3, 1))
+    # 문(아래 칸): 바깥 공기와 맞닿은 쪽을 바깥 방향으로
+    doors = []
+    for y, z, x in np.argwhere((isdoor & lower)[V]):
+        for dx, dz in ((0, 1), (0, -1), (1, 0), (-1, 0)):
+            xx, zz = x + dx, z + dz
+            if not (0 <= xx < W and 0 <= zz < L) or out1[y, zz, xx]:
+                doors.append((int(x - ax), int(y - ay), int(z - az), dx, dz)); break
+    cells = []
+    if shell1.sum() <= GCAP1:
+        for y, z, x in np.argwhere(shell1):
+            k = int(V[y, z, x])
+            if not vote_ok[k]: continue
+            nm, pr = parse_state(keys[k])
+            kind = 2 if isdoor[k] else (1 if y - ay < 0 else 0)
+            cells.append((bstate(nm, pr), bstate(nm, mirror_props(pr)), int(x - ax), int(y - ay), int(z - az), kind))
+        return 1, cells, doors[:8]
     longest = max(W, L, H)
-    s = 1 if longest <= 40 else 2 if longest <= 120 else 4
+    s = 2 if longest <= 160 else 4
     while True:
         Hc, Lc, Wc = -(-H // s), -(-L // s), -(-W // s)
         P = np.zeros((Hc * s, Lc * s, Wc * s), np.float32); P[:H, :L, :W] = solid
-        frac = P.reshape(Hc, s, Lc, s, Wc, s).mean((1, 3, 5))
-        occ = frac >= (0.2 if s > 1 else 0.5)
-        pad = np.pad(~occ, 1, constant_values=True)
-        lab, _ = nd.label(pad)
-        outside = np.isin(lab, np.unique(np.r_[lab[0].ravel(), lab[-1].ravel(), lab[:, 0].ravel(), lab[:, -1].ravel(), lab[:, :, 0].ravel(), lab[:, :, -1].ravel()]))
-        outside = outside[1:-1, 1:-1, 1:-1] & ~occ
-        shell = occ & nd.binary_dilation(outside, structure=nd.generate_binary_structure(3, 1))
+        occ = P.reshape(Hc, s, Lc, s, Wc, s).mean((1, 3, 5)) >= 0.2
+        shell = occ & nd.binary_dilation(outside_air(occ), structure=nd.generate_binary_structure(3, 1))
         if shell.sum() <= GCAP or s >= 32: break
         s *= 2
-    cells = []
     for cy, cz, cx in np.argwhere(shell):
         sub = V[cy * s:cy * s + s, cz * s:cz * s + s, cx * s:cx * s + s]; sm = solid[cy * s:cy * s + s, cz * s:cz * s + s, cx * s:cx * s + s]
         ks = sub[sm & vote_ok[sub]]
         if len(ks) == 0: continue
-        b = base[int(np.bincount(ks).argmax())]
+        kf = ks[full[ks]]                      # 묶음 칸은 꽉 찬 블록(계단·반블록 말고) 재질 우선
+        b = base[int(np.bincount(kf if len(kf) else ks).argmax())]
         lx, ly, lz = cx * s - ax, cy * s - ay, cz * s - az
-        cells.append((b, lx, ly, lz, ly + s <= 0))
-    return s, cells
+        kind = 2 if isdoor[sub[sm]].any() else (1 if ly + s <= 0 else 0)
+        st = '{Name:"' + b + '"}'
+        cells.append((st, st, int(lx), int(ly), int(lz), kind))
+    return s, cells, doors[:8]
 # ---------------------------------------------------------------- 건물 목록
 files = sorted(f for f in SCH.glob('bt_*.schem'))
 BL = [('raya', None)] + [(f.stem, f) for f in files if f.stem not in DROP]
@@ -321,7 +366,7 @@ for bi, (stem, f) in enumerate(BL):
         k = min(7, jj * g_)
         ring = D[ry + jj] & ~D[ry + jj - 1]; classes[('clr', k)] = ring; classes[('fil', k)] = ring
     CL = {key: [((x1 - PADW) * g_, (z1 - PADW) * g_, (x2 - PADW) * g_ + g_ - 1, (z2 - PADW) * g_ + g_ - 1) for x1, z1, x2, z2 in rects(Mk)] for key, Mk in classes.items()}
-    gs, gcells = ghost(B, solid)
+    gs, gcells, gdoors = ghost(B, solid)
     # 땅 높이 표본(바닥 발자국 열, 최대 48곳)
     fz, fx = np.nonzero(Fp)
     edge = Fp & ~nd.binary_erosion(Fp)
@@ -334,7 +379,7 @@ for bi, (stem, f) in enumerate(BL):
     hs = sorted((x - ax, z - az) for x, z in pts)
     old = B['label']; label = short_name(stem, old)
     MAN.append(dict(n=n, stem=stem, g=g, label=label, old=old, W=W, H=H, L=L, a=B['a'], rb=B['rb'], tiles=tiles, cells=ncell,
-                    top=int(H - ay), bot=int(-ay), center=(cx_ - ax, cz_ - az), sym=sym, gs=gs, gcells=gcells, CL=CL, hs=hs))
+                    top=int(H - ay), bot=int(-ay), center=(cx_ - ax, cz_ - az), sym=sym, gs=gs, gcells=gcells, gdoors=gdoors, CL=CL, hs=hs))
     np.savez_compressed(OUT.parent / f'{n}_발자국.npz', F=Fp, a=np.array(B['a']), rb=B['rb'], H=H, solid_bottom=np.where(Fp, np.argmax(solid, 0), -1))
     log(n, stem, label, f'{W}×{L}×{H}', '조각', len(tiles), '유령', len(gcells), f'×{gs}', '정리 사각형', sum(len(v) for v in CL.values()), '대칭' if sym else '')
 # ---------------------------------------------------------------- 데이터팩 바탕
@@ -343,6 +388,7 @@ json.dump({'pack': {'description': 'BearTycoon 건축물 게임 안 배치(bt_pl
 tg = OUT / 'data' / 'minecraft' / 'tags' / 'function'; tg.mkdir(parents=True, exist_ok=True)
 json.dump({'values': [f'{NS}:load']}, open(tg / 'load.json', 'w')); json.dump({'values': [f'{NS}:tick']}, open(tg / 'tick.json', 'w'))
 J = lambda o: json.dumps(o, ensure_ascii=False)
+NSLOT = 20                                  # 되돌리기 보관 칸(보관 차원 undo0–19): 최근 20개는 순서 상관없이 되돌림
 def btn(label, val, color, hover):
     return {'text': f'[{label}]', 'color': color, 'bold': True, 'click_event': {'action': 'run_command', 'command': f'/trigger bt_p set {val}'},
             'hover_event': {'action': 'show_text', 'value': hover}}
@@ -378,7 +424,7 @@ DLG.mkdir(parents=True, exist_ok=True)
 BW = 140; COLS = 3
 TABS = [dbtn(f'{c} {len(CAT_OF[c])}', tip=f'{c} 건물 {len(CAT_OF[c])}개', width=BW, dialog=f'{NS}:cat_{ci}') for ci, c in enumerate(CATL)]
 UTIL = [dbtn('설치 창 (Q)', 6, '지금 고른 건물: 설치·옮기기·돌리기·뒤집기·둘레 정리', BW), dbtn('설치 기록', 2, '놓은 건물 목록 · 여기로 이동 · 이것 되돌리기', BW),
-        dbtn('↶ 마지막 되돌리기', 4, '가장 최근 설치를 설치 전 모습으로(최근 5개까지)', BW), dbtn('건축 지팡이', 26, '좌클릭 옮기기 · 우클릭 돌리기 · F 건물 고르기 · Q 설치 창', BW),
+        dbtn('↶ 마지막 되돌리기', 4, '가장 최근 설치를 설치 전 모습으로. 다른 것은 [설치 기록]에서 골라 되돌림', BW), dbtn('건축 지팡이', 26, '좌클릭 옮기기 · 우클릭 돌리기 · F 건물 고르기 · Q 설치 창', BW),
         dbtn('도움말', 3, '표시 읽는 법·키', BW), dbtn('채팅 메뉴', 1, '예비: 채팅창 버튼 메뉴', BW)]
 def dialog(title, body, actions, cols, ext=None):
     d = {'type': 'minecraft:multi_action', 'title': title, 'body': {'type': 'minecraft:plain_message', 'contents': body, 'width': 420},
@@ -396,7 +442,7 @@ for ci, c in enumerate(CATL):
 dtg = OUT / 'data' / 'minecraft' / 'tags' / 'dialog'; dtg.mkdir(parents=True, exist_ok=True)
 json.dump({'values': [f'{NS}:main']}, open(dtg / 'pause_screen_additions.json', 'w')); json.dump({'values': [f'{NS}:main']}, open(dtg / 'quick_actions.json', 'w'))
 # ---------------------------------------------------------------- 불러오기·틱
-w('load.mcfunction', ['scoreboard objectives add bt_p trigger', 'scoreboard objectives add bt_pt dummy', 'scoreboard players set #5 bt_pt 5', 'scoreboard players add #n bt_pt 0',
+w('load.mcfunction', ['scoreboard objectives add bt_p trigger', 'scoreboard objectives add bt_pt dummy', 'scoreboard players set #5 bt_pt 5', f'scoreboard players set #NS bt_pt {NSLOT}', 'scoreboard players add #n bt_pt 0',
                       'scoreboard players set #2 bt_pt 2', 'scoreboard players set #4 bt_pt 4', 'scoreboard players set #3 bt_pt 3', 'scoreboard players set #-1 bt_pt -1',
                       'scoreboard objectives add bt_use minecraft.used:minecraft.carrot_on_a_stick', 'scoreboard objectives add bt_id dummy', 'scoreboard players add #ids bt_pt 0',
                       'scoreboard objectives add bt_left minecraft.custom:minecraft.leave_game',
@@ -448,15 +494,14 @@ w('h1.mcfunction', [f'execute store result score #y bt_pt run data get entity {P
                     'scoreboard players operation #hmin bt_pt < #y bt_pt', 'scoreboard players operation #hmax bt_pt > #y bt_pt'])
 # ---------------------------------------------------------------- 유령 소환·맞추기
 GTAGS = '"bt_ghost","bt_gnew"'
+GKIND = {0: ('', ''), 1: (',Glowing:1b,glow_color_override:16744448', ',"bt_gb"'), 2: (',Glowing:1b,glow_color_override:5635925', ',"bt_gd"')}   # 1 묻힘 주황, 2 문 연두
 for sc in (1, 2, 4, 8, 16, 32):
-    e = 0.02; scl = fmt(sc - 2 * e)
-    for bur in (0, 1):
-        extra = ',Glowing:1b,glow_color_override:16744448' if bur else ''
-        tags = GTAGS + (',"bt_gb"' if bur else '')
+    e = 0.02 if sc > 1 else 0.005; scl = fmt(sc - 2 * e)
+    for kd, (extra, tg) in GKIND.items():
         for gm in GMS:
-            xs = '$(x)' if gm == 'a' else '$(n)'
-            w(f'g/s{sc}b{bur}{gm}.mcfunction', ['$summon minecraft:block_display ~ ~ ~ {Tags:[' + tags + '],block_state:{Name:"minecraft:$(b)"},'
-                                                 'transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[' + xs + 'f,$(y)f,$(z)f],scale:[' + scl + 'f,' + scl + 'f,' + scl + 'f]}' + extra + '}'])
+            xs, bs = ('$(x)', '$(s)') if gm == 'a' else ('$(n)', '$(t)')
+            w(f'g/s{sc}b{kd}{gm}.mcfunction', ['$summon minecraft:block_display ~ ~ ~ {Tags:[' + GTAGS + tg + '],block_state:' + bs + ','
+                                                'transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[' + xs + 'f,$(y)f,$(z)f],scale:[' + scl + 'f,' + scl + 'f,' + scl + 'f]}' + extra + '}'])
 w('gspawn.mcfunction', [f'kill {GH}', f'execute as {ANCH} at @s positioned ~0.5 ~ ~0.5 run function {NS}:gh/m with storage {ST} sel',
                         f'tag {GH} remove bt_gnew', 'scoreboard players set #ovp bt_pt 0', f'function {NS}:gsync'])
 w('gh/m.mcfunction', ['$function ' + NS + ':gh/$(n) with storage ' + ST + ' sel'])
@@ -465,7 +510,8 @@ w('gsyncm.mcfunction', [f'$tp {GH} ~0.5 ~ ~0.5 $(yaw) 0'])
 # 겹침 표시: 유령 전체를 빨간 테두리로 / 풀리면 원래대로(땅에 묻히는 칸은 주황 테두리)
 w('gred.mcfunction', [f'execute as {GH} run data merge entity @s {{Glowing:1b,glow_color_override:16711680}}'])
 w('gnorm.mcfunction', [f'execute as {GH} run data merge entity @s {{Glowing:0b}}',
-                       f'execute as @e[type=minecraft:block_display,tag=bt_gb] run data merge entity @s {{Glowing:1b,glow_color_override:16744448}}'])
+                       f'execute as @e[type=minecraft:block_display,tag=bt_gb] run data merge entity @s {{Glowing:1b,glow_color_override:16744448}}',
+                       f'execute as @e[type=minecraft:block_display,tag=bt_gd] run data merge entity @s {{Glowing:1b,glow_color_override:5635925}}'])
 # ---------------------------------------------------------------- 겹침 검사(설치 기록의 건물 상자와 비교)·둘레 정리가 걸리는 곳 빨간 점
 def sc_(name, val): return f'scoreboard players set {name} bt_pt {val}'
 w('boxw.mcfunction', ['execute store result score #ax bt_pt run data get entity @s Pos[0]', 'execute store result score #ay bt_pt run data get entity @s Pos[1]',
@@ -512,7 +558,7 @@ MENU = [{'text': '\n━━ 건축물 설치 (bt_place) ━━\n', 'color': 'gold
         {'text': '창으로 고르기: G 키(빠른 동작) 또는 ESC 화면의 [건축물 설치], 지팡이를 들고 F. 아래는 예비 채팅 메뉴입니다.\n', 'color': 'gray'}]
 for ci, c in enumerate(CATL):
     MENU += [btn(f'{c} {len(CAT_OF[c])}', 100 + ci, 'aqua', f'{c} 건물 목록'), SP]
-MENU += [{'text': '\n'}, btn('설치 기록', 8, 'gray', '이 세계에서 설치한 건물 목록'), SP, btn('↶ 마지막 설치 되돌리기', 4, 'light_purple', '가장 최근 설치를 설치 전 모습으로(최근 5개까지)'), SP,
+MENU += [{'text': '\n'}, btn('설치 기록', 8, 'gray', '이 세계에서 설치한 건물 목록'), SP, btn('↶ 마지막 설치 되돌리기', 4, 'light_purple', '가장 최근 설치를 설치 전 모습으로. 다른 것은 [설치 기록]에서'), SP,
          btn('건축 지팡이', 26, 'gold', '좌클릭 옮기기 · 우클릭 돌리기 · F 건물 고르기 · Q 설치 창'), SP, btn('창 열기', 5, 'green', '건물 고르기 창'), SP, btn('도움말', 3, 'gray', '표시 읽는 법')]
 HELP = [{'text': '\n표시 읽는 법\n', 'color': 'gold', 'bold': True},
         {'text': '유령 = 건물 겉모습(먼 건물은 2·4칸 묶음으로 성기게). 주황 테두리 = 땅에 묻히는 부분, 빨간 테두리 = 이미 설치한 건물과 겹침\n'
@@ -520,7 +566,7 @@ HELP = [{'text': '\n표시 읽는 법\n', 'color': 'gold', 'bold': True},
         {'text': '키(지팡이를 든 채): F = 건물 고르기 창, Q = 설치 창, 좌클릭 = 바라보는 곳으로 옮기기, 우클릭 = 돌리기, 웅크리고 좌/우클릭 = 1칸 위/아래. G(빠른 동작)·ESC 화면에서도 창을 엽니다.\n', 'color': 'aqua'},
         {'text': '설치하면 둘레를 정리합니다(설치 창에서 고름): 마당+비탈(기본) = 둘레 5칸을 바닥 높이로 평평하게 + 6–12칸 계단식 비탈, 마당만, 비우기만(바닥보다 높은 것만 걷음), 안 함. '
                  '물은 메우지 않고, 이미 설치한 건물 상자는 건드리지 않습니다. 마무리 다듬기는 게임을 닫고 검토 세션에 "설치 끝"이라고 알려 주세요.\n'
-                 '[↶ 되돌리기]: 최근 5개까지 설치 전 모습(둘레 정리 포함)으로.\n', 'color': 'gray'}]
+                 '[↶ 되돌리기]: 설치 전 모습(둘레 정리 포함)으로. [설치 기록]에서 최근 20개 중 아무것이나 골라 되돌릴 수 있고, 뒤에 놓은 건물은 그대로 남습니다.\n', 'color': 'gray'}]
 w('hello.mcfunction', ['tag @s add bt_place_seen', 'tag @s add bt_place_seen2',
                        'tellraw @s ' + J([{'text': '\n건축물 설치 도구가 바뀌었습니다: ', 'color': 'gold', 'bold': True},
                                           {'text': 'G 키(빠른 동작)나 ESC 화면의 [건축물 설치]로 창을 열고, 건물 모양이 유령으로 뜹니다. 지팡이를 든 채 F = 건물 고르기, Q = 설치 창. ', 'color': 'white'},
@@ -678,17 +724,18 @@ w('ask.mcfunction', [BUSY, NOSEL, f'execute unless entity {ANCH} run return run 
                      'execute if score #ov bt_pt matches 1 run return run dialog show @s ' + snbt(CONF), f'function {NS}:install'])
 w('askc.mcfunction', [BUSY, NOSEL, f'execute as {ANCH} at @s run function {NS}:ov',
                       'tellraw @s ' + J([{'text': '\n정말 설치할까요? ', 'color': 'gold', 'bold': True}, {'nbt': 'sel.label', 'storage': ST, 'color': 'yellow'},
-                                         {'text': '\n둘레 정리: 설치 창에서 고른 방식. 잘못 놓으면 [↶ 되돌리기](최근 5개).\n', 'color': 'gray'}]),
+                                         {'text': '\n둘레 정리: 설치 창에서 고른 방식. 잘못 놓으면 [↶ 되돌리기](최근 20개, 순서 상관없음).\n', 'color': 'gray'}]),
                       'execute if score #ov bt_pt matches 1 run tellraw @s ' + J({'text': '⚠ 이미 설치한 건물과 겹칩니다(겹친 칸은 새 건물로 덮임).', 'color': 'red'}),
                       'tellraw @s ' + J([btn('설치 확정', 24, 'red', '지금 설치'), SP, btn('아니요', 0, 'gray', '계속 옮기기')])])
 w('cancel.mcfunction', ['kill @e[type=minecraft:marker,tag=bt_anchor,tag=!bt_busy]', f'kill {GH}', f'kill @e[type=minecraft:marker,tag=bt_probe]', f'data remove storage {ST} sel', 'title @s actionbar ""',
                         'tellraw @s ' + J({'text': '표시를 지웠습니다.', 'color': 'gray'})])
 # 설치: 겹침 검사 없이 바로(23·40에서 이미 물음)
 w('install.mcfunction', [BUSY, NOSEL, f'execute unless entity {ANCH} run return run tellraw @s ' + J({'text': '표시가 없습니다. 지팡이 좌클릭으로 자리를 정하세요.', 'color': 'red'}),
-                         'scoreboard players add #n bt_pt 1', 'scoreboard players operation #s bt_pt = #n bt_pt', 'scoreboard players operation #s bt_pt %= #5 bt_pt',
-                         f'execute store result storage {ST} sel.slot int 1 run scoreboard players get #s bt_pt', f'execute store result storage {ST} sel.u int 1 run scoreboard players get #n bt_pt',
+                         'scoreboard players add #n bt_pt 1', 'scoreboard players operation #s bt_pt = #n bt_pt', 'scoreboard players operation #s bt_pt %= #NS bt_pt',
+                         f'execute store result storage {ST} sel.slot int 1 run scoreboard players get #s bt_pt', f'execute store result storage {ST} sel.u int 1 run scoreboard players get #n bt_pt', f'function {NS}:slotfree with storage {ST} sel',
                          f'data modify storage {ST} sel.ym set from storage {ST} opt.ym', f'execute store result score #ym bt_pt run data get storage {ST} opt.ym',
                          f'kill {GH}', f'function {NS}:insm with storage {ST} sel'])
+w('slotfree.mcfunction', ['$data remove storage ' + ST + ' log[{slot:$(slot)}].slot'])
 w('insm.mcfunction', ['$function ' + NS + ':ins/$(n)_r$(r)_$(gm) with storage ' + ST + ' sel'])
 # ---------------------------------------------------------------- 둘레 정리 재질(설치 순간 둘레 4곳의 땅을 읽음)
 MATS = [('grass_block', 'grass_block', 'dirt'), ('dirt', 'grass_block', 'dirt'), ('rooted_dirt', 'grass_block', 'dirt'), ('coarse_dirt', 'coarse_dirt', 'dirt'),
@@ -801,16 +848,16 @@ w('logd.mcfunction', [f'data modify storage {ST} d.a set value []', f'data remov
                       f'function {NS}:logdl',
                       f'data modify storage {ST} d.a append value {snbt(dbtn("◀ 처음", 5, None, 250))}', f'data modify storage {ST} d.a append value {snbt(dbtn("↶ 마지막 되돌리기", 4, None, 250))}',
                       f'execute store result storage {ST} d.cnt int 1 run data get storage {ST} log', f'function {NS}:logdm with storage {ST} d'])
-w('logdm.mcfunction', ['$dialog show @s ' + snbt(dialog('설치 기록 ($(cnt))', '이름을 누르면 그 건물 앞으로 이동합니다. 최근 5개는 [↶ 이것 되돌리기](뒤에 놓은 건물과 범위가 겹치면 그것을 먼저 되돌려야 함).', [], 2)).replace('actions:[]', 'actions:$(a)')])
+w('logdm.mcfunction', ['$dialog show @s ' + snbt(dialog('설치 기록 ($(cnt))', '이름을 누르면 그 건물 앞으로 이동합니다. [↶ 이것 되돌리기]: 최근 20개는 순서 상관없이 설치 전 모습으로(뒤에 놓은 건물은 그대로 남김).', [], 2)).replace('actions:[]', 'actions:$(a)')])
 w('logdl.mcfunction', [f'execute unless data storage {ST} it[0] run return 0', f'data modify storage {ST} t set from storage {ST} it[0]',
                        'scoreboard players operation #k bt_pt = #li bt_pt', 'scoreboard players add #k bt_pt 20000', f'execute store result storage {ST} t.k int 1 run scoreboard players get #k bt_pt',
                        'scoreboard players add #k bt_pt 10000', f'execute store result storage {ST} t.k2 int 1 run scoreboard players get #k bt_pt',
                        f'execute unless data storage {ST} t.px run data modify storage {ST} t.px set from storage {ST} t.x', f'execute unless data storage {ST} t.pz run data modify storage {ST} t.pz set from storage {ST} t.z',
                        f'function {NS}:logde with storage {ST} t',
                        f'execute store result score #lu bt_pt run data get storage {ST} t.u', 'scoreboard players operation #d bt_pt = #n bt_pt', 'scoreboard players operation #d bt_pt -= #lu bt_pt',
-                       f'execute if score #d bt_pt matches ..4 if data storage {ST} t.slot run function {NS}:logdu with storage {ST} t',
-                       f'execute unless score #d bt_pt matches ..4 run data modify storage {ST} d.a append value {snbt(dbtn("", None, None, 250))}',
-                       f'execute if score #d bt_pt matches ..4 unless data storage {ST} t.slot run data modify storage {ST} d.a append value {snbt(dbtn("", None, None, 250))}',
+                       f'execute if data storage {ST} t.slot unless data storage {ST} t.blended run function {NS}:logdu with storage {ST} t',
+                       f'execute unless data storage {ST} t.slot run data modify storage {ST} d.a append value {snbt(dbtn("", None, None, 250))}',
+                       f'execute if data storage {ST} t.slot if data storage {ST} t.blended run data modify storage {ST} d.a append value {snbt(dbtn("", None, None, 250))}',
                        f'data remove storage {ST} it[0]', 'scoreboard players add #li bt_pt 1', f'function {NS}:logdl'])
 w('logde.mcfunction', ['$data modify storage ' + ST + ' d.a append value {label:"$(label)  ($(x), $(y), $(z))",tooltip:"여기로 이동",width:250,action:{type:"run_command",command:"/trigger bt_p set $(k)"}}'])
 w('logdu.mcfunction', ['$data modify storage ' + ST + ' d.a append value {label:"↶ 이것 되돌리기",tooltip:"$(label)을 설치 전 모습으로",width:250,action:{type:"run_command",command:"/trigger bt_p set $(k2)"}}'])
@@ -821,7 +868,7 @@ w('logcl.mcfunction', [f'execute unless data storage {ST} it[0] run return 0', f
                        'scoreboard players add #k bt_pt 10000', f'execute store result storage {ST} t.k2 int 1 run scoreboard players get #k bt_pt', f'function {NS}:logce with storage {ST} t',
                        f'data remove storage {ST} it[0]', 'scoreboard players add #li bt_pt 1', f'function {NS}:logcl'])
 w('logce.mcfunction', ['$tellraw @s [{"text":"[$(label)]","color":"white","click_event":{"action":"run_command","command":"/trigger bt_p set $(k)"},"hover_event":{"action":"show_text","value":"여기로 이동"}},'
-                       '{"text":" ($(x) $(y) $(z)) "},{"text":"[↶]","color":"light_purple","click_event":{"action":"run_command","command":"/trigger bt_p set $(k2)"},"hover_event":{"action":"show_text","value":"이것 되돌리기(최근 5개)"}}]'])
+                       '{"text":" ($(x) $(y) $(z)) "},{"text":"[↶]","color":"light_purple","click_event":{"action":"run_command","command":"/trigger bt_p set $(k2)"},"hover_event":{"action":"show_text","value":"이것 되돌리기(최근 20개, 순서 상관없음)"}}]'])
 w('logtp.mcfunction', ['scoreboard players operation #k bt_pt = @s bt_p', 'scoreboard players remove #k bt_pt 20000', f'execute store result storage {ST} req.i int 1 run scoreboard players get #k bt_pt',
                        f'function {NS}:logtpm with storage {ST} req'])
 w('logtpm.mcfunction', ['$execute unless data storage ' + ST + ' log[$(i)] run return run tellraw @s ' + J({'text': '그 기록이 없습니다(창을 다시 여세요).', 'color': 'red'}),
@@ -851,11 +898,9 @@ w('undoi.mcfunction', [BUSY, 'scoreboard players operation #k bt_pt = @s bt_p', 
 w('undok.mcfunction', [f'execute store result storage {ST} req.i int 1 run scoreboard players get #k bt_pt', f'function {NS}:undokm with storage {ST} req'])
 w('undokm.mcfunction', ['$execute unless data storage ' + ST + ' log[$(i)] run ' + UNDO_NO('그 기록이 없습니다(창을 다시 여세요).'),
                         '$data modify storage ' + ST + ' ucur set from storage ' + ST + ' log[$(i)]', '$data modify storage ' + ST + ' ucur.idx set value $(i)',
-                        f'execute unless data storage {ST} ucur.slot run ' + UNDO_NO('이 설치는 보관본이 없어 게임 안에서 못 되돌립니다. 검토 세션에 알려 주세요.'),
+                        f'execute unless data storage {ST} ucur.slot run ' + UNDO_NO('보관본이 없어 게임 안에서 못 되돌립니다(최근 20개만 보관). 검토 세션에 알려 주세요.'),
                         f'execute if data storage {ST} ucur.blended run ' + UNDO_NO('지형 다듬기를 한 설치라 게임 안에서 못 되돌립니다. 검토 세션에 알려 주세요.'),
                         f'execute store result score #lu bt_pt run data get storage {ST} ucur.u', 'scoreboard players operation #d bt_pt = #n bt_pt', 'scoreboard players operation #d bt_pt -= #lu bt_pt',
-                        'execute if score #d bt_pt matches 5.. run ' + UNDO_NO('최근 5개보다 오래된 설치입니다. 검토 세션에 알려 주세요.'),
-                        f'function {NS}:undolater', 'execute if score #late bt_pt matches 1 run ' + UNDO_NO('뒤에 놓은 건물과 범위가 겹칩니다. 그 건물을 먼저 되돌려 주세요.'),
                         f'function {NS}:undom with storage {ST} ucur'])
 # 뒤에 놓은 기록(i+1…)의 보관 범위가 이 기록의 보관 범위와 겹치는지
 w('undolater.mcfunction', ['scoreboard players set #late bt_pt 0'] + [f'execute store result score #u{k} bt_pt run data get storage {ST} ucur.ex.{k}' for k in ('x1', 'y1', 'z1', 'x2', 'y2', 'z2')] +
@@ -867,17 +912,18 @@ w('undolc.mcfunction', [f'execute store result score #o{k} bt_pt run data get st
    'if score #uy1 bt_pt <= #oy2 bt_pt if score #oy1 bt_pt <= #uy2 bt_pt run scoreboard players set #late bt_pt 1'])
 w('undom.mcfunction', ['$summon minecraft:marker $(x) $(y) $(z) {Tags:["bt_busy","bt_undo"]}', '$function ' + NS + ':und/$(n)_r$(r) with storage ' + ST + ' ucur'])
 # ---------------------------------------------------------------- 기존 건물 상자 지키기: 둘레 정리 뒤 (기존 상자 ∩ 이번 보관 범위)를 보관본에서 다시 복사
-w('prot.mcfunction', [f'data remove storage {ST} pit', f'data modify storage {ST} pit set from storage {ST} log', f'data modify storage {ST} cq set value []', f'function {NS}:protl', f'function {NS}:cql'])
+w('protsrc.mcfunction', ['$data modify storage ' + ST + ' cqsrc set value "' + NS + ':undo$(slot)"'])
+w('prot.mcfunction', [f'function {NS}:protsrc with storage {ST} sel', f'data remove storage {ST} pit', f'data modify storage {ST} pit set from storage {ST} log', f'data modify storage {ST} cq set value []', f'function {NS}:protl', f'function {NS}:cql'])
 w('protl.mcfunction', [f'execute unless data storage {ST} pit[0] run return 0', f'execute if data storage {ST} pit[0].box run function {NS}:protc', f'data remove storage {ST} pit[0]', f'function {NS}:protl'])
 w('protc.mcfunction', [f'execute store result score #o{k} bt_pt run data get storage {ST} pit[0].box.{k}' for k in ('x1', 'y1', 'z1', 'x2', 'y2', 'z2')] +
   ['execute unless score #fx1 bt_pt <= #ox2 bt_pt run return 0', 'execute unless score #ox1 bt_pt <= #fx2 bt_pt run return 0', 'execute unless score #fz1 bt_pt <= #oz2 bt_pt run return 0',
    'execute unless score #oz1 bt_pt <= #fz2 bt_pt run return 0', 'execute unless score #fy1 bt_pt <= #oy2 bt_pt run return 0', 'execute unless score #oy1 bt_pt <= #fy2 bt_pt run return 0'] +
   [f'scoreboard players operation #o{k}1 bt_pt > #f{k}1 bt_pt' for k in 'xyz'] + [f'scoreboard players operation #o{k}2 bt_pt < #f{k}2 bt_pt' for k in 'xyz'] +
   [f'data modify storage {ST} cb set value {{}}'] + [f'execute store result storage {ST} cb.{k} int 1 run scoreboard players get #o{k} bt_pt' for k in ('x1', 'y1', 'z1', 'x2', 'y2', 'z2')] +
-  [f'data modify storage {ST} cq append from storage {ST} cb'])
+  [f'data modify storage {ST} cb.src set from storage {ST} cqsrc', f'data modify storage {ST} cb.dst set value "minecraft:overworld"', f'data modify storage {ST} cq append from storage {ST} cb'])
 # 복사 대기열: 32768칸보다 크면 가장 긴 축을 반으로 나눠 다시 넣음
 w('cql.mcfunction', [f'execute unless data storage {ST} cq[0] run return 0', f'data modify storage {ST} cb set from storage {ST} cq[0]', f'data remove storage {ST} cq[0]',
-                     f'data modify storage {ST} cb.s set from storage {ST} sel.slot', f'function {NS}:cqb', f'function {NS}:cql'])
+                     f'function {NS}:cqb', f'function {NS}:cql'])
 w('cqb.mcfunction', [f'execute store result score #c{k} bt_pt run data get storage {ST} cb.{k}' for k in ('x1', 'y1', 'z1', 'x2', 'y2', 'z2')] +
   [f'scoreboard players operation #d{k} bt_pt = #c{k}2 bt_pt' for k in 'xyz'] + [f'scoreboard players operation #d{k} bt_pt -= #c{k}1 bt_pt' for k in 'xyz'] +
   [f'scoreboard players add #d{k} bt_pt 1' for k in 'xyz'] +
@@ -893,7 +939,7 @@ for k in 'xyz':
                              f'data modify storage {ST} cq append from storage {ST} cb', f'execute store result storage {ST} cq[-1].{k}2 int 1 run scoreboard players get #m bt_pt',
                              'scoreboard players add #m bt_pt 1',
                              f'data modify storage {ST} cq append from storage {ST} cb', f'execute store result storage {ST} cq[-1].{k}1 int 1 run scoreboard players get #m bt_pt'])
-w('cqc.mcfunction', ['$clone from ' + NS + ':undo$(s) $(x1) $(y1) $(z1) $(x2) $(y2) $(z2) to minecraft:overworld $(x1) $(y1) $(z1) strict'])
+w('cqc.mcfunction', ['$clone from $(src) $(x1) $(y1) $(z1) $(x2) $(y2) $(z2) to $(dst) $(x1) $(y1) $(z1) strict'])
 # ---------------------------------------------------------------- 묶음(채팅 예비)
 for ci, c in enumerate(CATL):
     items = CAT_OF[c]
@@ -910,6 +956,7 @@ CTRL = [{'text': '\n'}, btn('앞 1', 11, 'aqua', '건물을 앞(건물 쪽)으�
 FACE = [(0, 'y_rotation=135..180'), (0, 'y_rotation=-180..-135'), (1, 'y_rotation=-135..-45'), (2, 'y_rotation=-45..45'), (3, 'y_rotation=45..135')]
 def dust(c, s): return f'minecraft:dust{{color:[{c}],scale:{s}}}'
 WHITE, GREEN, BLUE, FAINT = dust('1.0,1.0,1.0', 1.3), dust('0.1,1.0,0.2', 2.0), dust('0.3,0.8,1.0', 1.2), dust('0.75,0.85,0.95', 0.8)
+DOOR = dust('0.35,1.0,0.35', 2.4)
 def edge_pts(a, b, step):
     n_ = max(1, int(math.ceil(abs(b - a) / step)))
     return [a + (b - a) * i / n_ for i in range(n_ + 1)]
@@ -946,11 +993,11 @@ for mi, m in enumerate(MAN):
         mm = gi == 1
         sx = -1 if mm else 1
         # 유령 소환(기준 칸 가운데 기준 국소 좌표; 돌림은 개체 방향(yaw)으로)
-        e = 0.02; s_ = m['gs']
+        s_ = m['gs']; e = 0.02 if s_ > 1 else 0.005
         if gi == 0:
             gl = []
-            for (b, lx, ly, lz, bur) in m['gcells']:
-                gl.append(f'$function {NS}:g/s{s_}b{int(bur)}$(gm) {{b:"{b}",x:{fmt(lx - 0.5 + e)},n:{fmt(-(lx + s_ - 1) - 0.5 + e)},y:{fmt(ly + e)},z:{fmt(lz - 0.5 + e)}}}')
+            for (st, stm, lx, ly, lz, kd) in m['gcells']:
+                gl.append(f'$function {NS}:g/s{s_}b{kd}$(gm) {{s:{st},t:{stm},x:{fmt(lx - 0.5 + e)},n:{fmt(-(lx + s_ - 1) - 0.5 + e)},y:{fmt(ly + e)},z:{fmt(lz - 0.5 + e)}}}')
             vr = max(0.6, min(4.0, max(W, L, H) / 64 * 1.5))
             gl.append(f'execute as @e[type=minecraft:block_display,tag=bt_gnew] run data merge entity @s {{view_range:{fmt(vr)}f}}')
             w(f'gh/{n}.mcfunction', gl or ['$say $(n)'])
@@ -969,6 +1016,12 @@ for mi, m in enumerate(MAN):
         for (px, pz) in ring(x1 - EXT, x2 + EXT, z1 - EXT, z2 + EXT, max(2.0, st_ * 2)): pv.append((FAINT, px, 0.15, pz))
         for k in range(1, 5): pv.append((GREEN, 0, 0.4, k))
         for d_ in (0.5, 1.0): pv += [(GREEN, -d_, 0.4, 4 - d_), (GREEN, d_, 0.4, 4 - d_)]
+        for (dlx, dly, dlz, ddx, ddz) in m['gdoors']:          # 입구: 문마다 바깥으로 연두 화살표 + 문 위 표시
+            if mm: dlx, ddx = -dlx, -ddx
+            for k in (1.0, 1.7, 2.4, 3.1): pv.append((DOOR, dlx + ddx * k, dly + 0.6, dlz + ddz * k))
+            hx, hz = dlx + ddx * 3.1, dlz + ddz * 3.1
+            for d_ in (0.5, 0.9): pv += [(DOOR, hx - ddx * d_ + ddz * d_, dly + 0.6, hz - ddz * d_ + ddx * d_), (DOOR, hx - ddx * d_ - ddz * d_, dly + 0.6, hz - ddz * d_ - ddx * d_)]
+            pv.append((DOOR, dlx, dly + 2.6, dlz))
         w(f'pv/{n}_{gm}.mcfunction', [f'particle {c} ^{fmt(px)} ^{fmt(y)} ^{fmt(pz)} 0 0 0 0 1 force' for c, px, y, pz in pv])
         # 땅 높이 표본
         hl = []
@@ -1039,6 +1092,7 @@ for mi, m in enumerate(MAN):
                 wl.append(f'execute at {BUSYA} unless loaded ~{qx} ~ ~{qz} run return 0')
                 wl.append(f'$execute at {BUSYA} in {UD} unless loaded ~{qx} ~ ~{qz} run return 0')
         w(f'wl/{n}_r{r}.mcfunction', wl + ['return 1'])
+        w(f'wlt/{n}_r{r}.mcfunction', [f'execute at {BUSYA} in {NS}:utmp unless loaded ~{qx} ~ ~{qz} run return 0' for qx in pxs for qz in pzs] + ['return 1'])
         w(f'finm/{n}_r{r}.mcfunction', [f'$execute at {BUSYA} in {UD} run forceload remove ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl])
         for gi, gm in enumerate(GMS):
             mm = gi == 1
@@ -1099,17 +1153,22 @@ for mi, m in enumerate(MAN):
         usteps = [boxes[i:i + 4] for i in range(0, len(boxes), 4)]
         w(f'und/{n}_r{r}.mcfunction', [f'execute at {UNDA} run forceload add ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl] +
           [f'$execute at {UNDA} in {UD} run forceload add ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl] +
+          [f'execute at {UNDA} in {NS}:utmp run forceload add ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl] +
           [f'function {NS}:grup', 'tellraw @a ' + J([{'text': '되돌리기 시작: ', 'color': 'light_purple'}, {'nbt': 'ucur.label', 'storage': ST, 'color': 'yellow'}]),
            f'schedule function {NS}:uw/{n}_r{r} 20t replace'])
         w(f'uw/{n}_r{r}.mcfunction', [f'execute store result score #ok bt_pt run function {NS}:wl/{n}_r{r} with storage {ST} ucur',
                                       'execute if score #ok bt_pt matches 0 run title @a actionbar ' + J({'text': '되돌리기 준비: 그 자리 땅을 불러오는 중…', 'color': 'gray'}),
                                       f'execute if score #ok bt_pt matches 0 run return run schedule function {NS}:uw/{n}_r{r} 10t replace',
-                                      f'schedule function {NS}:uq/{n}_r{r}_0 1t replace'])
+                                      f'execute store result score #ok bt_pt run function {NS}:wlt/{n}_r{r}',
+                                      f'execute if score #ok bt_pt matches 0 run return run schedule function {NS}:uw/{n}_r{r} 10t replace',
+                                      f'function {NS}:uprep', f'schedule function {NS}:uq/{n}_r{r}_0 1t replace'])
         for k_, bs in enumerate(usteps):
             nxt = f'schedule function {NS}:uq/{n}_r{r}_{k_ + 1} 3t replace' if k_ + 1 < len(usteps) else f'schedule function {NS}:ufin/{n}_r{r} 5t replace'
             w(f'uq/{n}_r{r}_{k_}.mcfunction', [f'function {NS}:uqm/{n}_r{r}_{k_} with storage {ST} ucur', 'title @a actionbar ' + J({'text': f"되돌리는 중 {int(round(100 * (k_ + 1) / len(usteps)))}%", 'color': 'light_purple'}), nxt])
             w(f'uqm/{n}_r{r}_{k_}.mcfunction', [clo(UD, 'minecraft:overworld', UNDA, bx) for bx in bs])
-        w(f'ufin/{n}_r{r}.mcfunction', [f'execute at {UNDA} run forceload remove ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl] +
+        w(f'ufin/{n}_r{r}.mcfunction', [f'function {NS}:ukback', f'execute if data storage {ST} ufix[0] run return run function {NS}:ufixstart', f'function {NS}:ufz/{n}_r{r}'])
+        w(f'ufz/{n}_r{r}.mcfunction', [f'execute at {UNDA} run forceload remove ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl] +
+          [f'execute at {UNDA} in {NS}:utmp run forceload remove ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl] +
           [f'function {NS}:ufinm/{n}_r{r} with storage {ST} ucur', 'kill @e[type=minecraft:marker,tag=bt_undo]', f'function {NS}:grdown', f'function {NS}:ufindel with storage {ST} ucur',
            'scoreboard players set #ovp bt_pt 0',
            'tellraw @a ' + J([{'text': '되돌리기 끝: ', 'color': 'light_purple', 'bold': True}, {'nbt': 'ucur.label', 'storage': ST, 'color': 'yellow'},
@@ -1122,13 +1181,78 @@ w('grup.mcfunction', [f'execute unless data storage {ST} gr.v store result stora
                       'gamerule max_block_modifications 20000000', 'gamerule random_tick_speed 0'])
 w('grdown.mcfunction', [f'execute if data storage {ST} gr.v if data storage {ST} gr.t run function {NS}:grdownm with storage {ST} gr', f'data remove storage {ST} gr'])
 w('grdownm.mcfunction', ['$gamerule max_block_modifications $(v)', '$gamerule random_tick_speed $(t)'])
+
+# ---------------------------------------------------------------- 순서 상관없는 되돌리기(11/25 사용자)
+# 되돌릴 기록 i 뒤에 놓은 기록 j들: ① j 상자 ∩ i 보관 범위 → 임시 차원(utmp)에 옮겨 두고 i 범위를 되돌린 뒤 다시 가져옴(j 건물 그대로)
+#                                  ② j 보관 범위 ∩ i 보관 범위 → i 보관본(설치 전)을 j 보관본에 덮어씀(나중에 j를 되돌려도 i 건물이 되살아나지 않게)
+B6 = ('x1', 'y1', 'z1', 'x2', 'y2', 'z2')
+w('isu.mcfunction', ['execute unless score #ux1 bt_pt <= #ox2 bt_pt run return 0', 'execute unless score #ox1 bt_pt <= #ux2 bt_pt run return 0',
+                     'execute unless score #uz1 bt_pt <= #oz2 bt_pt run return 0', 'execute unless score #oz1 bt_pt <= #uz2 bt_pt run return 0',
+                     'execute unless score #uy1 bt_pt <= #oy2 bt_pt run return 0', 'execute unless score #oy1 bt_pt <= #uy2 bt_pt run return 0'] +
+  [f'scoreboard players operation #o{k}1 bt_pt > #u{k}1 bt_pt' for k in 'xyz'] + [f'scoreboard players operation #o{k}2 bt_pt < #u{k}2 bt_pt' for k in 'xyz'] +
+  [f'data modify storage {ST} cb set value {{}}'] + [f'execute store result storage {ST} cb.{k} int 1 run scoreboard players get #o{k} bt_pt' for k in B6] + ['return 1'])
+w('uprep.mcfunction', [f'execute store result score #u{k} bt_pt run data get storage {ST} ucur.ex.{k}' for k in B6] +
+  [f'data modify storage {ST} ukeep set value []', f'data modify storage {ST} ukeepb set value []', f'data modify storage {ST} ufix set value []',
+   f'function {NS}:uprepm with storage {ST} ucur', f'data remove storage {ST} it', f'data modify storage {ST} it set from storage {ST} log',
+   f'execute store result score #j bt_pt run data get storage {ST} ucur.idx', f'function {NS}:uprsk',
+   f'data modify storage {ST} cq set from storage {ST} ukeep', f'function {NS}:cql'])
+w('uprepm.mcfunction', ['$data modify storage ' + ST + ' usrc set value "' + NS + ':undo$(slot)"'])
+w('uprsk.mcfunction', [f'execute if score #j bt_pt matches ..-1 run return run function {NS}:uprl', f'data remove storage {ST} it[0]', 'scoreboard players remove #j bt_pt 1', f'function {NS}:uprsk'])
+w('uprl.mcfunction', [f'execute unless data storage {ST} it[0] run return 0', f'execute if data storage {ST} it[0].box run function {NS}:uprb',
+                      f'execute if data storage {ST} it[0].ex if data storage {ST} it[0].slot run function {NS}:uprx', f'data remove storage {ST} it[0]', f'function {NS}:uprl'])
+w('uprb.mcfunction', [f'execute store result score #o{k} bt_pt run data get storage {ST} it[0].box.{k}' for k in B6] +
+  [f'execute unless function {NS}:isu run return 0',
+   f'data modify storage {ST} cb.src set value "minecraft:overworld"', f'data modify storage {ST} cb.dst set value "{NS}:utmp"', f'data modify storage {ST} ukeep append from storage {ST} cb',
+   f'data modify storage {ST} cb.src set value "{NS}:utmp"', f'data modify storage {ST} cb.dst set value "minecraft:overworld"', f'data modify storage {ST} ukeepb append from storage {ST} cb'])
+w('uprx.mcfunction', [f'execute store result score #o{k} bt_pt run data get storage {ST} it[0].ex.{k}' for k in B6] +
+  [f'execute unless function {NS}:isu run return 0', f'data modify storage {ST} cb.src set from storage {ST} usrc',
+   f'function {NS}:uprxd with storage {ST} it[0]', f'data modify storage {ST} ufix append from storage {ST} cb'])
+w('uprxd.mcfunction', ['$data modify storage ' + ST + ' cb.dst set value "' + NS + ':undo$(slot)"'])
+w('ukback.mcfunction', [f'data modify storage {ST} cq set from storage {ST} ukeepb', f'function {NS}:cql'])
+# ② 고칠 보관본 자리를 강제 로드(240칸 단위로 나눠) → 다 불러와지면 복사 → 로드 풀고 마무리
+w('ufixstart.mcfunction', [f'data modify storage {ST} fq set from storage {ST} ufix', f'data modify storage {ST} flist set value []', f'function {NS}:fql',
+                           f'data modify storage {ST} fl2 set from storage {ST} flist', f'function {NS}:fladd', f'schedule function {NS}:ufw 10t replace'])
+w('fql.mcfunction', [f'execute unless data storage {ST} fq[0] run return 0', f'data modify storage {ST} fb set from storage {ST} fq[0]', f'data remove storage {ST} fq[0]',
+                     f'function {NS}:fqb', f'function {NS}:fql'])
+w('fqb.mcfunction', [f'execute store result score #c{k} bt_pt run data get storage {ST} fb.{k}' for k in ('x1', 'z1', 'x2', 'z2')] +
+  ['scoreboard players operation #dx bt_pt = #cx2 bt_pt', 'scoreboard players operation #dx bt_pt -= #cx1 bt_pt',
+   'scoreboard players operation #dz bt_pt = #cz2 bt_pt', 'scoreboard players operation #dz bt_pt -= #cz1 bt_pt',
+   f'execute if score #dx bt_pt matches 240.. run return run function {NS}:fqsx', f'execute if score #dz bt_pt matches 240.. run return run function {NS}:fqsz',
+   f'data modify storage {ST} flist append from storage {ST} fb'])
+for k in 'xz':
+    w(f'fqs{k}.mcfunction', [f'scoreboard players operation #m bt_pt = #d{k} bt_pt', 'scoreboard players operation #m bt_pt /= #2 bt_pt', f'scoreboard players operation #m bt_pt += #c{k}1 bt_pt',
+                             f'data modify storage {ST} fq append from storage {ST} fb', f'execute store result storage {ST} fq[-1].{k}2 int 1 run scoreboard players get #m bt_pt',
+                             'scoreboard players add #m bt_pt 1',
+                             f'data modify storage {ST} fq append from storage {ST} fb', f'execute store result storage {ST} fq[-1].{k}1 int 1 run scoreboard players get #m bt_pt'])
+w('fladd.mcfunction', [f'execute unless data storage {ST} fl2[0] run return 0', f'function {NS}:fladdm with storage {ST} fl2[0]', f'data remove storage {ST} fl2[0]', f'function {NS}:fladd'])
+w('fladdm.mcfunction', ['$execute in $(dst) run forceload add $(x1) $(z1) $(x2) $(z2)'])
+w('flrem.mcfunction', [f'execute unless data storage {ST} fl2[0] run return 0', f'function {NS}:flremm with storage {ST} fl2[0]', f'data remove storage {ST} fl2[0]', f'function {NS}:flrem'])
+w('flremm.mcfunction', ['$execute in $(dst) run forceload remove $(x1) $(z1) $(x2) $(z2)'])
+w('ufw.mcfunction', ['scoreboard players set #nl bt_pt 0', f'data modify storage {ST} fl2 set from storage {ST} flist', f'function {NS}:ckl',
+                     'execute if score #nl bt_pt matches 1 run title @a actionbar ' + J({'text': '되돌리기 마무리: 뒤에 놓은 건물 보관본 불러오는 중…', 'color': 'gray'}),
+                     f'execute if score #nl bt_pt matches 1 run return run schedule function {NS}:ufw 10t replace',
+                     f'data modify storage {ST} cq set from storage {ST} ufix', f'function {NS}:cql',
+                     f'data modify storage {ST} fl2 set from storage {ST} flist', f'function {NS}:flrem', f'function {NS}:ufzm with storage {ST} ucur'])
+w('ufzm.mcfunction', ['$function ' + NS + ':ufz/$(n)_r$(r)'])
+# 청크 불러옴 검사: 상자마다 16칸 간격 + 끝점
+w('ckl.mcfunction', [f'execute unless data storage {ST} fl2[0] run return 0', f'data modify storage {ST} ck set from storage {ST} fl2[0]',
+                     f'execute store result score #cx bt_pt run data get storage {ST} ck.x1', f'execute store result score #ex bt_pt run data get storage {ST} ck.x2', f'function {NS}:ckx',
+                     f'data remove storage {ST} fl2[0]', f'function {NS}:ckl'])
+w('ckx.mcfunction', ['execute if score #cx bt_pt > #ex bt_pt run scoreboard players operation #cx bt_pt = #ex bt_pt',
+                     f'execute store result storage {ST} ck.x int 1 run scoreboard players get #cx bt_pt',
+                     f'execute store result score #cz bt_pt run data get storage {ST} ck.z1', f'execute store result score #ez bt_pt run data get storage {ST} ck.z2', f'function {NS}:ckz',
+                     f'execute if score #cx bt_pt = #ex bt_pt run return 0', 'scoreboard players add #cx bt_pt 16', f'function {NS}:ckx'])
+w('ckz.mcfunction', ['execute if score #cz bt_pt > #ez bt_pt run scoreboard players operation #cz bt_pt = #ez bt_pt',
+                     f'execute store result storage {ST} ck.z int 1 run scoreboard players get #cz bt_pt', f'function {NS}:ckm with storage {ST} ck',
+                     f'execute if score #cz bt_pt = #ez bt_pt run return 0', 'scoreboard players add #cz bt_pt 16', f'function {NS}:ckz'])
+w('ckm.mcfunction', ['$execute in $(dst) unless loaded $(x) 0 $(z) run scoreboard players set #nl bt_pt 1'])
 w('ufindel.mcfunction', ['$data remove storage ' + ST + ' log[$(idx)]'])
 # 보관용 차원 5개(빈 공간, 높이는 오버월드와 같음)
-for k in range(5):
+for k in list(range(NSLOT)) + ['tmp']:
     dd = OUT / 'data' / NS / 'dimension'; dd.mkdir(parents=True, exist_ok=True)
     json.dump({'type': 'minecraft:overworld', 'generator': {'type': 'minecraft:flat', 'settings': {'biome': 'minecraft:the_void', 'layers': [], 'lakes': False, 'features': False, 'structure_overrides': []}}},
-              open(dd / f'undo{k}.json', 'w'))
-json.dump([{k: v for k, v in m.items() if k not in ('gcells', 'CL', 'hs')} | {'ghost': len(m['gcells'])} for m in MAN],
+              open(dd / (f'undo{k}.json' if k != 'tmp' else 'utmp.json'), 'w'))
+json.dump([{k: v for k, v in m.items() if k not in ('gcells', 'CL', 'hs', 'gdoors')} | {'ghost': len(m['gcells']), 'doors': len(m['gdoors'])} for m in MAN],
           open(OUT.parent / '목록.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=int)
 json.dump([{'stem': m['stem'], 'g': m['g'], 'old': m['old'], 'new': m['label']} for m in MAN] + [{'stem': s, 'g': '', 'old': r_, 'new': '(메뉴에서 뺌)'} for s, r_ in DROP.items()],
           open(OUT.parent / '이름표.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
