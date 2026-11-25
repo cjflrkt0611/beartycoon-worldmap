@@ -14,7 +14,7 @@ foreach ($d in "큐","로그","완료") { New-Item -ItemType Directory -Force "$
 $OutputEncoding = New-Object System.Text.UTF8Encoding $false
 [Console]::OutputEncoding = $OutputEncoding
 # Max 계정 설정 폴더 사용 + 링크 점검
-$env:CLAUDE_CONFIG_DIR = Join-Path $HOME ".claude-max"
+. "$ws\Max계정\공통.ps1"   # CLAUDE_CONFIG_DIR, 장기 토큰(있으면), Get-MaxLoginState
 & powershell -NoProfile -ExecutionPolicy Bypass -File "$ws\Max계정\설치_링크.ps1" | Where-Object { $_ -match "^만듦|^건너뜀" }
 # 이 PC의 CLI 셸은 PowerShell이므로 PowerShell(...) 규칙이 실제로 적용된다. Bash(...)는 Git Bash 환경 대비용.
 # 파일 복사·삭제 cmdlet(Copy-Item/Remove-Item)은 넣지 않는다: 읽기 전용 원본도 -Force로 덮어쓸 수 있기 때문. 복사는 파이썬으로 한다.
@@ -28,7 +28,7 @@ function Test-Python {
   & python -c "import numpy, PIL" 2>$null
   return ($LASTEXITCODE -eq 0)
 }
-function Test-Login { return (Test-Path (Join-Path $env:CLAUDE_CONFIG_DIR ".credentials.json")) }
+function Test-Login { return (Get-MaxLoginState).ok }
 # 로그에서 세션 ID를 찾아 로그\<id>.session 에 남긴다
 function Save-Session($log, $id) {
   if (-not (Test-Path $log)) { return }
@@ -60,14 +60,14 @@ function Get-LastSession {
   $f = Get-ChildItem "$ws\로그" -Filter "*.session" -File | Sort-Object LastWriteTime | Select-Object -Last 1
   if ($f) { return (Get-Content $f.FullName -Raw).Trim() } else { return $null }
 }
-"자동 실행기 시작 $(Get-Date)  (큐: $ws\큐, 계정 폴더: $env:CLAUDE_CONFIG_DIR, 모델: opus)"
+"자동 실행기 시작 $(Get-Date)  (큐: $ws\큐, 계정 폴더: $env:CLAUDE_CONFIG_DIR, 모델: opus, $((Get-MaxLoginState).text))"
 while ($true) {
-  "대기 중 $(Get-Date -Format 'HH:mm:ss')" | Set-Content "$ws\로그\_상태.txt" -Encoding UTF8
+  "대기 중 $(Get-Date -Format 'HH:mm:ss') · Max $((Get-MaxLoginState).text)" | Set-Content "$ws\로그\_상태.txt" -Encoding UTF8
   $job = Get-ChildItem "$ws\큐" -File -Filter "*__*.txt" | Sort-Object Name | Select-Object -First 1
   if (-not $job) { Start-Sleep -Seconds 10; continue }
   $id, $kind = $job.BaseName -split "__", 2
   if ($kind -like "cli*" -and -not (Test-Login)) {
-    "로그인 필요: Max계정\claude-max.ps1 을 열고 /login $(Get-Date -Format 'HH:mm:ss')" | Set-Content "$ws\로그\_상태.txt" -Encoding UTF8
+    "로그인 필요: $((Get-MaxLoginState).text) $(Get-Date -Format 'HH:mm:ss')" | Set-Content "$ws\로그\_상태.txt" -Encoding UTF8
     Start-Sleep -Seconds 60; continue
   }
   $log = "$ws\로그\$id.log"
