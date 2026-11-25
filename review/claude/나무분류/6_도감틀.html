@@ -1,0 +1,208 @@
+<title>베어타이쿤 나무 도감</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* 레이아웃: 위 = 쓰는 법 + 두 보기(전체 도감 / 지역별 추천), 가운데 = 카드 격자, 아래 고정 = 고른 번호 바구니 */
+:root{
+  --bg:#f1f3ec; --panel:#fbfcf8; --fg:#1f2a22; --muted:#5d6b60; --line:#d5dccf;
+  --moss:#3d6e45; --moss-soft:#dfe9dc; --bark:#7a5a3c; --warn:#9a5b1d; --warn-soft:#f3e6d4;
+  --display:"Gowun Batang", "Noto Serif KR", serif;
+  --body:"IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141a16; --panel:#1b231d; --fg:#e3eae1; --muted:#9aa89c; --line:#2f3b32;
+  --moss:#86c08f; --moss-soft:#263a2a; --bark:#c9a27c; --warn:#e3a868; --warn-soft:#3a2c1c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141a16; --panel:#1b231d; --fg:#e3eae1; --muted:#9aa89c; --line:#2f3b32;
+  --moss:#86c08f; --moss-soft:#263a2a; --bark:#c9a27c; --warn:#e3a868; --warn-soft:#3a2c1c; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.55;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:20px 120px}
+.wrap{max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+h1{font-family:var(--display);font-size:clamp(26px,4vw,36px);margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-family:var(--display);font-size:22px;margin:0}
+.lede{color:var(--muted);max-width:68ch;margin:6px 0 0}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.how div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:14px;min-width:0}
+.how b{color:var(--moss)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--panel);color:var(--fg);padding:8px 14px;border-radius:999px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--moss);color:var(--panel);border-color:var(--moss)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:8px;display:flex;flex-direction:column;gap:8px;border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.row .lab{font-size:12px;color:var(--muted);letter-spacing:.06em;min-width:3.5em}
+.chip{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--panel);color:var(--fg);padding:4px 10px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--moss-soft);border-color:var(--moss);color:var(--moss);font-weight:600}
+.chip.off{color:var(--warn);border-style:dashed}
+input[type=search]{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg);width:min(260px,100%)}
+.count{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;position:relative;min-width:0}
+.card:focus-visible,.tab:focus-visible,.chip:focus-visible,button:focus-visible{outline:2px solid var(--moss);outline-offset:2px}
+.card.sel{border-color:var(--moss);box-shadow:0 0 0 2px var(--moss)}
+.card img{width:100%;aspect-ratio:300/204;object-fit:cover;display:block;background:#dfe6da}
+.card .b{padding:8px 10px 10px;display:flex;flex-direction:column;gap:2px}
+.card .no{font-family:var(--mono);font-size:17px;font-weight:500}
+.card .m{font-size:12.5px;color:var(--muted)}
+.card .tag{position:absolute;top:6px;left:6px;font-size:11px;padding:2px 7px;border-radius:999px;background:var(--warn-soft);color:var(--warn);font-weight:600}
+.card .chk{position:absolute;top:6px;right:6px;width:22px;height:22px;border-radius:50%;background:var(--moss);color:var(--panel);display:none;align-items:center;justify-content:center;font-size:13px;font-weight:700}
+.card.sel .chk{display:flex}
+.region{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.region header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.region .bio{font-family:var(--mono);font-size:12.5px;color:var(--bark)}
+.region p{margin:0;color:var(--muted);font-size:14px}
+.grp{display:flex;flex-direction:column;gap:6px}
+.grp .gl{font-size:13px;font-weight:600}
+.thumbs{display:flex;gap:6px;flex-wrap:wrap}
+.th{border:1px solid var(--line);border-radius:6px;overflow:hidden;width:92px;background:var(--bg);cursor:pointer;padding:0;font:inherit;color:var(--fg)}
+.th img{width:100%;aspect-ratio:300/204;object-fit:cover;display:block}
+.th span{display:block;font-family:var(--mono);font-size:12px;padding:1px 0 3px;text-align:center}
+.th.sel{border-color:var(--moss);box-shadow:0 0 0 2px var(--moss)}
+.btn{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--moss);color:var(--moss);background:transparent;padding:5px 12px;border-radius:8px;cursor:pointer}
+.btn.solid{background:var(--moss);color:var(--panel)}
+.tray{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--panel);border-top:1px solid var(--line);
+  padding:10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px, env(safe-area-inset-left, 0px))}
+.tray .in{max-width:1200px;margin:0 auto;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tray input[type=text]{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);width:min(220px,100%)}
+.tray .out{font-family:var(--mono);font-size:13px;flex:1 1 260px;min-width:0;overflow-wrap:anywhere;color:var(--fg)}
+.note{font-size:13px;color:var(--muted)}
+dialog{border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--fg);padding:0;max-width:min(560px,92vw)}
+dialog img{width:100%;display:block}
+dialog .dd{padding:12px 16px;display:flex;flex-direction:column;gap:6px}
+dialog dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:0;font-size:14px}
+dialog dt{color:var(--muted)}
+dialog code{font-family:var(--mono);font-size:13px;background:var(--bg);padding:2px 6px;border-radius:4px}
+@media (prefers-reduced-motion:no-preference){.card{transition:box-shadow .12s,border-color .12s}}
+</style>
+
+<div class="wrap">
+  <div>
+    <h1>베어타이쿤 나무 도감</h1>
+    <p class="lede">나무 디자인 세계에 있는 370그루를 표지판 번호(t001–t370) 그대로 모았습니다. 지역마다 쓸 나무를 번호로 골라 주시면 그대로 심습니다.</p>
+  </div>
+  <div class="how">
+    <div><b>고르기</b> 카드를 누르면 바구니에 담깁니다. 한 번 더 누르면 빠집니다.</div>
+    <div><b>지정하기</b> 아래 바구니에 지역 이름을 적고 [복사]를 눌러 대화창에 붙여 주세요. 예: <span style="font-family:var(--mono)">엘프마을: t163, t317</span></div>
+    <div><b>자세히</b> 카드를 길게 보려면 번호 옆 ⓘ. 높이·수관 폭·줄기와 디자인 세계로 가는 /tp 명령이 나옵니다.</div>
+    <div><b>자작 계열</b> 쓰지 않기로 해서(11/25) 처음엔 숨겨 두었습니다. 줄기만 자작인 나무는 심을 때 잎에 맞는 줄기로 바꿉니다.</div>
+  </div>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" id="tab-all" aria-selected="true">전체 도감</button>
+    <button class="tab" role="tab" id="tab-rec" aria-selected="false">지역별 추천</button>
+  </div>
+
+  <section id="view-all">
+    <div class="bar">
+      <div class="row"><span class="lab">계열</span><span id="f-fam" class="row"></span></div>
+      <div class="row"><span class="lab">크기</span><span id="f-size" class="row"></span></div>
+      <div class="row"><span class="lab">모양</span><span id="f-shape" class="row"></span></div>
+      <div class="row"><input type="search" id="q" placeholder="번호 찾기 (예: t071, 163)" aria-label="번호 찾기">
+        <button class="chip" id="only-sel" aria-pressed="false">고른 것만</button>
+        <button class="chip" id="clear-f">거르기 풀기</button>
+        <span class="count" id="count"></span></div>
+    </div>
+    <div class="grid" id="grid" style="margin-top:12px"></div>
+  </section>
+
+  <section id="view-rec" hidden>
+    <p class="note" style="margin:0 0 12px">설정집 지역 모티브와 05-0 바이옴 배정을 보고 고른 제안입니다. 마음에 드는 번호만 눌러 바구니에 담거나, [이 지역 도감에서 보기]로 크게 보세요. 자작 계열은 넣지 않았습니다.</p>
+    <div id="rec" style="display:flex;flex-direction:column;gap:12px"></div>
+  </section>
+</div>
+
+<div class="tray" aria-label="고른 번호">
+  <div class="in">
+    <label for="region" class="note">지역</label>
+    <input type="text" id="region" placeholder="예: 로비마을 고원">
+    <span class="out" id="out">카드를 눌러 번호를 담으세요</span>
+    <button class="btn solid" id="copy">복사</button>
+    <button class="btn" id="empty">비우기</button>
+  </div>
+</div>
+
+<dialog id="dlg"><img id="d-img" alt=""><div class="dd"><div style="display:flex;justify-content:space-between;align-items:baseline"><strong id="d-no" style="font-family:var(--mono);font-size:20px"></strong><button class="btn" id="d-close">닫기</button></div><dl id="d-dl"></dl></div></dialog>
+
+<script>
+/*DATA*/
+const BIRCH='자작 잎 나무';
+const FAMS=['참나무 잎 나무','침엽수(가문비 잎)','짙은참나무·아카시아 잎 나무','정글 잎 나무','분홍 꽃나무','색 블록 나무(단풍·열매 등)','고사목·가지 나무',BIRCH];
+const SIZES=['소','중','대','거대','초대형'];
+const SIZEH={소:'6–8',중:'9–15',대:'16–25',거대:'26–40',초대형:'41–98'};
+const SHAPES=[...new Set(TREES.map(t=>t.m))];
+const st={fam:new Set(FAMS.filter(f=>f!==BIRCH)),size:new Set(),shape:new Set(),q:'',only:false,ids:null};
+let sel=[];
+try{sel=JSON.parse(localStorage.getItem('bt-tree-sel')||'[]')}catch(e){sel=[]}
+const save=()=>{try{localStorage.setItem('bt-tree-sel',JSON.stringify(sel))}catch(e){}};
+const img=id=>'cards/'+id+'.png';
+const $=s=>document.querySelector(s);
+function chips(el,list,set,label){
+  el.innerHTML='';
+  list.forEach(v=>{const b=document.createElement('button');b.className='chip'+(v===BIRCH?' off':'');b.textContent=label?label(v):v;
+    b.setAttribute('aria-pressed',set.has(v));b.onclick=()=>{set.has(v)?set.delete(v):set.add(v);b.setAttribute('aria-pressed',set.has(v));st.ids=null;render()};el.appendChild(b)});
+}
+const n=f=>TREES.filter(t=>t.f===f).length;
+chips($('#f-fam'),FAMS,st.fam,f=>(f===BIRCH?'자작 (쓰지 않음) ':'')+f.replace(' 나무','')+' '+n(f));
+chips($('#f-size'),SIZES,st.size,s=>s+' '+SIZEH[s]);
+chips($('#f-shape'),SHAPES,st.shape);
+function match(t){
+  if(st.ids) return st.ids.includes(t.id);
+  if(!st.fam.has(t.f)) return false;
+  if(st.size.size&&!st.size.has(t.s)) return false;
+  if(st.shape.size&&!st.shape.has(t.m)) return false;
+  if(st.only&&!sel.includes(t.id)) return false;
+  if(st.q){const q=st.q.replace(/^t?0*/,'');if(!t.id.replace(/^t0*/,'').startsWith(q)) return false}
+  return true;
+}
+function card(t){
+  const c=document.createElement('div');c.className='card'+(sel.includes(t.id)?' sel':'');c.tabIndex=0;c.dataset.id=t.id;
+  const tag=t.f===BIRCH?'<span class="tag">자작 · 쓰지 않음</span>':(t.d?'<span class="tag">장식 블록</span>':'');
+  c.innerHTML=`${tag}<span class="chk">✓</span><img loading="lazy" src="${img(t.id)}" alt="${t.id} ${t.f}"><div class="b"><div style="display:flex;justify-content:space-between;align-items:baseline"><span class="no">${t.id}</span><button class="chip info" aria-label="${t.id} 자세히" style="padding:0 8px">ⓘ</button></div><span class="m">${t.f.replace(' 나무','')} · ${t.s} · ${t.m}</span><span class="m">높이 ${t.h} · 폭 ${t.w}${t.tr==='자작'?' · 줄기 자작→바꿈':''}</span></div>`;
+  c.onclick=e=>{if(e.target.closest('.info')){info(t);return}toggle(t.id)};
+  c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle(t.id)}};
+  return c;
+}
+function render(){
+  const g=$('#grid');g.innerHTML='';const list=TREES.filter(match);
+  list.forEach(t=>g.appendChild(card(t)));
+  $('#count').textContent=(st.ids?'추천 번호 ':'')+list.length+'그루';
+  document.querySelectorAll('.th').forEach(b=>b.classList.toggle('sel',sel.includes(b.dataset.id)));
+  tray();
+}
+function toggle(id){const i=sel.indexOf(id);i<0?sel.push(id):sel.splice(i,1);save();
+  document.querySelectorAll(`[data-id="${id}"]`).forEach(e=>e.classList.toggle('sel',sel.includes(id)));tray();
+  if(st.only) render();}
+function tray(){const r=$('#region').value.trim();
+  $('#out').textContent=sel.length?(r?r+': ':'')+[...sel].sort().join(', '):'카드를 눌러 번호를 담으세요';}
+$('#region').oninput=tray;
+$('#copy').onclick=async()=>{const txt=$('#out').textContent;if(!sel.length)return;
+  try{await navigator.clipboard.writeText(txt);$('#copy').textContent='복사됨'}catch(e){const r=document.createRange();r.selectNodeContents($('#out'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('#copy').textContent='선택됨 · Ctrl+C'}
+  setTimeout(()=>$('#copy').textContent='복사',1600)};
+$('#empty').onclick=()=>{sel=[];save();render()};
+$('#q').oninput=e=>{st.q=e.target.value.trim();st.ids=null;render()};
+$('#only-sel').onclick=e=>{st.only=!st.only;e.target.setAttribute('aria-pressed',st.only);st.ids=null;render()};
+$('#clear-f').onclick=()=>{st.size.clear();st.shape.clear();st.q='';$('#q').value='';st.only=false;st.ids=null;$('#only-sel').setAttribute('aria-pressed',false);
+  st.fam=new Set(FAMS.filter(f=>f!==BIRCH));chips($('#f-fam'),FAMS,st.fam,f=>(f===BIRCH?'자작 (쓰지 않음) ':'')+f.replace(' 나무','')+' '+n(f));chips($('#f-size'),SIZES,st.size,s=>s+' '+SIZEH[s]);chips($('#f-shape'),SHAPES,st.shape);render()};
+function info(t){$('#d-img').src=img(t.id);$('#d-no').textContent=t.id;
+  const rows=[['계열',t.f],['크기',t.s+' (높이 '+SIZEH[t.s]+')'],['모양',t.m],['높이',t.h+'칸'],['수관 폭',t.w+'칸'],['줄기',t.tr+' · '+t.th],['잎',t.lv],['특수 블록',t.sp||'없음'],['장식',t.d||'없음'],['디자인 세계',`<code>${t.tp}</code>`]];
+  $('#d-dl').innerHTML=rows.map(([a,b])=>`<dt>${a}</dt><dd style="margin:0">${b}</dd>`).join('');$('#dlg').showModal()}
+$('#d-close').onclick=()=>$('#dlg').close();
+$('#dlg').onclick=e=>{if(e.target===$('#dlg'))$('#dlg').close()};
+function tab(which){const all=which==='all';$('#tab-all').setAttribute('aria-selected',all);$('#tab-rec').setAttribute('aria-selected',!all);
+  $('#view-all').hidden=!all;$('#view-rec').hidden=all;if(location.hash!=='#'+(all?'all':'rec'))history.replaceState(null,'','#'+(all?'all':'rec'))}
+$('#tab-all').onclick=()=>tab('all');$('#tab-rec').onclick=()=>tab('rec');
+window.addEventListener('hashchange',()=>tab(location.hash==='#rec'?'rec':'all'));
+const rec=$('#rec');
+REC.forEach(r=>{const s=document.createElement('article');s.className='region';
+  const ids=[...new Set(r.groups.flatMap(g=>g[1]))];
+  s.innerHTML=`<header><h2>${r.name}</h2><span class="bio">${r.biome}</span></header><p>${r.motif}</p>`+
+   r.groups.map(([g,l])=>`<div class="grp"><span class="gl">${g} <span class="note">${l.length}</span></span><div class="thumbs">${l.map(id=>`<button class="th" data-id="${id}" aria-label="${id} 담기"><img loading="lazy" src="${img(id)}" alt=""><span>${id}</span></button>`).join('')}</div></div>`).join('')+
+   `<div class="row"><button class="btn see">이 지역 도감에서 보기 (${ids.length})</button><button class="btn take">이 지역 추천 전부 담기</button></div>`;
+  s.querySelectorAll('.th').forEach(b=>b.onclick=()=>toggle(b.dataset.id));
+  s.querySelector('.see').onclick=()=>{st.ids=ids;tab('all');render();scrollTo({top:0})};
+  s.querySelector('.take').onclick=()=>{ids.forEach(id=>{if(!sel.includes(id))sel.push(id)});$('#region').value=r.name;save();render()};
+  rec.appendChild(s)});
+tab(location.hash==='#rec'?'rec':'all');render();
+</script>
