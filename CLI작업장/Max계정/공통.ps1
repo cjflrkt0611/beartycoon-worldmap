@@ -6,8 +6,9 @@ $env:CLAUDE_CONFIG_DIR = $MaxDir
 $MaxTokenFile = Join-Path $MaxDir "oauth_token.dpapi"
 if (Test-Path $MaxTokenFile) {
   try {
-    $sec = Get-Content $MaxTokenFile -Raw | ConvertTo-SecureString
-    $env:CLAUDE_CODE_OAUTH_TOKEN = [Runtime.InteropServices.Marshal]::PtrToStringBSTR([Runtime.InteropServices.Marshal]::SecureStringToBSTR($sec))
+    # 파일 끝 줄바꿈은 떼고 풀며, 복사 때 섞인 공백·줄바꿈은 토큰에서 지운다
+    $sec = (Get-Content $MaxTokenFile -Raw).Trim() | ConvertTo-SecureString -ErrorAction Stop
+    $env:CLAUDE_CODE_OAUTH_TOKEN = ([Runtime.InteropServices.Marshal]::PtrToStringBSTR([Runtime.InteropServices.Marshal]::SecureStringToBSTR($sec))) -replace '\s', ''
   } catch { Write-Warning "장기 토큰을 풀지 못했습니다(다른 사용자·PC에서 만든 것일 수 있음). 저장된 로그인으로 진행합니다." }
 }
 

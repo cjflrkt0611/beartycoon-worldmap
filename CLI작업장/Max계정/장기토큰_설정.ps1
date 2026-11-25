@@ -15,9 +15,13 @@ Remove-Item Env:\CLAUDE_CODE_OAUTH_TOKEN -ErrorAction SilentlyContinue
 $sec = Read-Host "위에 나온 토큰을 붙여 넣고 Enter (화면에 안 보임)" -AsSecureString
 if ($sec.Length -lt 20) { throw "토큰이 너무 짧습니다. 다시 실행하세요." }
 $file = Join-Path $env:CLAUDE_CONFIG_DIR "oauth_token.dpapi"
-$sec | ConvertFrom-SecureString | Set-Content $file -Encoding ASCII
+$sec | ConvertFrom-SecureString | Set-Content $file -Encoding ASCII -NoNewline
 "저장함: $file"
-# 확인
+# 확인: 저장된 로그인(.credentials.json)을 쓰지 못하게 빈 폴더로 돌려 놓고, 토큰만으로 응답하는지 본다
 . "$PSScriptRoot\공통.ps1"
+if (-not $env:CLAUDE_CODE_OAUTH_TOKEN) { "토큰을 풀지 못했습니다. 다시 실행하세요."; return }
+$empty = Join-Path $env:TEMP "claude-max-토큰시험"; New-Item -ItemType Directory -Force $empty | Out-Null
+$env:CLAUDE_CONFIG_DIR = $empty
 $r = "OK 한 단어만 답해" | & claude -p --model opus --max-turns 1 2>&1 | Select-Object -Last 1
-"시험 응답: $r"
+Remove-Item $empty -Recurse -Force -Confirm:$false
+"토큰만으로 시험 응답: $r   (OK면 성공)"
