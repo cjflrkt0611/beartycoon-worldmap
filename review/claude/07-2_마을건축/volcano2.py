@@ -382,6 +382,12 @@ def v6_gate(seed=6):
         for y in (5, 10):
             b.set(x0 + 1, y, 12, st('ladder', facing='east', waterlogged=False))
         plaster_band(b, x0, 0, x1, 14, 0, 1)
+        # 11/25 사용자 "위층까지 올라갈 수 있게": 탑에 출입문이 없어 안 사다리에 못 닿던 것 → 남쪽 벽에 문 + 디딤 계단
+        dx_ = x0 + 3
+        b.set(dx_, 1, 14, st('spruce_door', facing='south', half='lower', hinge='left', open=False, powered=False))
+        b.set(dx_, 2, 14, st('spruce_door', facing='south', half='upper', hinge='left', open=False, powered=False))
+        b.set(dx_, 0, 15, stairs('cobbled_deepslate', 'north'))
+        b.set(dx_, 1, 13, None); b.set(dx_, 2, 13, None)
     # 가운데 통로 벽 + 아치(폭 7)
     fill(b, 11, 0, 2, 24, 11, 12, WALL)
     clear(b, 14, 0, 2, 21, 6, 12)

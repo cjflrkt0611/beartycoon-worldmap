@@ -64,9 +64,14 @@ def windmill3(seed=660):
     for yy in (7, 15, 22, 29, 36):
         for (x, z) in disk(cx, cz, R(yy) - 1):
             b.set(x, yy, z, 'spruce_planks')
+    # 사다리: 탑이 좁아져도 한 줄로 곧게(11/25 사용자 "위층까지 막힘 없이") — 가장 좁은 층 안쪽 줄에 세우고 뒤에 판자 기둥
+    lz = cz - R(42) + 2
     for y in range(0, 43):
-        b.set(cx, y, cz - R(y) + 2, st('ladder', facing='south', waterlogged=False))
-        b.set(cx, y, cz - R(y) + 1, 'spruce_planks')
+        b.set(cx, y, lz, st('ladder', facing='south', waterlogged=False))
+        if (cx, y, lz - 1) not in b.b or y >= 0:
+            b.set(cx, y, lz - 1, 'spruce_planks')
+        for yy in (y + 1, y + 2):
+            pass
     # 창: 밑단은 화살 창, 위는 덧문 창(2칸)
     for y in (4, 10):
         for (x, z) in ((cx + 12, cz), (cx - 12, cz), (cx, cz - 12)):

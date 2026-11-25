@@ -358,7 +358,13 @@ def role_rule(b, title=''):
             w_up = B.get((x + sx, y + 1, z + sz)) or w_
             if passable(w_up) or 'glass' in w_up or '_door' in w_up:
                 w_up = w_
+            keep_lo, keep_up = B[(x, y, z)], B.get((x, y + 1, z))
             B[(x, y, z)] = w_; B[(x, y + 1, z)] = w_up
+            r2 = PC.walk_reach(B)                                       # 11/25: 막으면 안쪽 방·위층으로 가는 길이 끊기는 문은 남김
+            if len(r2) < len(reach) - 2:
+                B[(x, y, z)] = keep_lo; B[(x, y + 1, z)] = keep_up
+            else:
+                reach = r2
         reach = PC.walk_reach(B)
         if len(reach) < n_before * 0.85:
             print('  입구 1개로 줄여 닿는 칸 줄어듦', getattr(b, 'name', ''), n_before, '→', len(reach))
@@ -587,4 +593,8 @@ def apply_rules(b, title='', key=''):
     r['광원 추가'] = light_rule(b, key)
     if not layout:
         r['통행 보수'] = passage_rule(b)
+    import climbcheck                                     # 11/25 사용자 "위층까지 막힘 없이 올라갈 수 있게"(시가지 배치 포함)
+    r['갇힌 사다리 문'] = climbcheck.open_pockets(b)
+    if len(b.b) <= 120000:
+        r['계단 꼭대기 비움'] = climbcheck.fix_stair_tops(b)
     return r
