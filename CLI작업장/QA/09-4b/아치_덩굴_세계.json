@@ -1,0 +1,78 @@
+[
+ {
+  "설계도": [
+   8,
+   20,
+   8
+  ],
+  "세계": [
+   3421,
+   199,
+   3414
+  ],
+  "세계블록": "vine[east=false,north=true,south=false,up=false,west=false]",
+  "붙을쪽칸": [
+   3420,
+   199,
+   3414
+  ],
+  "붙을쪽블록": "air"
+ },
+ {
+  "설계도": [
+   9,
+   20,
+   8
+  ],
+  "세계": [
+   3421,
+   199,
+   3413
+  ],
+  "세계블록": "vine[east=false,north=true,south=false,up=false,west=false]",
+  "붙을쪽칸": [
+   3420,
+   199,
+   3413
+  ],
+  "붙을쪽블록": "air"
+ },
+ {
+  "설계도": [
+   12,
+   20,
+   8
+  ],
+  "세계": [
+   3421,
+   199,
+   3410
+  ],
+  "세계블록": "vine[east=false,north=true,south=false,up=false,west=false]",
+  "붙을쪽칸": [
+   3420,
+   199,
+   3410
+  ],
+  "붙을쪽블록": "air"
+ },
+ {
+  "설계도": [
+   13,
+   20,
+   8
+  ],
+  "세계": [
+   3421,
+   199,
+   3409
+  ],
+  "세계블록": "vine[east=false,north=true,south=false,up=false,west=false]",
+  "붙을쪽칸": [
+   3420,
+   199,
+   3409
+  ],
+  "붙을쪽블록": "air"
+ }
+]

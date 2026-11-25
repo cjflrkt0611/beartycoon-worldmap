@@ -26,9 +26,30 @@ def box(e, k='box'): return {kk: io.gint(e[k][1], kk) for kk in ('x1', 'y1', 'z1
 targets = {13: 'bt_way2_w13_stone_circle', 19: 'bt_way2_w9_ruin_arch'}
 st = {}
 # 블록 상태 열쇠 → 전역 번호
+CW = {'north': 'east', 'east': 'south', 'south': 'west', 'west': 'north'}
+MIRX = {'east': 'west', 'west': 'east'}
+def turn_props(p, R, m):
+    """설치팩 변환 T(x,z,R,m) = rot(-x if m else x, z, R)과 같은 돌림을 블록 상태에도(11/25 09-4b: 아치 계단·덩굴 방향 미반영 고침)"""
+    p = dict(p)
+    if m:
+        q = dict(p)
+        for a, b in MIRX.items():
+            if a in p: q[b] = p[a]
+        if p.get('facing') in MIRX: q['facing'] = MIRX[p['facing']]
+        if 'shape' in p: q['shape'] = p['shape'].replace('left', '#').replace('right', 'left').replace('#', 'right')
+        p = q
+    for _ in range(R % 4):
+        q = dict(p)
+        for a in ('north', 'east', 'south', 'west'):
+            if a in p: q[CW[a]] = p[a]
+        if p.get('facing') in CW: q['facing'] = CW[p['facing']]
+        if p.get('axis') in ('x', 'z'): q['axis'] = 'z' if p['axis'] == 'x' else 'x'
+        p = q
+    return p
+TURN = (0, 0)
 def key2id(k):
     n, p = K2.parse_key(k)
-    return io.REG.get(n, **p)
+    return io.REG.get(n, **turn_props(p, *TURN))
 for idx, stem in targets.items():
     e = LOG[idx]
     assert e['n'][1] == {13: 'b147', 19: 'b158'}[idx], e['n'][1]
@@ -36,6 +57,7 @@ for idx, stem in targets.items():
     name_, rr, keys, V2 = K2.load(stem)
     H2, L2, W2 = V2.shape
     off = struct.unpack('>3i', rr['Offset'][1]); ax, ay, az = -off[0], -off[1], L2 - 1
+    TURN = (R, m)
     ids = np.array([key2id(k) for k in keys])
     isair = np.array([K2.short(K2.parse_key(k)[0]) in ('air', 'cave_air', 'structure_void') for k in keys])
     # 월드 좌표 칸 목록
@@ -80,7 +102,7 @@ for idx, stem in targets.items():
 chg = []
 for f_, kind in (('동굴_바뀐칸.npy', '동굴'),):
     a = np.load(WS/'Editing/09-4'/f_); chg.append((a[:, 2], a[:, 0], a[:, 1], kind))           # x, y, z
-tr = json.load(open(WS/'Editing/09-4/나무목록.json'))
+tr = json.load(open(WS/'Editing/09-4/샘플나무목록.json'))
 chg.append((np.array([t['x'] for t in tr]), np.array([t['y'] for t in tr]), np.array([t['z'] for t in tr]), '나무'))
 TER = np.load(WS/'Editing/09-4/계단밭_범위.npy'); chg.append((TER[:, 1], np.full(len(TER), 190), TER[:, 0], '계단밭'))
 bl = []

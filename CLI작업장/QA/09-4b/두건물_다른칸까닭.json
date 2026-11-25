@@ -1,0 +1,149 @@
+{
+ "bt_way2_w13_stone_circle": {
+  "위칸": {
+   "grass_block": 700,
+   "gravel": 169,
+   "dirt": 45,
+   "stone": 17,
+   "smooth_stone": 16,
+   "andesite": 11,
+   "mossy_cobblestone": 6,
+   "stone_brick_slab": 6,
+   "mossy_cobblestone_slab": 2,
+   "cobblestone": 2
+  },
+  "높이": {
+   "184": 914,
+   "185": 60
+  },
+  "예": [
+   [
+    2988,
+    184,
+    2949,
+    "grass_block[snowy=false]",
+    "dirt"
+   ],
+   [
+    2987,
+    184,
+    2949,
+    "grass_block[snowy=false]",
+    "dirt"
+   ],
+   [
+    2986,
+    184,
+    2949,
+    "grass_block[snowy=false]",
+    "dirt"
+   ],
+   [
+    2985,
+    184,
+    2949,
+    "grass_block[snowy=false]",
+    "dirt"
+   ],
+   [
+    2984,
+    184,
+    2949,
+    "grass_block[snowy=false]",
+    "dirt"
+   ],
+   [
+    2983,
+    184,
+    2949,
+    "grass_block[snowy=false]",
+    "dirt"
+   ],
+   [
+    2982,
+    184,
+    2949,
+    "grass_block[snowy=false]",
+    "dirt"
+   ],
+   [
+    2981,
+    184,
+    2949,
+    "grass_block[snowy=false]",
+    "dirt"
+   ]
+  ]
+ },
+ "bt_way2_w9_ruin_arch": {
+  "위칸": {
+   "air": 15,
+   "vine": 3
+  },
+  "높이": {
+   "182": 14,
+   "188": 1,
+   "189": 1,
+   "190": 1,
+   "198": 1
+  },
+  "예": [
+   [
+    3413,
+    182,
+    3418,
+    "dirt",
+    "grass_block[snowy=false]"
+   ],
+   [
+    3413,
+    182,
+    3416,
+    "dirt",
+    "grass_block[snowy=false]"
+   ],
+   [
+    3413,
+    182,
+    3403,
+    "dirt",
+    "grass_block[snowy=false]"
+   ],
+   [
+    3413,
+    182,
+    3401,
+    "dirt",
+    "grass_block[snowy=false]"
+   ],
+   [
+    3413,
+    182,
+    3400,
+    "dirt",
+    "grass_block[snowy=false]"
+   ],
+   [
+    3414,
+    182,
+    3402,
+    "dirt",
+    "grass_block[snowy=false]"
+   ],
+   [
+    3419,
+    182,
+    3397,
+    "dirt",
+    "grass_block[snowy=false]"
+   ],
+   [
+    3421,
+    182,
+    3409,
+    "dirt",
+    "grass_block[snowy=false]"
+   ]
+  ]
+ }
+}

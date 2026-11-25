@@ -1,0 +1,1993 @@
+{
+ "bt_brokenbridge_a": {
+  "일배수": {
+   "뜬블록": 2
+  },
+  "일배떨어진덩어리": [
+   1,
+   1
+  ],
+  "이배떨어진덩어리": [
+   [
+    9,
+    [
+     0,
+     4,
+     22
+    ],
+    "cracked_stone_bricks"
+   ],
+   [
+    8,
+    [
+     0,
+     4,
+     28
+    ],
+    "cracked_stone_bricks"
+   ]
+  ],
+  "상세": {
+   "덩굴": [
+    {
+     "칸": [
+      0,
+      10,
+      14,
+      "north"
+     ],
+     "자기": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "북": "air",
+     "남": "air",
+     "서": "밖",
+     "동": "air",
+     "위": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      4,
+      10,
+      16,
+      "north"
+     ],
+     "자기": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "위": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      5,
+      10,
+      16,
+      "north"
+     ],
+     "자기": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "북": "air",
+     "남": "air",
+     "서": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    }
+   ]
+  }
+ },
+ "bt_brokenbridge_b": {
+  "일배수": {},
+  "일배떨어진덩어리": [
+   2,
+   2
+  ],
+  "이배떨어진덩어리": [
+   [
+    14,
+    [
+     8,
+     4,
+     26
+    ],
+    "stone_bricks"
+   ],
+   [
+    14,
+    [
+     8,
+     4,
+     32
+    ],
+    "stone_bricks"
+   ]
+  ],
+  "상세": {
+   "덩굴": [
+    {
+     "칸": [
+      10,
+      10,
+      14,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "아래": "air"
+    }
+   ]
+  }
+ },
+ "bt_shrine_a": {
+  "일배수": {
+   "뜬블록": 4
+  },
+  "일배떨어진덩어리": [
+   1,
+   1,
+   3,
+   1,
+   1
+  ],
+  "이배떨어진덩어리": [
+   [
+    4,
+    [
+     0,
+     4,
+     0
+    ],
+    "cobblestone_slab[type=double,waterlogged=false]"
+   ],
+   [
+    4,
+    [
+     22,
+     4,
+     6
+    ],
+    "stone_brick_slab[type=double,waterlogged=false]"
+   ],
+   [
+    6,
+    [
+     20,
+     4,
+     12
+    ],
+    "vine[east=false,north=false,south=false,up=false,west=true]"
+   ],
+   [
+    13,
+    [
+     8,
+     4,
+     18
+    ],
+    "stone_bricks"
+   ],
+   [
+    6,
+    [
+     8,
+     4,
+     26
+    ],
+    "stone_brick_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+   ],
+   [
+    4,
+    [
+     10,
+     5,
+     22
+    ],
+    "stone_bricks"
+   ],
+   [
+    1,
+    [
+     7,
+     12,
+     10
+    ],
+    "vine[east=false,north=true,south=false,up=false,west=false]"
+   ]
+  ],
+  "상세": {
+   "덩굴": [
+    {
+     "칸": [
+      20,
+      4,
+      12,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "서": "air",
+     "동": "air",
+     "위": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      20,
+      4,
+      13,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      20,
+      5,
+      12,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "아래": "vine[east=false,north=false,south=false,up=false,west=true]"
+    },
+    {
+     "칸": [
+      20,
+      6,
+      12,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "vine[east=false,north=false,south=false,up=false,west=true]"
+    },
+    {
+     "칸": [
+      20,
+      6,
+      13,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      20,
+      7,
+      13,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "vine[east=false,north=false,south=false,up=false,west=true]"
+    }
+   ]
+  }
+ },
+ "bt_shrine_b": {
+  "일배수": {
+   "뜬블록": 4
+  },
+  "일배떨어진덩어리": [
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "이배떨어진덩어리": [
+   [
+    4,
+    [
+     0,
+     4,
+     0
+    ],
+    "cobblestone_slab[type=double,waterlogged=false]"
+   ],
+   [
+    4,
+    [
+     24,
+     4,
+     6
+    ],
+    "stone_brick_slab[type=double,waterlogged=false]"
+   ],
+   [
+    4,
+    [
+     26,
+     4,
+     20
+    ],
+    "stone_brick_slab[type=double,waterlogged=false]"
+   ],
+   [
+    10,
+    [
+     18,
+     4,
+     28
+    ],
+    "stone_brick_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+   ],
+   [
+    4,
+    [
+     22,
+     5,
+     13
+    ],
+    "vine[east=false,north=false,south=false,up=false,west=true]"
+   ],
+   [
+    4,
+    [
+     16,
+     5,
+     24
+    ],
+    "stone_bricks"
+   ],
+   [
+    2,
+    [
+     22,
+     8,
+     12
+    ],
+    "vine[east=false,north=false,south=false,up=false,west=true]"
+   ]
+  ],
+  "상세": {
+   "덩굴": [
+    {
+     "칸": [
+      6,
+      4,
+      8,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "stone_bricks",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "아래": "stone_bricks"
+    },
+    {
+     "칸": [
+      6,
+      5,
+      8,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "stone_bricks",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "vine[east=false,north=false,south=false,up=false,west=true]"
+    },
+    {
+     "칸": [
+      22,
+      5,
+      13,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      6,
+      6,
+      9,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      22,
+      6,
+      12,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      22,
+      6,
+      13,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "아래": "vine[east=false,north=false,south=false,up=false,west=true]"
+    }
+   ]
+  }
+ },
+ "bt_sluice_a": {
+  "일배수": {
+   "뜬블록": 4
+  },
+  "일배떨어진덩어리": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "이배떨어진덩어리": [
+   [
+    4,
+    [
+     14,
+     6,
+     0
+    ],
+    "cobblestone_slab[type=double,waterlogged=false]"
+   ],
+   [
+    4,
+    [
+     12,
+     6,
+     2
+    ],
+    "cobblestone_slab[type=double,waterlogged=false]"
+   ],
+   [
+    4,
+    [
+     20,
+     6,
+     2
+    ],
+    "cobblestone_slab[type=double,waterlogged=false]"
+   ],
+   [
+    4,
+    [
+     6,
+     6,
+     22
+    ],
+    "cobblestone_slab[type=double,waterlogged=false]"
+   ],
+   [
+    1,
+    [
+     8,
+     8,
+     10
+    ],
+    "lever[face=wall,facing=west,powered=false]"
+   ],
+   [
+    1,
+    [
+     20,
+     9,
+     7
+    ],
+    "vine[east=false,north=false,south=false,up=false,west=true]"
+   ],
+   [
+    6,
+    [
+     12,
+     10,
+     12
+    ],
+    "iron_bars[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    6,
+    [
+     14,
+     10,
+     12
+    ],
+    "iron_bars[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    1,
+    [
+     4,
+     12,
+     9
+    ],
+    "vine[east=false,north=false,south=false,up=false,west=true]"
+   ],
+   [
+    4,
+    [
+     16,
+     12,
+     12
+    ],
+    "iron_bars[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    1,
+    [
+     4,
+     13,
+     8
+    ],
+    "vine[east=false,north=false,south=false,up=false,west=true]"
+   ],
+   [
+    2,
+    [
+     4,
+     14,
+     9
+    ],
+    "vine[east=false,north=false,south=false,up=false,west=true]"
+   ],
+   [
+    2,
+    [
+     12,
+     14,
+     10
+    ],
+    "iron_chain[axis=y,waterlogged=false]"
+   ],
+   [
+    1,
+    [
+     2,
+     18,
+     17
+    ],
+    "moss_carpet"
+   ]
+  ],
+  "상세": {
+   "덩굴": [
+    {
+     "칸": [
+      4,
+      6,
+      17,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "cracked_stone_bricks",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "mossy_cobblestone"
+    },
+    {
+     "칸": [
+      20,
+      7,
+      7,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "mossy_cobblestone",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      4,
+      7,
+      16,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      4,
+      8,
+      16,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "vine[east=false,north=false,south=false,up=false,west=true]"
+    },
+    {
+     "칸": [
+      4,
+      8,
+      17,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "남": "mossy_stone_bricks",
+     "서": "air",
+     "동": "air",
+     "위": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      20,
+      9,
+      7,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    }
+   ],
+   "이끼카펫": [
+    {
+     "칸": [
+      19,
+      10,
+      18
+     ],
+     "자기": "moss_carpet",
+     "북": "air",
+     "남": "moss_carpet",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      19,
+      10,
+      19
+     ],
+     "자기": "moss_carpet",
+     "북": "moss_carpet",
+     "남": "air",
+     "서": "moss_carpet",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      11,
+      14,
+      14
+     ],
+     "자기": "moss_carpet",
+     "북": "air",
+     "남": "moss_carpet",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      11,
+      14,
+      15
+     ],
+     "자기": "moss_carpet",
+     "북": "moss_carpet",
+     "남": "cracked_stone_bricks",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      11,
+      16,
+      6
+     ],
+     "자기": "moss_carpet",
+     "북": "air",
+     "남": "moss_carpet",
+     "서": "moss_carpet",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      11,
+      16,
+      7
+     ],
+     "자기": "moss_carpet",
+     "북": "moss_carpet",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    }
+   ]
+  }
+ },
+ "bt_sluice_b": {
+  "일배수": {
+   "뜬블록": 3
+  },
+  "일배떨어진덩어리": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "이배떨어진덩어리": [
+   [
+    6,
+    [
+     0,
+     6,
+     0
+    ],
+    "stone_brick_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+   ],
+   [
+    8,
+    [
+     2,
+     6,
+     14
+    ],
+    "cobblestone_slab[type=double,waterlogged=false]"
+   ],
+   [
+    6,
+    [
+     18,
+     6,
+     20
+    ],
+    "stone_brick_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+   ],
+   [
+    6,
+    [
+     22,
+     6,
+     20
+    ],
+    "stone_brick_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+   ],
+   [
+    3,
+    [
+     8,
+     8,
+     6
+    ],
+    "vine[east=false,north=false,south=false,up=false,west=true]"
+   ],
+   [
+    1,
+    [
+     12,
+     8,
+     8
+    ],
+    "lever[face=wall,facing=west,powered=false]"
+   ],
+   [
+    3,
+    [
+     16,
+     9,
+     14
+    ],
+    "vine[east=false,north=false,south=false,up=false,west=true]"
+   ],
+   [
+    6,
+    [
+     18,
+     10,
+     10
+    ],
+    "iron_bars[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    6,
+    [
+     20,
+     10,
+     10
+    ],
+    "iron_bars[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    4,
+    [
+     16,
+     11,
+     14
+    ],
+    "vine[east=false,north=false,south=false,up=false,west=true]"
+   ],
+   [
+    1,
+    [
+     23,
+     12,
+     8
+    ],
+    "moss_carpet"
+   ],
+   [
+    4,
+    [
+     16,
+     12,
+     10
+    ],
+    "iron_bars[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     16,
+     14,
+     8
+    ],
+    "iron_chain[axis=y,waterlogged=false]"
+   ]
+  ],
+  "상세": {
+   "덩굴": [
+    {
+     "칸": [
+      13,
+      7,
+      6,
+      "north"
+     ],
+     "자기": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "mossy_stone_bricks",
+     "위": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "아래": "vine[east=false,north=true,south=false,up=false,west=false]"
+    },
+    {
+     "칸": [
+      8,
+      8,
+      6,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      12,
+      8,
+      6,
+      "north"
+     ],
+     "자기": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      13,
+      8,
+      6,
+      "north"
+     ],
+     "자기": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "북": "air",
+     "남": "air",
+     "서": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "동": "mossy_stone_bricks",
+     "위": "air",
+     "아래": "vine[east=false,north=true,south=false,up=false,west=false]"
+    },
+    {
+     "칸": [
+      8,
+      9,
+      6,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "vine[east=false,north=false,south=false,up=false,west=true]"
+    },
+    {
+     "칸": [
+      8,
+      9,
+      7,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    }
+   ],
+   "이끼카펫": [
+    {
+     "칸": [
+      28,
+      12,
+      5
+     ],
+     "자기": "moss_carpet",
+     "북": "moss_carpet",
+     "남": "air",
+     "서": "air",
+     "동": "moss_carpet",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      29,
+      12,
+      5
+     ],
+     "자기": "moss_carpet",
+     "북": "moss_carpet",
+     "남": "air",
+     "서": "moss_carpet",
+     "동": "stone_bricks",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      23,
+      12,
+      8
+     ],
+     "자기": "moss_carpet",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      28,
+      12,
+      9
+     ],
+     "자기": "moss_carpet",
+     "북": "moss_carpet",
+     "남": "air",
+     "서": "moss_carpet",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      12,
+      14,
+      5
+     ],
+     "자기": "moss_carpet",
+     "북": "moss_carpet",
+     "남": "air",
+     "서": "stone_bricks",
+     "동": "moss_carpet",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      13,
+      14,
+      5
+     ],
+     "자기": "moss_carpet",
+     "북": "moss_carpet",
+     "남": "air",
+     "서": "moss_carpet",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    }
+   ]
+  }
+ },
+ "bt_watchtower_a": {
+  "일배수": {
+   "뜬블록": 2
+  },
+  "일배떨어진덩어리": [
+   1,
+   1
+  ],
+  "이배떨어진덩어리": [
+   [
+    4,
+    [
+     22,
+     4,
+     0
+    ],
+    "cobblestone_slab[type=double,waterlogged=false]"
+   ],
+   [
+    6,
+    [
+     0,
+     4,
+     12
+    ],
+    "mossy_cobblestone_slab[type=double,waterlogged=false]"
+   ],
+   [
+    1,
+    [
+     16,
+     7,
+     7
+    ],
+    "vine[east=false,north=false,south=false,up=false,west=true]"
+   ],
+   [
+    2,
+    [
+     4,
+     24,
+     0
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     8,
+     24,
+     0
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     10,
+     24,
+     0
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     12,
+     24,
+     0
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     14,
+     24,
+     0
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     16,
+     24,
+     0
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     4,
+     24,
+     2
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     4,
+     24,
+     4
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     16,
+     24,
+     4
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     4,
+     24,
+     6
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     16,
+     24,
+     6
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     4,
+     24,
+     8
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     16,
+     24,
+     8
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     4,
+     24,
+     10
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     4,
+     24,
+     12
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     8,
+     24,
+     12
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     10,
+     24,
+     12
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     12,
+     24,
+     12
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     16,
+     24,
+     12
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    3,
+    [
+     10,
+     29,
+     6
+    ],
+    "lantern[hanging=true,waterlogged=false]"
+   ]
+  ],
+  "상세": {
+   "덩굴": [
+    {
+     "칸": [
+      16,
+      7,
+      7,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    }
+   ],
+   "사다리": [
+    {
+     "칸": [
+      10,
+      4,
+      4,
+      "south"
+     ],
+     "자기": "ladder[facing=south,waterlogged=false]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "ladder[facing=south,waterlogged=false]",
+     "위": "ladder[facing=south,waterlogged=false]",
+     "아래": "cobblestone"
+    },
+    {
+     "칸": [
+      11,
+      4,
+      4,
+      "south"
+     ],
+     "자기": "ladder[facing=south,waterlogged=false]",
+     "북": "air",
+     "남": "air",
+     "서": "ladder[facing=south,waterlogged=false]",
+     "동": "air",
+     "위": "ladder[facing=south,waterlogged=false]",
+     "아래": "cobblestone"
+    },
+    {
+     "칸": [
+      10,
+      5,
+      4,
+      "south"
+     ],
+     "자기": "ladder[facing=south,waterlogged=false]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "ladder[facing=south,waterlogged=false]",
+     "위": "ladder[facing=south,waterlogged=false]",
+     "아래": "ladder[facing=south,waterlogged=false]"
+    },
+    {
+     "칸": [
+      11,
+      5,
+      4,
+      "south"
+     ],
+     "자기": "ladder[facing=south,waterlogged=false]",
+     "북": "air",
+     "남": "air",
+     "서": "ladder[facing=south,waterlogged=false]",
+     "동": "air",
+     "위": "ladder[facing=south,waterlogged=false]",
+     "아래": "ladder[facing=south,waterlogged=false]"
+    },
+    {
+     "칸": [
+      10,
+      6,
+      4,
+      "south"
+     ],
+     "자기": "ladder[facing=south,waterlogged=false]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "ladder[facing=south,waterlogged=false]",
+     "위": "ladder[facing=south,waterlogged=false]",
+     "아래": "ladder[facing=south,waterlogged=false]"
+    },
+    {
+     "칸": [
+      11,
+      6,
+      4,
+      "south"
+     ],
+     "자기": "ladder[facing=south,waterlogged=false]",
+     "북": "air",
+     "남": "air",
+     "서": "ladder[facing=south,waterlogged=false]",
+     "동": "air",
+     "위": "ladder[facing=south,waterlogged=false]",
+     "아래": "ladder[facing=south,waterlogged=false]"
+    }
+   ]
+  }
+ },
+ "bt_watchtower_b": {
+  "일배수": {
+   "뜬블록": 2
+  },
+  "일배떨어진덩어리": [
+   1,
+   1
+  ],
+  "이배떨어진덩어리": [
+   [
+    4,
+    [
+     16,
+     4,
+     4
+    ],
+    "mossy_cobblestone_slab[type=double,waterlogged=false]"
+   ],
+   [
+    4,
+    [
+     10,
+     4,
+     14
+    ],
+    "cobblestone_slab[type=double,waterlogged=false]"
+   ],
+   [
+    3,
+    [
+     12,
+     6,
+     8
+    ],
+    "vine[east=false,north=false,south=false,up=false,west=true]"
+   ],
+   [
+    3,
+    [
+     8,
+     8,
+     12
+    ],
+    "vine[east=false,north=true,south=false,up=false,west=false]"
+   ],
+   [
+    2,
+    [
+     0,
+     28,
+     0
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     2,
+     28,
+     0
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     4,
+     28,
+     0
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     6,
+     28,
+     0
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     10,
+     28,
+     0
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     12,
+     28,
+     0
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     0,
+     28,
+     2
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     0,
+     28,
+     4
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     12,
+     28,
+     4
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     0,
+     28,
+     6
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     12,
+     28,
+     6
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     0,
+     28,
+     8
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     12,
+     28,
+     8
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     0,
+     28,
+     10
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     0,
+     28,
+     12
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     4,
+     28,
+     12
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     6,
+     28,
+     12
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     8,
+     28,
+     12
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    2,
+    [
+     12,
+     28,
+     12
+    ],
+    "spruce_fence[east=false,north=false,south=false,west=false]"
+   ],
+   [
+    3,
+    [
+     6,
+     33,
+     6
+    ],
+    "lantern[hanging=true,waterlogged=false]"
+   ]
+  ],
+  "상세": {
+   "덩굴": [
+    {
+     "칸": [
+      12,
+      6,
+      8,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "서": "air",
+     "동": "air",
+     "위": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      12,
+      6,
+      9,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      12,
+      7,
+      8,
+      "west"
+     ],
+     "자기": "vine[east=false,north=false,south=false,up=false,west=true]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "air",
+     "위": "air",
+     "아래": "vine[east=false,north=false,south=false,up=false,west=true]"
+    },
+    {
+     "칸": [
+      4,
+      8,
+      4,
+      "north"
+     ],
+     "자기": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "위": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      5,
+      8,
+      4,
+      "north"
+     ],
+     "자기": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "북": "air",
+     "남": "air",
+     "서": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "동": "ladder[facing=south,waterlogged=false]",
+     "위": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      8,
+      8,
+      12,
+      "north"
+     ],
+     "자기": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "위": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "아래": "air"
+    }
+   ],
+   "사다리": [
+    {
+     "칸": [
+      6,
+      4,
+      4,
+      "south"
+     ],
+     "자기": "ladder[facing=south,waterlogged=false]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "ladder[facing=south,waterlogged=false]",
+     "위": "ladder[facing=south,waterlogged=false]",
+     "아래": "cobblestone"
+    },
+    {
+     "칸": [
+      7,
+      4,
+      4,
+      "south"
+     ],
+     "자기": "ladder[facing=south,waterlogged=false]",
+     "북": "air",
+     "남": "air",
+     "서": "ladder[facing=south,waterlogged=false]",
+     "동": "air",
+     "위": "ladder[facing=south,waterlogged=false]",
+     "아래": "cobblestone"
+    },
+    {
+     "칸": [
+      6,
+      5,
+      4,
+      "south"
+     ],
+     "자기": "ladder[facing=south,waterlogged=false]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "ladder[facing=south,waterlogged=false]",
+     "위": "ladder[facing=south,waterlogged=false]",
+     "아래": "ladder[facing=south,waterlogged=false]"
+    },
+    {
+     "칸": [
+      7,
+      5,
+      4,
+      "south"
+     ],
+     "자기": "ladder[facing=south,waterlogged=false]",
+     "북": "air",
+     "남": "air",
+     "서": "ladder[facing=south,waterlogged=false]",
+     "동": "air",
+     "위": "ladder[facing=south,waterlogged=false]",
+     "아래": "ladder[facing=south,waterlogged=false]"
+    },
+    {
+     "칸": [
+      6,
+      6,
+      4,
+      "south"
+     ],
+     "자기": "ladder[facing=south,waterlogged=false]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "ladder[facing=south,waterlogged=false]",
+     "위": "ladder[facing=south,waterlogged=false]",
+     "아래": "ladder[facing=south,waterlogged=false]"
+    },
+    {
+     "칸": [
+      7,
+      6,
+      4,
+      "south"
+     ],
+     "자기": "ladder[facing=south,waterlogged=false]",
+     "북": "air",
+     "남": "air",
+     "서": "ladder[facing=south,waterlogged=false]",
+     "동": "air",
+     "위": "ladder[facing=south,waterlogged=false]",
+     "아래": "ladder[facing=south,waterlogged=false]"
+    }
+   ]
+  }
+ },
+ "bt_way2_w11_pilgrim_altar": {
+  "일배수": {},
+  "일배떨어진덩어리": [],
+  "이배떨어진덩어리": [],
+  "상세": {}
+ },
+ "bt_way2_w13_stone_circle": {
+  "일배수": {},
+  "일배떨어진덩어리": [],
+  "이배떨어진덩어리": [],
+  "상세": {}
+ },
+ "bt_way2_w7_statue": {
+  "일배수": {},
+  "일배떨어진덩어리": [],
+  "이배떨어진덩어리": [],
+  "상세": {}
+ },
+ "bt_way2_w8_cairn": {
+  "일배수": {},
+  "일배떨어진덩어리": [],
+  "이배떨어진덩어리": [],
+  "상세": {}
+ },
+ "bt_way2_w9_ruin_arch": {
+  "일배수": {},
+  "일배떨어진덩어리": [],
+  "이배떨어진덩어리": [],
+  "상세": {
+   "덩굴": [
+    {
+     "칸": [
+      8,
+      20,
+      8,
+      "north"
+     ],
+     "자기": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "위": "air",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      9,
+      20,
+      8,
+      "north"
+     ],
+     "자기": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "북": "air",
+     "남": "air",
+     "서": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "동": "air",
+     "위": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      12,
+      20,
+      8,
+      "north"
+     ],
+     "자기": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "북": "air",
+     "남": "air",
+     "서": "air",
+     "동": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "위": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "아래": "air"
+    },
+    {
+     "칸": [
+      13,
+      20,
+      8,
+      "north"
+     ],
+     "자기": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "북": "air",
+     "남": "air",
+     "서": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "동": "air",
+     "위": "vine[east=false,north=true,south=false,up=false,west=false]",
+     "아래": "air"
+    }
+   ]
+  }
+ },
+ "bt_waystone_a": {
+  "일배수": {
+   "뜬블록": 2
+  },
+  "일배떨어진덩어리": [
+   1,
+   1
+  ],
+  "이배떨어진덩어리": [
+   [
+    4,
+    [
+     8,
+     4,
+     0
+    ],
+    "mossy_cobblestone_slab[type=double,waterlogged=false]"
+   ],
+   [
+    4,
+    [
+     10,
+     4,
+     4
+    ],
+    "cobblestone_slab[type=double,waterlogged=false]"
+   ]
+  ],
+  "상세": {}
+ },
+ "bt_waystone_b": {
+  "일배수": {
+   "뜬블록": 3
+  },
+  "일배떨어진덩어리": [
+   1,
+   1,
+   1
+  ],
+  "이배떨어진덩어리": [
+   [
+    4,
+    [
+     10,
+     4,
+     0
+    ],
+    "andesite_slab[type=double,waterlogged=false]"
+   ],
+   [
+    5,
+    [
+     2,
+     4,
+     2
+    ],
+    "mossy_cobblestone_slab[type=double,waterlogged=false]"
+   ]
+  ],
+  "상세": {}
+ }
+}

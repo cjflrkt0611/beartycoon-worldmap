@@ -59,9 +59,26 @@ SINGLE = lambda n: (n in ('candle', 'lantern', 'soul_lantern', 'torch', 'soul_to
 CARPET = lambda n: n.endswith('_carpet') or n == 'snow'
 OPP = {'north': 'south', 'south': 'north', 'east': 'west', 'west': 'east'}
 SIDE_CELLS = {'north': lambda dz, dx: dz == 0, 'south': lambda dz, dx: dz == 1, 'west': lambda dz, dx: dx == 0, 'east': lambda dz, dx: dx == 1}
-def scale(keys, V):
+def scale(keys, V, ay=None, thin=True):
     H, L, W = V.shape
     O = np.empty((2*H, 2*L, 2*W), object); O[:] = 'minecraft:air'
+    # 판 모양(한 방향으로 1칸 두께인 벽·난간·아치 면·바닥판) 찾기: 그 방향 양옆이 빈칸인 꽉 찬 칸 → 2배에서도 1칸 두께로
+    fullk = np.array([not (short(parse_key(k)[0]) in ('air', 'cave_air', 'void_air', 'structure_void') or THIN(short(parse_key(k)[0])) or SINGLE(short(parse_key(k)[0]))
+                           or short(parse_key(k)[0]).endswith(('_slab', '_stairs', '_carpet')) or short(parse_key(k)[0]) in ('vine', 'ladder', 'water')) for k in keys])
+    SOL = fullk[V]
+    Pd = np.pad(SOL, 1, constant_values=False)
+    thin_x = SOL & ~Pd[1:-1, 1:-1, :-2] & ~Pd[1:-1, 1:-1, 2:]
+    thin_z = SOL & ~Pd[1:-1, :-2, 1:-1] & ~Pd[1:-1, 2:, 1:-1]
+    thin_y = SOL & ~Pd[:-2, 1:-1, 1:-1] & ~Pd[2:, 1:-1, 1:-1]
+    post = thin_x & thin_z                                  # 기둥(가로세로 다 1칸) = 2×2 그대로
+    # 남길 쪽(11/25 09-4b 검증: 사다리·쇠창살·레버가 떨어짐): 무엇이 붙어 있는 쪽 층을 남김
+    NA = ~np.array([short(parse_key(k)[0]) in ('air', 'cave_air', 'void_air', 'structure_void') for k in keys])[V]
+    Pn = np.pad(NA, 1, constant_values=False)
+    keep_hi_x = Pn[1:-1, 1:-1, 2:] & ~Pn[1:-1, 1:-1, :-2]          # +x 쪽에만 이웃 → dx=1 층 남김
+    keep_hi_z = Pn[1:-1, 2:, 1:-1] & ~Pn[1:-1, :-2, 1:-1]
+    keep_lo_y = Pn[:-2, 1:-1, 1:-1] & ~Pn[2:, 1:-1, 1:-1]           # 아래에만 이웃 → dy=0 층 남김
+    if ay is not None: thin_x[:ay] = thin_z[:ay] = thin_y[:ay] = False
+    if not thin: thin_x[:] = thin_z[:] = thin_y[:] = False          # 나무 망루: 벽 두께 그대로(사다리 벽이 떨어져 나가지 않게)
     for y in range(H):
         for z in range(L):
             for x in range(W):
@@ -91,10 +108,17 @@ def scale(keys, V):
                             if back(dz, dx): put(lo, dz, dx, full); put(hi, dz, dx, st_)
                             else: put(lo, dz, dx, st_)
                 elif THIN(s):
+                    # 이음은 설계도 속성이 비어 있을 때가 있어(쇠창살) 1배 이웃으로 판단: 동·남 이웃이 같은 종류 얇은 블록이거나 꽉 찬 블록이면 그쪽 칸도 채움
+                    def _con(yy, zz, xx):
+                        if not (0 <= zz < L and 0 <= xx < W): return False
+                        s2 = short(parse_key(keys[V[yy, zz, xx]])[0])
+                        return (THIN(s2) and s2.split('_')[-1] == s.split('_')[-1]) or bool(SOL[yy, zz, xx])
+                    ce = p.get('east', 'false') not in ('false', 'none') or _con(y, z, x+1)
+                    cs = p.get('south', 'false') not in ('false', 'none') or _con(y, z+1, x)
                     for dy in (0, 1):
                         put(dy, 0, 0, k)
-                        if p.get('east', 'false') not in ('false', 'none'): put(dy, 0, 1, k)
-                        if p.get('south', 'false') not in ('false', 'none'): put(dy, 1, 0, k)
+                        if ce: put(dy, 0, 1, k)
+                        if cs: put(dy, 1, 0, k)
                 elif s in ('iron_chain', 'chain'):
                     ax = p.get('axis', 'y')
                     for d in (0, 1): put(*{'y': (d, 0, 0), 'x': (0, 0, d), 'z': (0, d, 0)}[ax], k)
@@ -121,7 +145,13 @@ def scale(keys, V):
                 elif SINGLE(s): put(0, 0, 0, k)
                 elif s in ('tall_grass', 'large_fern', 'sunflower', 'lilac', 'rose_bush', 'peony'):
                     if p.get('half') == 'lower': put(0, 0, 0, k); put(1, 0, 0, mk(n, dict(p, half='upper')))
-                else: allc(k)
+                else:
+                    allc(k)
+                    if s not in ('air', 'cave_air', 'void_air', 'structure_void'):
+                        tx_, tz_, ty_ = thin_x[y, z, x] and not post[y, z, x], thin_z[y, z, x] and not post[y, z, x], thin_y[y, z, x]
+                        for kk_ in list(cells):
+                            dy, dz, dx = kk_
+                            if (tx_ and dx != int(keep_hi_x[y, z, x])) or (tz_ and dz != int(keep_hi_z[y, z, x])) or (ty_ and dy != (0 if keep_lo_y[y, z, x] else 1)): del cells[kk_]
                 for (dy, dz, dx), kk in cells.items(): O[2*y+dy, 2*z+dz, 2*x+dx] = kk
     # 얇은 블록 이음 다시 계산
     H2, L2, W2 = O.shape
@@ -146,6 +176,162 @@ def scale(keys, V):
                                              (q['east'] == 'low' and q['west'] == 'low' and q['north'] == 'none' and q['south'] == 'none')) or fam(above) == 'wall' else 'false'
                 O[y, z, x] = mk(n, q)
     return O
+
+# ---------------------------------------------------------------- 자연스럽게 다듬기(11/23 사용자 "비율만 늘리면 어색"): 1칸 단위 세부를 다시 넣음
+FAMS = [('stone_bricks', 'mossy_stone_bricks', 'cracked_stone_bricks'), ('cobblestone', 'mossy_cobblestone'), ('stone', 'andesite'),
+        ('stone_brick_slab', 'mossy_stone_brick_slab'), ('cobblestone_slab', 'mossy_cobblestone_slab'), ('stone_brick_stairs', 'mossy_stone_brick_stairs'),
+        ('cobblestone_stairs', 'mossy_cobblestone_stairs'), ('stone_brick_wall', 'mossy_stone_brick_wall'), ('cobblestone_wall', 'mossy_cobblestone_wall'),
+        ('dirt', 'coarse_dirt'), ('spruce_planks',), ('spruce_log', 'stripped_spruce_log')]
+MASON = {'stone_bricks', 'mossy_stone_bricks', 'cracked_stone_bricks', 'cobblestone', 'mossy_cobblestone', 'stone', 'andesite', 'chiseled_stone_bricks', 'polished_andesite'}
+FULLOF = {'stone_bricks': 'stone_brick_slab', 'mossy_stone_bricks': 'mossy_stone_brick_slab', 'cracked_stone_bricks': 'stone_brick_slab', 'cobblestone': 'cobblestone_slab',
+          'mossy_cobblestone': 'mossy_cobblestone_slab', 'stone': 'stone_slab', 'andesite': 'andesite_slab', 'polished_andesite': 'polished_andesite_slab'}
+def naturalize(O, foot, seed=0, ruin=True):
+    from scipy import ndimage as nd
+    rng = np.random.default_rng(seed)
+    H2, L2, W2 = O.shape
+    nm = np.vectorize(lambda k: short(parse_key(k)[0]), otypes=[object])
+    N_ = nm(O)
+    st = {}
+    # 1) 재료 변형을 1칸 단위로 다시 섞음(2×2 무늬 없앰). 비율은 원래대로
+    for fam in FAMS:
+        if len(fam) < 2: continue
+        m = np.isin(N_, fam)
+        if m.sum() < 8: continue
+        cnt = np.array([(N_[m] == f).sum() for f in fam], float); pr = np.cumsum(cnt / cnt.sum())
+        nz = nd.gaussian_filter(rng.standard_normal(O.shape), 0.8)
+        v = nz[m]; q = np.quantile(v, pr[:-1]) if len(fam) > 1 else []
+        idx = np.searchsorted(q, v)
+        olds = O[m]; new = []
+        for k_, i_ in zip(olds.tolist(), idx.tolist()):
+            n_, p_ = parse_key(k_); new.append(mk('minecraft:' + fam[i_], p_))
+        O[m] = np.array(new, object)
+        st['재료섞음_' + fam[0]] = int(m.sum())
+    N_ = nm(O)
+    air = np.isin(N_, ['air', 'cave_air', 'structure_void'])
+    # 1b) 맨 윗 땅(잔디·자갈·거친 흙, 위가 빈칸)도 1칸 단위로 섞음
+    up_a = np.zeros_like(air); up_a[:-1] = air[1:]
+    gm = np.isin(N_, ['grass_block', 'gravel', 'coarse_dirt']) & up_a
+    if gm.sum() > 8:
+        fam = ['grass_block', 'gravel', 'coarse_dirt']
+        cnt = np.array([(N_[gm] == f).sum() for f in fam], float) + 1e-6; pr = np.cumsum(cnt / cnt.sum())
+        v = nd.gaussian_filter(rng.standard_normal(O.shape), 1.1)[gm]; q = np.quantile(v, pr[:-1])
+        O[gm] = np.array(['minecraft:grass_block[snowy=false]' if fam[i] == 'grass_block' else 'minecraft:' + fam[i] for i in np.searchsorted(q, v)], object)
+        st['윗땅섞음'] = int(gm.sum())
+    N_ = nm(O)
+    if ruin:
+        mason = np.isin(N_, list(MASON))
+        up_air = np.zeros_like(air); up_air[:-1] = air[1:]
+        sides = sum(np.roll(air, s_, ax) for ax in (1, 2) for s_ in (1, -1))
+        edge_top = mason & up_air & (sides >= 2)
+        edge_top[:foot+1] = False                                         # 바닥·받침은 그대로
+        r = rng.random(O.shape)
+        # 2) 위 가장자리를 1칸 단위로 들쭉날쭉하게: 빼기 / 반 블록 / 한 칸 더
+        below_solid = np.zeros_like(air); below_solid[1:] = ~air[:-1]
+        rem = edge_top & (r < 0.20) & below_solid
+        O[rem] = 'minecraft:air'; st['위모서리_뺌'] = int(rem.sum())
+        half = edge_top & ~rem & (r >= 0.20) & (r < 0.34)
+        for y, z, x in zip(*np.nonzero(half)):
+            n_ = N_[y, z, x]
+            if n_ in FULLOF: O[y, z, x] = f'minecraft:{FULLOF[n_]}[type=bottom,waterlogged=false]'
+        st['위모서리_반블록'] = int(half.sum())
+        add = edge_top & ~rem & ~half & (r > 0.90)
+        cnt = 0
+        for y, z, x in zip(*np.nonzero(add)):
+            if y+1 < H2 and N_[y+1, z, x] in ('air',):
+                O[y+1, z, x] = O[y, z, x] if '[' not in O[y, z, x] else 'minecraft:' + N_[y, z, x]; cnt += 1
+        st['위모서리_한칸더'] = cnt
+        # 3) 바닥 둘레 돌무더기(발 높이 한 층, 건물 칸 옆 2칸 안)
+        N_ = nm(O); air = np.isin(N_, ['air', 'cave_air', 'structure_void'])
+        if foot + 1 < H2:
+            lay = air[foot+1] & ~air[foot]
+            near = nd.binary_dilation(~air[foot+1:foot+4].all(0) & ~lay, iterations=2) & lay
+            pick = near & (rng.random(lay.shape) < 0.10)
+            ch = ['minecraft:cobblestone', 'minecraft:mossy_cobblestone', 'minecraft:stone_brick_slab[type=bottom,waterlogged=false]',
+                  'minecraft:mossy_cobblestone_slab[type=bottom,waterlogged=false]', 'minecraft:moss_carpet']
+            for z, x in zip(*np.nonzero(pick)): O[foot+1, z, x] = ch[int(rng.integers(len(ch)))]
+            st['돌무더기'] = int(pick.sum())
+    # 4) 덩굴·이끼 카펫은 1칸 단위로 성기게
+    N_ = nm(O)
+    vm = (N_ == 'vine') & (rng.random(O.shape) < 0.40); O[vm] = 'minecraft:air'; st['덩굴_줄임'] = int(vm.sum())
+    cm = (N_ == 'moss_carpet') & (rng.random(O.shape) < 0.45); O[cm] = 'minecraft:air'
+    # 이끼 낀 블록 위 빈칸에 이끼 카펫 조금
+    air = np.isin(nm(O), ['air']); mossy = np.vectorize(lambda n: n.startswith('mossy_'))(nm(O))
+    on = np.zeros_like(air); on[1:] = mossy[:-1] & air[1:]
+    on[:foot+1] = False
+    mc = on & (rng.random(O.shape) < 0.18); O[mc] = 'minecraft:moss_carpet'; st['이끼카펫_더함'] = int(mc.sum())
+    # 5) 양초는 1–3개
+    N_ = nm(O)
+    for y, z, x in zip(*np.nonzero(N_ == 'candle')):
+        n_, p_ = parse_key(O[y, z, x]); p_['candles'] = str(int(rng.integers(2, 5))); O[y, z, x] = mk(n_, p_)
+    return O, st
+
+# ---------------------------------------------------------------- 붙을 곳·받침 고치기(11/25 09-4b 검증 결과)
+def fixup(O, foot):
+    from scipy import ndimage as nd
+    H2, L2, W2 = O.shape
+    st = {}
+    AIRS = ('air', 'cave_air', 'void_air', 'structure_void')
+    def nm(y, z, x): return short(parse_key(O[y, z, x])[0]) if 0 <= y < H2 and 0 <= z < L2 and 0 <= x < W2 else 'air'
+    def full(n): return not (n in AIRS or n == 'water' or THIN(n) or SINGLE(n) or n.endswith(('_slab', '_stairs', '_carpet', '_trapdoor', '_door')) or n in ('vine', 'ladder', 'iron_chain', 'chain', 'moss_carpet'))
+    def solidish(n): return n not in AIRS and n not in ('vine', 'water')
+    D = {'north': (0, -1, 0), 'south': (0, 1, 0), 'west': (0, 0, -1), 'east': (0, 0, 1), 'up': (1, 0, 0), 'down': (-1, 0, 0)}
+    OPP2 = {'north': 'south', 'south': 'north', 'east': 'west', 'west': 'east'}
+    c = dict(내림=0, 지움=0, 덩굴고침=0, 덩굴지움=0, 뜬덩어리칸=0)
+    for _ in range(3):
+        for y in range(1, H2):
+            for z in range(L2):
+                for x in range(W2):
+                    n, p = parse_key(O[y, z, x]); s_ = short(n)
+                    if s_ in AIRS: continue
+                    below = nm(y-1, z, x)
+                    if THIN(s_) or (s_ in ('iron_chain', 'chain') and p.get('axis', 'y') == 'y'):
+                        if below in AIRS and solidish(nm(y-2, z, x)): O[y-1, z, x] = O[y, z, x]; c['내림'] += 1
+                        if s_ in ('iron_chain', 'chain') and nm(y+1, z, x) in AIRS and full(nm(y+2, z, x)): O[y+1, z, x] = O[y, z, x]; c['사슬올림'] = c.get('사슬올림', 0) + 1
+                    elif s_ in ('lantern', 'soul_lantern'):
+                        if p.get('hanging') == 'true':
+                            if not solidish(nm(y+1, z, x)):
+                                if solidish(below): O[y, z, x] = mk(n, dict(p, hanging='false'))
+                                else: O[y, z, x] = 'minecraft:air'; c['지움'] += 1
+                        elif not solidish(below):
+                            if solidish(nm(y-2, z, x)): O[y-1, z, x] = O[y, z, x]; O[y, z, x] = 'minecraft:air'; c['내림'] += 1
+                            else: O[y, z, x] = 'minecraft:air'; c['지움'] += 1
+                    elif SINGLE(s_) or CARPET(s_):
+                        if s_ in ('lever',) or s_.endswith('_button'):
+                            if p.get('face') == 'wall':
+                                dz, dx = {'north': (1, 0), 'south': (-1, 0), 'east': (0, -1), 'west': (0, 1)}[p.get('facing', 'north')]
+                                if not full(nm(y, z+dz, x+dx)): O[y, z, x] = 'minecraft:air'; c['지움'] += 1
+                                continue
+                        if not solidish(below) or below in ('iron_chain', 'chain') and s_ not in ('lantern',):
+                            if below in AIRS and solidish(nm(y-2, z, x)): O[y-1, z, x] = O[y, z, x]; O[y, z, x] = 'minecraft:air'; c['내림'] += 1
+                            else: O[y, z, x] = 'minecraft:air'; c['지움'] += 1
+                    elif s_ == 'vine':
+                        q = {f: ('true' if full(nm(y+D[f][0], z+D[f][1], x+D[f][2])) else 'false') for f in ('north', 'south', 'east', 'west')}
+                        q['up'] = 'true' if full(nm(y+1, z, x)) else 'false'
+                        if not any(v == 'true' for v in q.values()):
+                            O[y, z, x] = 'minecraft:air'; c['덩굴지움'] += 1
+                        elif q != {k: p.get(k, 'false') for k in q}:
+                            O[y, z, x] = mk(n, q); c['덩굴고침'] += 1
+                    elif s_ == 'ladder':
+                        f = p.get('facing', 'north'); dy_, dz, dx = D[OPP2[f]]
+                        if not full(nm(y, z+dz, x+dx)): O[y, z, x] = 'minecraft:air'; c['지움'] += 1
+    # 땅(받침)에 이어지지 않은 덩어리(32칸 이하) 지움
+    NAm = np.vectorize(lambda k: short(parse_key(k)[0]) not in AIRS)(O)
+    lab, n_ = nd.label(NAm, np.ones((3, 3, 3)))
+    ground = set(np.unique(lab[:foot+1])) - {0}
+    for i in range(1, n_+1):
+        if i in ground: continue
+        m = lab == i
+        if m.sum() <= 32: O[m] = 'minecraft:air'; c['뜬덩어리칸'] += int(m.sum())
+    # 모서리로만 닿은 작은 조각(면으로 이어진 덩어리 기준 8칸 이하)도 지움
+    NAm = np.vectorize(lambda k: short(parse_key(k)[0]) not in AIRS)(O)
+    lab, n_ = nd.label(NAm)
+    ground = set(np.unique(lab[:foot+1])) - {0}
+    for i in range(1, n_+1):
+        if i in ground: continue
+        m = lab == i
+        if m.sum() <= 8: O[m] = 'minecraft:air'; c['뜬덩어리칸'] += int(m.sum())
+    return O, c
+RUINLESS = {'bt_watchtower_a', 'bt_watchtower_b'}              # 나무 망루: 위 모서리 깎기·돌무더기 안 함(재료 섞기·덩굴만)
 def save(stem, name, r, O):
     H2, L2, W2 = O.shape
     flat = O.reshape(-1)
@@ -198,8 +384,13 @@ if __name__ == '__main__':
             W, H, L = io.gint(_r, 'Width'), io.gint(_r, 'Height'), io.gint(_r, 'Length')
             pal = {io.gint(_r['Palette'][1], k): k for k in _r['Palette'][1]}; keys = [pal[i] for i in range(max(pal)+1)]
             V = varints(_r['BlockData'][1])[:W*H*L].reshape(H, L, W); name, r = _n, _r
-        O = scale(keys, V)
-        a, b = render(np.array([[[keys[v] for v in row] for row in lay] for lay in V], object)), render(O)
+        O = scale(keys, V, ay=-struct.unpack('>3i', r['Offset'][1])[1], thin=stem not in RUINLESS)
+        foot2 = 2*(-struct.unpack('>3i', r['Offset'][1])[1]) - 1
+        O, nst = naturalize(O, foot2, seed=__import__('zlib').crc32(stem.encode()), ruin=stem not in RUINLESS)
+        O, fst = fixup(O, foot2); nst.update({'고침_'+k: v for k, v in fst.items()})
+        print('  다듬기', nst)
+        import b94_render as BR
+        a, b = BR.render_iso(np.array(keys, object)[V], 6), BR.render_iso(O, 3)
         cv = Image.new('RGB', (a.width + b.width + 20, max(a.height, b.height) + 20), (255, 255, 255)); cv.paste(a, (0, 20)); cv.paste(b, (a.width + 20, 20))
         ImageDraw.Draw(cv).text((4, 4), f'{stem}  {W}x{L}x{H} -> {2*W}x{2*L}x{2*H}', fill=(0, 0, 0))
         cv.save(PV/f'경유2배_{stem}.png')

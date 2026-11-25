@@ -1,0 +1,33 @@
+{
+ "로그줄": 9562,
+ "Done줄": [
+  "[22:56:32] [Server thread/INFO]: Done (0.423s)! For help, type \"help\""
+ ],
+ "명령이Done뒤": true,
+ "묶음시작": 47,
+ "묶음끝": 47,
+ "forceload_query합": 9216,
+ "forceload_query묶음": 47,
+ "안읽힌청크": 0,
+ "안읽힌예": [],
+ "오류줄수": 0,
+ "오류줄": [],
+ "기타경고줄수": 0,
+ "기타경고": [],
+ "저장줄": [
+  "[23:09:24] [Server thread/INFO]: Saved the game"
+ ],
+ "정상종료": true,
+ "원본해시같음": {
+  "r.5.5.mca": true,
+  "r.5.6.mca": true,
+  "r.5.7.mca": true,
+  "r.6.5.mca": true,
+  "r.6.6.mca": true,
+  "r.6.7.mca": true,
+  "r.7.5.mca": true,
+  "r.7.6.mca": true,
+  "r.7.7.mca": true,
+  "level.dat": true
+ }
+}
