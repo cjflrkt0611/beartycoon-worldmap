@@ -1,0 +1,37 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/처리/AppData/Local/Python/pythoncore-3.15-64/python.exe\" -I \"C:/Users/처리/Desktop/베어타이쿤 월드맵/.claude/hooks/world_guard.py\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/처리/AppData/Local/Python/pythoncore-3.15-64/python.exe\" -I \"C:/Users/처리/Desktop/베어타이쿤 월드맵/.claude/hooks/runner_shell.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/처리/AppData/Local/Python/pythoncore-3.15-64/python.exe\" -I \"C:/Users/처리/Desktop/베어타이쿤 월드맵/.claude/hooks/korean_stop.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
