@@ -1,0 +1,22 @@
+execute store result score #k bt_pt run data get storage bt_place:s log
+scoreboard players remove #k bt_pt 2
+execute store result storage bt_place:s tst.k int 1 run scoreboard players get #k bt_pt
+data get storage bt_place:s tst.k
+scoreboard players operation @e[tag=op,limit=1] bt_p = #k bt_pt
+scoreboard players add @e[tag=op,limit=1] bt_p 30000
+say UNDO_A_SENT
+execute as @e[tag=op,limit=1] at @s run function bt_place:undoi
+scoreboard players set @e[tag=op,limit=1] bt_p 0
+#poll 50 IDLEUA
+data get storage bt_place:s log[-1].label
+execute if entity @e[type=minecraft:item] run say ITEMS_PRESENT_UA
+gamerule random_tick_speed
+gamerule max_block_modifications
+gamerule max_command_sequence_length
+forceload add 3150 3370 3310 3530
+forceload add 3072 3100 3230 3280
+forceload add 3270 3080 3440 3250
+#wait 3
+save-all flush
+#wait 4
+say SAVEDUA

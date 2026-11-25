@@ -1,0 +1,5 @@
+data get storage bt_place:s log[-1].label
+say UNDO_SENT_P
+execute as @e[tag=op,limit=1] at @s run function bt_place:undo
+#wait 2
+#poll 400 IDLEUP

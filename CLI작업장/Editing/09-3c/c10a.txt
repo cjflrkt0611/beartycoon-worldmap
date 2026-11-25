@@ -1,0 +1,10 @@
+kill @e[type=minecraft:marker,tag=bt_busy]
+kill @e[type=minecraft:marker,tag=bt_anchor]
+kill @e[tag=tester]
+forceload add 3150 3370 3310 3530
+forceload add 3072 3100 3230 3280
+forceload add 3270 3080 3440 3250
+#wait 3
+save-all flush
+#wait 3
+say SAVED10A

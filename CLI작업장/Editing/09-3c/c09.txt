@@ -1,0 +1,7 @@
+execute if entity @e[type=minecraft:marker,tag=bt_busy] run say STILL_BUSY
+data get entity @e[type=minecraft:marker,tag=bt_busy,limit=1] Pos
+data get storage bt_place:s sel.slot
+data get storage bt_place:s sel.u
+execute in bt_place:undo5 run forceload query
+function bt_place:wl/b055_r0 with storage bt_place:s sel
+say DONE9

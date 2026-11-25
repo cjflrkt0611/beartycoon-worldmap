@@ -1,0 +1,19 @@
+summon minecraft:armor_stand 3232.5 178 3452.5 {Tags:["tester"],NoGravity:1b,Rotation:[180f,0f]}
+#wait 1
+execute as @e[tag=tester] at @s run function bt_place:sel/1055
+#wait 1
+scoreboard players set @e[tag=tester] bt_p 33
+execute as @e[tag=tester] at @s run function bt_place:ground
+data modify storage bt_place:s opt.ym set value 3
+data get entity @e[type=minecraft:marker,tag=bt_anchor,limit=1] Pos
+data get storage bt_place:s sel
+#wait 1
+say INSTALL_SENT
+execute as @e[tag=tester] at @s run function bt_place:install
+#poll 80 IDLE1
+gamerule random_tick_speed
+gamerule max_block_modifications
+gamerule max_command_sequence_length
+save-all flush
+#wait 4
+say SAVED1

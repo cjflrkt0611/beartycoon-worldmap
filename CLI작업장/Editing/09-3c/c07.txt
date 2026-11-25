@@ -1,0 +1,17 @@
+forceload query
+forceload add 3150 3370 3310 3530
+execute in bt_place:undo4 run forceload add 3200 3405 3264 3476
+#wait 0.2
+execute in minecraft:overworld if loaded 3220 100 3420 run say O_LOADED_0
+#wait 5
+execute in minecraft:overworld if loaded 3220 100 3420 run say O_LOADED_5
+gamerule max_block_modifications 20000000
+execute positioned 3232 179 3450 run clone from bt_place:undo4 ~-32 ~-16 ~-45 ~15 ~24 ~2 to minecraft:overworld ~-32 ~-16 ~-45 strict
+execute positioned 3232 179 3450 run clone from bt_place:undo4 ~-32 ~-16 ~3 ~15 ~24 ~26 to minecraft:overworld ~-32 ~-16 ~3 strict
+execute positioned 3232 179 3450 run clone from bt_place:undo4 ~16 ~-16 ~-45 ~32 ~24 ~2 to minecraft:overworld ~16 ~-16 ~-45 strict
+execute positioned 3232 179 3450 run clone from bt_place:undo4 ~16 ~-16 ~3 ~32 ~24 ~26 to minecraft:overworld ~16 ~-16 ~3 strict
+gamerule max_block_modifications 32768
+execute in bt_place:undo4 run forceload remove 3200 3405 3264 3476
+save-all flush
+#wait 4
+say DONE7

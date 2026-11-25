@@ -1,0 +1,312 @@
+{
+ "bt_brokenbridge_a": {
+  "풀어서같음": [
+   [
+    "b005_t00.nbt",
+    true
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "vine": [
+    12,
+    12
+   ],
+   "moss_carpet": [
+    18,
+    18
+   ]
+  }
+ },
+ "bt_brokenbridge_b": {
+  "풀어서같음": [
+   [
+    "b006_g00.nbt",
+    false
+   ],
+   [
+    "b006_t00.nbt",
+    false
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "vine": [
+    8,
+    8
+   ],
+   "moss_carpet": [
+    25,
+    25
+   ]
+  }
+ },
+ "bt_shrine_a": {
+  "풀어서같음": [
+   [
+    "b097_t00.nbt",
+    true
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "vine": [
+    33,
+    33
+   ],
+   "moss_carpet": [
+    27,
+    27
+   ]
+  }
+ },
+ "bt_shrine_b": {
+  "풀어서같음": [
+   [
+    "b098_t00.nbt",
+    true
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "vine": [
+    36,
+    36
+   ],
+   "moss_carpet": [
+    26,
+    26
+   ]
+  }
+ },
+ "bt_sluice_a": {
+  "풀어서같음": [
+   [
+    "b099_t00.nbt",
+    true
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "vine": [
+    31,
+    31
+   ],
+   "iron_bars": [
+    42,
+    42
+   ],
+   "moss_carpet": [
+    46,
+    46
+   ]
+  }
+ },
+ "bt_sluice_b": {
+  "풀어서같음": [
+   [
+    "b100_t00.nbt",
+    true
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "vine": [
+    39,
+    39
+   ],
+   "iron_bars": [
+    44,
+    44
+   ],
+   "moss_carpet": [
+    50,
+    50
+   ]
+  }
+ },
+ "bt_watchtower_a": {
+  "풀어서같음": [
+   [
+    "b142_t00.nbt",
+    true
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "ladder": [
+    36,
+    36
+   ],
+   "vine": [
+    16,
+    16
+   ],
+   "spruce_fence": [
+    135,
+    135
+   ]
+  }
+ },
+ "bt_watchtower_b": {
+  "풀어서같음": [
+   [
+    "b143_t00.nbt",
+    true
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "ladder": [
+    44,
+    44
+   ],
+   "vine": [
+    23,
+    23
+   ],
+   "spruce_fence": [
+    138,
+    138
+   ]
+  }
+ },
+ "bt_way2_w11_pilgrim_altar": {
+  "풀어서같음": [
+   [
+    "b145_g00.nbt",
+    false
+   ],
+   [
+    "b145_t00.nbt",
+    false
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "iron_bars": [
+    8,
+    8
+   ],
+   "moss_carpet": [
+    5,
+    5
+   ]
+  }
+ },
+ "bt_way2_w13_stone_circle": {
+  "풀어서같음": [
+   [
+    "b147_g00.nbt",
+    false
+   ],
+   [
+    "b147_t00.nbt",
+    false
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "moss_carpet": [
+    5,
+    5
+   ]
+  }
+ },
+ "bt_way2_w7_statue": {
+  "풀어서같음": [
+   [
+    "b156_g00.nbt",
+    false
+   ],
+   [
+    "b156_t00.nbt",
+    false
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "iron_bars": [
+    4,
+    4
+   ],
+   "moss_carpet": [
+    2,
+    2
+   ]
+  }
+ },
+ "bt_way2_w8_cairn": {
+  "풀어서같음": [
+   [
+    "b157_g00.nbt",
+    false
+   ],
+   [
+    "b157_t00.nbt",
+    false
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "moss_carpet": [
+    12,
+    12
+   ]
+  }
+ },
+ "bt_way2_w9_ruin_arch": {
+  "풀어서같음": [
+   [
+    "b158_g00.nbt",
+    false
+   ],
+   [
+    "b158_t00.nbt",
+    false
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "vine": [
+    27,
+    27
+   ],
+   "moss_carpet": [
+    6,
+    6
+   ]
+  }
+ },
+ "bt_waystone_a": {
+  "풀어서같음": [
+   [
+    "b159_g00.nbt",
+    false
+   ],
+   [
+    "b159_t00.nbt",
+    false
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "vine": [
+    2,
+    2
+   ],
+   "moss_carpet": [
+    7,
+    7
+   ]
+  }
+ },
+ "bt_waystone_b": {
+  "풀어서같음": [
+   [
+    "b160_g00.nbt",
+    false
+   ],
+   [
+    "b160_t00.nbt",
+    false
+   ]
+  ],
+  "설계도_세계팩_수": {
+   "vine": [
+    2,
+    2
+   ],
+   "moss_carpet": [
+    8,
+    8
+   ]
+  }
+ }
+}

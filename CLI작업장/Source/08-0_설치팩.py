@@ -785,9 +785,13 @@ w('rr.mcfunction', ['$scoreboard players set #rw bt_pt $(w)', '$scoreboard playe
 w('rz.mcfunction', ['scoreboard players set #ri bt_pt 0', f'function {NS}:rx', 'scoreboard players add #rj bt_pt 1',
                     f'execute if score #rj bt_pt < #rh bt_pt positioned ^ ^ ^1 run function {NS}:rz'])
 w('rx.mcfunction', [f'function {NS}:col', 'scoreboard players add #ri bt_pt 1', f'execute if score #ri bt_pt < #rw bt_pt positioned ^1 ^ ^ run function {NS}:rx'])
+# 09-3c: 나무 줄기·잎 꼭대기를 땅으로 읽으면 그 칸만 덜 깎여 급경사가 생김 → 줄기·잎을 지나 땅까지 내려가 읽고(#h), 깎을 때는 원래 꼭대기(#ht)+6까지 걷음
 w('col.mcfunction', [f'tp {PROBE} ~ -2000 ~', f'execute positioned over motion_blocking_no_leaves run tp {PROBE} ~ ~ ~',
                      f'execute store result score #h bt_pt run data get entity {PROBE} Pos[1]', 'execute if score #h bt_pt matches ..-1000 run return 0',
-                     f'execute at {PROBE} if block ~ ~-1 ~ #{NS}:liquid run return 0', 'scoreboard players remove #h bt_pt 1',
+                     'scoreboard players operation #ht bt_pt = #h bt_pt', 'scoreboard players set #sk bt_pt 0', f'execute as {PROBE} at @s run function {NS}:colsink',
+                     f'execute store result score #h bt_pt run data get entity {PROBE} Pos[1]',
+                     'execute if score #ht bt_pt > #h bt_pt run scoreboard players add #ht bt_pt 6',
+                     f'execute at {PROBE} if block ~ ~-1 ~ #{NS}:liquid run return 0', 'scoreboard players remove #h bt_pt 1', 'scoreboard players remove #ht bt_pt 1',
                      'scoreboard players operation #df bt_pt = #h bt_pt', 'scoreboard players operation #df bt_pt -= #G bt_pt',
                      f'execute if score #cd bt_pt matches ..5 run return run function {NS}:colyard',
                      'execute unless score #ym bt_pt matches 3 run return 0',
@@ -802,17 +806,29 @@ w('col.mcfunction', [f'tp {PROBE} ~ -2000 ~', f'execute positioned over motion_b
                      'scoreboard players operation #sa bt_pt = #u2 bt_pt', 'scoreboard players operation #sa bt_pt *= #3 bt_pt',
                      'scoreboard players operation #sb bt_pt = #u2 bt_pt', 'scoreboard players operation #sb bt_pt /= #1000 bt_pt', 'scoreboard players operation #sb bt_pt *= #u bt_pt',
                      'scoreboard players operation #sb bt_pt *= #2 bt_pt', 'scoreboard players operation #sa bt_pt -= #sb bt_pt', 'scoreboard players operation #sa bt_pt /= #1000 bt_pt',
+                     # 09-3c: 곡선 = (직선 + smoothstep)/2 — smoothstep만 쓰면 가운데 기울기가 1.5배라 원래 가파른 비탈에서 3칸 단이 생김
+                     'scoreboard players operation #sa bt_pt += #u bt_pt', 'scoreboard players operation #sa bt_pt /= #2 bt_pt',
                      'scoreboard players operation #t bt_pt = #df bt_pt', 'scoreboard players operation #t bt_pt *= #sa bt_pt', 'scoreboard players add #t bt_pt 500',
                      'scoreboard players operation #t bt_pt /= #1000 bt_pt', 'scoreboard players operation #t bt_pt += #G bt_pt',
                      f'execute if score #t bt_pt < #h bt_pt run function {NS}:colcut', f'execute if score #t bt_pt > #h bt_pt run function {NS}:colraise'])
+w('colsink.mcfunction', ['scoreboard players add #sk bt_pt 1', 'execute if score #sk bt_pt matches 64.. run return 0',
+                         f'execute if block ~ ~-1 ~ #{NS}:tree run return run function {NS}:colsink1'])
+w('colsink1.mcfunction', ['tp @s ~ ~-1 ~', f'execute at @s run function {NS}:colsink'])
 w('colyard.mcfunction', ['scoreboard players operation #t bt_pt = #G bt_pt', f'execute if score #t bt_pt > #h bt_pt run function {NS}:colraise'])
 # 깎기: 맨 위에서 목표 높이까지 자연 블록 걷기(드러난 면은 그대로)
-w('colcut.mcfunction', ['scoreboard players operation #a bt_pt = #t bt_pt', 'scoreboard players add #a bt_pt 1',
-                        f'execute store result storage {ST} cc.a int 1 run scoreboard players get #a bt_pt', f'execute store result storage {ST} cc.b int 1 run scoreboard players get #h bt_pt',
-                        f'function {NS}:colcutm with storage {ST} cc'])
+w('colcut.mcfunction', ['execute if score #ht bt_pt > #Yhi bt_pt run scoreboard players operation #ht bt_pt = #Yhi bt_pt',
+                        'scoreboard players operation #a bt_pt = #t bt_pt', 'scoreboard players add #a bt_pt 1', 'execute if score #a bt_pt > #ht bt_pt run return 0',
+                        f'execute store result storage {ST} cc.a int 1 run scoreboard players get #a bt_pt', f'execute store result storage {ST} cc.b int 1 run scoreboard players get #ht bt_pt',
+                        f'function {NS}:colcutm with storage {ST} cc',
+                        # 09-3c: 깎은 밑이 빈 굴이면 땅이 목표보다 낮아짐 → 다시 읽어 낮으면 높이기(그 칸 맨 위 블록 복사, 6칸까지)
+                        f'tp {PROBE} ~ -2000 ~', f'execute positioned over motion_blocking_no_leaves run tp {PROBE} ~ ~ ~',
+                        f'execute store result score #h bt_pt run data get entity {PROBE} Pos[1]', 'execute if score #h bt_pt matches ..-1000 run return 0',
+                        f'execute at {PROBE} if block ~ ~-1 ~ #{NS}:liquid run return 0', 'scoreboard players remove #h bt_pt 1',
+                        f'execute if score #t bt_pt > #h bt_pt run function {NS}:colraise'])
 w('colcutm.mcfunction', [f'$fill ~ $(a) ~ ~ $(b) ~ minecraft:air replace #{NS}:yard_clear strict'])
 # 높이기: 그 칸 맨 위 블록을 위로 이어 붙임(6칸 넘게 낮으면 절벽으로 보고 그대로)
 w('colraise.mcfunction', ['scoreboard players operation #k bt_pt = #t bt_pt', 'scoreboard players operation #k bt_pt -= #h bt_pt', 'execute if score #k bt_pt matches 7.. run return 0',
+                          'execute if score #h bt_pt < #Ylo bt_pt run return 0', 'execute if score #t bt_pt > #Yhi bt_pt run return 0',
                           f'execute store result storage {ST} cc.h int 1 run scoreboard players get #h bt_pt', 'scoreboard players operation #y bt_pt = #h bt_pt', f'function {NS}:colr'])
 w('colr.mcfunction', ['scoreboard players add #y bt_pt 1', 'execute if score #y bt_pt > #t bt_pt run return 0',
                       f'execute store result storage {ST} cc.y int 1 run scoreboard players get #y bt_pt', f'function {NS}:colrm with storage {ST} cc', f'function {NS}:colr'])
@@ -854,6 +870,9 @@ json.dump({'values': opt_(['#minecraft:dirt', '#minecraft:substrate_overworld', 
                            'brown_mushroom_block', 'red_mushroom_block', 'mushroom_stem', 'suspicious_sand', 'suspicious_gravel'] + PLANTS)}, open(btag / 'yard_clear.json', 'w'))
 json.dump({'values': ['#minecraft:air'] + opt_(['#minecraft:leaves', '#minecraft:flowers', '#minecraft:saplings'] + PLANTS)}, open(btag / 'yard_fill.json', 'w'))
 json.dump({'values': opt_(['water', 'lava', 'bubble_column'])}, open(btag / 'liquid.json', 'w'))
+# 09-3c: 칸별 비탈에서 땅 높이를 읽을 때 지나칠 나무 블록
+json.dump({'values': opt_(['#minecraft:logs', '#minecraft:leaves', 'brown_mushroom_block', 'red_mushroom_block', 'mushroom_stem', 'bamboo', 'bee_nest', 'cocoa', 'vine',
+                           'mangrove_roots', 'moss_carpet', 'pale_moss_carpet', 'pale_hanging_moss', 'snow'])}, open(btag / 'tree.json', 'w'))
 # ---------------------------------------------------------------- 건축 지팡이(11/21) + F = 건물 고르기, Q = 설치 창(11/23)
 WITEM = 'minecraft:carrot_on_a_stick[minecraft:custom_data~{bt_wand:1b}]'
 WGIVE = ('give @s minecraft:carrot_on_a_stick[minecraft:custom_data={bt_wand:1b},minecraft:item_name={text:"건축 지팡이",color:"gold"},'
@@ -993,7 +1012,14 @@ w('undoll.mcfunction', [f'execute unless data storage {ST} it[0] run return 0', 
 w('undolc.mcfunction', [f'execute store result score #o{k} bt_pt run data get storage {ST} it[0].ex.{k}' for k in ('x1', 'y1', 'z1', 'x2', 'y2', 'z2')] +
   ['execute if score #ux1 bt_pt <= #ox2 bt_pt if score #ox1 bt_pt <= #ux2 bt_pt if score #uz1 bt_pt <= #oz2 bt_pt if score #oz1 bt_pt <= #uz2 bt_pt '
    'if score #uy1 bt_pt <= #oy2 bt_pt if score #oy1 bt_pt <= #uy2 bt_pt run scoreboard players set #late bt_pt 1'])
-w('undom.mcfunction', ['$summon minecraft:marker $(x) $(y) $(z) {Tags:["bt_busy","bt_undo"]}', '$function ' + NS + ':und/$(n)_r$(r) with storage ' + ST + ' ucur'])
+# 09-3c: 멀리 있는(불러와지지 않은) 기록을 되돌리면 표지가 안 보이는 칸에 생겨 되돌리기가 헛돎 → 표지 자리 청크를 먼저 강제 로드하고 불러와진 뒤 표지
+w('undom.mcfunction', [f'data modify storage {ST} uwait set value 1b', '$execute in minecraft:overworld run forceload add $(x) $(z)', f'schedule function {NS}:undow 2t replace'])
+w('undow.mcfunction', [f'execute store result score #ok bt_pt run function {NS}:undold with storage {ST} ucur',
+                       'execute if score #ok bt_pt matches 0 run title @a actionbar ' + J({'text': '되돌리기 준비: 그 자리 땅을 불러오는 중…', 'color': 'gray'}),
+                       f'execute if score #ok bt_pt matches 0 run return run schedule function {NS}:undow 5t replace',
+                       f'function {NS}:undos with storage {ST} ucur'])
+w('undold.mcfunction', ['$execute in minecraft:overworld if loaded $(x) $(y) $(z) run return 1', 'return 0'])
+w('undos.mcfunction', [f'data remove storage {ST} uwait', '$summon minecraft:marker $(x) $(y) $(z) {Tags:["bt_busy","bt_undo"]}', '$function ' + NS + ':und/$(n)_r$(r) with storage ' + ST + ' ucur'])
 # ---------------------------------------------------------------- 기존 건물 상자 지키기: 둘레 정리 뒤 (기존 상자 ∩ 이번 보관 범위)를 보관본에서 다시 복사
 w('protsrc.mcfunction', ['$data modify storage ' + ST + ' cqsrc set value "' + NS + ':undo$(slot)"'])
 w('prot.mcfunction', [f'function {NS}:protsrc with storage {ST} sel', f'data remove storage {ST} pit', f'data modify storage {ST} pit set from storage {ST} log', f'data modify storage {ST} cq set value []', f'function {NS}:protl', f'function {NS}:cql'])
@@ -1054,7 +1080,7 @@ for mi, m in enumerate(MAN):
     top, bot = m['top'], m['bot']
     cx, cz = m['center']
     lab = m['label'].replace('"', "'")
-    ey1, ey2 = min(bot, -16), top + 4                     # 보관·정리 높이 범위(기준 발 높이 기준)
+    ey1, ey2 = min(bot, -16), max(top + 4, 36)            # 보관·정리 높이 범위(기준 발 높이 기준). 09-3c: 비탈 끝 높은 땅도 보관되게 위로 36칸 이상
     NCL = {}
     # 고르기
     w(f'sel/{1000 + mi}.mcfunction', [f'kill @e[type=minecraft:marker,tag=bt_anchor,tag=!bt_busy]', f'kill {GH}'] +
@@ -1169,8 +1195,8 @@ for mi, m in enumerate(MAN):
             for qz in pzs:
                 wl.append(f'execute at {BUSYA} unless loaded ~{qx} ~ ~{qz} run return 0')
                 wl.append(f'$execute at {BUSYA} in {UD} unless loaded ~{qx} ~ ~{qz} run return 0')
-        w(f'wl/{n}_r{r}.mcfunction', wl + ['return 1'])
-        w(f'wlt/{n}_r{r}.mcfunction', [f'execute at {BUSYA} in {NS}:utmp unless loaded ~{qx} ~ ~{qz} run return 0' for qx in pxs for qz in pzs] + ['return 1'])
+        w(f'wl/{n}_r{r}.mcfunction', [f'execute unless entity {BUSYA} run return 0'] + wl + ['return 1'])   # 표지가 아직 안 보이면(불러오는 중) 기다림
+        w(f'wlt/{n}_r{r}.mcfunction', [f'execute unless entity {BUSYA} run return 0'] + [f'execute at {BUSYA} in {NS}:utmp unless loaded ~{qx} ~ ~{qz} run return 0' for qx in pxs for qz in pzs] + ['return 1'])
         w(f'finm/{n}_r{r}.mcfunction', [f'$execute at {BUSYA} in {UD} run forceload remove ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl])
         for gi, gm in enumerate(GMS):
             mm = gi == 1
@@ -1226,7 +1252,11 @@ for mi, m in enumerate(MAN):
                 if kind == 'sv':
                     body = [f'function {NS}:svm/{n}_r{r}_{si} with storage {ST} sel', 'title @a actionbar ' + J({'text': f"설치 중 {pct}% (설치 전 자리 보관)", 'color': 'gray'})]
                 elif kind == 'cl':
-                    body = [f'execute store result score #G bt_pt run data get entity {BUSYA} Pos[1]', 'scoreboard players remove #G bt_pt 1',
+                    body = [f'execute store result score #G bt_pt run data get entity {BUSYA} Pos[1]',
+                            # 09-3c: 깎기·높이기는 보관 높이 범위(#Ylo..#Yhi) 안에서만(밖을 바꾸면 되돌리기로 못 돌림)
+                            'scoreboard players operation #Ylo bt_pt = #G bt_pt', f'scoreboard players remove #Ylo bt_pt {-ey1}',
+                            'scoreboard players operation #Yhi bt_pt = #G bt_pt', f'scoreboard players add #Yhi bt_pt {ey2}',
+                            'scoreboard players remove #G bt_pt 1',
                             f'execute at {BUSYA} positioned ~0.5 ~ ~0.5 rotated {90 * R} 0 run function {NS}:cl/{n}_{gm}_{si} with storage {ST} sel', f'execute as {BUSYA} run function {NS}:prot',
                             'title @a actionbar ' + J({'text': f"설치 중 {pct}% (둘레 정리)", 'color': 'gold'})]
                 else:

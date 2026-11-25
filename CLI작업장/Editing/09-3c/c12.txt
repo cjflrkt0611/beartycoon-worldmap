@@ -1,0 +1,21 @@
+reload
+#wait 25
+say RELOADED
+data get storage bt_place:s log[-1].label
+forceload remove 3072 3100 3230 3280
+#wait 3
+say UNDO_SENT
+execute as @e[tag=op,limit=1] at @s run function bt_place:undo
+#wait 0.6
+execute if entity @e[type=minecraft:marker,tag=bt_busy] run say BUSY_U
+#poll 60 IDLE12
+data get storage bt_place:s log[-1].label
+execute if entity @e[type=minecraft:item] run say ITEMS_PRESENT_D
+gamerule random_tick_speed
+gamerule max_block_modifications
+gamerule max_command_sequence_length
+forceload add 3072 3100 3230 3280
+#wait 3
+save-all flush
+#wait 4
+say SAVED12

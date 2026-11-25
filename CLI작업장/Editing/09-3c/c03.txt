@@ -1,0 +1,17 @@
+execute if entity @e[tag=tester] run say TESTER_ALIVE
+kill @e[tag=op]
+summon minecraft:armor_stand 3232.5 260 3300.5 {Tags:["op"],NoGravity:1b,Invulnerable:1b,Marker:1b}
+#wait 1
+say UNDO_SENT
+execute as @e[tag=op,limit=1] at @s run function bt_place:undo
+#wait 1.5
+execute if entity @e[type=minecraft:marker,tag=bt_busy] run say BUSY_SEEN
+#poll 60 IDLE3
+execute if entity @e[type=minecraft:item] run say ITEMS_PRESENT_B
+gamerule random_tick_speed
+gamerule max_block_modifications
+gamerule max_command_sequence_length
+data get storage bt_place:s log[-1].label
+save-all flush
+#wait 4
+say SAVED3

@@ -1,0 +1,349 @@
+{
+ "설계도": {
+  "bt_brokenbridge_a": {
+   "번호": "b005",
+   "파일": [
+    {
+     "파일": "b005_t00.nbt",
+     "팩": "b861c6db6e",
+     "세계": "7395d3dcdd",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  },
+  "bt_brokenbridge_b": {
+   "번호": "b006",
+   "파일": [
+    {
+     "파일": "b006_g00.nbt",
+     "팩": "ef2e9870a5",
+     "세계": "없음",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": null
+    },
+    {
+     "파일": "b006_t00.nbt",
+     "팩": "a025d464bf",
+     "세계": "c5bba97a64",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  },
+  "bt_shrine_a": {
+   "번호": "b097",
+   "파일": [
+    {
+     "파일": "b097_t00.nbt",
+     "팩": "2e80afeea6",
+     "세계": "827902a0f7",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  },
+  "bt_shrine_b": {
+   "번호": "b098",
+   "파일": [
+    {
+     "파일": "b098_t00.nbt",
+     "팩": "f71b131ae5",
+     "세계": "1377cbba43",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  },
+  "bt_sluice_a": {
+   "번호": "b099",
+   "파일": [
+    {
+     "파일": "b099_t00.nbt",
+     "팩": "3ddf6ac670",
+     "세계": "aaf320f042",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  },
+  "bt_sluice_b": {
+   "번호": "b100",
+   "파일": [
+    {
+     "파일": "b100_t00.nbt",
+     "팩": "dd2f5e409a",
+     "세계": "ccf6422bf7",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  },
+  "bt_watchtower_a": {
+   "번호": "b142",
+   "파일": [
+    {
+     "파일": "b142_t00.nbt",
+     "팩": "212586f827",
+     "세계": "55c4060f99",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  },
+  "bt_watchtower_b": {
+   "번호": "b143",
+   "파일": [
+    {
+     "파일": "b143_t00.nbt",
+     "팩": "79bc67efec",
+     "세계": "958c7ea92c",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  },
+  "bt_way2_w11_pilgrim_altar": {
+   "번호": "b145",
+   "파일": [
+    {
+     "파일": "b145_g00.nbt",
+     "팩": "56e1d7cd0a",
+     "세계": "없음",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": null
+    },
+    {
+     "파일": "b145_t00.nbt",
+     "팩": "96a1214e46",
+     "세계": "514406fbf8",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  },
+  "bt_way2_w13_stone_circle": {
+   "번호": "b147",
+   "파일": [
+    {
+     "파일": "b147_g00.nbt",
+     "팩": "3df9cb70f7",
+     "세계": "없음",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": null
+    },
+    {
+     "파일": "b147_t00.nbt",
+     "팩": "03ca1db01b",
+     "세계": "de0fc1c705",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  },
+  "bt_way2_w7_statue": {
+   "번호": "b156",
+   "파일": [
+    {
+     "파일": "b156_g00.nbt",
+     "팩": "88f0eeb81b",
+     "세계": "없음",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": null
+    },
+    {
+     "파일": "b156_t00.nbt",
+     "팩": "551d3b0ad7",
+     "세계": "19159dc0bb",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  },
+  "bt_way2_w8_cairn": {
+   "번호": "b157",
+   "파일": [
+    {
+     "파일": "b157_g00.nbt",
+     "팩": "2371528e16",
+     "세계": "없음",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": null
+    },
+    {
+     "파일": "b157_t00.nbt",
+     "팩": "aee414ab42",
+     "세계": "c8e2aecdc8",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  },
+  "bt_way2_w9_ruin_arch": {
+   "번호": "b158",
+   "파일": [
+    {
+     "파일": "b158_g00.nbt",
+     "팩": "d0617ffe37",
+     "세계": "없음",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": null
+    },
+    {
+     "파일": "b158_t00.nbt",
+     "팩": "1aa3c45966",
+     "세계": "4d09dacbd6",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  },
+  "bt_waystone_a": {
+   "번호": "b159",
+   "파일": [
+    {
+     "파일": "b159_g00.nbt",
+     "팩": "9bf960f3b8",
+     "세계": "없음",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": null
+    },
+    {
+     "파일": "b159_t00.nbt",
+     "팩": "58ac515b11",
+     "세계": "58dc63fe0b",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  },
+  "bt_waystone_b": {
+   "번호": "b160",
+   "파일": [
+    {
+     "파일": "b160_g00.nbt",
+     "팩": "d78b842734",
+     "세계": "없음",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": null
+    },
+    {
+     "파일": "b160_t00.nbt",
+     "팩": "38c943fa2f",
+     "세계": "3ac20261c7",
+     "같음": false,
+     "팩시각": "11-25 23:20",
+     "세계시각": "11-25 23:20"
+    }
+   ],
+   "모두같음": false
+  }
+ },
+ "팩파일수": 43801,
+ "세계파일수": 34828,
+ "팩에만": 9039,
+ "세계에만": 66,
+ "내용다름": 27075,
+ "팩에만예": [
+  "data\\bt_place\\function\\cl\\b000_a_27.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_28.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_29.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_30.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_31.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_32.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_33.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_34.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_35.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_36.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_37.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_38.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_39.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_40.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_41.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_42.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_43.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_44.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_45.mcfunction",
+  "data\\bt_place\\function\\cl\\b000_a_46.mcfunction"
+ ],
+ "세계에만예": [
+  "data\\bt_place\\function\\cl\\b033_a_4.mcfunction",
+  "data\\bt_place\\function\\cl\\b033_m_4.mcfunction",
+  "data\\bt_place\\function\\cl\\b051_a_6.mcfunction",
+  "data\\bt_place\\function\\cl\\b051_m_6.mcfunction",
+  "data\\bt_place\\function\\cl\\b052_a_6.mcfunction",
+  "data\\bt_place\\function\\cl\\b052_m_6.mcfunction",
+  "data\\bt_place\\function\\cl\\b053_a_6.mcfunction",
+  "data\\bt_place\\function\\cl\\b053_m_6.mcfunction",
+  "data\\bt_place\\function\\cl\\b054_a_6.mcfunction",
+  "data\\bt_place\\function\\cl\\b054_m_6.mcfunction",
+  "data\\bt_place\\function\\cl\\b107_a_5.mcfunction",
+  "data\\bt_place\\function\\cl\\b107_m_5.mcfunction",
+  "data\\bt_place\\function\\cl\\b128_a_5.mcfunction",
+  "data\\bt_place\\function\\cl\\b128_m_5.mcfunction",
+  "data\\bt_place\\function\\cl\\b172_a_5.mcfunction",
+  "data\\bt_place\\function\\cl\\b172_m_5.mcfunction",
+  "data\\bt_place\\function\\q\\b051_r0_a_8.mcfunction",
+  "data\\bt_place\\function\\q\\b051_r0_m_8.mcfunction",
+  "data\\bt_place\\function\\q\\b051_r1_a_8.mcfunction",
+  "data\\bt_place\\function\\q\\b051_r1_m_8.mcfunction"
+ ],
+ "내용다름예": [
+  "data\\bt_place\\function\\act.mcfunction",
+  "data\\bt_place\\function\\dctl.mcfunction",
+  "data\\bt_place\\function\\dctlm.mcfunction",
+  "data\\bt_place\\function\\grdown.mcfunction",
+  "data\\bt_place\\function\\grdownm.mcfunction",
+  "data\\bt_place\\function\\grup.mcfunction",
+  "data\\bt_place\\function\\load.mcfunction",
+  "data\\bt_place\\function\\rec.mcfunction",
+  "data\\bt_place\\structure\\b000_t00.nbt",
+  "data\\bt_place\\structure\\b000_t01.nbt",
+  "data\\bt_place\\structure\\b000_t02.nbt",
+  "data\\bt_place\\structure\\b000_t03.nbt",
+  "data\\bt_place\\structure\\b000_t04.nbt",
+  "data\\bt_place\\structure\\b000_t05.nbt",
+  "data\\bt_place\\structure\\b000_t06.nbt",
+  "data\\bt_place\\structure\\b000_t07.nbt",
+  "data\\bt_place\\structure\\b000_t08.nbt",
+  "data\\bt_place\\structure\\b000_t09.nbt",
+  "data\\bt_place\\structure\\b000_t10.nbt",
+  "data\\bt_place\\structure\\b000_t11.nbt"
+ ]
+}

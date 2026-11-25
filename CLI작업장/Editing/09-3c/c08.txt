@@ -1,0 +1,29 @@
+kill @e[tag=tester]
+summon minecraft:armor_stand 3232.5 178 3452.5 {Tags:["tester"],NoGravity:1b,Invulnerable:1b,Rotation:[180f,0f]}
+#wait 1
+execute as @e[tag=tester] at @s run function bt_place:sel/1055
+#wait 1
+scoreboard players set @e[tag=tester] bt_p 33
+execute as @e[tag=tester] at @s run function bt_place:ground
+data get entity @e[type=minecraft:marker,tag=bt_anchor,limit=1] Pos
+#wait 1
+say INSTALL_SENT
+execute as @e[tag=tester] at @s run function bt_place:install
+#wait 1
+execute if entity @e[type=minecraft:marker,tag=bt_busy] run say BUSY_A
+#poll 40 IDLE8
+execute if entity @e[type=minecraft:item] run say ITEMS_PRESENT_A
+forceload query
+#wait 2
+say UNDO_SENT
+execute as @e[tag=op,limit=1] at @s run function bt_place:undo
+#wait 0.5
+execute if entity @e[type=minecraft:marker,tag=bt_busy] run say BUSY_B
+#poll 40 IDLE9
+gamerule random_tick_speed
+gamerule max_block_modifications
+gamerule max_command_sequence_length
+forceload query
+save-all flush
+#wait 4
+say SAVED8

@@ -1,0 +1,12 @@
+forceload add 3150 3370 3310 3530
+forceload add 3072 3100 3230 3280
+forceload add 3270 3080 3440 3250
+#wait 8
+gamerule random_tick_speed
+gamerule max_block_modifications
+gamerule max_command_sequence_length
+data get storage bt_place:s opt
+data get storage bt_place:s log
+save-all flush
+#wait 4
+say SAVED0

@@ -1,0 +1,12 @@
+execute as @e[tag=op,limit=1] at @s run function bt_place:dmain
+data get storage bt_place:s d.a
+execute as @e[tag=op,limit=1] at @s run function bt_place:logd
+data get storage bt_place:s d.a
+kill @e[tag=tester]
+summon minecraft:armor_stand 3232.5 185 3452.5 {Tags:["tester"],NoGravity:1b,Invulnerable:1b,Rotation:[180f,0f]}
+#wait 1
+execute as @e[tag=tester] at @s run function bt_place:sel/1001
+#wait 1
+execute as @e[tag=tester] at @s run function bt_place:dctl
+data get storage bt_place:s c
+say DLGDONE
