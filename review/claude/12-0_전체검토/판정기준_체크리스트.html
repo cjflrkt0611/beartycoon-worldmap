@@ -1,0 +1,239 @@
+<title>12-0 판정 기준 체크리스트</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style id="app-style">
+/* 한 줄 세로 목록: 위에 해석 질문, 아래 기준 카드, 바닥에 고정 저장 막대 */
+:root{
+  --bg:#f4f6f0; --surface:#ffffff; --fg:#1e2a1b; --muted:#5b6855; --line:#d6ddcd;
+  --accent:#3b7533; --accent-soft:#e2eedb; --edit:#9a5d14; --edit-soft:#f6ead6;
+  --drop:#94382f; --drop-soft:#f5e0dc;
+  --f-head:"IBM Plex Sans KR","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --f-body:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141a12; --surface:#1c2419; --fg:#e4ebdf; --muted:#9daa96; --line:#33402f;
+  --accent:#7cc06f; --accent-soft:#25371f; --edit:#e0a75a; --edit-soft:#3a2c17;
+  --drop:#e0857a; --drop-soft:#3b211d; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141a12; --surface:#1c2419; --fg:#e4ebdf; --muted:#9daa96; --line:#33402f;
+  --accent:#7cc06f; --accent-soft:#25371f; --edit:#e0a75a; --edit-soft:#3a2c17;
+  --drop:#e0857a; --drop-soft:#3b211d; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 140px;display:flex;flex-direction:column;gap:28px}
+h1,h2{font-family:var(--f-head);text-wrap:balance;margin:0}
+h1{font-size:1.55rem;line-height:1.3}
+h2{font-size:1.1rem}
+.lead{color:var(--muted);margin:6px 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.85rem;color:var(--muted);margin-top:10px}
+section{display:flex;flex-direction:column;gap:12px}
+.sec-note{color:var(--muted);font-size:.88rem;margin:0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card.done{border-left:4px solid var(--accent)}
+.card.edit{border-left:4px solid var(--edit)}
+.card.drop{border-left:4px solid var(--drop)}
+.top{display:flex;gap:10px;align-items:baseline}
+.id{font-family:var(--f-head);font-weight:700;font-size:.8rem;letter-spacing:.04em;color:var(--muted);flex:none}
+.title{font-weight:700;font-size:1rem}
+.amb{font-size:.86rem;color:var(--muted);margin:0}
+.prop{margin:0;padding:10px 12px;background:var(--bg);border-radius:8px;font-size:.93rem}
+.prop b{font-weight:700}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{font:inherit;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:6px 14px;cursor:pointer;text-align:left}
+.opt:hover{border-color:var(--accent)}
+.opt:focus-visible,.btn:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.opt[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);font-weight:700}
+.opt.o-edit[aria-pressed="true"]{background:var(--edit-soft);border-color:var(--edit)}
+.opt.o-drop[aria-pressed="true"]{background:var(--drop-soft);border-color:var(--drop)}
+.rec{font-size:.75rem;color:var(--accent);font-weight:700;margin-left:4px}
+.choice-list{display:flex;flex-direction:column;gap:8px}
+.choice-list .opt{border-radius:8px;padding:8px 12px}
+textarea{font:inherit;font-size:.9rem;width:100%;box-sizing:border-box;min-height:44px;resize:vertical;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--bg);color:var(--fg)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);padding-top:10px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));z-index:5}
+.bar-in{max-width:760px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.count{font-variant-numeric:tabular-nums;font-weight:700}
+.status{font-size:.85rem;color:var(--muted);flex:1 1 180px;min-width:0}
+.btn{font:inherit;font-weight:700;border-radius:8px;padding:8px 16px;cursor:pointer;border:1px solid var(--accent);background:var(--accent);color:var(--surface)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn:disabled{opacity:.5;cursor:default}
+@media (prefers-reduced-motion:no-preference){.opt,.btn{transition:background .15s,border-color .15s}}
+</style>
+<div id="app"></div>
+<script type="application/json" id="state">{"answers":{},"savedAt":""}</script>
+<script id="app-js">
+(function(){
+var HEAD_BITS='<title>12-0 판정 기준 체크리스트</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">\n';
+var SKEL='<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body>';
+
+var SECTIONS=[
+ {key:'해석',name:'먼저 답할 것: 말씀 뜻 5개',note:'두 가지로 읽히는 부분입니다. 하나를 고르고, 다르면 메모에 적어 주세요.'},
+ {key:'월드맵',name:'월드맵 판정 기준 7개',note:'제안 기준을 읽고 "이대로 좋음 / 고쳐서 / 빼기" 중 하나를 고르세요. 고칠 때는 메모에 바꿀 내용을 적어 주세요.'},
+ {key:'건축물',name:'건축물 판정 기준 4개',note:'월드맵과 같은 방식입니다.'},
+ {key:'등급',name:'판정 등급 1개',note:'질문마다 붙일 "좋음 / 보통 / 문제"를 가르는 선입니다.'}
+];
+var ITEMS=[
+ {sec:'해석',id:'Q1',kind:'choice',title:'월드맵 3번 "서로 떠어르지 않고"의 뜻',
+  options:[{v:'a',t:'겹치지·섞이지 않고: 지역끼리 컨셉이 비슷하지 않아야 함',rec:1},{v:'b',t:'떨어지지 않고: 지역끼리 끊기지 않고 이어지면서 컨셉은 따로'},{v:'c',t:'둘 다'}]},
+ {sec:'해석',id:'Q2',kind:'choice',title:'건축물 4번 "마을로 느껴지는가"를 무엇으로 볼지',
+  options:[{v:'a',t:'둘 다 봄. 아직 건물을 안 놓은 마을은 "배치 전, 판정 보류"',rec:1},{v:'b',t:'설계도 묶음만(마을을 이룰 재료가 충분한가)'},{v:'c',t:'최종 맵에 실제로 놓인 마을만'}]},
+ {sec:'해석',id:'Q3',kind:'choice',title:'"금방 지시했던 건축물"의 범위',
+  options:[{v:'a',t:'11/25 이후 지시한 것: 아즈텍·옛 왕국·엘프·2배 경유·신전 사당 안2·망루 B',rec:1},{v:'b',t:'이번에 새로 말씀하실 것'},{v:'c',t:'지금 쓰는 건축물 전부'}]},
+ {sec:'해석',id:'Q4',kind:'choice',title:'1번 작업 세계',
+  options:[{v:'a',t:'지금 최종 맵 BearTycoon_W07_건축배치를 그대로 씀',rec:1},{v:'b',t:'최종 맵을 복사해 새 작업 세계를 만듦'}]},
+ {sec:'해석',id:'Q5',kind:'choice',title:'3번 백업 세계를 둘 곳',
+  options:[{v:'a',t:'output/월드정본에만 둠(게임 목록에 안 보여 실수로 열지 않음)',rec:1},{v:'b',t:'saves에도 둠(게임 목록에서 바로 열 수 있음)'}]},
+
+ {sec:'월드맵',id:'W1-가',kind:'crit',title:'단차 (질문 1)',amb:'점프해서 오르는 곳은 괜찮은지',
+  prop:'길·마을 안은 점프 없이 다닐 수 있어야 함(계단·반블록). 들판은 1칸 점프까지 괜찮음. 2칸 이상 턱은 산·절벽에만 두고 옆으로 돌아가는 길이 있어야 함. 길 위 2칸 턱은 문제.'},
+ {sec:'월드맵',id:'W1-나',kind:'crit',title:'언덕 생김새 (질문 1)',amb:'"자연스럽다"가 보는 사람마다 다름',
+  prop:'같은 모양 반복, 원뿔·도장 자국, 등고선처럼 띠진 턱이 없어야 함. 바닐라 생성 지형 그림과 나란히 놓고 비교.'},
+ {sec:'월드맵',id:'W1-다',kind:'crit',title:'지역 연결성 (질문 1)',amb:'걸어서인지, 말·배도 되는지',
+  prop:'마을↔마을, 마을↔랜드마크를 블록을 놓지 않고 걸어서 갈 수 있으면 연결. 높이 지도로 경로를 계산해 막힌 곳은 좌표로 적음. 바다 건너 섬은 배로 가도 됨.'},
+ {sec:'월드맵',id:'W1-라',kind:'crit',title:'마인크래프트다움 (질문 1)',amb:'설산 Y240, 돌기둥 Y300은 이미 바닐라 밖',
+  prop:'블록·바이옴 문법(지표→흙→돌 순서, 바이옴에 맞는 블록)은 바닐라대로. 모양 과장은 Amplified 수준까지 괜찮음. 회백토·테라코타가 넓은 판으로 깔리는 것처럼 바닐라에 없는 팔레트는 문제.'},
+ {sec:'월드맵',id:'W2',kind:'crit',title:'인위적인 곳 (질문 2)',amb:'일부러 만든 길·계단밭·다리와 어떻게 구분할지',
+  prop:'사람이 만든 이유가 설명되는 자리(마을·길·밭)는 괜찮음. 자연 지형에 있는 직선·원·격자·대칭·네모 턱은 문제.'},
+ {sec:'월드맵',id:'W3',kind:'crit',title:'지역별 독립 컨셉 (질문 3)',amb:'얼마나 달라야 독립인지',
+  prop:'실루엣·색·랜드마크가 담긴 그림 한 장만 보고 어느 지역인지 맞힐 수 있으면 통과. 접경끼리 섞이는 것은 괜찮고, 두 지역이 통째로 닮으면 문제.'},
+ {sec:'월드맵',id:'W4',kind:'crit',title:'모험심·탐험심 (질문 4)',amb:'수치로 재기 어려움',
+  prop:'세 가지로 잼. ① 마을에서 다음 목적지(랜드마크)가 보이는가 ② 걸어서 약 1분(약 250칸) 안에 새 볼거리가 보이는가 ③ 높은 곳에 오르면 보상이나 다음 목표가 보이는가. 250칸은 가정이라 다른 게임 사례로 확인한 뒤 확정.'},
+
+ {sec:'건축물',id:'B1',kind:'crit',title:'지역 대표성 (질문 1)',amb:'마을 안 통일과 반복 사이의 경계',
+  prop:'재질·지붕 양식 통일은 좋음. 평면·높이·실루엣까지 같은 집이 반복되면 문제. 마을마다 멀리서 알아볼 대표 건물이 1채 이상.'},
+ {sec:'건축물',id:'B2',kind:'crit',title:'문·계단·사다리 이용 (질문 2)',amb:'점프해야 들어가면 이상인지',
+  prop:'정문은 점프 없이 들어감. 문 앞뒤 2칸이 비어 있고, 지나가는 길은 위로 2칸 빔. 층 이동은 계단·반블록·사다리 모두 괜찮음. 이미 놓인 건물은 실제 땅과 함께 봄(문이 뜨거나 묻힘).'},
+ {sec:'건축물',id:'B3',kind:'crit',title:'건축학적 자연스러움 (질문 3)',amb:'현실 건축 기준인지, 마인크래프트 판타지 기준인지',
+  prop:'동선·방향은 현실 기준: 정문은 길·광장 쪽, 계단이 방 가운데나 창을 막지 않음, 사다리는 벽 모서리나 탑 축. 크기는 마인크래프트 기준: 층고 4–5칸, 판타지 과장 괜찮음.'},
+ {sec:'건축물',id:'B4',kind:'crit',title:'마을 느낌 (질문 4)',amb:'몇 개 있어야 충분한지',
+  prop:'다 있으면 충분: 마을 입구 1, 중심(광장·우물) 1, 이어진 길, 생업 시설 2종 이상, 밤 조명, 사는 흔적(밭·빨래줄·짐·울타리), 바깥에서 중심으로 갈수록 빽빽한 배치. 하나라도 빠지면 "보통".'},
+
+ {sec:'등급',id:'G',kind:'crit',title:'좋음 / 보통 / 문제를 가르는 선',amb:'질문마다 판정 등급의 기준이 없었음',
+  prop:'고칠 곳 0 = 좋음. 고칠 곳이 있지만 플레이를 막지 않음 = 보통. 통행이 막히거나 한눈에 어색해 보임 = 문제.'}
+];
+var CRIT_OPTS=[{v:'ok',t:'이대로 좋음',cls:''},{v:'edit',t:'고쳐서',cls:'o-edit'},{v:'drop',t:'빼기',cls:'o-drop'}];
+
+var state;
+try{state=JSON.parse(document.getElementById('state').textContent)}catch(e){state={answers:{},savedAt:''}}
+if(!state.answers)state.answers={};
+var draftKey='bt120-draft', usedDraft=false;
+try{var d=JSON.parse(sessionStorage.getItem(draftKey)||'null');if(d&&d.base===state.savedAt&&d.answers){state.answers=d.answers;usedDraft=true}}catch(e){}
+var dirty=false, readOnly=false, saving=false;
+
+function ans(id){return state.answers[id]||(state.answers[id]={s:'',memo:''})}
+function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function answeredCount(){var n=0;ITEMS.forEach(function(it){var a=state.answers[it.id];if(a&&a.s)n++});return n}
+function stash(){try{sessionStorage.setItem(draftKey,JSON.stringify({base:state.savedAt,answers:state.answers}))}catch(e){}}
+function markDirty(){dirty=true;stash();updateBar()}
+
+function cardFor(it){
+  var a=state.answers[it.id]||{s:'',memo:''};
+  var card=el('div','card'+(a.s?(a.s==='edit'?' edit':a.s==='drop'?' drop':' done'):''));
+  var top=el('div','top');top.appendChild(el('span','id',it.id));top.appendChild(el('span','title',it.title));card.appendChild(top);
+  if(it.kind==='crit'){
+    var amb=el('p','amb','모호한 점: '+it.amb);card.appendChild(amb);
+    var p=el('p','prop');var b=el('b',null,'제안 기준 ');p.appendChild(b);p.appendChild(document.createTextNode(it.prop));card.appendChild(p);
+    var row=el('div','opts');
+    CRIT_OPTS.forEach(function(o){row.appendChild(optBtn(it,o.v,o.t,'opt '+o.cls,a.s===o.v))});
+    card.appendChild(row);
+  }else{
+    var list=el('div','choice-list');
+    it.options.forEach(function(o,i){
+      var btn=optBtn(it,o.v,'①②③④'.charAt(i)+' '+o.t,'opt',a.s===o.v);
+      if(o.rec){btn.appendChild(el('span','rec','권장'))}
+      list.appendChild(btn);
+    });
+    card.appendChild(list);
+  }
+  var ta=document.createElement('textarea');
+  ta.id='memo-'+it.id;ta.value=a.memo||'';
+  ta.placeholder=it.kind==='crit'?'고칠 내용이나 덧붙일 말 (선택)':'다른 뜻이면 여기에 (선택)';
+  ta.setAttribute('aria-label',it.id+' 메모');
+  ta.addEventListener('input',function(){ans(it.id).memo=ta.value;markDirty()});
+  card.appendChild(ta);
+  return card;
+}
+function optBtn(it,v,text,cls,on){
+  var btn=el('button',cls,text);btn.type='button';btn.setAttribute('aria-pressed',on?'true':'false');
+  btn.addEventListener('click',function(){var a=ans(it.id);a.s=(a.s===v?'':v);markDirty();render(it.id)});
+  return btn;
+}
+
+var countEl,statusEl,saveBtn;
+function render(focusId){
+  var app=document.getElementById('app');app.textContent='';
+  var wrap=el('div','wrap');
+  var head=el('header');head.appendChild(el('h1',null,'12-0 판정 기준 체크리스트'));
+  head.appendChild(el('p','lead','전체 검토에서 쓸 판정 기준입니다. 항목마다 고르고 아래 [저장]을 누르면 제가 이 페이지에서 답을 읽습니다. 고르지 않은 항목은 권장안·제안 기준대로 진행합니다.'));
+  var lg=el('div','legend');['이대로 좋음 = 제안 기준 그대로','고쳐서 = 메모 내용으로 바꿈','빼기 = 이 기준으로는 판정하지 않음'].forEach(function(t){lg.appendChild(el('span',null,t))});
+  head.appendChild(lg);wrap.appendChild(head);
+  SECTIONS.forEach(function(s){
+    var sec=el('section');sec.appendChild(el('h2',null,s.name));sec.appendChild(el('p','sec-note',s.note));
+    ITEMS.filter(function(it){return it.sec===s.key}).forEach(function(it){var c=cardFor(it);c.id='card-'+it.id;sec.appendChild(c)});
+    wrap.appendChild(sec);
+  });
+  app.appendChild(wrap);
+  var bar=el('div','bar');var bin=el('div','bar-in');
+  countEl=el('span','count');statusEl=el('span','status');statusEl.setAttribute('role','status');
+  saveBtn=el('button','btn','저장');saveBtn.type='button';saveBtn.addEventListener('click',save);
+  var copyBtn=el('button','btn ghost','답 요약 복사');copyBtn.type='button';copyBtn.addEventListener('click',copySummary);
+  bin.appendChild(countEl);bin.appendChild(statusEl);bin.appendChild(copyBtn);bin.appendChild(saveBtn);
+  bar.appendChild(bin);app.appendChild(bar);
+  updateBar();
+  if(focusId){var c=document.getElementById('card-'+focusId);var p=c&&c.querySelector('[aria-pressed="true"]')||c&&c.querySelector('button');if(p)p.focus({preventScroll:true})}
+}
+function updateBar(){
+  if(!countEl)return;
+  countEl.textContent=answeredCount()+' / '+ITEMS.length+' 답함';
+  if(saving){statusEl.textContent='저장 중…'}
+  else if(readOnly){statusEl.textContent='이 화면에서는 저장할 수 없어요. [답 요약 복사]로 채팅에 붙여 주세요.'}
+  else if(dirty){statusEl.textContent='저장하지 않은 변경이 있어요.'}
+  else if(state.savedAt){statusEl.textContent='저장됨 · '+state.savedAt}
+  else{statusEl.textContent='아직 저장하지 않았어요.'}
+  saveBtn.disabled=readOnly||saving||!dirty;
+}
+function summaryText(){
+  var lines=['12-0 판정 기준 답'];
+  ITEMS.forEach(function(it){
+    var a=state.answers[it.id]||{};var label='답 없음(권장안대로)';
+    if(it.kind==='crit'){CRIT_OPTS.forEach(function(o){if(o.v===a.s)label=o.t})}
+    else{it.options.forEach(function(o,i){if(o.v===a.s)label='①②③④'.charAt(i)+' '+o.t})}
+    lines.push(it.id+' '+it.title+': '+label+(a.memo?' / 메모: '+a.memo:''));
+  });
+  return lines.join('\n');
+}
+function copySummary(){
+  var t=summaryText();
+  var done=function(){statusEl.textContent='답 요약을 복사했어요.'};
+  var fallback=function(){var ta=document.createElement('textarea');ta.value=t;ta.setAttribute('aria-label','답 요약');ta.style.minHeight='160px';var w=document.querySelector('.wrap');w.appendChild(ta);ta.focus();ta.select();statusEl.textContent='복사가 막혀 있어요. 맨 아래 상자의 글을 직접 복사해 주세요.'};
+  try{navigator.clipboard.writeText(t).then(done,fallback)}catch(e){fallback()}
+}
+function pad(n){return (n<10?'0':'')+n}
+function buildDoc(){
+  var dt=new Date();
+  var snap={answers:state.answers,savedAt:dt.getFullYear()+'-'+pad(dt.getMonth()+1)+'-'+pad(dt.getDate())+' '+pad(dt.getHours())+':'+pad(dt.getMinutes())};
+  var json=JSON.stringify(snap).replace(/</g,'\\u003c');
+  var css=document.getElementById('app-style').textContent;
+  var js=document.getElementById('app-js').textContent;
+  return SKEL+HEAD_BITS+'<style id="app-style">'+css+'</style>\n<div id="app"></div>\n<script type="application/json" id="state">'+json+'<\/script>\n<script id="app-js">'+js+'<\/script></body></html>';
+}
+var artifactNs=null;
+function save(){
+  if(!artifactNs){readOnly=true;updateBar();return}
+  saving=true;updateBar();
+  var html=buildDoc();
+  try{sessionStorage.removeItem(draftKey)}catch(e){}
+  artifactNs.publish(html).then(function(){saving=false;dirty=false;updateBar()},function(err){
+    saving=false;var c=err&&err.code;
+    if(c==='conflict'){statusEl.textContent='다른 곳에서 먼저 저장돼 새 판으로 바뀝니다.';return}
+    stash();
+    if(c==='not_writer'||c==='not_granted'||c==='not_declared'||c==='consent_required'||c==='capability_disabled'||c==='capability_removed'){readOnly=true;updateBar();return}
+    if(c==='rate_limited'){statusEl.textContent='저장이 너무 잦아요. 잠시 뒤 다시 눌러 주세요.';saveBtn.disabled=false;return}
+    statusEl.textContent='저장에 실패했어요. 다시 눌러 주세요.';saveBtn.disabled=false;
+  });
+}
+render();
+if(window.claude&&window.claude.use){
+  window.claude.use('artifact').then(function(ns){artifactNs=ns;if(!ns){readOnly=true}updateBar()},function(){readOnly=true;updateBar()});
+}else{readOnly=true;updateBar()}
+if(usedDraft){dirty=true;updateBar()}
+})();
+</script>
