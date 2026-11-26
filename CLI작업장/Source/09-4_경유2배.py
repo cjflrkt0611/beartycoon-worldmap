@@ -14,8 +14,9 @@ import numpy as np
 WS = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(WS/'Source'))
 import b31_io as io
 SCH = Path(os.path.expandvars(r'%APPDATA%\.minecraft\shader-instance-26.2\config\worldedit\schematics'))
-BK = WS/'백업/09-4/설계도_1배'; PV = WS/'Preview/09-4'; PV.mkdir(parents=True, exist_ok=True)
 MODE = sys.argv[1] if len(sys.argv) > 1 else 'plan'
+TAG = '09-3d' if MODE == 'out' else '09-4'
+BK = WS/'백업/09-4/설계도_1배'; PV = WS/f'Preview/{TAG}'; PV.mkdir(parents=True, exist_ok=True)
 KEEP2X = ['bt_brokenbridge_a', 'bt_brokenbridge_b', 'bt_shrine_a', 'bt_shrine_b', 'bt_sluice_a', 'bt_sluice_b', 'bt_watchtower_a', 'bt_watchtower_b',
           'bt_way2_w11_pilgrim_altar', 'bt_way2_w13_stone_circle', 'bt_way2_w7_statue', 'bt_way2_w8_cairn', 'bt_way2_w9_ruin_arch', 'bt_waystone_a', 'bt_waystone_b']
 EXCLUDE = {'bt_way2_w2_well': '길가 우물(사용자 지정 제외)', 'bt_way2_w14_hut': '여행자 오두막(사용자 지정 제외)', 'bt_way2_w12_checkpoint': '검문 초소(사용자 지정 제외)',
@@ -113,8 +114,17 @@ def scale(keys, V, ay=None, thin=True):
                         if not (0 <= zz < L and 0 <= xx < W): return False
                         s2 = short(parse_key(keys[V[yy, zz, xx]])[0])
                         return (THIN(s2) and s2.split('_')[-1] == s.split('_')[-1]) or bool(SOL[yy, zz, xx])
-                    ce = p.get('east', 'false') not in ('false', 'none') or _con(y, z, x+1)
-                    cs = p.get('south', 'false') not in ('false', 'none') or _con(y, z+1, x)
+                    # 11/26 B(09-3d): 1배 난간 틈 n칸 → 2배 2n칸(틈 앞 칸을 채움, 망루 1 꼭대기 입구 3칸 → 2칸)
+                    def _gap(zz, xx, dz_, dx_):
+                        for _i in range(4):
+                            if not (0 <= zz < L and 0 <= xx < W): return False
+                            s2 = short(parse_key(keys[V[y, zz, xx]])[0])
+                            if s2 not in ('air', 'cave_air', 'void_air', 'structure_void'):
+                                return THIN(s2) and s2.split('_')[-1] == s.split('_')[-1] and _i > 0
+                            zz += dz_; xx += dx_
+                        return False
+                    ce = p.get('east', 'false') not in ('false', 'none') or _con(y, z, x+1) or _gap(z, x+1, 0, 1)
+                    cs = p.get('south', 'false') not in ('false', 'none') or _con(y, z+1, x) or _gap(z+1, x, 1, 0)
                     for dy in (0, 1):
                         put(dy, 0, 0, k)
                         if ce: put(dy, 0, 1, k)
@@ -142,6 +152,10 @@ def scale(keys, V, ay=None, thin=True):
                 elif CARPET(s):
                     for dz in (0, 1):
                         for dx in (0, 1): put(0, dz, dx, k)
+                elif (s == 'lever' or s.endswith('_button')) and p.get('face') == 'wall':
+                    # 11/26 B(09-3d): 벽 붙이 레버·버튼은 붙은 벽 쪽 칸에(facing 반대쪽이 벽)
+                    f = p.get('facing', 'north')
+                    put(0, 1 if f == 'north' else 0, 1 if f == 'west' else 0, k)
                 elif SINGLE(s): put(0, 0, 0, k)
                 elif s in ('tall_grass', 'large_fern', 'sunflower', 'lilac', 'rose_bush', 'peony'):
                     if p.get('half') == 'lower': put(0, 0, 0, k); put(1, 0, 0, mk(n, dict(p, half='upper')))
@@ -396,8 +410,12 @@ if __name__ == '__main__':
         cv.save(PV/f'경유2배_{stem}.png')
         rep.append(dict(stem=stem, before=[W, L, H], after=[2*W, 2*L, 2*H]))
         print(stem, (W, L, H), '→', O.shape[::-1][:1], (2*W, 2*L, 2*H), '블록 종류', len(set(O.reshape(-1).tolist())))
+        if MODE == 'out':                                              # 11/26 B: 설계도 폴더 대신 Editing\09-3d\schem\ 에 씀(교체는 A 승인 뒤)
+            OD = WS/'Editing/09-3d/schem'; OD.mkdir(parents=True, exist_ok=True)
+            (OD/f'{stem}.schem').write_bytes(save(stem, name, r, O))
         if MODE == 'write':
             BK.mkdir(parents=True, exist_ok=True)
             if not (BK/f'{stem}.schem').exists(): shutil.copy2(SCH/f'{stem}.schem', BK/f'{stem}.schem')
             (SCH/f'{stem}.schem').write_bytes(save(stem, name, r, O))
-    json.dump(dict(키움=rep, 뺌=EXCLUDE), open(WS/'QA/09-4/경유2배.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    (WS/f'QA/{TAG}').mkdir(parents=True, exist_ok=True)
+    json.dump(dict(키움=rep, 뺌=EXCLUDE), open(WS/f'QA/{TAG}/경유2배.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)

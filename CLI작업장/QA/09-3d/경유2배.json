@@ -1,0 +1,211 @@
+{
+ "키움": [
+  {
+   "stem": "bt_brokenbridge_a",
+   "before": [
+    6,
+    15,
+    7
+   ],
+   "after": [
+    12,
+    30,
+    14
+   ]
+  },
+  {
+   "stem": "bt_brokenbridge_b",
+   "before": [
+    6,
+    17,
+    7
+   ],
+   "after": [
+    12,
+    34,
+    14
+   ]
+  },
+  {
+   "stem": "bt_shrine_a",
+   "before": [
+    12,
+    14,
+    11
+   ],
+   "after": [
+    24,
+    28,
+    22
+   ]
+  },
+  {
+   "stem": "bt_shrine_b",
+   "before": [
+    14,
+    16,
+    12
+   ],
+   "after": [
+    28,
+    32,
+    24
+   ]
+  },
+  {
+   "stem": "bt_sluice_a",
+   "before": [
+    13,
+    12,
+    10
+   ],
+   "after": [
+    26,
+    24,
+    20
+   ]
+  },
+  {
+   "stem": "bt_sluice_b",
+   "before": [
+    16,
+    11,
+    10
+   ],
+   "after": [
+    32,
+    22,
+    20
+   ]
+  },
+  {
+   "stem": "bt_watchtower_a",
+   "before": [
+    12,
+    7,
+    18
+   ],
+   "after": [
+    24,
+    14,
+    36
+   ]
+  },
+  {
+   "stem": "bt_watchtower_b",
+   "before": [
+    9,
+    8,
+    20
+   ],
+   "after": [
+    18,
+    16,
+    40
+   ]
+  },
+  {
+   "stem": "bt_way2_w11_pilgrim_altar",
+   "before": [
+    9,
+    7,
+    9
+   ],
+   "after": [
+    18,
+    14,
+    18
+   ]
+  },
+  {
+   "stem": "bt_way2_w13_stone_circle",
+   "before": [
+    19,
+    19,
+    9
+   ],
+   "after": [
+    38,
+    38,
+    18
+   ]
+  },
+  {
+   "stem": "bt_way2_w7_statue",
+   "before": [
+    7,
+    7,
+    12
+   ],
+   "after": [
+    14,
+    14,
+    24
+   ]
+  },
+  {
+   "stem": "bt_way2_w8_cairn",
+   "before": [
+    11,
+    7,
+    8
+   ],
+   "after": [
+    22,
+    14,
+    16
+   ]
+  },
+  {
+   "stem": "bt_way2_w9_ruin_arch",
+   "before": [
+    13,
+    5,
+    11
+   ],
+   "after": [
+    26,
+    10,
+    22
+   ]
+  },
+  {
+   "stem": "bt_waystone_a",
+   "before": [
+    6,
+    6,
+    7
+   ],
+   "after": [
+    12,
+    12,
+    14
+   ]
+  },
+  {
+   "stem": "bt_waystone_b",
+   "before": [
+    6,
+    8,
+    8
+   ],
+   "after": [
+    12,
+    16,
+    16
+   ]
+  }
+ ],
+ "뺌": {
+  "bt_way2_w2_well": "길가 우물(사용자 지정 제외)",
+  "bt_way2_w14_hut": "여행자 오두막(사용자 지정 제외)",
+  "bt_way2_w12_checkpoint": "검문 초소(사용자 지정 제외)",
+  "bt_way2_w4_camp": "여행자 야영지(천막·모닥불·상자가 사람 크기)",
+  "bt_way2_w10_coach_stop": "마차 정류장(의자·통이 사람 크기)",
+  "bt_way2_w3_pavilion": "쉼터 정자(앉아 쉬는 곳)",
+  "bt_way2_w1_signpost": "갈림길 이정표(표지판 글씨는 못 키움)",
+  "bt_way2_w15_waterwheel": "물레방아(문·창이 있는 집 크기)",
+  "bt_way2_w5_stone_bridge": "돌 아치 다리(건너는 길 높이·폭)",
+  "bt_way2_w6_plank_bridge": "나무 다리(건너는 길 높이·폭)"
+ }
+}

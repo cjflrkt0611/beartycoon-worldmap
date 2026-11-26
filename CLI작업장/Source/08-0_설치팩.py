@@ -946,6 +946,10 @@ w('wand/hit.mcfunction', ['scoreboard players set #hit bt_pt 1',
                           f'execute unless entity {ANCH} align xyz run summon minecraft:marker ~ ~1 ~ {{Tags:["bt_anchor"]}}',
                           f'execute align xyz run tp {ANCH} ~ ~1 ~'])
 # ---------------------------------------------------------------- 설치 기록: 창(이동·되돌리기) / 채팅(예비)
+# 11/26 B(09-3d) 판 가드: 기록(rec)에 설치 도구 판 번호 v를 넣음. 되돌리기 범위(보관 상자)를 바꾸는 판에서는 BT_VER를 올린다 →
+#   판 번호가 다른(없는) 예전 기록은 되돌리기를 거부하고(창에는 "예전 판 — 되돌리기 없음"), 순서 상관없는 되돌리기도 그 보관본을 고치지 않음.
+BT_VER = 2
+VOLD = '예전 판 설치 도구로 놓은 건물이라 게임 안에서 되돌릴 수 없습니다. 필요하면 직접 지워 주세요.'
 w('logd.mcfunction', [f'data modify storage {ST} d.a set value []', f'data remove storage {ST} it', f'data modify storage {ST} it set from storage {ST} log', 'scoreboard players set #li bt_pt 0',
                       f'function {NS}:logdl',
                       f'data modify storage {ST} d.a append value {snbt(dbtn("◀ 처음", 5, None, 250))}', f'data modify storage {ST} d.a append value {snbt(dbtn("↶ 마지막 되돌리기", 4, None, 250))}',
@@ -957,9 +961,10 @@ w('logdl.mcfunction', [f'execute unless data storage {ST} it[0] run return 0', f
                        f'execute unless data storage {ST} t.px run data modify storage {ST} t.px set from storage {ST} t.x', f'execute unless data storage {ST} t.pz run data modify storage {ST} t.pz set from storage {ST} t.z',
                        f'function {NS}:logde with storage {ST} t',
                        f'execute store result score #lu bt_pt run data get storage {ST} t.u', 'scoreboard players operation #d bt_pt = #n bt_pt', 'scoreboard players operation #d bt_pt -= #lu bt_pt',
-                       f'execute if data storage {ST} t.slot unless data storage {ST} t.blended run function {NS}:logdu with storage {ST} t',
-                       f'execute unless data storage {ST} t.slot run data modify storage {ST} d.a append value {snbt(dbtn("", None, None, 250))}',
-                       f'execute if data storage {ST} t.slot if data storage {ST} t.blended run data modify storage {ST} d.a append value {snbt(dbtn("", None, None, 250))}',
+                       f'execute if data storage {ST} t{{v:{BT_VER}}} if data storage {ST} t.slot unless data storage {ST} t.blended run function {NS}:logdu with storage {ST} t',
+                       f'execute unless data storage {ST} t{{v:{BT_VER}}} run data modify storage {ST} d.a append value {snbt(dbtn("예전 판 — 되돌리기 없음", None, VOLD, 250))}',
+                       f'execute if data storage {ST} t{{v:{BT_VER}}} unless data storage {ST} t.slot run data modify storage {ST} d.a append value {snbt(dbtn("", None, None, 250))}',
+                       f'execute if data storage {ST} t{{v:{BT_VER}}} if data storage {ST} t.slot if data storage {ST} t.blended run data modify storage {ST} d.a append value {snbt(dbtn("", None, None, 250))}',
                        f'data remove storage {ST} it[0]', 'scoreboard players add #li bt_pt 1', f'function {NS}:logdl'])
 w('logde.mcfunction', ['$data modify storage ' + ST + ' d.a append value {label:"$(label)  ($(x), $(y), $(z))",tooltip:"여기로 이동",width:250,action:{type:"run_command",command:"/trigger bt_p set $(k)"}}'])
 w('logdu.mcfunction', ['$data modify storage ' + ST + ' d.a append value {label:"↶ 이것 되돌리기",tooltip:"$(label)을 설치 전 모습으로",width:250,action:{type:"run_command",command:"/trigger bt_p set $(k2)"}}'])
@@ -979,7 +984,7 @@ w('logtpm.mcfunction', ['$execute unless data storage ' + ST + ' log[$(i)] run r
                         f'function {NS}:logtpm2 with storage {ST} t'])
 w('logtpm2.mcfunction', ['$tp @s $(px) $(y) $(pz) facing $(x) $(y) $(z)', '$tellraw @s {"text":"이동: $(label)","color":"gray"}'])
 # 설치 기록 남기기(설치 끝)
-w('rec.mcfunction', [f'data modify storage {ST} cur set value {{}}'] + [f'data modify storage {ST} cur.{k} set from storage {ST} sel.{k}' for k in ('n', 'r', 'gm', 'm', 'label', 'slot', 'u', 'ym', 'gd')] +
+w('rec.mcfunction', [f'data modify storage {ST} cur set value {{}}', f'data modify storage {ST} cur.v set value {BT_VER}'] + [f'data modify storage {ST} cur.{k} set from storage {ST} sel.{k}' for k in ('n', 'r', 'gm', 'm', 'label', 'slot', 'u', 'ym', 'gd')] +
   [f'execute store result storage {ST} cur.x int 1 run data get entity @s Pos[0]', f'execute store result storage {ST} cur.y int 1 run data get entity @s Pos[1]',
    f'execute store result storage {ST} cur.z int 1 run data get entity @s Pos[2]', f'execute store result storage {ST} cur.t int 1 run time query gametime',
    f'function {NS}:bxm with storage {ST} sel'] +
@@ -1000,6 +1005,7 @@ w('undoi.mcfunction', [BUSY, 'scoreboard players operation #k bt_pt = @s bt_p', 
 w('undok.mcfunction', [f'execute store result storage {ST} req.i int 1 run scoreboard players get #k bt_pt', f'function {NS}:undokm with storage {ST} req'])
 w('undokm.mcfunction', ['$execute unless data storage ' + ST + ' log[$(i)] run ' + UNDO_NO('그 기록이 없습니다(창을 다시 여세요).'),
                         '$data modify storage ' + ST + ' ucur set from storage ' + ST + ' log[$(i)]', '$data modify storage ' + ST + ' ucur.idx set value $(i)',
+                        f'execute unless data storage {ST} ucur{{v:{BT_VER}}} run ' + UNDO_NO(VOLD),
                         f'execute unless data storage {ST} ucur.slot run ' + UNDO_NO('보관본이 없어 게임 안에서 못 되돌립니다(최근 20개만 보관). 검토 세션에 알려 주세요.'),
                         f'execute if data storage {ST} ucur.blended run ' + UNDO_NO('지형 다듬기를 한 설치라 게임 안에서 못 되돌립니다. 검토 세션에 알려 주세요.'),
                         f'execute store result score #lu bt_pt run data get storage {ST} ucur.u', 'scoreboard players operation #d bt_pt = #n bt_pt', 'scoreboard players operation #d bt_pt -= #lu bt_pt',
@@ -1317,7 +1323,9 @@ w('uprep.mcfunction', [f'execute store result score #u{k} bt_pt run data get sto
 w('uprepm.mcfunction', ['$data modify storage ' + ST + ' usrc set value "' + NS + ':undo$(slot)"'])
 w('uprsk.mcfunction', [f'execute if score #j bt_pt matches ..-1 run return run function {NS}:uprl', f'data remove storage {ST} it[0]', 'scoreboard players remove #j bt_pt 1', f'function {NS}:uprsk'])
 w('uprl.mcfunction', [f'execute unless data storage {ST} it[0] run return 0', f'execute if data storage {ST} it[0].box run function {NS}:uprb',
-                      f'execute if data storage {ST} it[0].ex if data storage {ST} it[0].slot run function {NS}:uprx', f'data remove storage {ST} it[0]', f'function {NS}:uprl'])
+                      # 판 가드: 목록 원소 뒤 {..} 거르기는 26.2에서 잘못된 경로(it[0]{v:2}) → 점수로 비교
+                      'scoreboard players set #iv bt_pt 0', f'execute store result score #iv bt_pt run data get storage {ST} it[0].v',
+                      f'execute if score #iv bt_pt matches {BT_VER} if data storage {ST} it[0].ex if data storage {ST} it[0].slot run function {NS}:uprx', f'data remove storage {ST} it[0]', f'function {NS}:uprl'])
 w('uprb.mcfunction', [f'execute store result score #o{k} bt_pt run data get storage {ST} it[0].box.{k}' for k in B6] +
   [f'execute unless function {NS}:isu run return 0',
    f'data modify storage {ST} cb.src set value "minecraft:overworld"', f'data modify storage {ST} cb.dst set value "{NS}:utmp"', f'data modify storage {ST} ukeep append from storage {ST} cb',

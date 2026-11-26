@@ -1,0 +1,25 @@
+data modify storage bt_place:s log append from storage bt_place:s log[1]
+execute store result score #x bt_pt run data get storage bt_place:s log[-2].slot
+scoreboard players add #x bt_pt 1
+execute if score #x bt_pt matches 20.. run scoreboard players set #x bt_pt 0
+execute store result storage bt_place:s log[-1].slot int 1 run scoreboard players get #x bt_pt
+data get storage bt_place:s log[-1]
+execute store result score #k bt_pt run data get storage bt_place:s log
+scoreboard players remove #k bt_pt 2
+scoreboard players get #k bt_pt
+scoreboard players operation @e[tag=op,limit=1] bt_p = #k bt_pt
+scoreboard players add @e[tag=op,limit=1] bt_p 30000
+say UNDO_NEW_SENT
+execute as @e[tag=op,limit=1] at @s run function bt_place:undoi
+scoreboard players set @e[tag=op,limit=1] bt_p 0
+#poll 80 IDLEU
+data get storage bt_place:s ufix
+data get storage bt_place:s ukeep
+execute store result score #c bt_pt run data get storage bt_place:s log
+scoreboard players get #c bt_pt
+data get storage bt_place:s log[-1].label
+forceload add 3100 3240 3260 3400
+#wait 3
+save-all flush
+#wait 4
+say SAVED3

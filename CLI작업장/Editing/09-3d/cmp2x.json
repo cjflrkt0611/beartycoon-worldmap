@@ -1,0 +1,163 @@
+{
+ "bt_brokenbridge_a": {
+  "다른칸": 5,
+  "오프셋같음": true,
+  "바뀐종류": [
+   "mossy_stone_brick_wall→mossy_stone_brick_wall 2",
+   "air→mossy_stone_brick_wall 1",
+   "air→stone_brick_wall 1",
+   "mossy_stone_brick_wall→stone_brick_wall 1"
+  ],
+  "레버_전": [],
+  "레버_후": []
+ },
+ "bt_brokenbridge_b": {
+  "다른칸": 4,
+  "오프셋같음": true,
+  "바뀐종류": [
+   "stone_brick_wall→stone_brick_wall 2",
+   "air→stone_brick_wall 2"
+  ],
+  "레버_전": [],
+  "레버_후": []
+ },
+ "bt_shrine_a": {
+  "다른칸": 0,
+  "오프셋같음": true,
+  "바뀐종류": [],
+  "레버_전": [],
+  "레버_후": []
+ },
+ "bt_shrine_b": {
+  "다른칸": 0,
+  "오프셋같음": true,
+  "바뀐종류": [],
+  "레버_전": [],
+  "레버_후": []
+ },
+ "bt_sluice_a": {
+  "다른칸": 1,
+  "오프셋같음": true,
+  "바뀐종류": [
+   "air→lever 1"
+  ],
+  "레버_전": [],
+  "레버_후": [
+   [
+    [
+     9,
+     10,
+     8
+    ],
+    "minecraft:lever[face=wall,facing=west,powered=false]"
+   ]
+  ]
+ },
+ "bt_sluice_b": {
+  "다른칸": 1,
+  "오프셋같음": true,
+  "바뀐종류": [
+   "air→lever 1"
+  ],
+  "레버_전": [],
+  "레버_후": [
+   [
+    [
+     13,
+     8,
+     8
+    ],
+    "minecraft:lever[face=wall,facing=west,powered=false]"
+   ]
+  ]
+ },
+ "bt_watchtower_a": {
+  "다른칸": 12,
+  "오프셋같음": true,
+  "바뀐종류": [
+   "spruce_fence→spruce_fence 6",
+   "air→spruce_fence 6"
+  ],
+  "레버_전": [],
+  "레버_후": [],
+  "전_y22_z0": "....##############......",
+  "전_y22_x16": "##############",
+  "전_y23_z0": "....F...FFFFFFFFF.......",
+  "전_y23_x16": "F...FFFFFFFFF.",
+  "전_y24_z0": "....F...FFFFFFFFF.......",
+  "전_y24_x16": "F...FFFFFFFFF.",
+  "전_y25_z0": "....F...FFFFFFFFF.......",
+  "전_y25_x16": "F...FFFFFFFFF.",
+  "전_y26_z0": "........................",
+  "전_y26_x16": "..............",
+  "후_y22_z0": "....##############......",
+  "후_y22_x16": "##############",
+  "후_y23_z0": "....FF..FFFFFFFFF.......",
+  "후_y23_x16": "FF..FFFFFFFFF.",
+  "후_y24_z0": "....FF..FFFFFFFFF.......",
+  "후_y24_x16": "FF..FFFFFFFFF.",
+  "후_y25_z0": "....FF..FFFFFFFFF.......",
+  "후_y25_x16": "FF..FFFFFFFFF.",
+  "후_y26_z0": "........................",
+  "후_y26_x16": ".............."
+ },
+ "bt_watchtower_b": {
+  "다른칸": 12,
+  "오프셋같음": true,
+  "바뀐종류": [
+   "spruce_fence→spruce_fence 6",
+   "air→spruce_fence 6"
+  ],
+  "레버_전": [],
+  "레버_후": []
+ },
+ "bt_way2_w11_pilgrim_altar": {
+  "다른칸": 0,
+  "오프셋같음": true,
+  "바뀐종류": [],
+  "레버_전": [],
+  "레버_후": []
+ },
+ "bt_way2_w13_stone_circle": {
+  "다른칸": 0,
+  "오프셋같음": true,
+  "바뀐종류": [],
+  "레버_전": [],
+  "레버_후": []
+ },
+ "bt_way2_w7_statue": {
+  "다른칸": 0,
+  "오프셋같음": true,
+  "바뀐종류": [],
+  "레버_전": [],
+  "레버_후": []
+ },
+ "bt_way2_w8_cairn": {
+  "다른칸": 0,
+  "오프셋같음": true,
+  "바뀐종류": [],
+  "레버_전": [],
+  "레버_후": []
+ },
+ "bt_way2_w9_ruin_arch": {
+  "다른칸": 0,
+  "오프셋같음": true,
+  "바뀐종류": [],
+  "레버_전": [],
+  "레버_후": []
+ },
+ "bt_waystone_a": {
+  "다른칸": 0,
+  "오프셋같음": true,
+  "바뀐종류": [],
+  "레버_전": [],
+  "레버_후": []
+ },
+ "bt_waystone_b": {
+  "다른칸": 0,
+  "오프셋같음": true,
+  "바뀐종류": [],
+  "레버_전": [],
+  "레버_후": []
+ }
+}

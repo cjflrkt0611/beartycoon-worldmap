@@ -1,0 +1,8 @@
+forceload add 3100 3240 3260 3400
+#wait 8
+data get storage bt_place:s log[1]
+execute store result score #c bt_pt run data get storage bt_place:s log
+scoreboard players get #c bt_pt
+save-all flush
+#wait 4
+say SAVED0

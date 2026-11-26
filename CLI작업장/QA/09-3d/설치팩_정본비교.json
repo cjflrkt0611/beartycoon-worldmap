@@ -1,0 +1,13 @@
+{
+ "새": 43807,
+ "정본": 43807,
+ "새에만": [],
+ "정본에만": [],
+ "다른함수_등": [
+  "data\\bt_place\\function\\logdl.mcfunction",
+  "data\\bt_place\\function\\rec.mcfunction",
+  "data\\bt_place\\function\\undokm.mcfunction",
+  "data\\bt_place\\function\\uprl.mcfunction"
+ ],
+ "nbt해시다름_gzip시각포함": 823
+}

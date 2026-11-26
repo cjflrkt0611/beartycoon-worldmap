@@ -1,0 +1,27 @@
+kill @e[tag=op]
+summon minecraft:armor_stand 3170.5 260 3300.5 {Tags:["op"],NoGravity:1b,Invulnerable:1b,Marker:1b}
+#wait 1
+say OLD_LAST_SENT
+execute as @e[tag=op,limit=1] at @s run function bt_place:undo
+#wait 3
+execute if entity @e[type=minecraft:marker,tag=bt_undo] run say MARKER_AFTER_LAST
+data get storage bt_place:s ucur.label
+data get storage bt_place:s ucur.slot
+scoreboard players set #k bt_pt 1
+say OLD_1_SENT
+execute as @e[tag=op,limit=1] at @s run function bt_place:undok
+#wait 3
+execute if entity @e[type=minecraft:marker,tag=bt_undo] run say MARKER_AFTER_1
+data get storage bt_place:s ucur.label
+data get storage bt_place:s ucur.slot
+execute store result score #c bt_pt run data get storage bt_place:s log
+scoreboard players get #c bt_pt
+execute as @e[tag=op,limit=1] run function bt_place:logd
+data get storage bt_place:s d.a
+#wait 20
+execute if entity @e[type=minecraft:marker,tag=bt_undo] run say MARKER_AFTER_20S
+forceload add 3100 3240 3260 3400
+#wait 3
+save-all flush
+#wait 4
+say SAVED1

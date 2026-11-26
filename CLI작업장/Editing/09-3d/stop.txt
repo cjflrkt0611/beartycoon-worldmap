@@ -1,0 +1,3 @@
+save-all flush
+#wait 4
+stop

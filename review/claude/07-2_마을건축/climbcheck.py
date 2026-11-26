@@ -146,12 +146,25 @@ def open_pockets(b, rounds=6):
                 if q not in pocket and passable(B.get(q)) and passable(B.get((q[0], y + 1, q[2]))) and len(pocket) < 30000:
                     pocket.add(q); dq.append(q)
         best = None
+        xs = [p[0] for p in B]; zs = [p[2] for p in B]
+        cx, cz = (min(xs) + max(xs)) / 2, (min(zs) + max(zs)) / 2      # 11/26 B: 면 가운데 축
         for c in pocket:
             for (dx, dz), face in D.items():
                 for t in (1, 2, 3):
                     ws = [(c[0] + dx * k, y, c[2] + dz * k) for k in range(1, t + 1)]
                     beyond = (c[0] + dx * (t + 1), y, c[2] + dz * (t + 1))
                     if any(w in pocket or passable(B.get(w)) for w in ws):
+                        break
+                    # 11/26 B: 원래 입구 바닥에 돌무더기 반블록이 놓여 머리가 막힌 경우 → 새 문 대신 그 반블록만 걷음
+                    # (망루 B: rubble 반블록이 남쪽 입구를 막아 동쪽 벽에 비대칭 문이 뚫렸음)
+                    w0 = ws[0]
+                    s0 = B.get(w0) or ''
+                    reopen = (t == 1 and s0.split('[')[0].endswith('_slab') and 'type=double' not in s0 and 'type=top' not in s0
+                              and passable(B.get((w0[0], y + 1, w0[2]))) and beyond in R)
+                    if reopen:
+                        score = (0, 1, 0, 0, abs(c[0] - x0) + abs(c[2] - z0))
+                        if best is None or score < best[0]:
+                            best = (score, ws, face, t, True)
                         break
                     bad = False
                     for w in ws:
@@ -169,13 +182,20 @@ def open_pockets(b, rounds=6):
                     # 모서리가 아닌 곳(옆 벽이 이어짐) 우선, 얇은 벽 우선
                     sx, sz = abs(dz), abs(dx)
                     side = sum(not passable(B.get((ws[0][0] + sx * k, y, ws[0][2] + sz * k))) for k in (1, -1))
-                    score = (t, -side, abs(c[0] - x0) + abs(c[2] - z0))
+                    u, cu = (ws[0][2], cz) if dx else (ws[0][0], cx)
+                    # 11/26 B: 대칭 면이면 가운데 축 문 우선(작은 건물만 — 큰 배치는 전체 축이 안쪽 방과 무관)
+                    off_axis = 0 if (len(B) > 60000 or abs(u - cu) < 0.75) else 1
+                    score = (1, t, off_axis, -side, abs(c[0] - x0) + abs(c[2] - z0))
                     if best is None or score < best[0]:
-                        best = (score, ws, face, t)
+                        best = (score, ws, face, t, False)
                     break
         if not best:
             break
-        _, ws, face, t = best
+        _, ws, face, t, reopen = best
+        if reopen:
+            B.pop(ws[0], None)
+            made += 1
+            continue
         fdx, fdz = [k for k, v in D.items() if v == face][0]            # 문 앞뒤 발밑(땅 높이면 바닥 돌)
         for q in (ws[0][0] - fdx, ws[-1][0] + fdx), :
             pass
