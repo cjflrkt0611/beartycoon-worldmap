@@ -1,0 +1,50 @@
+{
+ "출처_11_1": 182,
+ "출처_2배": 15,
+ "겹침": 15,
+ "겹친이름": [
+  "bt_brokenbridge_a.schem",
+  "bt_brokenbridge_b.schem",
+  "bt_shrine_a.schem",
+  "bt_shrine_b.schem",
+  "bt_sluice_a.schem",
+  "bt_sluice_b.schem",
+  "bt_watchtower_a.schem",
+  "bt_watchtower_b.schem",
+  "bt_way2_w11_pilgrim_altar.schem",
+  "bt_way2_w13_stone_circle.schem",
+  "bt_way2_w7_statue.schem",
+  "bt_way2_w8_cairn.schem",
+  "bt_way2_w9_ruin_arch.schem",
+  "bt_waystone_a.schem",
+  "bt_waystone_b.schem"
+ ],
+ "합친수": 182,
+ "지금폴더": 185,
+ "폴더에만있음": [
+  "bt_wind_monastery.schem",
+  "bt_wind_monastery_자작3차.schem",
+  "ultimate-cottagecore-greenhouse-survival-base.schem"
+ ],
+ "새로생김": [],
+ "바뀜": [
+  "bt_brokenbridge_a.schem",
+  "bt_brokenbridge_b.schem",
+  "bt_des4_pyr_great.schem",
+  "bt_des4_pyr_lesser.schem",
+  "bt_lob10_s4_guild_o.schem",
+  "bt_lob10_town.schem",
+  "bt_lob11_town.schem",
+  "bt_lob7_entry_windmill3.schem",
+  "bt_sluice_a.schem",
+  "bt_sluice_b.schem",
+  "bt_vol_v6_gate.schem",
+  "bt_watchtower_a.schem",
+  "bt_watchtower_b.schem",
+  "bt_wind3_w1_trade.schem"
+ ],
+ "백업수": 185,
+ "백업일치": true,
+ "교체뒤불일치": [],
+ "교체뒤폴더수": 185
+}

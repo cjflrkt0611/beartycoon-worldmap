@@ -1,0 +1,2678 @@
+{
+"waystone_a:hi": [
+21,
+-52,
+46,
+"andesite_slab"
+],
+"waystone_a:lo": [
+16,
+-64,
+43,
+"cobblestone"
+],
+"waystone_b:hi": [
+39,
+-50,
+46,
+"andesite_slab"
+],
+"waystone_b:lo": [
+34,
+-64,
+41,
+"cobblestone"
+],
+"shrine_a:hi": [
+61,
+-43,
+36,
+"spruce_planks"
+],
+"shrine_a:lo": [
+55,
+-64,
+31,
+"mossy_cobblestone"
+],
+"shrine_b:hi": [
+89,
+-41,
+38,
+"spruce_planks"
+],
+"shrine_b:lo": [
+81,
+-64,
+33,
+"mossy_cobblestone"
+],
+"watchtower_a:hi": [
+117,
+-30,
+44,
+"spruce_slab"
+],
+"watchtower_a:lo": [
+112,
+-64,
+39,
+"cobblestone"
+],
+"watchtower_b:hi": [
+141,
+-26,
+44,
+"spruce_slab"
+],
+"watchtower_b:lo": [
+136,
+-64,
+39,
+"mossy_cobblestone"
+],
+"brokenbridge_a:hi": [
+166,
+-53,
+37,
+"mossy_stone_brick_wall"
+],
+"brokenbridge_a:lo": [
+158,
+-64,
+21,
+"stone_bricks"
+],
+"brokenbridge_b:hi": [
+187,
+-53,
+31,
+"stone_brick_wall"
+],
+"brokenbridge_b:lo": [
+179,
+-64,
+17,
+"cobblestone"
+],
+"sluice_a:hi": [
+210,
+-48,
+42,
+"stone_bricks"
+],
+"sluice_a:lo": [
+201,
+-64,
+36,
+"mossy_cobblestone"
+],
+"sluice_b:hi": [
+241,
+-48,
+48,
+"moss_carpet"
+],
+"sluice_b:lo": [
+236,
+-64,
+37,
+"cobblestone"
+],
+"way2_w1_signpost:hi": [
+275,
+-52,
+47,
+"lantern"
+],
+"way2_w1_signpost:lo": [
+272,
+-62,
+44,
+"dirt"
+],
+"way2_w2_well:hi": [
+296,
+-53,
+45,
+"spruce_slab"
+],
+"way2_w2_well:lo": [
+291,
+-64,
+44,
+"stone_bricks"
+],
+"way2_w3_pavilion:hi": [
+314,
+-50,
+46,
+"spruce_slab"
+],
+"way2_w3_pavilion:lo": [
+308,
+-62,
+42,
+"dirt"
+],
+"way2_w4_camp:hi": [
+27,
+-57,
+96,
+"spruce_fence"
+],
+"way2_w4_camp:lo": [
+16,
+-62,
+93,
+"dirt"
+],
+"way2_w5_stone_bridge:hi": [
+49,
+-57,
+98,
+"stone_brick_wall"
+],
+"way2_w5_stone_bridge:lo": [
+41,
+-63,
+95,
+"gravel"
+],
+"way2_w6_plank_bridge:hi": [
+71,
+-58,
+104,
+"spruce_log"
+],
+"way2_w6_plank_bridge:lo": [
+64,
+-63,
+88,
+"gravel"
+],
+"way2_w7_statue:hi": [
+92,
+-42,
+98,
+"stone_brick_slab"
+],
+"way2_w7_statue:lo": [
+85,
+-64,
+91,
+"dirt"
+],
+"way2_w8_cairn:hi": [
+116,
+-50,
+98,
+"cobblestone_slab"
+],
+"way2_w8_cairn:lo": [
+109,
+-64,
+91,
+"dirt"
+],
+"way2_w9_ruin_arch:hi": [
+154,
+-43,
+103,
+"vine"
+],
+"way2_w9_ruin_arch:lo": [
+141,
+-64,
+95,
+"dirt"
+],
+"way2_w10_coach_stop:hi": [
+184,
+-56,
+97,
+"spruce_slab"
+],
+"way2_w10_coach_stop:lo": [
+177,
+-62,
+96,
+"dirt"
+],
+"way2_w11_pilgrim_altar:hi": [
+217,
+-48,
+94,
+"stone_brick_slab"
+],
+"way2_w11_pilgrim_altar:lo": [
+202,
+-64,
+91,
+"dirt"
+],
+"way2_w12_checkpoint:hi": [
+247,
+-54,
+98,
+"spruce_slab"
+],
+"way2_w12_checkpoint:lo": [
+230,
+-62,
+97,
+"dirt"
+],
+"way2_w13_stone_circle:hi": [
+280,
+-47,
+99,
+"andesite"
+],
+"way2_w13_stone_circle:lo": [
+259,
+-64,
+67,
+"dirt"
+],
+"way2_w14_hut:hi": [
+309,
+-49,
+97,
+"campfire"
+],
+"way2_w14_hut:lo": [
+307,
+-62,
+94,
+"dirt"
+],
+"way2_w15_waterwheel:hi": [
+344,
+-50,
+101,
+"spruce_slab"
+],
+"way2_w15_waterwheel:lo": [
+330,
+-63,
+92,
+"stone"
+],
+"vol_v1_trade:hi": [
+19,
+-48,
+144,
+"polished_blackstone_stairs"
+],
+"vol_v1_trade:lo": [
+17,
+-63,
+140,
+"cobbled_deepslate"
+],
+"vol_v2_shop_food:hi": [
+88,
+-44,
+176,
+"polished_blackstone_slab"
+],
+"vol_v2_shop_food:lo": [
+69,
+-62,
+171,
+"blackstone"
+],
+"vol_v3_shop_bakery:hi": [
+123,
+-43,
+158,
+"campfire"
+],
+"vol_v3_shop_bakery:lo": [
+107,
+-62,
+154,
+"cobbled_deepslate"
+],
+"vol_v4_temple:hi": [
+151,
+-34,
+157,
+"polished_blackstone_slab"
+],
+"vol_v4_temple:lo": [
+139,
+-62,
+156,
+"cobbled_deepslate"
+],
+"vol_v5_domus:hi": [
+220,
+-46,
+185,
+"polished_blackstone_stairs"
+],
+"vol_v5_domus:lo": [
+184,
+-62,
+161,
+"cobbled_deepslate"
+],
+"vol_v6_gate:hi": [
+270,
+-45,
+184,
+"cobbled_deepslate_wall"
+],
+"vol_v6_gate:lo": [
+231,
+-63,
+170,
+"blackstone"
+],
+"vol_v7_smithy:hi": [
+321,
+-46,
+167,
+"campfire"
+],
+"vol_v7_smithy:lo": [
+288,
+-62,
+165,
+"cobbled_deepslate"
+],
+"vol_v8_alchemy:hi": [
+372,
+-37,
+181,
+"campfire"
+],
+"vol_v8_alchemy:lo": [
+349,
+-62,
+176,
+"cobbled_deepslate"
+],
+"vol_v9_kitchen:hi": [
+417,
+-45,
+168,
+"campfire"
+],
+"vol_v9_kitchen:lo": [
+400,
+-62,
+167,
+"cobbled_deepslate"
+],
+"vol_v10_baths:hi": [
+464,
+-46,
+170,
+"light_gray_concrete_powder"
+],
+"vol_v10_baths:lo": [
+451,
+-63,
+163,
+"cobbled_deepslate"
+],
+"vol_s1_house_blast:hi": [
+33,
+-45,
+220,
+"polished_blackstone_stairs"
+],
+"vol_s1_house_blast:lo": [
+16,
+-62,
+212,
+"cobbled_deepslate"
+],
+"vol_s2_house_buried:hi": [
+69,
+-42,
+218,
+"polished_blackstone_stairs"
+],
+"vol_s2_house_buried:lo": [
+53,
+-62,
+211,
+"cobbled_deepslate"
+],
+"vol_s3_colonnade:hi": [
+91,
+-49,
+222,
+"light_gray_concrete_powder"
+],
+"vol_s3_colonnade:lo": [
+84,
+-62,
+216,
+"cobbled_deepslate"
+],
+"vol_s4_aqueduct:hi": [
+148,
+-48,
+227,
+"gray_concrete_powder"
+],
+"vol_s4_aqueduct:lo": [
+117,
+-62,
+223,
+"cobbled_deepslate"
+],
+"vol_s5_tomb:hi": [
+166,
+-54,
+223,
+"polished_basalt"
+],
+"vol_s5_tomb:lo": [
+161,
+-62,
+219,
+"blackstone"
+],
+"vol_s6_crater:hi": [
+193,
+-53,
+209,
+"tuff"
+],
+"vol_s6_crater:lo": [
+182,
+-62,
+205,
+"cobbled_deepslate"
+],
+"vol_s7_fountain:hi": [
+227,
+-56,
+223,
+"polished_blackstone_slab"
+],
+"vol_s7_fountain:lo": [
+217,
+-62,
+222,
+"cobbled_deepslate"
+],
+"vol_s8_tower_stump:hi": [
+247,
+-46,
+223,
+"blackstone"
+],
+"vol_s8_tower_stump:lo": [
+242,
+-62,
+216,
+"cobbled_deepslate"
+],
+"vol_s9_horrea:hi": [
+297,
+-47,
+222,
+"polished_blackstone_stairs"
+],
+"vol_s9_horrea:lo": [
+271,
+-62,
+216,
+"cobbled_deepslate"
+],
+"vol_s10_winepress:hi": [
+310,
+-54,
+227,
+"tuff"
+],
+"vol_s10_winepress:lo": [
+308,
+-62,
+216,
+"blackstone"
+],
+"sp3_p1_powerplant:hi": [
+24,
+-12,
+268,
+"waxed_lightning_rod"
+],
+"sp3_p1_powerplant:lo": [
+16,
+-63,
+260,
+"cobblestone"
+],
+"sp3_p2_trade:hi": [
+86,
+-34,
+283,
+"waxed_lightning_rod"
+],
+"sp3_p2_trade:lo": [
+74,
+-62,
+275,
+"cobblestone"
+],
+"sp3_p3_shop_parts:hi": [
+147,
+-32,
+295,
+"waxed_lightning_rod"
+],
+"sp3_p3_shop_parts:lo": [
+139,
+-62,
+265,
+"cobblestone"
+],
+"sp3_p4_shop_tea:hi": [
+198,
+-39,
+279,
+"waxed_lightning_rod"
+],
+"sp3_p4_shop_tea:lo": [
+168,
+-62,
+277,
+"cobblestone"
+],
+"sp3_p5_lighthouse:hi": [
+217,
+-13,
+286,
+"waxed_lightning_rod"
+],
+"sp3_p5_lighthouse:lo": [
+211,
+-62,
+284,
+"cobblestone"
+],
+"sp3_p6_mooring:hi": [
+256,
+-11,
+288,
+"waxed_lightning_rod"
+],
+"sp3_p6_mooring:lo": [
+249,
+-63,
+281,
+"polished_deepslate"
+],
+"sp3_p7_clock:hi": [
+284,
+-14,
+289,
+"waxed_lightning_rod"
+],
+"sp3_p7_clock:lo": [
+277,
+-62,
+282,
+"cobblestone"
+],
+"sp3_p8_foundry:hi": [
+325,
+-24,
+276,
+"waxed_lightning_rod"
+],
+"sp3_p8_foundry:lo": [
+304,
+-62,
+270,
+"cobblestone"
+],
+"sp3_p9_row:hi": [
+357,
+-30,
+281,
+"campfire"
+],
+"sp3_p9_row:lo": [
+344,
+-62,
+277,
+"cobblestone"
+],
+"sp3_p10_watertower:hi": [
+376,
+-27,
+289,
+"waxed_exposed_cut_copper"
+],
+"sp3_p10_watertower:lo": [
+371,
+-63,
+284,
+"polished_deepslate"
+],
+"sp3_p12_smithy:hi": [
+62,
+-34,
+332,
+"waxed_cut_copper_slab"
+],
+"sp3_p12_smithy:lo": [
+23,
+-62,
+330,
+"cobblestone"
+],
+"sp3_p13_alchemy:hi": [
+91,
+-43,
+343,
+"glass_pane"
+],
+"sp3_p13_alchemy:lo": [
+79,
+-62,
+334,
+"cobblestone"
+],
+"sp3_p14_kitchen:hi": [
+170,
+-41,
+335,
+"campfire"
+],
+"sp3_p14_kitchen:lo": [
+135,
+-62,
+334,
+"cobblestone"
+],
+"sp3_p15_warehouse:hi": [
+218,
+-41,
+342,
+"deepslate_tile_stairs"
+],
+"sp3_p15_warehouse:lo": [
+186,
+-62,
+335,
+"cobblestone"
+],
+"sp3_p16_drydock:hi": [
+239,
+-43,
+335,
+"campfire"
+],
+"sp3_p16_drydock:lo": [
+231,
+-62,
+320,
+"cobblestone"
+],
+"sp3_p17_observatory:hi": [
+270,
+-38,
+342,
+"waxed_lightning_rod"
+],
+"sp3_p17_observatory:lo": [
+258,
+-62,
+339,
+"cobblestone"
+],
+"sp3_p18_telegraph:hi": [
+300,
+-19,
+341,
+"waxed_lightning_rod"
+],
+"sp3_p18_telegraph:lo": [
+296,
+-63,
+344,
+"polished_deepslate"
+],
+"sp3_p19_engineer:hi": [
+322,
+-38,
+342,
+"waxed_cut_copper"
+],
+"sp3_p19_engineer:lo": [
+319,
+-62,
+336,
+"cobblestone"
+],
+"sp3_p20_subhangar:hi": [
+350,
+-49,
+344,
+"waxed_lightning_rod"
+],
+"sp3_p20_subhangar:lo": [
+352,
+-64,
+325,
+"stone_bricks"
+],
+"sp3_p21_arcade:hi": [
+414,
+-42,
+348,
+"waxed_lightning_rod"
+],
+"sp3_p21_arcade:lo": [
+379,
+-62,
+315,
+"cobblestone"
+],
+"lob10_s1_corner_shop:hi": [
+37,
+-39,
+388,
+"campfire"
+],
+"lob10_s1_corner_shop:lo": [
+17,
+-62,
+385,
+"stone_bricks"
+],
+"lob10_s2_l_inn:hi": [
+61,
+-26,
+407,
+"lightning_rod"
+],
+"lob10_s2_l_inn:lo": [
+52,
+-62,
+393,
+"stone_bricks"
+],
+"lob10_s3_trade_u:hi": [
+144,
+-39,
+397,
+"stone_bricks"
+],
+"lob10_s3_trade_u:lo": [
+93,
+-62,
+392,
+"stone_bricks"
+],
+"lob10_s4_guild_o:hi": [
+160,
+-25,
+392,
+"lightning_rod"
+],
+"lob10_s4_guild_o:lo": [
+156,
+-62,
+388,
+"stone_bricks"
+],
+"lob10_s5_smithy_t:hi": [
+226,
+-43,
+389,
+"stone_bricks"
+],
+"lob10_s5_smithy_t:lo": [
+199,
+-62,
+384,
+"stone_bricks"
+],
+"lob10_s6_cross_hall:hi": [
+252,
+-21,
+404,
+"lightning_rod"
+],
+"lob10_s6_cross_hall:lo": [
+238,
+-62,
+399,
+"stone_bricks"
+],
+"lob10_s7_z_row:hi": [
+303,
+-35,
+406,
+"stone_bricks"
+],
+"lob10_s7_z_row:lo": [
+279,
+-62,
+393,
+"stone_bricks"
+],
+"lob10_s8_step_house:hi": [
+347,
+-36,
+416,
+"deepslate_tile_wall"
+],
+"lob10_s8_step_house:lo": [
+324,
+-62,
+394,
+"stone_bricks"
+],
+"lob10_s9_alchemy_l:hi": [
+399,
+-23,
+400,
+"lightning_rod"
+],
+"lob10_s9_alchemy_l:lo": [
+362,
+-62,
+396,
+"stone_bricks"
+],
+"lob10_s10_market_u:hi": [
+419,
+-43,
+401,
+"campfire"
+],
+"lob10_s10_market_u:lo": [
+416,
+-62,
+398,
+"stone_bricks"
+],
+"lob10_s11_h_library:hi": [
+23,
+-39,
+469,
+"campfire"
+],
+"lob10_s11_h_library:lo": [
+17,
+-62,
+450,
+"stone_bricks"
+],
+"lob10_s12_kitchen_t:hi": [
+75,
+-41,
+471,
+"campfire"
+],
+"lob10_s12_kitchen_t:lo": [
+58,
+-62,
+464,
+"stone_bricks"
+],
+"lob10_s13_e_workshops:hi": [
+102,
+-43,
+464,
+"campfire"
+],
+"lob10_s13_e_workshops:lo": [
+99,
+-62,
+448,
+"stone_bricks"
+],
+"lob10_s14_keep:hi": [
+151,
+-14,
+461,
+"lightning_rod"
+],
+"lob10_s14_keep:lo": [
+134,
+-62,
+460,
+"stone_bricks"
+],
+"lob10_s15_twin_bridge:hi": [
+198,
+-40,
+474,
+"deepslate_tile_wall"
+],
+"lob10_s15_twin_bridge:lo": [
+170,
+-62,
+456,
+"stone_bricks"
+],
+"lob10_s16_gatehouse:hi": [
+237,
+-37,
+460,
+"campfire"
+],
+"lob10_s16_gatehouse:lo": [
+213,
+-62,
+454,
+"stone_bricks"
+],
+"lob10_s17_mansion_o:hi": [
+281,
+-42,
+454,
+"stone_bricks"
+],
+"lob10_s17_mansion_o:lo": [
+254,
+-62,
+450,
+"stone_bricks"
+],
+"lob10_s18_u_towers:hi": [
+317,
+-31,
+473,
+"lightning_rod"
+],
+"lob10_s18_u_towers:lo": [
+293,
+-62,
+450,
+"stone_bricks"
+],
+"lob10_s19_terrace:hi": [
+361,
+-35,
+466,
+"campfire"
+],
+"lob10_s19_terrace:lo": [
+334,
+-62,
+458,
+"stone_bricks"
+],
+"lob10_s20_warehouse_l:hi": [
+403,
+-41,
+456,
+"campfire"
+],
+"lob10_s20_warehouse_l:lo": [
+377,
+-62,
+452,
+"stone_bricks"
+],
+"lob10_h1_cottage:hi": [
+23,
+-41,
+522,
+"campfire"
+],
+"lob10_h1_cottage:lo": [
+16,
+-62,
+534,
+"stone_bricks"
+],
+"lob10_h2_l_house:hi": [
+42,
+-37,
+525,
+"lightning_rod"
+],
+"lob10_h2_l_house:lo": [
+40,
+-62,
+524,
+"stone_bricks"
+],
+"lob10_h3_t_tower:hi": [
+87,
+-30,
+513,
+"lightning_rod"
+],
+"lob10_h3_t_tower:lo": [
+75,
+-62,
+509,
+"stone_bricks"
+],
+"lob10_h4_veranda:hi": [
+136,
+-37,
+524,
+"lightning_rod"
+],
+"lob10_h4_veranda:lo": [
+111,
+-62,
+534,
+"stone_bricks"
+],
+"lob10_h5_mansard:hi": [
+39,
+-33,
+585,
+"lightning_rod"
+],
+"lob10_h5_mansard:lo": [
+17,
+-62,
+584,
+"stone_bricks"
+],
+"lob10_h6_manor:hi": [
+83,
+-26,
+558,
+"lightning_rod"
+],
+"lob10_h6_manor:lo": [
+54,
+-62,
+562,
+"stone_bricks"
+],
+"lob10_h7_townhouse:hi": [
+113,
+-33,
+576,
+"campfire"
+],
+"lob10_h7_townhouse:lo": [
+107,
+-62,
+577,
+"stone_bricks"
+],
+"lob10_h8_twin_gable:hi": [
+148,
+-33,
+566,
+"lightning_rod"
+],
+"lob10_h8_twin_gable:lo": [
+128,
+-62,
+585,
+"stone_bricks"
+],
+"lob11_fountain:hi": [
+50,
+-25,
+653,
+"polished_andesite"
+],
+"lob11_fountain:lo": [
+24,
+-63,
+652,
+"stone_bricks"
+],
+"lob6_stable:hi": [
+44,
+-28,
+732,
+"white_wool"
+],
+"lob6_stable:lo": [
+16,
+-62,
+753,
+"dirt"
+],
+"lob6_terraced_wheat:hi": [
+87,
+-38,
+718,
+"short_grass"
+],
+"lob6_terraced_wheat:lo": [
+74,
+-62,
+718,
+"dirt"
+],
+"lob7_entry_windmill3:hi": [
+43,
+14,
+824,
+"lightning_rod"
+],
+"lob7_entry_windmill3:lo": [
+23,
+-62,
+820,
+"cobblestone"
+],
+"lob7_entry_tower4:hi": [
+123,
+19,
+827,
+"lightning_rod"
+],
+"lob7_entry_tower4:lo": [
+95,
+-62,
+831,
+"dirt"
+],
+"wind3_w1_trade:hi": [
+35,
+-44,
+882,
+"lightning_rod"
+],
+"wind3_w1_trade:lo": [
+17,
+-62,
+876,
+"tuff_bricks"
+],
+"wind3_w2_shop_incense:hi": [
+77,
+-43,
+915,
+"lightning_rod"
+],
+"wind3_w2_shop_incense:lo": [
+66,
+-62,
+907,
+"deepslate_bricks"
+],
+"wind3_w3_shop_kite:hi": [
+140,
+-30,
+916,
+"white_wool"
+],
+"wind3_w3_shop_kite:lo": [
+112,
+-62,
+904,
+"tuff_bricks"
+],
+"wind3_w4_kitchen:hi": [
+167,
+-43,
+904,
+"campfire"
+],
+"wind3_w4_kitchen:lo": [
+157,
+-62,
+901,
+"tuff_bricks"
+],
+"wind3_w5_smithy:hi": [
+226,
+-42,
+908,
+"campfire"
+],
+"wind3_w5_smithy:lo": [
+221,
+-62,
+904,
+"tuff_bricks"
+],
+"wind3_w6_alchemy:hi": [
+291,
+-22,
+892,
+"lightning_rod"
+],
+"wind3_w6_alchemy:lo": [
+281,
+-62,
+881,
+"deepslate_bricks"
+],
+"wind3_w7_pagoda:hi": [
+335,
+-12,
+912,
+"lightning_rod"
+],
+"wind3_w7_pagoda:lo": [
+321,
+-62,
+898,
+"tuff_bricks"
+],
+"wind3_w8_stupa:hi": [
+376,
+-37,
+912,
+"lightning_rod"
+],
+"wind3_w8_stupa:lo": [
+360,
+-62,
+896,
+"polished_tuff"
+],
+"wind3_w9_dorm:hi": [
+420,
+-35,
+915,
+"lightning_rod"
+],
+"wind3_w9_dorm:lo": [
+403,
+-62,
+906,
+"tuff_bricks"
+],
+"wind3_w10_library:hi": [
+462,
+-41,
+913,
+"lightning_rod"
+],
+"wind3_w10_library:lo": [
+449,
+-62,
+903,
+"tuff_bricks"
+],
+"wind3_w11_bell:hi": [
+25,
+-39,
+968,
+"lightning_rod"
+],
+"wind3_w11_bell:lo": [
+18,
+-62,
+961,
+"tuff_bricks"
+],
+"wind3_w12_gate:hi": [
+65,
+-41,
+970,
+"lightning_rod"
+],
+"wind3_w12_gate:lo": [
+48,
+-62,
+964,
+"polished_tuff"
+],
+"wind3_w13_meditation:hi": [
+104,
+-46,
+967,
+"lightning_rod"
+],
+"wind3_w13_meditation:lo": [
+93,
+-64,
+956,
+"deepslate"
+],
+"wind3_w14_stable:hi": [
+145,
+-46,
+959,
+"waxed_cut_copper"
+],
+"wind3_w14_stable:lo": [
+127,
+-62,
+952,
+"coarse_dirt"
+],
+"wind3_w15_wind_tower:hi": [
+187,
+-32,
+966,
+"lightning_rod"
+],
+"wind3_w15_wind_tower:lo": [
+176,
+-62,
+955,
+"tuff_bricks"
+],
+"wind3_w16_wheel_gallery:hi": [
+245,
+-47,
+969,
+"lightning_rod"
+],
+"wind3_w16_wheel_gallery:lo": [
+211,
+-62,
+962,
+"polished_tuff"
+],
+"wind3_w17_house:hi": [
+277,
+-47,
+967,
+"gold_block"
+],
+"wind3_w17_house:lo": [
+264,
+-62,
+960,
+"coarse_dirt"
+],
+"wind3_w18_lookout:hi": [
+307,
+-28,
+967,
+"lightning_rod"
+],
+"wind3_w18_lookout:lo": [
+297,
+-62,
+957,
+"polished_tuff"
+],
+"wind3_w19_granary:hi": [
+339,
+-45,
+961,
+"waxed_cut_copper"
+],
+"wind3_w19_granary:lo": [
+329,
+-62,
+954,
+"polished_tuff"
+],
+"wind3_w20_glider:hi": [
+388,
+-50,
+960,
+"gold_block"
+],
+"wind3_w20_glider:lo": [
+371,
+-64,
+947,
+"tuff"
+],
+"des3_d1_trade:hi": [
+38,
+-44,
+1011,
+"lightning_rod"
+],
+"des3_d1_trade:lo": [
+16,
+-62,
+1008,
+"sandstone"
+],
+"des3_d2_shop_fabric:hi": [
+66,
+-47,
+1037,
+"purple_wool"
+],
+"des3_d2_shop_fabric:lo": [
+52,
+-62,
+1022,
+"sandstone"
+],
+"des3_d3_shop_spice:hi": [
+86,
+-48,
+1034,
+"lightning_rod"
+],
+"des3_d3_shop_spice:lo": [
+80,
+-62,
+1028,
+"sandstone"
+],
+"des3_d4_kitchen:hi": [
+122,
+-51,
+1027,
+"campfire"
+],
+"des3_d4_kitchen:lo": [
+116,
+-62,
+1026,
+"sandstone"
+],
+"des3_d5_smithy:hi": [
+158,
+-49,
+1022,
+"campfire"
+],
+"des3_d5_smithy:lo": [
+154,
+-62,
+1020,
+"sandstone"
+],
+"des3_d6_alchemy:hi": [
+190,
+-39,
+1026,
+"lightning_rod"
+],
+"des3_d6_alchemy:lo": [
+184,
+-62,
+1018,
+"sandstone"
+],
+"des3_d7_oasis:hi": [
+228,
+-49,
+1029,
+"lightning_rod"
+],
+"des3_d7_oasis:lo": [
+219,
+-63,
+1020,
+"sandstone"
+],
+"des3_d8_house_dome:hi": [
+260,
+-47,
+1032,
+"lightning_rod"
+],
+"des3_d8_house_dome:lo": [
+253,
+-62,
+1027,
+"sandstone"
+],
+"des3_d9_house_court:hi": [
+23,
+-48,
+1068,
+"cyan_wool"
+],
+"des3_d9_house_court:lo": [
+16,
+-62,
+1062,
+"sandstone"
+],
+"des3_d10_bath:hi": [
+64,
+-49,
+1067,
+"campfire"
+],
+"des3_d10_bath:lo": [
+45,
+-62,
+1065,
+"sandstone"
+],
+"des3_d11_windcatcher:hi": [
+83,
+-41,
+1072,
+"cut_sandstone"
+],
+"des3_d11_windcatcher:lo": [
+77,
+-62,
+1066,
+"sandstone"
+],
+"des3_d12_inn:hi": [
+125,
+-50,
+1075,
+"cut_sandstone"
+],
+"des3_d12_inn:lo": [
+103,
+-62,
+1063,
+"sandstone"
+],
+"des3_d13_garden:hi": [
+154,
+-52,
+1078,
+"jungle_leaves"
+],
+"des3_d13_garden:lo": [
+137,
+-62,
+1060,
+"sandstone"
+],
+"des3_d14_gate:hi": [
+190,
+-40,
+1075,
+"red_banner"
+],
+"des3_d14_gate:lo": [
+169,
+-62,
+1070,
+"sandstone"
+],
+"des3_d15_shrine:hi": [
+213,
+-45,
+1072,
+"lightning_rod"
+],
+"des3_d15_shrine:lo": [
+205,
+-62,
+1064,
+"sandstone"
+],
+"des_c1_chief_tent:hi": [
+38,
+-53,
+1126,
+"red_banner"
+],
+"des_c1_chief_tent:lo": [
+16,
+-62,
+1111,
+"sandstone"
+],
+"des_c2_tent_row:hi": [
+74,
+-57,
+1126,
+"dark_oak_fence"
+],
+"des_c2_tent_row:lo": [
+50,
+-62,
+1115,
+"sandstone"
+],
+"des_c3_palisade_gate:hi": [
+103,
+-49,
+1124,
+"black_wool"
+],
+"des_c3_palisade_gate:lo": [
+86,
+-62,
+1118,
+"sandstone"
+],
+"des_c4_lookout:hi": [
+25,
+-40,
+1157,
+"red_wool"
+],
+"des_c4_lookout:lo": [
+16,
+-62,
+1148,
+"sandstone"
+],
+"des_c5_loot:hi": [
+52,
+-53,
+1155,
+"brown_wool"
+],
+"des_c5_loot:lo": [
+39,
+-62,
+1145,
+"sandstone"
+],
+"hero_statue_s:hi": [
+33,
+-13,
+1222,
+"smooth_quartz"
+],
+"hero_statue_s:lo": [
+16,
+-60,
+1199,
+"tuff_bricks"
+],
+"hero_statue_w:hi": [
+53,
+-13,
+1213,
+"smooth_quartz"
+],
+"hero_statue_w:lo": [
+57,
+-60,
+1205,
+"tuff_brick_stairs"
+],
+"hero_statue_n:hi": [
+104,
+-13,
+1191,
+"smooth_quartz"
+],
+"hero_statue_n:lo": [
+95,
+-60,
+1204,
+"tuff_bricks"
+],
+"hero_statue_e:hi": [
+163,
+-13,
+1205,
+"smooth_quartz"
+],
+"hero_statue_e:lo": [
+132,
+-60,
+1204,
+"chiseled_tuff_bricks"
+],
+"mel_h1_small:hi": [
+32,
+-50,
+1265,
+"dark_oak_slab"
+],
+"mel_h1_small:lo": [
+16,
+-62,
+1255,
+"dirt"
+],
+"mel_h2_wrap:hi": [
+63,
+-50,
+1263,
+"campfire"
+],
+"mel_h2_wrap:lo": [
+47,
+-62,
+1255,
+"dirt"
+],
+"mel_h3_l:hi": [
+100,
+-50,
+1262,
+"dark_oak_slab"
+],
+"mel_h3_l:lo": [
+82,
+-62,
+1253,
+"dirt"
+],
+"mel_h4_loft:hi": [
+33,
+-48,
+1304,
+"dark_oak_planks"
+],
+"mel_h4_loft:lo": [
+16,
+-62,
+1294,
+"dirt"
+],
+"mel_h5_lookout:hi": [
+67,
+-41,
+1303,
+"dark_oak_slab"
+],
+"mel_h5_lookout:lo": [
+49,
+-62,
+1294,
+"dirt"
+],
+"mel_h6_long:hi": [
+103,
+-50,
+1302,
+"campfire"
+],
+"mel_h6_long:lo": [
+86,
+-62,
+1295,
+"dirt"
+],
+"aka_h1_fisher:hi": [
+35,
+-50,
+1359,
+"bamboo_slab"
+],
+"aka_h1_fisher:lo": [
+16,
+-63,
+1361,
+"sand"
+],
+"aka_h2_netshed:hi": [
+79,
+-49,
+1371,
+"bamboo_slab"
+],
+"aka_h2_netshed:lo": [
+53,
+-63,
+1376,
+"sand"
+],
+"aka_h3_lodge:hi": [
+118,
+-49,
+1361,
+"bamboo_slab"
+],
+"aka_h3_lodge:lo": [
+96,
+-63,
+1369,
+"sand"
+],
+"aka_h4_smoke:hi": [
+150,
+-50,
+1362,
+"campfire"
+],
+"aka_h4_smoke:lo": [
+137,
+-63,
+1371,
+"sand"
+],
+"emblem_smithy:hi": [
+27,
+-39,
+1427,
+"iron_block"
+],
+"emblem_smithy:lo": [
+20,
+-60,
+1424,
+"chiseled_stone_bricks"
+],
+"emblem_smithy_small:hi": [
+45,
+-50,
+1428,
+"iron_block"
+],
+"emblem_smithy_small:lo": [
+42,
+-60,
+1427,
+"chiseled_stone_bricks"
+],
+"emblem_alchemy:hi": [
+62,
+-41,
+1425,
+"stripped_oak_wood"
+],
+"emblem_alchemy:lo": [
+59,
+-60,
+1422,
+"chiseled_stone_bricks"
+],
+"emblem_alchemy_small:hi": [
+79,
+-51,
+1427,
+"stripped_oak_wood"
+],
+"emblem_alchemy_small:lo": [
+78,
+-60,
+1426,
+"chiseled_stone_bricks"
+],
+"emblem_kitchen:hi": [
+101,
+-43,
+1423,
+"spruce_fence"
+],
+"emblem_kitchen:lo": [
+96,
+-60,
+1422,
+"chiseled_stone_bricks"
+],
+"emblem_kitchen_small:hi": [
+20,
+-52,
+1448,
+"spruce_fence"
+],
+"emblem_kitchen_small:lo": [
+18,
+-60,
+1448,
+"chiseled_stone_bricks"
+],
+"emblem_shop:hi": [
+40,
+-43,
+1451,
+"brown_wool"
+],
+"emblem_shop:lo": [
+35,
+-60,
+1446,
+"chiseled_stone_bricks"
+],
+"emblem_shop_small:hi": [
+56,
+-52,
+1451,
+"brown_wool"
+],
+"emblem_shop_small:lo": [
+54,
+-60,
+1449,
+"chiseled_stone_bricks"
+],
+"emblem_trade:hi": [
+79,
+-37,
+1449,
+"end_rod"
+],
+"emblem_trade:lo": [
+76,
+-60,
+1446,
+"chiseled_stone_bricks"
+],
+"emblem_trade_small:hi": [
+105,
+-49,
+1450,
+"end_rod"
+],
+"emblem_trade_small:lo": [
+104,
+-60,
+1449,
+"chiseled_stone_bricks"
+],
+"elf_e1_stump:hi": [
+24,
+-52,
+1495,
+"brown_mushroom"
+],
+"elf_e1_stump:lo": [
+20,
+-62,
+1492,
+"dirt"
+],
+"elf_e2_stump_big:hi": [
+53,
+-46,
+1492,
+"moss_carpet"
+],
+"elf_e2_stump_big:lo": [
+45,
+-62,
+1489,
+"dirt"
+],
+"elf_e3_twin_stump:hi": [
+88,
+-51,
+1492,
+"brown_mushroom"
+],
+"elf_e3_twin_stump:lo": [
+74,
+-62,
+1491,
+"dirt"
+],
+"elf_e4_treehouse:hi": [
+111,
+-41,
+1490,
+"azalea_leaves"
+],
+"elf_e4_treehouse:lo": [
+107,
+-61,
+1491,
+"rooted_dirt"
+],
+"elf_e5_twin_treehouse:hi": [
+151,
+-43,
+1491,
+"oak_leaves"
+],
+"elf_e5_twin_treehouse:lo": [
+129,
+-61,
+1494,
+"rooted_dirt"
+],
+"elf_e6_log_burrow:hi": [
+34,
+-52,
+1528,
+"moss_carpet"
+],
+"elf_e6_log_burrow:lo": [
+16,
+-61,
+1527,
+"rooted_dirt"
+],
+"elf_e7_mushroom:hi": [
+54,
+-51,
+1526,
+"red_mushroom_block"
+],
+"elf_e7_mushroom:lo": [
+50,
+-62,
+1524,
+"dirt"
+],
+"elf_e8_moss_mound:hi": [
+78,
+-53,
+1523,
+"moss_carpet"
+],
+"elf_e8_moss_mound:lo": [
+69,
+-61,
+1523,
+"moss_block"
+],
+"elf_e9_creek_stump:hi": [
+103,
+-52,
+1523,
+"brown_mushroom"
+],
+"elf_e9_creek_stump:lo": [
+95,
+-63,
+1529,
+"mud"
+],
+"elf_e10_lookout:hi": [
+127,
+-36,
+1522,
+"oak_leaves"
+],
+"elf_e10_lookout:lo": [
+124,
+-61,
+1526,
+"rooted_dirt"
+],
+"az_alchemy:hi": [
+30,
+-51,
+1600,
+"hay_block"
+],
+"az_alchemy:lo": [
+17,
+-62,
+1595,
+"dirt"
+],
+"az_aqueduct:hi": [
+81,
+-53,
+1606,
+"calcite"
+],
+"az_aqueduct:lo": [
+41,
+-61,
+1602,
+"polished_tuff"
+],
+"az_ballcourt:hi": [
+122,
+-53,
+1598,
+"smooth_sandstone_slab"
+],
+"az_ballcourt:lo": [
+92,
+-62,
+1562,
+"dirt"
+],
+"az_calmecac:hi": [
+157,
+-49,
+1600,
+"red_terracotta"
+],
+"az_calmecac:lo": [
+133,
+-61,
+1585,
+"smooth_sandstone"
+],
+"az_causeway:hi": [
+176,
+-55,
+1591,
+"lantern"
+],
+"az_causeway:lo": [
+170,
+-62,
+1567,
+"tuff_bricks"
+],
+"az_chinampa:hi": [
+214,
+-57,
+1600,
+"jungle_leaves"
+],
+"az_chinampa:lo": [
+187,
+-63,
+1577,
+"mud"
+],
+"az_gate:hi": [
+251,
+-52,
+1604,
+"red_terracotta"
+],
+"az_gate:lo": [
+227,
+-61,
+1601,
+"smooth_sandstone"
+],
+"az_granary:hi": [
+274,
+-50,
+1601,
+"hay_block"
+],
+"az_granary:lo": [
+263,
+-61,
+1597,
+"packed_mud"
+],
+"az_house_m:hi": [
+299,
+-52,
+1600,
+"hay_block"
+],
+"az_house_m:lo": [
+286,
+-61,
+1595,
+"packed_mud"
+],
+"az_house_s:hi": [
+321,
+-53,
+1602,
+"hay_block"
+],
+"az_house_s:lo": [
+310,
+-61,
+1598,
+"sand"
+],
+"az_house_yard:hi": [
+336,
+-52,
+1602,
+"dark_oak_log"
+],
+"az_house_yard:lo": [
+332,
+-61,
+1582,
+"packed_mud"
+],
+"az_kitchen:hi": [
+30,
+-48,
+1644,
+"campfire"
+],
+"az_kitchen:lo": [
+17,
+-62,
+1640,
+"dirt"
+],
+"az_market:hi": [
+72,
+-52,
+1653,
+"red_terracotta"
+],
+"az_market:lo": [
+45,
+-61,
+1624,
+"red_terracotta"
+],
+"az_palace:hi": [
+117,
+-48,
+1632,
+"light_blue_terracotta"
+],
+"az_palace:lo": [
+94,
+-61,
+1623,
+"smooth_sandstone"
+],
+"az_shop_cacao:hi": [
+156,
+-50,
+1646,
+"dark_oak_log"
+],
+"az_shop_cacao:lo": [
+141,
+-62,
+1642,
+"dirt"
+],
+"az_shop_obsidian:hi": [
+182,
+-50,
+1646,
+"dark_oak_log"
+],
+"az_shop_obsidian:lo": [
+169,
+-62,
+1642,
+"dirt"
+],
+"az_shrine:hi": [
+200,
+-51,
+1645,
+"calcite"
+],
+"az_shrine:lo": [
+193,
+-61,
+1638,
+"smooth_sandstone"
+],
+"az_smithy:hi": [
+228,
+-51,
+1642,
+"campfire"
+],
+"az_smithy:lo": [
+214,
+-62,
+1641,
+"dirt"
+],
+"az_telpochcalli:hi": [
+261,
+-52,
+1652,
+"red_terracotta"
+],
+"az_telpochcalli:lo": [
+241,
+-62,
+1640,
+"dirt"
+],
+"az_temazcal:hi": [
+278,
+-56,
+1649,
+"mud_bricks"
+],
+"az_temazcal:lo": [
+272,
+-61,
+1643,
+"packed_mud"
+],
+"az_warrior_tower:hi": [
+302,
+-39,
+1643,
+"calcite"
+],
+"az_warrior_tower:lo": [
+294,
+-61,
+1638,
+"smooth_sandstone"
+],
+"az_wind_temple:hi": [
+328,
+-31,
+1636,
+"gold_block"
+],
+"az_wind_temple:lo": [
+315,
+-61,
+1623,
+"smooth_sandstone"
+],
+"kd_aqueduct:hi": [
+51,
+-47,
+1725,
+"quartz_slab"
+],
+"kd_aqueduct:lo": [
+16,
+-60,
+1723,
+"calcite"
+],
+"kd_arch:hi": [
+72,
+-40,
+1723,
+"moss_carpet"
+],
+"kd_arch:lo": [
+63,
+-61,
+1726,
+"calcite"
+],
+"kd_colossus:hi": [
+105,
+-44,
+1716,
+"moss_carpet"
+],
+"kd_colossus:lo": [
+99,
+-61,
+1708,
+"calcite"
+],
+"kd_milestone:hi": [
+146,
+-45,
+1722,
+"gold_block"
+],
+"kd_milestone:lo": [
+141,
+-61,
+1718,
+"calcite"
+],
+"kd_way_way2_w10_coach_stop:hi": [
+181,
+-55,
+1722,
+"quartz_block"
+],
+"kd_way_way2_w10_coach_stop:lo": [
+161,
+-62,
+1718,
+"dirt"
+],
+"kd_way_way2_w11_pilgrim_altar:hi": [
+213,
+-48,
+1716,
+"stone_brick_slab"
+],
+"kd_way_way2_w11_pilgrim_altar:lo": [
+198,
+-64,
+1713,
+"dirt"
+],
+"kd_way_way2_w12_checkpoint:hi": [
+255,
+-54,
+1720,
+"spruce_slab"
+],
+"kd_way_way2_w12_checkpoint:lo": [
+238,
+-62,
+1719,
+"dirt"
+],
+"kd_way_way2_w13_stone_circle:hi": [
+300,
+-47,
+1721,
+"andesite"
+],
+"kd_way_way2_w13_stone_circle:lo": [
+279,
+-64,
+1689,
+"dirt"
+],
+"kd_way_way2_w14_hut:hi": [
+335,
+-49,
+1719,
+"campfire"
+],
+"kd_way_way2_w14_hut:lo": [
+333,
+-62,
+1716,
+"dirt"
+],
+"kd_way_way2_w15_waterwheel:hi": [
+382,
+-50,
+1723,
+"spruce_slab"
+],
+"kd_way_way2_w15_waterwheel:lo": [
+368,
+-63,
+1714,
+"stone"
+],
+"kd_way_way2_w1_signpost:hi": [
+25,
+-52,
+1762,
+"lantern"
+],
+"kd_way_way2_w1_signpost:lo": [
+22,
+-62,
+1759,
+"dirt"
+],
+"kd_way_way2_w2_well:hi": [
+58,
+-53,
+1760,
+"spruce_slab"
+],
+"kd_way_way2_w2_well:lo": [
+53,
+-64,
+1759,
+"stone_bricks"
+],
+"kd_way_way2_w3_pavilion:hi": [
+86,
+-50,
+1761,
+"spruce_slab"
+],
+"kd_way_way2_w3_pavilion:lo": [
+80,
+-62,
+1757,
+"dirt"
+],
+"kd_way_way2_w4_camp:hi": [
+105,
+-56,
+1760,
+"quartz_block"
+],
+"kd_way_way2_w4_camp:lo": [
+110,
+-62,
+1754,
+"dirt"
+],
+"kd_way_way2_w5_stone_bridge:hi": [
+136,
+-56,
+1761,
+"quartz_block"
+],
+"kd_way_way2_w5_stone_bridge:lo": [
+141,
+-63,
+1756,
+"gravel"
+],
+"kd_way_way2_w6_plank_bridge:hi": [
+181,
+-56,
+1749,
+"quartz_block"
+],
+"kd_way_way2_w6_plank_bridge:lo": [
+168,
+-63,
+1749,
+"gravel"
+],
+"kd_way_way2_w7_statue:hi": [
+208,
+-42,
+1759,
+"stone_brick_slab"
+],
+"kd_way_way2_w7_statue:lo": [
+201,
+-64,
+1752,
+"dirt"
+],
+"kd_way_way2_w8_cairn:hi": [
+244,
+-50,
+1759,
+"cobblestone_slab"
+],
+"kd_way_way2_w8_cairn:lo": [
+237,
+-64,
+1752,
+"dirt"
+],
+"kd_way_way2_w9_ruin_arch:hi": [
+294,
+-43,
+1764,
+"vine"
+],
+"kd_way_way2_w9_ruin_arch:lo": [
+281,
+-64,
+1756,
+"dirt"
+],
+"az_twin_temple:hi": [
+589,
+-18,
+45,
+"calcite"
+],
+"az_twin_temple:lo": [
+531,
+-61,
+16,
+"smooth_sandstone"
+],
+"sp_p11_base:hi": [
+584,
+26,
+175,
+"waxed_lightning_rod"
+],
+"sp_p11_base:lo": [
+532,
+-64,
+172,
+"dark_oak_log"
+],
+"lob11_town:hi": [
+685,
+-14,
+763,
+"lightning_rod"
+],
+"lob11_town:lo": [
+639,
+-63,
+691,
+"stone_bricks"
+],
+"wind_monastery_ground:hi": [
+704,
+14,
+887,
+"spruce_slab"
+],
+"wind_monastery_ground:lo": [
+531,
+-63,
+919,
+"stone"
+],
+"des3_c_hideout:hi": [
+605,
+-17,
+1108,
+"black_banner"
+],
+"des3_c_hideout:lo": [
+568,
+-62,
+1142,
+"sandstone"
+],
+"des4_pyr_great:hi": [
+747,
+72,
+1403,
+"gold_block"
+],
+"des4_pyr_great:lo": [
+741,
+-64,
+1397,
+"cut_sandstone"
+],
+"des4_pyr_lesser:hi": [
+661,
+21,
+1712,
+"gold_block"
+],
+"des4_pyr_lesser:lo": [
+655,
+-64,
+1706,
+"cut_sandstone"
+],
+"des_oasis_lake:hi": [
+657,
+-48,
+1880,
+"jungle_leaves"
+],
+"des_oasis_lake:lo": [
+552,
+-64,
+1888,
+"sandstone"
+],
+"ruin5_hyrule:hi": [
+780,
+42,
+2099,
+"moss_carpet"
+],
+"ruin5_hyrule:lo": [
+565,
+-64,
+2187,
+"gravel"
+],
+"ruin5_snow_mohgwyn:hi": [
+779,
+31,
+2587,
+"cracked_stone_bricks"
+],
+"ruin5_snow_mohgwyn:lo": [
+531,
+-63,
+2526,
+"gravel"
+]
+}

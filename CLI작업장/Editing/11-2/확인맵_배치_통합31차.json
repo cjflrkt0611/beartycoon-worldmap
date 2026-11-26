@@ -1,0 +1,4940 @@
+{
+ "세이브": "C:/Users/처리/AppData/Roaming/.minecraft/saves\\BearTycoon_건축물확인용_통합31차",
+ "범위": [
+  8,
+  8,
+  1031,
+  2797
+ ],
+ "강제불러오기명령": 60,
+ "구조물": [
+  {
+   "묶음": "경유 구조물",
+   "이름": "waystone_a",
+   "제목": "1. 낮은 석재 표석 A",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_waystone_a.schem",
+   "원점": [
+    18,
+    -60,
+    45
+   ],
+   "크기": [
+    8,
+    13,
+    8
+   ],
+   "블록": 344,
+   "순간이동": [
+    18,
+    -56,
+    64
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "waystone_b",
+   "제목": "1. 낮은 석재 표석 B (작은 돌 짝)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_waystone_b.schem",
+   "원점": [
+    36,
+    -60,
+    43
+   ],
+   "크기": [
+    10,
+    15,
+    12
+   ],
+   "블록": 360,
+   "순간이동": [
+    36,
+    -55,
+    66
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "shrine_a",
+   "제목": "2. 폐허형 도로 사당 A (폭 7)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_shrine_a.schem",
+   "원점": [
+    61,
+    -60,
+    49
+   ],
+   "크기": [
+    16,
+    22,
+    22
+   ],
+   "블록": 2016,
+   "순간이동": [
+    61,
+    -52,
+    73
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "shrine_b",
+   "제목": "2. 폐허형 도로 사당 B (폭 9)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_shrine_b.schem",
+   "원점": [
+    89,
+    -60,
+    51
+   ],
+   "크기": [
+    20,
+    24,
+    20
+   ],
+   "블록": 2605,
+   "순간이동": [
+    89,
+    -51,
+    75
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "watchtower_a",
+   "제목": "3. 소형 전망 망루 A (전망대 Y+9)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_watchtower_a.schem",
+   "원점": [
+    116,
+    -60,
+    43
+   ],
+   "크기": [
+    14,
+    35,
+    14
+   ],
+   "블록": 2290,
+   "순간이동": [
+    116,
+    -45,
+    86
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "watchtower_b",
+   "제목": "3. 소형 전망 망루 B (전망대 Y+11, 짙은 참나무 기둥)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_watchtower_b.schem",
+   "원점": [
+    140,
+    -60,
+    43
+   ],
+   "크기": [
+    14,
+    39,
+    14
+   ],
+   "블록": 2492,
+   "순간이동": [
+    140,
+    -43,
+    90
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "brokenbridge_a",
+   "제목": "4. 무너진 다리 표식 A (경간 5)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_brokenbridge_a.schem",
+   "원점": [
+    162,
+    -60,
+    23
+   ],
+   "크기": [
+    11,
+    12,
+    30
+   ],
+   "블록": 1106,
+   "순간이동": [
+    162,
+    -56,
+    64
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "brokenbridge_b",
+   "제목": "4. 무너진 다리 표식 B (경간 7)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_brokenbridge_b.schem",
+   "원점": [
+    183,
+    -60,
+    19
+   ],
+   "크기": [
+    11,
+    12,
+    34
+   ],
+   "블록": 1165,
+   "순간이동": [
+    183,
+    -56,
+    64
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "sluice_a",
+   "제목": "5. 수로 제어 폐허 A",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sluice_a.schem",
+   "원점": [
+    213,
+    -60,
+    42
+   ],
+   "크기": [
+    25,
+    17,
+    15
+   ],
+   "블록": 1662,
+   "순간이동": [
+    213,
+    -54,
+    78
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "sluice_b",
+   "제목": "5. 수로 제어 폐허 B (작은 탑)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sluice_b.schem",
+   "원점": [
+    248,
+    -60,
+    43
+   ],
+   "크기": [
+    27,
+    17,
+    15
+   ],
+   "블록": 1916,
+   "순간이동": [
+    248,
+    -54,
+    80
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w1_signpost",
+   "제목": "경유 2차 1. 갈림길 이정표",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w1_signpost.schem",
+   "원점": [
+    275,
+    -60,
+    50
+   ],
+   "크기": [
+    7,
+    11,
+    7
+   ],
+   "블록": 131,
+   "순간이동": [
+    275,
+    -56,
+    64
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w2_well",
+   "제목": "경유 2차 2. 길가 우물",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w2_well.schem",
+   "원점": [
+    293,
+    -60,
+    50
+   ],
+   "크기": [
+    9,
+    12,
+    10
+   ],
+   "블록": 288,
+   "순간이동": [
+    293,
+    -56,
+    63
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w3_pavilion",
+   "제목": "경유 2차 3. 여행자 쉼터 정자",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w3_pavilion.schem",
+   "원점": [
+    313,
+    -60,
+    50
+   ],
+   "크기": [
+    11,
+    13,
+    9
+   ],
+   "블록": 494,
+   "순간이동": [
+    313,
+    -55,
+    66
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w4_camp",
+   "제목": "경유 2차 4. 여행자 야영지",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w4_camp.schem",
+   "원점": [
+    23,
+    -60,
+    104
+   ],
+   "크기": [
+    15,
+    6,
+    12
+   ],
+   "블록": 417,
+   "순간이동": [
+    23,
+    -56,
+    122
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w5_stone_bridge",
+   "제목": "경유 2차 5. 작은 돌 아치 다리",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w5_stone_bridge.schem",
+   "원점": [
+    47,
+    -60,
+    104
+   ],
+   "크기": [
+    13,
+    7,
+    18
+   ],
+   "블록": 438,
+   "순간이동": [
+    47,
+    -56,
+    120
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w6_plank_bridge",
+   "제목": "경유 2차 6. 나무 다리",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w6_plank_bridge.schem",
+   "원점": [
+    69,
+    -60,
+    104
+   ],
+   "크기": [
+    11,
+    6,
+    17
+   ],
+   "블록": 690,
+   "순간이동": [
+    69,
+    -56,
+    118
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w7_statue",
+   "제목": "경유 2차 7. 길가 기사 성상",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w7_statue.schem",
+   "원점": [
+    91,
+    -60,
+    103
+   ],
+   "크기": [
+    14,
+    23,
+    14
+   ],
+   "블록": 1336,
+   "순간이동": [
+    91,
+    -51,
+    128
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w8_cairn",
+   "제목": "경유 2차 8. 돌무덤 케른",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w8_cairn.schem",
+   "원점": [
+    119,
+    -60,
+    103
+   ],
+   "크기": [
+    22,
+    15,
+    14
+   ],
+   "블록": 1875,
+   "순간이동": [
+    119,
+    -55,
+    129
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w9_ruin_arch",
+   "제목": "경유 2차 9. 폐허 아치 문",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w9_ruin_arch.schem",
+   "원점": [
+    153,
+    -60,
+    103
+   ],
+   "크기": [
+    26,
+    22,
+    10
+   ],
+   "블록": 1881,
+   "순간이동": [
+    153,
+    -52,
+    133
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w10_coach_stop",
+   "제목": "경유 2차 10. 마차 정류장",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w10_coach_stop.schem",
+   "원점": [
+    184,
+    -60,
+    104
+   ],
+   "크기": [
+    15,
+    7,
+    9
+   ],
+   "블록": 350,
+   "순간이동": [
+    184,
+    -56,
+    122
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w11_pilgrim_altar",
+   "제목": "경유 2차 11. 순례자 제단",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w11_pilgrim_altar.schem",
+   "원점": [
+    210,
+    -60,
+    103
+   ],
+   "크기": [
+    18,
+    17,
+    14
+   ],
+   "블록": 1533,
+   "순간이동": [
+    210,
+    -54,
+    125
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w12_checkpoint",
+   "제목": "경유 2차 12. 검문 초소",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w12_checkpoint.schem",
+   "원점": [
+    239,
+    -60,
+    104
+   ],
+   "크기": [
+    19,
+    9,
+    9
+   ],
+   "블록": 453,
+   "순간이동": [
+    239,
+    -56,
+    126
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w13_stone_circle",
+   "제목": "경유 2차 13. 거석 고리",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w13_stone_circle.schem",
+   "원점": [
+    277,
+    -60,
+    103
+   ],
+   "크기": [
+    38,
+    18,
+    38
+   ],
+   "블록": 6213,
+   "순간이동": [
+    277,
+    -54,
+    145
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w14_hut",
+   "제목": "경유 2차 14. 여행자 오두막",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w14_hut.schem",
+   "원점": [
+    313,
+    -60,
+    104
+   ],
+   "크기": [
+    13,
+    14,
+    11
+   ],
+   "블록": 572,
+   "순간이동": [
+    313,
+    -55,
+    121
+   ]
+  },
+  {
+   "묶음": "경유 구조물",
+   "이름": "way2_w15_waterwheel",
+   "제목": "경유 2차 15. 물레방아",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w15_waterwheel.schem",
+   "원점": [
+    339,
+    -60,
+    103
+   ],
+   "크기": [
+    19,
+    14,
+    13
+   ],
+   "블록": 1031,
+   "순간이동": [
+    339,
+    -55,
+    126
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_v1_trade",
+   "제목": "화산 중턱 1. 교역소(시장 회랑) — 무역",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v1_trade.schem",
+   "원점": [
+    36,
+    -60,
+    180
+   ],
+   "크기": [
+    42,
+    16,
+    54
+   ],
+   "블록": 9010,
+   "순간이동": [
+    36,
+    -54,
+    233
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_v2_shop_food",
+   "제목": "화산 중턱 2. 음식 판매대 — 상점",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v2_shop_food.schem",
+   "원점": [
+    82,
+    -60,
+    188
+   ],
+   "크기": [
+    28,
+    19,
+    19
+   ],
+   "블록": 2530,
+   "순간이동": [
+    82,
+    -52,
+    219
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_v3_shop_bakery",
+   "제목": "화산 중턱 3. 빵집·방앗간 — 상점",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v3_shop_bakery.schem",
+   "원점": [
+    113,
+    -60,
+    182
+   ],
+   "크기": [
+    23,
+    20,
+    38
+   ],
+   "블록": 2860,
+   "순간이동": [
+    113,
+    -52,
+    214
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_v4_temple",
+   "제목": "화산 중턱 4. 신전",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v4_temple.schem",
+   "원점": [
+    151,
+    -60,
+    188
+   ],
+   "크기": [
+    29,
+    29,
+    33
+   ],
+   "블록": 5140,
+   "순간이동": [
+    151,
+    -47,
+    220
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_v5_domus",
+   "제목": "화산 중턱 5. 저택(아트리움)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v5_domus.schem",
+   "원점": [
+    201,
+    -60,
+    187
+   ],
+   "크기": [
+    43,
+    17,
+    28
+   ],
+   "블록": 4370,
+   "순간이동": [
+    201,
+    -53,
+    234
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_v6_gate",
+   "제목": "화산 중턱 6. 성문",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v6_gate.schem",
+   "원점": [
+    252,
+    -60,
+    188
+   ],
+   "크기": [
+    46,
+    19,
+    24
+   ],
+   "블록": 5101,
+   "순간이동": [
+    252,
+    -53,
+    237
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_v7_smithy",
+   "제목": "화산 중턱 7. 대장간 — 대장간",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v7_smithy.schem",
+   "원점": [
+    307,
+    -60,
+    188
+   ],
+   "크기": [
+    46,
+    17,
+    25
+   ],
+   "블록": 4352,
+   "순간이동": [
+    307,
+    -53,
+    237
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_v8_alchemy",
+   "제목": "화산 중턱 8. 연금술 연구소 — 연금술",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v8_alchemy.schem",
+   "원점": [
+    363,
+    -60,
+    186
+   ],
+   "크기": [
+    46,
+    26,
+    19
+   ],
+   "블록": 4266,
+   "순간이동": [
+    363,
+    -49,
+    237
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_v9_kitchen",
+   "제목": "화산 중턱 9. 공동 취사장 — 요리",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v9_kitchen.schem",
+   "원점": [
+    418,
+    -60,
+    188
+   ],
+   "크기": [
+    42,
+    18,
+    26
+   ],
+   "블록": 3259,
+   "순간이동": [
+    418,
+    -53,
+    233
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_v10_baths",
+   "제목": "화산 중턱 10. 목욕탕(온천)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v10_baths.schem",
+   "원점": [
+    466,
+    -60,
+    188
+   ],
+   "크기": [
+    30,
+    18,
+    29
+   ],
+   "블록": 4050,
+   "순간이동": [
+    466,
+    -53,
+    221
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_s1_house_blast",
+   "제목": "화산 곳곳 1. 폭발 맞은 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s1_house_blast.schem",
+   "원점": [
+    25,
+    -60,
+    229
+   ],
+   "크기": [
+    22,
+    18,
+    21
+   ],
+   "블록": 1685,
+   "순간이동": [
+    25,
+    -53,
+    254
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_s2_house_buried",
+   "제목": "화산 곳곳 2. 재에 묻힌 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s2_house_buried.schem",
+   "원점": [
+    60,
+    -60,
+    230
+   ],
+   "크기": [
+    26,
+    21,
+    24
+   ],
+   "블록": 3122,
+   "순간이동": [
+    60,
+    -51,
+    258
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_s3_colonnade",
+   "제목": "화산 곳곳 3. 열주 잔해",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s3_colonnade.schem",
+   "원점": [
+    95,
+    -60,
+    229
+   ],
+   "크기": [
+    23,
+    14,
+    15
+   ],
+   "블록": 819,
+   "순간이동": [
+    95,
+    -55,
+    255
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_s4_aqueduct",
+   "제목": "화산 곳곳 4. 수도교 잔해",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s4_aqueduct.schem",
+   "원점": [
+    133,
+    -60,
+    227
+   ],
+   "크기": [
+    34,
+    15,
+    9
+   ],
+   "블록": 1090,
+   "순간이동": [
+    133,
+    -54,
+    266
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_s5_tomb",
+   "제목": "화산 곳곳 5. 길가 무덤",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s5_tomb.schem",
+   "원점": [
+    166,
+    -60,
+    229
+   ],
+   "크기": [
+    11,
+    9,
+    11
+   ],
+   "블록": 416,
+   "순간이동": [
+    166,
+    -56,
+    243
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_s6_crater",
+   "제목": "화산 곳곳 6. 화산탄 떨어진 자리",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s6_crater.schem",
+   "원점": [
+    188,
+    -60,
+    216
+   ],
+   "크기": [
+    25,
+    10,
+    25
+   ],
+   "블록": 1122,
+   "순간이동": [
+    188,
+    -56,
+    257
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_s7_fountain",
+   "제목": "화산 곳곳 7. 길가 분수·신단",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s7_fountain.schem",
+   "원점": [
+    221,
+    -60,
+    229
+   ],
+   "크기": [
+    11,
+    7,
+    8
+   ],
+   "블록": 250,
+   "순간이동": [
+    221,
+    -56,
+    243
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_s8_tower_stump",
+   "제목": "화산 곳곳 8. 무너진 감시탑",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s8_tower_stump.schem",
+   "원점": [
+    247,
+    -60,
+    223
+   ],
+   "크기": [
+    22,
+    17,
+    23
+   ],
+   "블록": 1014,
+   "순간이동": [
+    247,
+    -53,
+    254
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_s9_horrea",
+   "제목": "화산 곳곳 9. 곡물 창고",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s9_horrea.schem",
+   "원점": [
+    283,
+    -60,
+    229
+   ],
+   "크기": [
+    28,
+    16,
+    15
+   ],
+   "블록": 1808,
+   "순간이동": [
+    283,
+    -54,
+    260
+   ]
+  },
+  {
+   "묶음": "화산 폐마을",
+   "이름": "vol_s10_winepress",
+   "제목": "화산 곳곳 10. 포도주 압착장",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s10_winepress.schem",
+   "원점": [
+    316,
+    -60,
+    229
+   ],
+   "크기": [
+    18,
+    9,
+    14
+   ],
+   "블록": 856,
+   "순간이동": [
+    316,
+    -56,
+    250
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p1_powerplant",
+   "제목": "스팀 1. 발전소(포니섬 가운데) (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p1_powerplant.schem",
+   "원점": [
+    33,
+    -60,
+    297
+   ],
+   "크기": [
+    48,
+    52,
+    38
+   ],
+   "블록": 12699,
+   "순간이동": [
+    33,
+    -36,
+    351
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p2_trade",
+   "제목": "스팀 2. 교역소(거래소·세관) — 무역 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p2_trade.schem",
+   "원점": [
+    95,
+    -60,
+    297
+   ],
+   "크기": [
+    54,
+    29,
+    24
+   ],
+   "블록": 8267,
+   "순간이동": [
+    95,
+    -47,
+    354
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p3_shop_parts",
+   "제목": "스팀 3. 기계 부품 가게 — 상점 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p3_shop_parts.schem",
+   "원점": [
+    147,
+    -60,
+    290
+   ],
+   "크기": [
+    19,
+    31,
+    34
+   ],
+   "블록": 4619,
+   "순간이동": [
+    147,
+    -46,
+    331
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p4_shop_tea",
+   "제목": "스팀 4. 증기 찻집 — 상점 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p4_shop_tea.schem",
+   "원점": [
+    183,
+    -60,
+    297
+   ],
+   "크기": [
+    34,
+    24,
+    22
+   ],
+   "블록": 3647,
+   "순간이동": [
+    183,
+    -50,
+    334
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p5_lighthouse",
+   "제목": "스팀 5. 등대 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p5_lighthouse.schem",
+   "원점": [
+    217,
+    -60,
+    295
+   ],
+   "크기": [
+    27,
+    50,
+    18
+   ],
+   "블록": 3075,
+   "순간이동": [
+    217,
+    -37,
+    350
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p6_mooring",
+   "제목": "스팀 6. 비행선 계류탑 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p6_mooring.schem",
+   "원점": [
+    256,
+    -60,
+    297
+   ],
+   "크기": [
+    18,
+    53,
+    18
+   ],
+   "블록": 1348,
+   "순간이동": [
+    256,
+    -36,
+    352
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p7_clock",
+   "제목": "스팀 7. 시계탑 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p7_clock.schem",
+   "원점": [
+    284,
+    -60,
+    296
+   ],
+   "크기": [
+    17,
+    49,
+    17
+   ],
+   "블록": 2939,
+   "순간이동": [
+    284,
+    -37,
+    349
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p8_foundry",
+   "제목": "스팀 8. 주조 공방 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p8_foundry.schem",
+   "원점": [
+    316,
+    -60,
+    297
+   ],
+   "크기": [
+    30,
+    39,
+    30
+   ],
+   "블록": 4116,
+   "순간이동": [
+    316,
+    -42,
+    339
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p9_row",
+   "제목": "스팀 9. 연립주택 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p9_row.schem",
+   "원점": [
+    350,
+    -60,
+    297
+   ],
+   "크기": [
+    16,
+    33,
+    22
+   ],
+   "블록": 3452,
+   "순간이동": [
+    350,
+    -45,
+    333
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p10_watertower",
+   "제목": "스팀 10. 급수탑 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p10_watertower.schem",
+   "원점": [
+    376,
+    -60,
+    297
+   ],
+   "크기": [
+    16,
+    37,
+    16
+   ],
+   "블록": 983,
+   "순간이동": [
+    376,
+    -44,
+    336
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p12_smithy",
+   "제목": "스팀 11. 증기 대장간 — 대장간 (4차 개방형 철골·구리 원통 지붕)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p12_smithy.schem",
+   "원점": [
+    45,
+    -60,
+    353
+   ],
+   "크기": [
+    52,
+    29,
+    24
+   ],
+   "블록": 5145,
+   "순간이동": [
+    45,
+    -47,
+    407
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p13_alchemy",
+   "제목": "스팀 12. 증류 연구소 — 연금술 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p13_alchemy.schem",
+   "원점": [
+    96,
+    -60,
+    351
+   ],
+   "크기": [
+    46,
+    20,
+    20
+   ],
+   "블록": 5000,
+   "순간이동": [
+    96,
+    -52,
+    401
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p14_kitchen",
+   "제목": "스팀 13. 선원 식당 — 요리 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p14_kitchen.schem",
+   "원점": [
+    153,
+    -60,
+    352
+   ],
+   "크기": [
+    41,
+    22,
+    20
+   ],
+   "블록": 3723,
+   "순간이동": [
+    153,
+    -51,
+    396
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p15_warehouse",
+   "제목": "스팀 14. 부두 창고 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p15_warehouse.schem",
+   "원점": [
+    201,
+    -60,
+    352
+   ],
+   "크기": [
+    36,
+    22,
+    19
+   ],
+   "블록": 3469,
+   "순간이동": [
+    201,
+    -51,
+    391
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p16_drydock",
+   "제목": "스팀 15. 수리 도크 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p16_drydock.schem",
+   "원점": [
+    239,
+    -60,
+    352
+   ],
+   "크기": [
+    17,
+    20,
+    33
+   ],
+   "블록": 2168,
+   "순간이동": [
+    239,
+    -52,
+    375
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p17_observatory",
+   "제목": "스팀 16. 관측소 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p17_observatory.schem",
+   "원점": [
+    268,
+    -60,
+    352
+   ],
+   "크기": [
+    24,
+    25,
+    21
+   ],
+   "블록": 2289,
+   "순간이동": [
+    268,
+    -49,
+    380
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p18_telegraph",
+   "제목": "스팀 17. 무선 전신탑 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p18_telegraph.schem",
+   "원점": [
+    300,
+    -60,
+    351
+   ],
+   "크기": [
+    16,
+    45,
+    17
+   ],
+   "블록": 1155,
+   "순간이동": [
+    300,
+    -40,
+    399
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p19_engineer",
+   "제목": "스팀 18. 기술자의 집 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p19_engineer.schem",
+   "원점": [
+    326,
+    -60,
+    352
+   ],
+   "크기": [
+    18,
+    25,
+    18
+   ],
+   "블록": 1721,
+   "순간이동": [
+    326,
+    -49,
+    380
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p20_subhangar",
+   "제목": "스팀 19. 잠수정 격납고 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p20_subhangar.schem",
+   "원점": [
+    356,
+    -60,
+    352
+   ],
+   "크기": [
+    22,
+    16,
+    29
+   ],
+   "블록": 3380,
+   "순간이동": [
+    356,
+    -55,
+    377
+   ]
+  },
+  {
+   "묶음": "바다마을 스팀펑크 3차",
+   "이름": "sp3_p21_arcade",
+   "제목": "스팀 20. 시장 아케이드 — 상점 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p21_arcade.schem",
+   "원점": [
+    396,
+    -60,
+    349
+   ],
+   "크기": [
+    37,
+    21,
+    39
+   ],
+   "블록": 8367,
+   "순간이동": [
+    396,
+    -51,
+    392
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s1_corner_shop",
+   "제목": "로비 10차 1. ㄱ자 상점 — 상점",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s1_corner_shop.schem",
+   "원점": [
+    28,
+    -60,
+    413
+   ],
+   "크기": [
+    25,
+    24,
+    36
+   ],
+   "블록": 4692,
+   "순간이동": [
+    28,
+    -50,
+    447
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s2_l_inn",
+   "제목": "로비 10차 2. ㄴ자 여관",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s2_l_inn.schem",
+   "원점": [
+    66,
+    -60,
+    418
+   ],
+   "크기": [
+    31,
+    37,
+    28
+   ],
+   "블록": 5567,
+   "순간이동": [
+    66,
+    -43,
+    459
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s3_trade_u",
+   "제목": "로비 10차 3. ㄷ자 교역관 — 무역",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s3_trade_u.schem",
+   "원점": [
+    118,
+    -60,
+    419
+   ],
+   "크기": [
+    53,
+    24,
+    29
+   ],
+   "블록": 9231,
+   "순간이동": [
+    118,
+    -50,
+    475
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s4_guild_o",
+   "제목": "로비 10차 4. ㅁ자 길드 회관",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s4_guild_o.schem",
+   "원점": [
+    171,
+    -60,
+    419
+   ],
+   "크기": [
+    33,
+    38,
+    33
+   ],
+   "블록": 8817,
+   "순간이동": [
+    171,
+    -43,
+    460
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s5_smithy_t",
+   "제목": "로비 10차 5. T자 대장간 — 대장간",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s5_smithy_t.schem",
+   "원점": [
+    212,
+    -60,
+    413
+   ],
+   "크기": [
+    29,
+    20,
+    37
+   ],
+   "블록": 4439,
+   "순간이동": [
+    212,
+    -52,
+    451
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s6_cross_hall",
+   "제목": "로비 10차 6. 십자 시청",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s6_cross_hall.schem",
+   "원점": [
+    252,
+    -60,
+    419
+   ],
+   "크기": [
+    31,
+    42,
+    31
+   ],
+   "블록": 6019,
+   "순간이동": [
+    252,
+    -41,
+    464
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s7_z_row",
+   "제목": "로비 10차 7. Z자 연립",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s7_z_row.schem",
+   "원점": [
+    295,
+    -60,
+    419
+   ],
+   "크기": [
+    35,
+    28,
+    28
+   ],
+   "블록": 5453,
+   "순간이동": [
+    295,
+    -48,
+    457
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s8_step_house",
+   "제목": "로비 10차 8. 엇갈린 큰 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s8_step_house.schem",
+   "원점": [
+    336,
+    -60,
+    419
+   ],
+   "크기": [
+    28,
+    27,
+    27
+   ],
+   "블록": 4947,
+   "순간이동": [
+    336,
+    -48,
+    450
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s9_alchemy_l",
+   "제목": "로비 10차 9. ㄱ자 연금술 연구소 — 연금술",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s9_alchemy_l.schem",
+   "원점": [
+    380,
+    -60,
+    419
+   ],
+   "크기": [
+    44,
+    40,
+    25
+   ],
+   "블록": 6244,
+   "순간이동": [
+    380,
+    -42,
+    466
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s10_market_u",
+   "제목": "로비 10차 10. ㄷ자 시장 회랑 — 상점",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s10_market_u.schem",
+   "원점": [
+    444,
+    -60,
+    419
+   ],
+   "크기": [
+    59,
+    20,
+    23
+   ],
+   "블록": 6407,
+   "순간이동": [
+    444,
+    -52,
+    481
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s11_h_library",
+   "제목": "로비 10차 11. H자 도서관",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s11_h_library.schem",
+   "원점": [
+    31,
+    -60,
+    477
+   ],
+   "크기": [
+    31,
+    24,
+    29
+   ],
+   "블록": 6497,
+   "순간이동": [
+    31,
+    -50,
+    511
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s12_kitchen_t",
+   "제목": "로비 10차 12. ㅗ자 큰 식당 — 요리",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s12_kitchen_t.schem",
+   "원점": [
+    72,
+    -60,
+    468
+   ],
+   "크기": [
+    31,
+    22,
+    42
+   ],
+   "블록": 5138,
+   "순간이동": [
+    72,
+    -51,
+    511
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s13_e_workshops",
+   "제목": "로비 10차 13. E자 공방",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s13_e_workshops.schem",
+   "원점": [
+    110,
+    -60,
+    477
+   ],
+   "크기": [
+    25,
+    20,
+    31
+   ],
+   "블록": 5097,
+   "순간이동": [
+    110,
+    -52,
+    505
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s14_keep",
+   "제목": "로비 10차 14. 탑 본채",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s14_keep.schem",
+   "원점": [
+    142,
+    -60,
+    477
+   ],
+   "크기": [
+    26,
+    49,
+    24
+   ],
+   "블록": 4801,
+   "순간이동": [
+    142,
+    -37,
+    529
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s15_twin_bridge",
+   "제목": "로비 10차 15. 쌍둥이 동(연결 복도)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s15_twin_bridge.schem",
+   "원점": [
+    185,
+    -60,
+    477
+   ],
+   "크기": [
+    33,
+    23,
+    23
+   ],
+   "블록": 5715,
+   "순간이동": [
+    185,
+    -50,
+    513
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s16_gatehouse",
+   "제목": "로비 10차 16. ㄴ자 문루",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s16_gatehouse.schem",
+   "원점": [
+    227,
+    -60,
+    477
+   ],
+   "크기": [
+    31,
+    26,
+    25
+   ],
+   "블록": 4535,
+   "순간이동": [
+    227,
+    -49,
+    511
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s17_mansion_o",
+   "제목": "로비 10차 17. ㅁ자 저택",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s17_mansion_o.schem",
+   "원점": [
+    267,
+    -60,
+    477
+   ],
+   "크기": [
+    29,
+    21,
+    29
+   ],
+   "블록": 6033,
+   "순간이동": [
+    267,
+    -51,
+    509
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s18_u_towers",
+   "제목": "로비 10차 18. ㄷ자 쌍탑 학당",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s18_u_towers.schem",
+   "원점": [
+    307,
+    -60,
+    473
+   ],
+   "크기": [
+    31,
+    32,
+    29
+   ],
+   "블록": 5457,
+   "순간이동": [
+    307,
+    -46,
+    512
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s19_terrace",
+   "제목": "로비 10차 19. 계단식 세 동",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s19_terrace.schem",
+   "원점": [
+    349,
+    -60,
+    477
+   ],
+   "크기": [
+    33,
+    28,
+    21
+   ],
+   "블록": 5776,
+   "순간이동": [
+    349,
+    -48,
+    513
+   ]
+  },
+  {
+   "묶음": "로비 모양 건물 10차(참고 설계도 양식)",
+   "이름": "lob10_s20_warehouse_l",
+   "제목": "로비 10차 20. ㄱ자 창고",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s20_warehouse_l.schem",
+   "원점": [
+    392,
+    -60,
+    477
+   ],
+   "크기": [
+    33,
+    22,
+    27
+   ],
+   "블록": 4674,
+   "순간이동": [
+    392,
+    -51,
+    513
+   ]
+  },
+  {
+   "묶음": "로비 집 10차(참고 설계도 양식)",
+   "이름": "lob10_h1_cottage",
+   "제목": "로비 10차 박공집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h1_cottage.schem",
+   "원점": [
+    22,
+    -60,
+    534
+   ],
+   "크기": [
+    13,
+    22,
+    20
+   ],
+   "블록": 1808,
+   "순간이동": [
+    22,
+    -51,
+    562
+   ]
+  },
+  {
+   "묶음": "로비 집 10차(참고 설계도 양식)",
+   "이름": "lob10_h2_l_house",
+   "제목": "로비 10차 ㄱ자 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h2_l_house.schem",
+   "원점": [
+    52,
+    -60,
+    537
+   ],
+   "크기": [
+    25,
+    26,
+    23
+   ],
+   "블록": 3502,
+   "순간이동": [
+    52,
+    -49,
+    566
+   ]
+  },
+  {
+   "묶음": "로비 집 10차(참고 설계도 양식)",
+   "이름": "lob10_h3_t_tower",
+   "제목": "로비 10차 탑 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h3_t_tower.schem",
+   "원점": [
+    87,
+    -60,
+    534
+   ],
+   "크기": [
+    27,
+    33,
+    30
+   ],
+   "블록": 4112,
+   "순간이동": [
+    87,
+    -45,
+    573
+   ]
+  },
+  {
+   "묶음": "로비 집 10차(참고 설계도 양식)",
+   "이름": "lob10_h4_veranda",
+   "제목": "로비 10차 베란다 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h4_veranda.schem",
+   "원점": [
+    124,
+    -60,
+    534
+   ],
+   "크기": [
+    29,
+    26,
+    28
+   ],
+   "블록": 4502,
+   "순간이동": [
+    124,
+    -49,
+    569
+   ]
+  },
+  {
+   "묶음": "로비 집 10차(참고 설계도 양식)",
+   "이름": "lob10_h5_mansard",
+   "제목": "로비 10차 망사르드 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h5_mansard.schem",
+   "원점": [
+    29,
+    -60,
+    586
+   ],
+   "크기": [
+    27,
+    30,
+    20
+   ],
+   "블록": 4050,
+   "순간이동": [
+    29,
+    -47,
+    621
+   ]
+  },
+  {
+   "묶음": "로비 집 10차(참고 설계도 양식)",
+   "이름": "lob10_h6_manor",
+   "제목": "로비 10차 큰 저택",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h6_manor.schem",
+   "원점": [
+    76,
+    -60,
+    586
+   ],
+   "크기": [
+    44,
+    37,
+    35
+   ],
+   "블록": 9191,
+   "순간이동": [
+    76,
+    -43,
+    635
+   ]
+  },
+  {
+   "묶음": "로비 집 10차(참고 설계도 양식)",
+   "이름": "lob10_h7_townhouse",
+   "제목": "로비 10차 좁은 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h7_townhouse.schem",
+   "원점": [
+    112,
+    -60,
+    588
+   ],
+   "크기": [
+    11,
+    30,
+    18
+   ],
+   "블록": 2136,
+   "순간이동": [
+    112,
+    -47,
+    621
+   ]
+  },
+  {
+   "묶음": "로비 집 10차(참고 설계도 양식)",
+   "이름": "lob10_h8_twin_gable",
+   "제목": "로비 10차 쌍둥이 박공 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h8_twin_gable.schem",
+   "원점": [
+    138,
+    -60,
+    585
+   ],
+   "크기": [
+    24,
+    30,
+    26
+   ],
+   "블록": 4621,
+   "순간이동": [
+    138,
+    -47,
+    621
+   ]
+  },
+  {
+   "묶음": "로비 시가지 11차(이끼 낀 돌 분수탑)",
+   "이름": "lob11_fountain",
+   "제목": "로비 광장 분수 11차(이끼 낀 오래된 돌 분수탑, 랜드마크)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob11_fountain.schem",
+   "원점": [
+    50,
+    -60,
+    653
+   ],
+   "크기": [
+    69,
+    39,
+    69
+   ],
+   "블록": 14262,
+   "순간이동": [
+    50,
+    -43,
+    759
+   ]
+  },
+  {
+   "묶음": "마굿간·밀밭·진입로",
+   "이름": "lob6_stable",
+   "제목": "마굿간(젤다 마굿간 모티브)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob6_stable.schem",
+   "원점": [
+    42,
+    -60,
+    746
+   ],
+   "크기": [
+    48,
+    35,
+    52
+   ],
+   "블록": 5616,
+   "순간이동": [
+    42,
+    -44,
+    824
+   ]
+  },
+  {
+   "묶음": "마굿간·밀밭·진입로",
+   "이름": "lob6_terraced_wheat",
+   "제목": "계단식 밀밭 시안",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob6_terraced_wheat.schem",
+   "원점": [
+    106,
+    -60,
+    774
+   ],
+   "크기": [
+    64,
+    25,
+    56
+   ],
+   "블록": 39377,
+   "순간이동": [
+    106,
+    -49,
+    840
+   ]
+  },
+  {
+   "묶음": "로비 진입로 4차(망루 둥근 돌탑)",
+   "이름": "lob7_entry_windmill3",
+   "제목": "로비 진입로 풍차 3차(마녀 모자 지붕·버팀 발코니·X자 날개)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob7_entry_windmill3.schem",
+   "원점": [
+    43,
+    -60,
+    845
+   ],
+   "크기": [
+    69,
+    77,
+    41
+   ],
+   "블록": 12363,
+   "순간이동": [
+    43,
+    -23,
+    924
+   ]
+  },
+  {
+   "묶음": "로비 진입로 4차(망루 둥근 돌탑)",
+   "이름": "lob7_entry_tower4",
+   "제목": "로비 진입로 망루 4차(둥근 돌탑·내민 흉벽·고깔 지붕 + 경비 초소·목책 문루, 나선 계단+사다리)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob7_entry_tower4.schem",
+   "원점": [
+    123,
+    -60,
+    840
+   ],
+   "크기": [
+    60,
+    82,
+    31
+   ],
+   "블록": 9789,
+   "순간이동": [
+    123,
+    -21,
+    929
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w1_trade",
+   "제목": "바람 1. 교역소 — 무역 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w1_trade.schem",
+   "원점": [
+    36,
+    -60,
+    919
+   ],
+   "크기": [
+    40,
+    19,
+    54
+   ],
+   "블록": 11230,
+   "순간이동": [
+    36,
+    -52,
+    971
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w2_shop_incense",
+   "제목": "바람 2. 향·초 가게 — 상점 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w2_shop_incense.schem",
+   "원점": [
+    84,
+    -60,
+    928
+   ],
+   "크기": [
+    36,
+    20,
+    22
+   ],
+   "블록": 5306,
+   "순간이동": [
+    84,
+    -52,
+    967
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w3_shop_kite",
+   "제목": "바람 3. 연·바람개비 가게 — 상점 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w3_shop_kite.schem",
+   "원점": [
+    129,
+    -60,
+    928
+   ],
+   "크기": [
+    34,
+    33,
+    25
+   ],
+   "블록": 5282,
+   "순간이동": [
+    129,
+    -45,
+    965
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w4_kitchen",
+   "제목": "바람 4. 공양간 — 가마솥 요리 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w4_kitchen.schem",
+   "원점": [
+    183,
+    -60,
+    928
+   ],
+   "크기": [
+    54,
+    20,
+    28
+   ],
+   "블록": 8095,
+   "순간이동": [
+    183,
+    -52,
+    985
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w5_smithy",
+   "제목": "바람 5. 종 주조 대장간 — 대장간 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w5_smithy.schem",
+   "원점": [
+    245,
+    -60,
+    928
+   ],
+   "크기": [
+    51,
+    21,
+    25
+   ],
+   "블록": 6237,
+   "순간이동": [
+    245,
+    -51,
+    982
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w6_alchemy",
+   "제목": "바람 6. 약초 연구소 — 연금술 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w6_alchemy.schem",
+   "원점": [
+    296,
+    -60,
+    920
+   ],
+   "크기": [
+    30,
+    41,
+    48
+   ],
+   "블록": 8370,
+   "순간이동": [
+    296,
+    -41,
+    972
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w7_pagoda",
+   "제목": "바람 7. 5층 탑 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w7_pagoda.schem",
+   "원점": [
+    335,
+    -60,
+    928
+   ],
+   "크기": [
+    29,
+    51,
+    31
+   ],
+   "블록": 7779,
+   "순간이동": [
+    335,
+    -36,
+    982
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w8_stupa",
+   "제목": "바람 8. 큰 불탑(초르텐) (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w8_stupa.schem",
+   "원점": [
+    376,
+    -60,
+    928
+   ],
+   "크기": [
+    33,
+    26,
+    33
+   ],
+   "블록": 5986,
+   "순간이동": [
+    376,
+    -49,
+    964
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w9_dorm",
+   "제목": "바람 9. 승려 숙소 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w9_dorm.schem",
+   "원점": [
+    421,
+    -60,
+    928
+   ],
+   "크기": [
+    36,
+    28,
+    23
+   ],
+   "블록": 6442,
+   "순간이동": [
+    421,
+    -48,
+    967
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w10_library",
+   "제목": "바람 10. 경전 서고 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w10_library.schem",
+   "원점": [
+    463,
+    -60,
+    928
+   ],
+   "크기": [
+    28,
+    22,
+    26
+   ],
+   "블록": 4998,
+   "순간이동": [
+    463,
+    -51,
+    959
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w11_bell",
+   "제목": "바람 11. 종루 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w11_bell.schem",
+   "원점": [
+    27,
+    -60,
+    977
+   ],
+   "크기": [
+    22,
+    24,
+    19
+   ],
+   "블록": 2056,
+   "순간이동": [
+    27,
+    -50,
+    1004
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w12_gate",
+   "제목": "바람 12. 산문 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w12_gate.schem",
+   "원점": [
+    65,
+    -60,
+    977
+   ],
+   "크기": [
+    35,
+    22,
+    15
+   ],
+   "블록": 2815,
+   "순간이동": [
+    65,
+    -51,
+    1015
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w13_meditation",
+   "제목": "바람 13. 명상 정자 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w13_meditation.schem",
+   "원점": [
+    104,
+    -60,
+    977
+   ],
+   "크기": [
+    23,
+    19,
+    22
+   ],
+   "블록": 2274,
+   "순간이동": [
+    104,
+    -53,
+    1003
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w14_stable",
+   "제목": "바람 14. 짐승 마구간 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w14_stable.schem",
+   "원점": [
+    146,
+    -60,
+    977
+   ],
+   "크기": [
+    40,
+    17,
+    27
+   ],
+   "블록": 3908,
+   "순간이동": [
+    146,
+    -53,
+    1020
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w15_wind_tower",
+   "제목": "바람 15. 바람 바퀴 탑 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w15_wind_tower.schem",
+   "원점": [
+    187,
+    -60,
+    977
+   ],
+   "크기": [
+    23,
+    31,
+    23
+   ],
+   "블록": 2697,
+   "순간이동": [
+    187,
+    -46,
+    1011
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w16_wheel_gallery",
+   "제목": "바람 16. 마니차 회랑 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w16_wheel_gallery.schem",
+   "원점": [
+    231,
+    -60,
+    977
+   ],
+   "크기": [
+    45,
+    16,
+    17
+   ],
+   "블록": 2669,
+   "순간이동": [
+    231,
+    -54,
+    1025
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w17_house",
+   "제목": "바람 17. 바람마을 집 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w17_house.schem",
+   "원점": [
+    275,
+    -60,
+    977
+   ],
+   "크기": [
+    23,
+    16,
+    19
+   ],
+   "블록": 1769,
+   "순간이동": [
+    275,
+    -54,
+    1003
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w18_lookout",
+   "제목": "바람 18. 바람 전망대 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w18_lookout.schem",
+   "원점": [
+    307,
+    -60,
+    977
+   ],
+   "크기": [
+    21,
+    35,
+    21
+   ],
+   "블록": 2355,
+   "순간이동": [
+    307,
+    -44,
+    1015
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w19_granary",
+   "제목": "바람 19. 곡물 창고·탈곡장 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w19_granary.schem",
+   "원점": [
+    344,
+    -60,
+    977
+   ],
+   "크기": [
+    33,
+    18,
+    25
+   ],
+   "블록": 2781,
+   "순간이동": [
+    344,
+    -53,
+    1013
+   ]
+  },
+  {
+   "묶음": "바람마을",
+   "이름": "wind3_w20_glider",
+   "제목": "바람 20. 활공 발판 (3차 부탄 종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w20_glider.schem",
+   "원점": [
+    382,
+    -60,
+    977
+   ],
+   "크기": [
+    23,
+    15,
+    33
+   ],
+   "블록": 1853,
+   "순간이동": [
+    382,
+    -55,
+    1003
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d1_trade",
+   "제목": "사막 1. 교역소 — 무역 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d1_trade.schem",
+   "원점": [
+    29,
+    -60,
+    1037
+   ],
+   "크기": [
+    26,
+    19,
+    36
+   ],
+   "블록": 4181,
+   "순간이동": [
+    29,
+    -52,
+    1072
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d2_shop_fabric",
+   "제목": "사막 2. 천 가게 — 상점 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d2_shop_fabric.schem",
+   "원점": [
+    61,
+    -60,
+    1040
+   ],
+   "크기": [
+    18,
+    16,
+    22
+   ],
+   "블록": 2195,
+   "순간이동": [
+    61,
+    -54,
+    1064
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d3_shop_spice",
+   "제목": "사막 3. 향신료·과일 가게 — 상점 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d3_shop_spice.schem",
+   "원점": [
+    93,
+    -60,
+    1043
+   ],
+   "크기": [
+    26,
+    15,
+    16
+   ],
+   "블록": 1898,
+   "순간이동": [
+    93,
+    -54,
+    1072
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d4_kitchen",
+   "제목": "사막 4. 화덕 요리장 — 가마솥 요리 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d4_kitchen.schem",
+   "원점": [
+    130,
+    -60,
+    1043
+   ],
+   "크기": [
+    28,
+    12,
+    18
+   ],
+   "블록": 2265,
+   "순간이동": [
+    130,
+    -56,
+    1074
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d5_smithy",
+   "제목": "사막 5. 대장간 — 대장간 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d5_smithy.schem",
+   "원점": [
+    164,
+    -60,
+    1039
+   ],
+   "크기": [
+    20,
+    14,
+    24
+   ],
+   "블록": 1909,
+   "순간이동": [
+    164,
+    -55,
+    1066
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d6_alchemy",
+   "제목": "사막 6. 연금술 공방 — 연금술 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d6_alchemy.schem",
+   "원점": [
+    194,
+    -60,
+    1039
+   ],
+   "크기": [
+    20,
+    24,
+    26
+   ],
+   "블록": 3207,
+   "순간이동": [
+    194,
+    -50,
+    1070
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d7_oasis",
+   "제목": "사막 7. 오아시스 물 정자 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d7_oasis.schem",
+   "원점": [
+    228,
+    -60,
+    1043
+   ],
+   "크기": [
+    29,
+    15,
+    29
+   ],
+   "블록": 2204,
+   "순간이동": [
+    228,
+    -55,
+    1075
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d8_house_dome",
+   "제목": "사막 8. 둥근 지붕 집 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d8_house_dome.schem",
+   "원점": [
+    260,
+    -60,
+    1043
+   ],
+   "크기": [
+    15,
+    16,
+    17
+   ],
+   "블록": 1235,
+   "순간이동": [
+    260,
+    -54,
+    1062
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d9_house_court",
+   "제목": "사막 9. 안뜰 집 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d9_house_court.schem",
+   "원점": [
+    25,
+    -60,
+    1080
+   ],
+   "크기": [
+    19,
+    15,
+    19
+   ],
+   "블록": 2457,
+   "순간이동": [
+    25,
+    -54,
+    1102
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d10_bath",
+   "제목": "사막 10. 목욕탕 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d10_bath.schem",
+   "원점": [
+    56,
+    -60,
+    1080
+   ],
+   "크기": [
+    22,
+    14,
+    16
+   ],
+   "블록": 1799,
+   "순간이동": [
+    56,
+    -55,
+    1105
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d11_windcatcher",
+   "제목": "사막 11. 바람탑 집 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d11_windcatcher.schem",
+   "원점": [
+    84,
+    -60,
+    1080
+   ],
+   "크기": [
+    15,
+    22,
+    15
+   ],
+   "블록": 1487,
+   "순간이동": [
+    84,
+    -51,
+    1105
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d12_inn",
+   "제목": "사막 12. 여관 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d12_inn.schem",
+   "원점": [
+    114,
+    -60,
+    1080
+   ],
+   "크기": [
+    25,
+    13,
+    18
+   ],
+   "블록": 2331,
+   "순간이동": [
+    114,
+    -55,
+    1108
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d13_garden",
+   "제목": "사막 13. 야자 정원 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d13_garden.schem",
+   "원점": [
+    147,
+    -60,
+    1080
+   ],
+   "크기": [
+    21,
+    11,
+    21
+   ],
+   "블록": 1254,
+   "순간이동": [
+    147,
+    -56,
+    1104
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d14_gate",
+   "제목": "사막 14. 마을 문 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d14_gate.schem",
+   "원점": [
+    181,
+    -60,
+    1080
+   ],
+   "크기": [
+    27,
+    23,
+    11
+   ],
+   "블록": 1950,
+   "순간이동": [
+    181,
+    -50,
+    1110
+   ]
+  },
+  {
+   "묶음": "사막 오아시스 마을",
+   "이름": "des3_d15_shrine",
+   "제목": "사막 15. 사당 (3차 외장)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d15_shrine.schem",
+   "원점": [
+    213,
+    -60,
+    1080
+   ],
+   "크기": [
+    17,
+    18,
+    17
+   ],
+   "블록": 1332,
+   "순간이동": [
+    213,
+    -53,
+    1101
+   ]
+  },
+  {
+   "묶음": "도적 캠프",
+   "이름": "des_c1_chief_tent",
+   "제목": "도적 캠프 1. 두목 천막",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des_c1_chief_tent.schem",
+   "원점": [
+    28,
+    -60,
+    1128
+   ],
+   "크기": [
+    24,
+    10,
+    18
+   ],
+   "블록": 1243,
+   "순간이동": [
+    28,
+    -56,
+    1155
+   ]
+  },
+  {
+   "묶음": "도적 캠프",
+   "이름": "des_c2_tent_row",
+   "제목": "도적 캠프 2. 천막 숙소",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des_c2_tent_row.schem",
+   "원점": [
+    63,
+    -60,
+    1128
+   ],
+   "크기": [
+    26,
+    6,
+    14
+   ],
+   "블록": 959,
+   "순간이동": [
+    63,
+    -56,
+    1157
+   ]
+  },
+  {
+   "묶음": "도적 캠프",
+   "이름": "des_c3_palisade_gate",
+   "제목": "도적 캠프 3. 목책 관문·망대",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des_c3_palisade_gate.schem",
+   "원점": [
+    99,
+    -60,
+    1128
+   ],
+   "크기": [
+    27,
+    14,
+    11
+   ],
+   "블록": 891,
+   "순간이동": [
+    99,
+    -55,
+    1158
+   ]
+  },
+  {
+   "묶음": "도적 캠프",
+   "이름": "des_c4_lookout",
+   "제목": "도적 캠프 4. 협곡 망루",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des_c4_lookout.schem",
+   "원점": [
+    22,
+    -60,
+    1160
+   ],
+   "크기": [
+    13,
+    23,
+    13
+   ],
+   "블록": 731,
+   "순간이동": [
+    22,
+    -50,
+    1186
+   ]
+  },
+  {
+   "묶음": "도적 캠프",
+   "이름": "des_c5_loot",
+   "제목": "도적 캠프 5. 약탈품 창고·우리",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des_c5_loot.schem",
+   "원점": [
+    50,
+    -60,
+    1160
+   ],
+   "크기": [
+    22,
+    10,
+    16
+   ],
+   "블록": 1183,
+   "순간이동": [
+    50,
+    -56,
+    1185
+   ]
+  },
+  {
+   "묶음": "용사의 동상(4방향)",
+   "이름": "hero_statue_s",
+   "제목": "용사의 동상(정면 남쪽)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_hero_statue_s.schem",
+   "원점": [
+    29,
+    -60,
+    1204
+   ],
+   "크기": [
+    27,
+    48,
+    32
+   ],
+   "블록": 3613,
+   "순간이동": [
+    29,
+    -37,
+    1275
+   ]
+  },
+  {
+   "묶음": "용사의 동상(4방향)",
+   "이름": "hero_statue_w",
+   "제목": "용사의 동상(정면 서쪽)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_hero_statue_w.schem",
+   "원점": [
+    71,
+    -60,
+    1209
+   ],
+   "크기": [
+    32,
+    48,
+    27
+   ],
+   "블록": 3613,
+   "순간이동": [
+    71,
+    -37,
+    1275
+   ]
+  },
+  {
+   "묶음": "용사의 동상(4방향)",
+   "이름": "hero_statue_n",
+   "제목": "용사의 동상(정면 북쪽)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_hero_statue_n.schem",
+   "원점": [
+    108,
+    -60,
+    1209
+   ],
+   "크기": [
+    27,
+    48,
+    32
+   ],
+   "블록": 3613,
+   "순간이동": [
+    108,
+    -37,
+    1275
+   ]
+  },
+  {
+   "묶음": "용사의 동상(4방향)",
+   "이름": "hero_statue_e",
+   "제목": "용사의 동상(정면 동쪽)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_hero_statue_e.schem",
+   "원점": [
+    145,
+    -60,
+    1209
+   ],
+   "크기": [
+    32,
+    48,
+    27
+   ],
+   "블록": 3613,
+   "순간이동": [
+    145,
+    -37,
+    1275
+   ]
+  },
+  {
+   "묶음": "멜레멜레 고상가옥(6)",
+   "이름": "mel_h1_small",
+   "제목": "멜레멜레 1. 작은 오두막(3칸 고상)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_mel_h1_small.schem",
+   "원점": [
+    26,
+    -60,
+    1277
+   ],
+   "크기": [
+    21,
+    13,
+    23
+   ],
+   "블록": 1568,
+   "순간이동": [
+    26,
+    -55,
+    1301
+   ]
+  },
+  {
+   "묶음": "멜레멜레 고상가옥(6)",
+   "이름": "mel_h2_wrap",
+   "제목": "멜레멜레 2. 두른 마루 오두막(2칸 고상)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_mel_h2_wrap.schem",
+   "원점": [
+    59,
+    -60,
+    1277
+   ],
+   "크기": [
+    25,
+    13,
+    23
+   ],
+   "블록": 1852,
+   "순간이동": [
+    59,
+    -55,
+    1305
+   ]
+  },
+  {
+   "묶음": "멜레멜레 고상가옥(6)",
+   "이름": "mel_h3_l",
+   "제목": "멜레멜레 3. ㄱ자 오두막(3칸 고상)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_mel_h3_l.schem",
+   "원점": [
+    94,
+    -60,
+    1277
+   ],
+   "크기": [
+    25,
+    13,
+    25
+   ],
+   "블록": 2134,
+   "순간이동": [
+    94,
+    -55,
+    1305
+   ]
+  },
+  {
+   "묶음": "멜레멜레 고상가옥(6)",
+   "이름": "mel_h4_loft",
+   "제목": "멜레멜레 4. 다락 오두막(2칸 고상)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_mel_h4_loft.schem",
+   "원점": [
+    27,
+    -60,
+    1316
+   ],
+   "크기": [
+    23,
+    15,
+    23
+   ],
+   "블록": 1838,
+   "순간이동": [
+    27,
+    -54,
+    1342
+   ]
+  },
+  {
+   "묶음": "멜레멜레 고상가옥(6)",
+   "이름": "mel_h5_lookout",
+   "제목": "멜레멜레 5. 망대 오두막(3칸 고상)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_mel_h5_lookout.schem",
+   "원점": [
+    62,
+    -60,
+    1316
+   ],
+   "크기": [
+    27,
+    22,
+    23
+   ],
+   "블록": 2265,
+   "순간이동": [
+    62,
+    -51,
+    1346
+   ]
+  },
+  {
+   "묶음": "멜레멜레 고상가옥(6)",
+   "이름": "mel_h6_long",
+   "제목": "멜레멜레 6. 긴 오두막과 바깥 부엌(2칸 고상)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_mel_h6_long.schem",
+   "원점": [
+    102,
+    -60,
+    1316
+   ],
+   "크기": [
+    33,
+    13,
+    22
+   ],
+   "블록": 2405,
+   "순간이동": [
+    102,
+    -55,
+    1352
+   ]
+  },
+  {
+   "묶음": "아칼라 낚시터 고상가옥(4)",
+   "이름": "aka_h1_fisher",
+   "제목": "아칼라 1. 어부의 집(잔교·나룻배)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_aka_h1_fisher.schem",
+   "원점": [
+    29,
+    -60,
+    1389
+   ],
+   "크기": [
+    27,
+    14,
+    43
+   ],
+   "블록": 3844,
+   "순간이동": [
+    29,
+    -55,
+    1419
+   ]
+  },
+  {
+   "묶음": "아칼라 낚시터 고상가옥(4)",
+   "이름": "aka_h2_netshed",
+   "제목": "아칼라 2. 그물 창고(생선 걸이)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_aka_h2_netshed.schem",
+   "원점": [
+    69,
+    -60,
+    1389
+   ],
+   "크기": [
+    33,
+    15,
+    31
+   ],
+   "블록": 3521,
+   "순간이동": [
+    69,
+    -55,
+    1425
+   ]
+  },
+  {
+   "묶음": "아칼라 낚시터 고상가옥(4)",
+   "이름": "aka_h3_lodge",
+   "제목": "아칼라 3. 낚시 산장(미끼 가게·잔교 둘)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_aka_h3_lodge.schem",
+   "원점": [
+    111,
+    -60,
+    1389
+   ],
+   "크기": [
+    31,
+    15,
+    41
+   ],
+   "블록": 4158,
+   "순간이동": [
+    111,
+    -55,
+    1423
+   ]
+  },
+  {
+   "묶음": "아칼라 낚시터 고상가옥(4)",
+   "이름": "aka_h4_smoke",
+   "제목": "아칼라 4. 훈제실과 작은 부두",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_aka_h4_smoke.schem",
+   "원점": [
+    151,
+    -60,
+    1389
+   ],
+   "크기": [
+    29,
+    14,
+    37
+   ],
+   "블록": 3304,
+   "순간이동": [
+    151,
+    -55,
+    1421
+   ]
+  },
+  {
+   "묶음": "특수 건축물 오브제(따로 놓기, 큰·작은)",
+   "이름": "emblem_smithy",
+   "제목": "오브제 대장간(큰) · 모루 + 망치 + 달군 쇳덩이",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_smithy.schem",
+   "원점": [
+    22,
+    -60,
+    1426
+   ],
+   "크기": [
+    14,
+    22,
+    6
+   ],
+   "블록": 584,
+   "순간이동": [
+    22,
+    -50,
+    1456
+   ]
+  },
+  {
+   "묶음": "특수 건축물 오브제(따로 놓기, 큰·작은)",
+   "이름": "emblem_smithy_small",
+   "제목": "오브제 대장간(작은) · 모루 + 망치 + 달군 쇳덩이",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_smithy_small.schem",
+   "원점": [
+    43,
+    -60,
+    1428
+   ],
+   "크기": [
+    7,
+    11,
+    3
+   ],
+   "블록": 73,
+   "순간이동": [
+    43,
+    -55,
+    1445
+   ]
+  },
+  {
+   "묶음": "특수 건축물 오브제(따로 놓기, 큰·작은)",
+   "이름": "emblem_alchemy",
+   "제목": "오브제 연금술(큰) · 보라 물약 병",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_alchemy.schem",
+   "원점": [
+    61,
+    -60,
+    1424
+   ],
+   "크기": [
+    10,
+    20,
+    10
+   ],
+   "블록": 720,
+   "순간이동": [
+    61,
+    -51,
+    1454
+   ]
+  },
+  {
+   "묶음": "특수 건축물 오브제(따로 놓기, 큰·작은)",
+   "이름": "emblem_alchemy_small",
+   "제목": "오브제 연금술(작은) · 보라 물약 병",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_alchemy_small.schem",
+   "원점": [
+    79,
+    -60,
+    1427
+   ],
+   "크기": [
+    5,
+    10,
+    5
+   ],
+   "블록": 90,
+   "순간이동": [
+    79,
+    -56,
+    1444
+   ]
+  },
+  {
+   "묶음": "특수 건축물 오브제(따로 놓기, 큰·작은)",
+   "이름": "emblem_kitchen",
+   "제목": "오브제 요리(큰) · 김 나는 무쇠 솥 + 국자",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_kitchen.schem",
+   "원점": [
+    98,
+    -60,
+    1424
+   ],
+   "크기": [
+    14,
+    18,
+    10
+   ],
+   "블록": 656,
+   "순간이동": [
+    98,
+    -52,
+    1452
+   ]
+  },
+  {
+   "묶음": "특수 건축물 오브제(따로 놓기, 큰·작은)",
+   "이름": "emblem_kitchen_small",
+   "제목": "오브제 요리(작은) · 김 나는 무쇠 솥 + 국자",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_kitchen_small.schem",
+   "원점": [
+    19,
+    -60,
+    1449
+   ],
+   "크기": [
+    7,
+    9,
+    5
+   ],
+   "블록": 82,
+   "순간이동": [
+    19,
+    -56,
+    1465
+   ]
+  },
+  {
+   "묶음": "특수 건축물 오브제(따로 놓기, 큰·작은)",
+   "이름": "emblem_shop",
+   "제목": "오브제 상점(큰) · 보따리(돈 자루)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_shop.schem",
+   "원점": [
+    37,
+    -60,
+    1448
+   ],
+   "크기": [
+    10,
+    18,
+    6
+   ],
+   "블록": 568,
+   "순간이동": [
+    37,
+    -52,
+    1474
+   ]
+  },
+  {
+   "묶음": "특수 건축물 오브제(따로 놓기, 큰·작은)",
+   "이름": "emblem_shop_small",
+   "제목": "오브제 상점(작은) · 보따리(돈 자루)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_shop_small.schem",
+   "원점": [
+    55,
+    -60,
+    1450
+   ],
+   "크기": [
+    5,
+    9,
+    3
+   ],
+   "블록": 71,
+   "순간이동": [
+    55,
+    -56,
+    1465
+   ]
+  },
+  {
+   "묶음": "특수 건축물 오브제(따로 놓기, 큰·작은)",
+   "이름": "emblem_trade",
+   "제목": "오브제 무역(큰) · 금 천칭 저울",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_trade.schem",
+   "원점": [
+    78,
+    -60,
+    1448
+   ],
+   "크기": [
+    22,
+    24,
+    6
+   ],
+   "블록": 480,
+   "순간이동": [
+    78,
+    -49,
+    1480
+   ]
+  },
+  {
+   "묶음": "특수 건축물 오브제(따로 놓기, 큰·작은)",
+   "이름": "emblem_trade_small",
+   "제목": "오브제 무역(작은) · 금 천칭 저울",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_trade_small.schem",
+   "원점": [
+    105,
+    -60,
+    1450
+   ],
+   "크기": [
+    11,
+    12,
+    3
+   ],
+   "블록": 60,
+   "순간이동": [
+    105,
+    -55,
+    1468
+   ]
+  },
+  {
+   "묶음": "엘프마을 10종(09-1)",
+   "이름": "elf_e1_stump",
+   "제목": "엘프 1. 그루터기 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e1_stump.schem",
+   "원점": [
+    23,
+    -60,
+    1498
+   ],
+   "크기": [
+    15,
+    11,
+    13
+   ],
+   "블록": 487,
+   "순간이동": [
+    23,
+    -56,
+    1516
+   ]
+  },
+  {
+   "묶음": "엘프마을 10종(09-1)",
+   "이름": "elf_e2_stump_big",
+   "제목": "엘프 2. 큰 그루터기 2층 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e2_stump_big.schem",
+   "원점": [
+    50,
+    -60,
+    1498
+   ],
+   "크기": [
+    19,
+    17,
+    17
+   ],
+   "블록": 1200,
+   "순간이동": [
+    50,
+    -53,
+    1520
+   ]
+  },
+  {
+   "묶음": "엘프마을 10종(09-1)",
+   "이름": "elf_e3_twin_stump",
+   "제목": "엘프 3. 두 그루터기 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e3_twin_stump.schem",
+   "원점": [
+    81,
+    -60,
+    1498
+   ],
+   "크기": [
+    24,
+    12,
+    14
+   ],
+   "블록": 850,
+   "순간이동": [
+    81,
+    -56,
+    1525
+   ]
+  },
+  {
+   "묶음": "엘프마을 10종(09-1)",
+   "이름": "elf_e4_treehouse",
+   "제목": "엘프 4. 나무 위 오두막",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e4_treehouse.schem",
+   "원점": [
+    110,
+    -60,
+    1498
+   ],
+   "크기": [
+    13,
+    21,
+    14
+   ],
+   "블록": 579,
+   "순간이동": [
+    110,
+    -51,
+    1523
+   ]
+  },
+  {
+   "묶음": "엘프마을 10종(09-1)",
+   "이름": "elf_e5_twin_treehouse",
+   "제목": "엘프 5. 쌍둥이 나무집(밧줄 다리)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e5_twin_treehouse.schem",
+   "원점": [
+    141,
+    -60,
+    1498
+   ],
+   "크기": [
+    29,
+    19,
+    12
+   ],
+   "블록": 782,
+   "순간이동": [
+    141,
+    -52,
+    1530
+   ]
+  },
+  {
+   "묶음": "엘프마을 10종(09-1)",
+   "이름": "elf_e6_log_burrow",
+   "제목": "엘프 6. 쓰러진 통나무 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e6_log_burrow.schem",
+   "원점": [
+    25,
+    -60,
+    1531
+   ],
+   "크기": [
+    20,
+    10,
+    9
+   ],
+   "블록": 670,
+   "순간이동": [
+    25,
+    -56,
+    1554
+   ]
+  },
+  {
+   "묶음": "엘프마을 10종(09-1)",
+   "이름": "elf_e7_mushroom",
+   "제목": "엘프 7. 버섯 지붕 오두막",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e7_mushroom.schem",
+   "원점": [
+    52,
+    -60,
+    1531
+   ],
+   "크기": [
+    13,
+    12,
+    13
+   ],
+   "블록": 634,
+   "순간이동": [
+    52,
+    -56,
+    1547
+   ]
+  },
+  {
+   "묶음": "엘프마을 10종(09-1)",
+   "이름": "elf_e8_moss_mound",
+   "제목": "엘프 8. 이끼 언덕 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e8_moss_mound.schem",
+   "원점": [
+    76,
+    -60,
+    1531
+   ],
+   "크기": [
+    15,
+    9,
+    14
+   ],
+   "블록": 670,
+   "순간이동": [
+    76,
+    -56,
+    1549
+   ]
+  },
+  {
+   "묶음": "엘프마을 10종(09-1)",
+   "이름": "elf_e9_creek_stump",
+   "제목": "엘프 9. 개울가 그루터기 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e9_creek_stump.schem",
+   "원점": [
+    102,
+    -60,
+    1531
+   ],
+   "크기": [
+    17,
+    12,
+    17
+   ],
+   "블록": 654,
+   "순간이동": [
+    102,
+    -56,
+    1551
+   ]
+  },
+  {
+   "묶음": "엘프마을 10종(09-1)",
+   "이름": "elf_e10_lookout",
+   "제목": "엘프 10. 나무 위 망루 집",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e10_lookout.schem",
+   "원점": [
+    127,
+    -60,
+    1531
+   ],
+   "크기": [
+    13,
+    26,
+    14
+   ],
+   "블록": 622,
+   "순간이동": [
+    127,
+    -48,
+    1561
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_alchemy",
+   "제목": "약초 치료사 집 — 연금술",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_alchemy.schem",
+   "원점": [
+    23,
+    -60,
+    1606
+   ],
+   "크기": [
+    15,
+    12,
+    13
+   ],
+   "블록": 738,
+   "순간이동": [
+    23,
+    -56,
+    1624
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_aqueduct",
+   "제목": "수로 조각",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_aqueduct.schem",
+   "원점": [
+    61,
+    -60,
+    1606
+   ],
+   "크기": [
+    41,
+    9,
+    5
+   ],
+   "블록": 1272,
+   "순간이동": [
+    61,
+    -56,
+    1650
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_ballcourt",
+   "제목": "구기장",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_ballcourt.schem",
+   "원점": [
+    107,
+    -60,
+    1606
+   ],
+   "크기": [
+    31,
+    10,
+    45
+   ],
+   "블록": 6781,
+   "순간이동": [
+    107,
+    -56,
+    1640
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_calmecac",
+   "제목": "학당(칼메칵)",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_calmecac.schem",
+   "원점": [
+    146,
+    -60,
+    1606
+   ],
+   "크기": [
+    27,
+    13,
+    22
+   ],
+   "블록": 3177,
+   "순간이동": [
+    146,
+    -55,
+    1636
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_causeway",
+   "제목": "둑길 다리",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_causeway.schem",
+   "원점": [
+    173,
+    -60,
+    1606
+   ],
+   "크기": [
+    7,
+    8,
+    40
+   ],
+   "블록": 1236,
+   "순간이동": [
+    173,
+    -56,
+    1618
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_chinampa",
+   "제목": "물 위 밭(치남파)",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_chinampa.schem",
+   "원점": [
+    201,
+    -60,
+    1606
+   ],
+   "크기": [
+    30,
+    7,
+    30
+   ],
+   "블록": 3541,
+   "순간이동": [
+    201,
+    -56,
+    1639
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_gate",
+   "제목": "뱀 담 문",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_gate.schem",
+   "원점": [
+    239,
+    -60,
+    1606
+   ],
+   "크기": [
+    25,
+    10,
+    6
+   ],
+   "블록": 576,
+   "순간이동": [
+    239,
+    -56,
+    1634
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_granary",
+   "제목": "곡물 창고",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_granary.schem",
+   "원점": [
+    268,
+    -60,
+    1606
+   ],
+   "크기": [
+    13,
+    12,
+    11
+   ],
+   "블록": 533,
+   "순간이동": [
+    268,
+    -55,
+    1622
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_house_m",
+   "제목": "중간 집",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_house_m.schem",
+   "원점": [
+    292,
+    -60,
+    1606
+   ],
+   "크기": [
+    15,
+    10,
+    13
+   ],
+   "블록": 550,
+   "순간이동": [
+    292,
+    -56,
+    1624
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_house_s",
+   "제목": "작은 집",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_house_s.schem",
+   "원점": [
+    315,
+    -60,
+    1606
+   ],
+   "크기": [
+    12,
+    9,
+    10
+   ],
+   "블록": 333,
+   "순간이동": [
+    315,
+    -56,
+    1621
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_house_yard",
+   "제목": "마당 집",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_house_yard.schem",
+   "원점": [
+    345,
+    -60,
+    1606
+   ],
+   "크기": [
+    27,
+    10,
+    25
+   ],
+   "블록": 1661,
+   "순간이동": [
+    345,
+    -56,
+    1636
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_kitchen",
+   "제목": "옥수수 부엌 — 요리",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_kitchen.schem",
+   "원점": [
+    25,
+    -60,
+    1653
+   ],
+   "크기": [
+    19,
+    15,
+    15
+   ],
+   "블록": 1085,
+   "순간이동": [
+    25,
+    -54,
+    1675
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_market",
+   "제목": "대시장 — 무역",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_market.schem",
+   "원점": [
+    64,
+    -60,
+    1653
+   ],
+   "크기": [
+    39,
+    10,
+    30
+   ],
+   "블록": 3802,
+   "순간이동": [
+    64,
+    -56,
+    1695
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_palace",
+   "제목": "귀족 저택",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_palace.schem",
+   "원점": [
+    111,
+    -60,
+    1653
+   ],
+   "크기": [
+    35,
+    14,
+    31
+   ],
+   "블록": 5622,
+   "순간이동": [
+    111,
+    -54,
+    1691
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_shop_cacao",
+   "제목": "카카오 가게 — 상점",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_shop_cacao.schem",
+   "원점": [
+    148,
+    -60,
+    1653
+   ],
+   "크기": [
+    19,
+    13,
+    13
+   ],
+   "블록": 838,
+   "순간이동": [
+    148,
+    -55,
+    1675
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_shop_obsidian",
+   "제목": "흑요석 공예 가게 — 상점",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_shop_obsidian.schem",
+   "원점": [
+    175,
+    -60,
+    1653
+   ],
+   "크기": [
+    15,
+    13,
+    13
+   ],
+   "블록": 744,
+   "순간이동": [
+    175,
+    -55,
+    1671
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_shrine",
+   "제목": "작은 단 사당",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_shrine.schem",
+   "원점": [
+    198,
+    -60,
+    1653
+   ],
+   "크기": [
+    11,
+    11,
+    16
+   ],
+   "블록": 763,
+   "순간이동": [
+    198,
+    -56,
+    1668
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_smithy",
+   "제목": "구리·흑요석 공방 — 대장간",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_smithy.schem",
+   "원점": [
+    222,
+    -60,
+    1653
+   ],
+   "크기": [
+    17,
+    12,
+    13
+   ],
+   "블록": 1014,
+   "순간이동": [
+    222,
+    -56,
+    1673
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_telpochcalli",
+   "제목": "젊은이 집",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_telpochcalli.schem",
+   "원점": [
+    251,
+    -60,
+    1653
+   ],
+   "크기": [
+    21,
+    11,
+    14
+   ],
+   "블록": 1340,
+   "순간이동": [
+    251,
+    -56,
+    1677
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_temazcal",
+   "제목": "증기 목욕집",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_temazcal.schem",
+   "원점": [
+    277,
+    -60,
+    1653
+   ],
+   "크기": [
+    12,
+    6,
+    11
+   ],
+   "블록": 253,
+   "순간이동": [
+    277,
+    -56,
+    1668
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_warrior_tower",
+   "제목": "독수리·재규어 망루",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_warrior_tower.schem",
+   "원점": [
+    299,
+    -60,
+    1653
+   ],
+   "크기": [
+    11,
+    23,
+    16
+   ],
+   "블록": 1248,
+   "순간이동": [
+    299,
+    -50,
+    1680
+   ]
+  },
+  {
+   "묶음": "바람마을 아즈텍(10-1)",
+   "이름": "az_wind_temple",
+   "제목": "바람신 신전",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_wind_temple.schem",
+   "원점": [
+    328,
+    -60,
+    1653
+   ],
+   "크기": [
+    27,
+    31,
+    31
+   ],
+   "블록": 5913,
+   "순간이동": [
+    328,
+    -46,
+    1688
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_aqueduct",
+   "제목": "옛 수도교 조각",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_aqueduct.schem",
+   "원점": [
+    34,
+    -60,
+    1726
+   ],
+   "크기": [
+    37,
+    14,
+    6
+   ],
+   "블록": 1116,
+   "순간이동": [
+    34,
+    -54,
+    1766
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_arch",
+   "제목": "무너진 개선문",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_arch.schem",
+   "원점": [
+    76,
+    -60,
+    1726
+   ],
+   "크기": [
+    26,
+    22,
+    12
+   ],
+   "블록": 1639,
+   "순간이동": [
+    76,
+    -50,
+    1755
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_colossus",
+   "제목": "쓰러진 거상",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_colossus.schem",
+   "원점": [
+    114,
+    -60,
+    1728
+   ],
+   "크기": [
+    32,
+    18,
+    20
+   ],
+   "블록": 2058,
+   "순간이동": [
+    114,
+    -52,
+    1761
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_milestone",
+   "제목": "왕의 길 이정표",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_milestone.schem",
+   "원점": [
+    145,
+    -60,
+    1722
+   ],
+   "크기": [
+    9,
+    17,
+    9
+   ],
+   "블록": 298,
+   "순간이동": [
+    145,
+    -53,
+    1747
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w10_coach_stop",
+   "제목": "마차 정류장",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w10_coach_stop.schem",
+   "원점": [
+    168,
+    -60,
+    1726
+   ],
+   "크기": [
+    22,
+    8,
+    13
+   ],
+   "블록": 436,
+   "순간이동": [
+    168,
+    -56,
+    1751
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w11_pilgrim_altar",
+   "제목": "순례자 제단",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w11_pilgrim_altar.schem",
+   "원점": [
+    206,
+    -60,
+    1725
+   ],
+   "크기": [
+    30,
+    17,
+    20
+   ],
+   "블록": 1736,
+   "순간이동": [
+    206,
+    -54,
+    1759
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w12_checkpoint",
+   "제목": "검문 초소",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w12_checkpoint.schem",
+   "원점": [
+    247,
+    -60,
+    1726
+   ],
+   "크기": [
+    31,
+    9,
+    15
+   ],
+   "블록": 528,
+   "순간이동": [
+    247,
+    -56,
+    1760
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w13_stone_circle",
+   "제목": "거석 고리",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w13_stone_circle.schem",
+   "원점": [
+    297,
+    -60,
+    1725
+   ],
+   "크기": [
+    50,
+    18,
+    43
+   ],
+   "블록": 6410,
+   "순간이동": [
+    297,
+    -54,
+    1779
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w14_hut",
+   "제목": "여행자 오두막",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w14_hut.schem",
+   "원점": [
+    339,
+    -60,
+    1726
+   ],
+   "크기": [
+    19,
+    14,
+    17
+   ],
+   "블록": 654,
+   "순간이동": [
+    339,
+    -55,
+    1748
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w15_waterwheel",
+   "제목": "물레방아",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w15_waterwheel.schem",
+   "원점": [
+    377,
+    -60,
+    1725
+   ],
+   "크기": [
+    31,
+    14,
+    19
+   ],
+   "블록": 1215,
+   "순간이동": [
+    377,
+    -55,
+    1760
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w1_signpost",
+   "제목": "갈림길 이정표",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w1_signpost.schem",
+   "원점": [
+    25,
+    -60,
+    1765
+   ],
+   "크기": [
+    19,
+    11,
+    11
+   ],
+   "블록": 217,
+   "순간이동": [
+    25,
+    -56,
+    1787
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w2_well",
+   "제목": "길가 우물",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w2_well.schem",
+   "원점": [
+    55,
+    -60,
+    1765
+   ],
+   "크기": [
+    19,
+    12,
+    14
+   ],
+   "블록": 358,
+   "순간이동": [
+    55,
+    -56,
+    1787
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w3_pavilion",
+   "제목": "여행자 쉼터 정자",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w3_pavilion.schem",
+   "원점": [
+    85,
+    -60,
+    1765
+   ],
+   "크기": [
+    20,
+    13,
+    13
+   ],
+   "블록": 578,
+   "순간이동": [
+    85,
+    -55,
+    1788
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w4_camp",
+   "제목": "여행자 야영지",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w4_camp.schem",
+   "원점": [
+    117,
+    -60,
+    1765
+   ],
+   "크기": [
+    21,
+    7,
+    16
+   ],
+   "블록": 492,
+   "순간이동": [
+    117,
+    -56,
+    1789
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w5_stone_bridge",
+   "제목": "작은 돌 아치 다리",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w5_stone_bridge.schem",
+   "원점": [
+    147,
+    -60,
+    1765
+   ],
+   "크기": [
+    21,
+    8,
+    22
+   ],
+   "블록": 514,
+   "순간이동": [
+    147,
+    -56,
+    1789
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w6_plank_bridge",
+   "제목": "나무 다리",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w6_plank_bridge.schem",
+   "원점": [
+    173,
+    -60,
+    1765
+   ],
+   "크기": [
+    19,
+    8,
+    23
+   ],
+   "블록": 761,
+   "순간이동": [
+    173,
+    -56,
+    1787
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w7_statue",
+   "제목": "길가 기사 성상",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w7_statue.schem",
+   "원점": [
+    207,
+    -60,
+    1764
+   ],
+   "크기": [
+    26,
+    23,
+    20
+   ],
+   "블록": 1513,
+   "순간이동": [
+    207,
+    -51,
+    1794
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w8_cairn",
+   "제목": "돌무덤 케른",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w8_cairn.schem",
+   "원점": [
+    247,
+    -60,
+    1764
+   ],
+   "크기": [
+    34,
+    15,
+    20
+   ],
+   "블록": 2088,
+   "순간이동": [
+    247,
+    -55,
+    1802
+   ]
+  },
+  {
+   "묶음": "옛 왕국 흔적(10-2)",
+   "이름": "kd_way_way2_w9_ruin_arch",
+   "제목": "폐허 아치 문",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w9_ruin_arch.schem",
+   "원점": [
+    293,
+    -60,
+    1764
+   ],
+   "크기": [
+    35,
+    22,
+    15
+   ],
+   "블록": 2009,
+   "순간이동": [
+    293,
+    -52,
+    1803
+   ]
+  },
+  {
+   "묶음": "큰 건축물",
+   "이름": "az_twin_temple",
+   "제목": "쌍둥이 신전",
+   "출처": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_twin_temple.schem",
+   "원점": [
+    572,
+    -60,
+    91
+   ],
+   "크기": [
+    83,
+    44,
+    76
+   ],
+   "블록": 108522,
+   "순간이동": [
+    572,
+    -39,
+    177
+   ]
+  },
+  {
+   "묶음": "큰 건축물",
+   "이름": "sp_p11_base",
+   "제목": "스팀 부유 기지(네 섬 가운데)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp_p11_base.schem",
+   "원점": [
+    584,
+    -60,
+    175
+   ],
+   "크기": [
+    107,
+    91,
+    107
+   ],
+   "블록": 34913,
+   "순간이동": [
+    584,
+    -17,
+    338
+   ]
+  },
+  {
+   "묶음": "큰 건축물",
+   "이름": "lob5_town",
+   "제목": "로비 시가지 5차(모양 건물·고리 길)",
+   "출처": "생성기 lobby5(설계도 없음, 30차와 같은 방식)",
+   "원점": [
+    665,
+    -60,
+    393
+   ],
+   "크기": [
+    269,
+    45,
+    269
+   ],
+   "블록": 244247,
+   "순간이동": [
+    665,
+    -40,
+    799
+   ]
+  },
+  {
+   "묶음": "큰 건축물",
+   "이름": "lob11_town",
+   "제목": "로비 시가지 11차(10차 + 돌 분수탑, 광장 노점·종탑 뺌)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob11_town.schem",
+   "원점": [
+    665,
+    -60,
+    692
+   ],
+   "크기": [
+    269,
+    50,
+    269
+   ],
+   "블록": 261451,
+   "순간이동": [
+    665,
+    -37,
+    1098
+   ]
+  },
+  {
+   "묶음": "큰 건축물",
+   "이름": "wind_monastery_ground",
+   "제목": "바람 큰 수도원 지면형(부유섬 밑바닥 걷고 정자 섬은 바위 언덕으로)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind_monastery_ground.schem",
+   "원점": [
+    704,
+    -60,
+    901
+   ],
+   "크기": [
+    233,
+    78,
+    136
+   ],
+   "블록": 182744,
+   "순간이동": [
+    704,
+    -23,
+    1228
+   ]
+  },
+  {
+   "묶음": "큰 건축물",
+   "이름": "des3_c_hideout",
+   "제목": "도적 협곡 은신처 3차(벽 발판·굴방·밧줄 다리·아치 망대·도르래 + 2차 캠프 5종)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_c_hideout.schem",
+   "원점": [
+    599,
+    -60,
+    1200
+   ],
+   "크기": [
+    137,
+    46,
+    178
+   ],
+   "블록": 348546,
+   "순간이동": [
+    599,
+    -39,
+    1340
+   ]
+  },
+  {
+   "묶음": "큰 건축물",
+   "이름": "des4_pyr_great",
+   "제목": "사막 큰 피라미드 4차(기존 0.9배: 밑변 302·높이 130, 참고 설계도 구조)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des4_pyr_great.schem",
+   "원점": [
+    718,
+    -60,
+    1570
+   ],
+   "크기": [
+    375,
+    137,
+    340
+   ],
+   "블록": 1136335,
+   "순간이동": [
+    718,
+    6,
+    1948
+   ]
+  },
+  {
+   "묶음": "큰 건축물",
+   "이름": "des4_pyr_lesser",
+   "제목": "사막 작은 피라미드 4차(기존 0.9배: 밑변 182·높이 77, 같은 구조)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des4_pyr_lesser.schem",
+   "원점": [
+    645,
+    -60,
+    1816
+   ],
+   "크기": [
+    229,
+    86,
+    216
+   ],
+   "블록": 405572,
+   "순간이동": [
+    645,
+    -20,
+    2048
+   ]
+  },
+  {
+   "묶음": "큰 건축물",
+   "이름": "des_oasis_lake",
+   "제목": "사막 오아시스 호수(2차 그대로)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des_oasis_lake.schem",
+   "원점": [
+    597,
+    -60,
+    1951
+   ],
+   "크기": [
+    132,
+    17,
+    105
+   ],
+   "블록": 34892,
+   "순간이동": [
+    597,
+    -54,
+    2086
+   ]
+  },
+  {
+   "묶음": "큰 건축물",
+   "이름": "ruin5_hyrule",
+   "제목": "평야 성터 9차(아랫마을·안뜰 불규칙·길 위 건물 없음 + 무너진 만큼 잔해·큰 고목)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_ruin5_hyrule.schem",
+   "원점": [
+    777,
+    -60,
+    2354
+   ],
+   "크기": [
+    493,
+    107,
+    373
+   ],
+   "블록": 504999,
+   "순간이동": [
+    777,
+    -9,
+    2850
+   ]
+  },
+  {
+   "묶음": "큰 건축물",
+   "이름": "ruin5_snow_mohgwyn",
+   "제목": "설원 모그윈 6차(절벽 바위 무덤·무너진 만큼 잔해·교회 틈 정리)",
+   "출처": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_ruin5_snow_mohgwyn.schem",
+   "원점": [
+    725,
+    -60,
+    2789
+   ],
+   "크기": [
+    388,
+    95,
+    405
+   ],
+   "블록": 1556891,
+   "순간이동": [
+    725,
+    -15,
+    3180
+   ]
+  }
+ ]
+}
