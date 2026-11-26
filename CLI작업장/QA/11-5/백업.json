@@ -1,0 +1,44 @@
+{
+ "r.9.2.mca": {
+  "지금해시": "fbca8e5869735cea6537d6bfc14dbced0778ddc0983e432d796480e27b9a4787",
+  "기준과같음": true,
+  "백업해시": "fbca8e5869735cea6537d6bfc14dbced0778ddc0983e432d796480e27b9a4787",
+  "백업같음": true
+ },
+ "r.9.3.mca": {
+  "지금해시": "a13c955697ab0253b19f5b701915ddda61873e7a42185ef34cbe1e64f32f3732",
+  "기준과같음": true,
+  "백업해시": "a13c955697ab0253b19f5b701915ddda61873e7a42185ef34cbe1e64f32f3732",
+  "백업같음": true
+ },
+ "r.9.4.mca": {
+  "지금해시": "a2f7aeee4c58963b6ce296f4c2bb3cdb2a680367b9554c4092073e96f7441972",
+  "기준과같음": true,
+  "백업해시": "a2f7aeee4c58963b6ce296f4c2bb3cdb2a680367b9554c4092073e96f7441972",
+  "백업같음": true
+ },
+ "r.10.2.mca": {
+  "지금해시": "c781f30727e26d7fb2635a461e81a1b0e154f55dd4643acc5f478142a9a3c3c3",
+  "기준과같음": true,
+  "백업해시": "c781f30727e26d7fb2635a461e81a1b0e154f55dd4643acc5f478142a9a3c3c3",
+  "백업같음": true
+ },
+ "r.10.3.mca": {
+  "지금해시": "f8c28eb1252f11f9a6dccaffcbb3a3f2223d8645ebd44c14b8d932e371f2ef31",
+  "기준과같음": true,
+  "백업해시": "f8c28eb1252f11f9a6dccaffcbb3a3f2223d8645ebd44c14b8d932e371f2ef31",
+  "백업같음": true
+ },
+ "r.10.4.mca": {
+  "지금해시": "3d5f4d2f61fe6fc6d9a15e6a4c4bb5a75fdbb05ec9cf5534d4a8a4740b523467",
+  "기준과같음": true,
+  "백업해시": "3d5f4d2f61fe6fc6d9a15e6a4c4bb5a75fdbb05ec9cf5534d4a8a4740b523467",
+  "백업같음": true
+ },
+ "r.8.3.mca": {
+  "지금해시": "9feadf33dbf1037b5abfcd7d16cddbb8ffe826f93d013e9b12024d811c2cc0d4",
+  "기준과같음": true,
+  "백업해시": "9feadf33dbf1037b5abfcd7d16cddbb8ffe826f93d013e9b12024d811c2cc0d4",
+  "백업같음": true
+ }
+}

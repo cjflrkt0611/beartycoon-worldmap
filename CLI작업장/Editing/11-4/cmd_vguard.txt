@@ -1,0 +1,9 @@
+data get storage bt_place:s log[-1].v
+data modify storage bt_place:s log[-1].v set value 2
+say VG_SENT
+execute as @e[tag=tester,limit=1] at @s run function bt_place:undo
+#wait 3
+data get storage bt_place:s log
+say VG_DONE
+data modify storage bt_place:s log[-1].v set value 3
+data get storage bt_place:s log[-1].v

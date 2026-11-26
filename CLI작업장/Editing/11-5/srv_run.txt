@@ -1,0 +1,15 @@
+gamerule random_tick_speed 0
+forceload add 4700 1540 5420 2020
+forceload add 4720 1500 4790 2060
+forceload add 5100 1460 5180 1620
+forceload add 5400 1400 5530 1540
+forceload add 4960 2150 5070 2280
+#wait 40
+save-all flush
+#wait 8
+say SAVED1
+#wait 30
+save-all flush
+#wait 8
+say SAVED2
+stop

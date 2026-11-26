@@ -1,0 +1,21 @@
+kill @e[tag=tester]
+summon minecraft:armor_stand 3340.5 185 3150.5 {Tags:["tester"],NoGravity:1b,Invulnerable:1b,Rotation:[0f,0f]}
+#wait 1
+execute as @e[tag=tester] at @s run function bt_place:sel/1001
+#wait 3
+data get entity @e[type=minecraft:marker,tag=bt_anchor,limit=1] Pos
+data get storage bt_place:s opt
+time query gametime
+say INSTALL_SENT_W
+execute as @e[tag=tester] at @s run function bt_place:install
+#poll 60 IDLEW
+time query gametime
+execute if entity @e[type=minecraft:item] run say ITEMS_PRESENT_W
+data get storage bt_place:s log[-1]
+forceload add 3150 3370 3310 3530
+forceload add 3072 3100 3230 3280
+forceload add 3270 3080 3440 3250
+#wait 3
+save-all flush
+#wait 5
+say SAVEDW

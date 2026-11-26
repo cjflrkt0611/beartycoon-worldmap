@@ -1,0 +1,9 @@
+forceload add 3150 3370 3310 3530
+forceload add 3072 3100 3230 3280
+forceload add 3270 3080 3440 3250
+#wait 10
+gamerule random_tick_speed 0
+data get storage bt_place:s log
+save-all flush
+#wait 5
+say SAVED0

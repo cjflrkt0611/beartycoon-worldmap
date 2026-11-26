@@ -1,0 +1,15 @@
+data get storage bt_place:s log[-1].label
+say UNDO_SENT_C
+time query gametime
+execute as @e[tag=tester,limit=1] at @s run function bt_place:undo
+#poll 80 UIDLEC
+time query gametime
+data get storage bt_place:s log
+execute if entity @e[type=minecraft:item] run say ITEMS_PRESENT_UC
+forceload add 3150 3370 3310 3530
+forceload add 3072 3100 3230 3280
+forceload add 3270 3080 3440 3250
+#wait 3
+save-all flush
+#wait 5
+say USAVEDC

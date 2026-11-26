@@ -222,7 +222,10 @@ SHORT = {
     'bt_wind3_w6_alchemy': '약초 연구소', 'bt_wind3_w7_pagoda': '5층 탑', 'bt_wind3_w8_stupa': '큰 불탑', 'bt_wind3_w9_dorm': '승려 숙소',
     'bt_wind_monastery': '수도원 원본', 'bt_wind_monastery_ground': '수도원 지면형', 'bt_wind_monastery_자작3차': '큰 수도원',
 }
-DROP = {'bt_lob10_town': '시가지 11차와 차수만 다름(최신 11차만 메뉴에 남김)'}
+DROP = {'bt_lob10_town': '시가지 11차와 차수만 다름(최신 11차만 메뉴에 남김)',
+        # 11/27 사용자: 바람 고원 수도원 자리에 새 사원이 들어감 → 수도원 3종은 메뉴에서만 뺌(설계도 파일은 폴더에 그대로)
+        'bt_wind_monastery': '바람 고원 새 사원으로 바뀜(11/27)', 'bt_wind_monastery_ground': '바람 고원 새 사원으로 바뀜(11/27)',
+        'bt_wind_monastery_자작3차': '바람 고원 새 사원으로 바뀜(11/27)'}
 def short_name(stem, old):
     if stem in SHORT: return SHORT[stem]
     s = re.sub(r'\s*\(.*?\)', '', old); s = re.sub(r'\s*\d+차', '', s); s = re.sub(r'^[가-힣]+ \d+\. ', '', s)
@@ -232,6 +235,8 @@ GCAP = 1500
 NOVOTE = ('chest', 'sign', 'banner', 'head', 'skull', 'bed', 'water', 'lava', 'decorated_pot', 'conduit', 'shulker_box', 'barrier', 'light', 'structure_void',
           'bubble_column', 'end_gateway', 'end_portal', 'moving_piston', 'fire')
 SLOPE = 25        # 둘레 자연 비탈 최대 거리(칸)
+YARD = 3          # 11-4 안 A: 마당(바닥 높이로 평평) 거리 5 → 3칸
+WMIN, WMAX = 6, SLOPE - YARD   # 방향별 비탈 폭 범위(칸): 높이 차 × 1.6
 GCAP1 = 5000      # 1칸 그대로(블록 모양·방향까지) 띄울 겉면 칸 상한(11/25 사용자 "블럭 비율·집 형태가 잘 안 보임")
 PARTIAL = ('_stairs', '_slab', '_fence', '_pane', '_wall', '_door', '_trapdoor', '_carpet', '_button', '_pressure_plate', '_sign', 'torch', 'lantern', 'chain', 'bars', 'rod', 'candle')
 def mirror_props(props):
@@ -385,7 +390,8 @@ for bi, (stem, f) in enumerate(BL):
     if 2 * ax == W - 1:
         nm = np.array([k.split('[')[0] for k in keys])[V]
         sym = bool((nm == nm[:, :, ::-1]).mean() >= 0.99)
-    # 둘레 정리 범위: 바닥 발자국에서 수평(체비쇼프) 거리. 0 = 마당(1–5칸, 발자국 포함은 비우기만), 1..7 = 비탈(6–12칸)
+    # 둘레 정리 범위(11-4 안 A): 바닥 발자국에서 실제(유클리드) 거리 → 둥근 둘레. 1..YARD = 마당, YARD+1..SLOPE = 비탈.
+    # 비탈 폭은 방향 8곳(45°)마다 설치 순간 읽은 땅 높이 차로 정하고, 칸마다 두 방향 값을 8단계로 섞음 → 칸 묶음 키 (거리, 방향 s, 섞음 f)
     # 큰 건물은 g칸 묶음 격자에서 계산(마당·비탈 경계가 g칸 단위로 거칠어짐)
     g_ = 1 if max(W, L) <= 64 else 2 if max(W, L) <= 160 else 4
     Lc, Wc = -(-L // g_), -(-W // g_)
@@ -393,15 +399,40 @@ for bi, (stem, f) in enumerate(BL):
     Fc = Fc.reshape(Lc, g_, Wc, g_).any((1, 3))
     PADW = -(-SLOPE // g_) + 1
     Fpad = np.pad(Fc, PADW)
-    sq = np.ones((3, 3), bool)
-    D = [Fpad]; cur = Fpad.copy()
-    ry = -(-5 // g_); nj = -(-SLOPE // g_)
-    for d in range(1, nj + 1):
-        cur = nd.binary_dilation(cur, structure=sq); D.append(cur.copy())
-    classes = {('clr', 0): D[ry]}
-    for jj in range(1, nj + 1):
-        classes[('col', min(SLOPE, jj * g_))] = D[jj] & ~D[jj - 1]
+    De = nd.distance_transform_edt(~Fpad) * g_                       # 칸 단위 실제 거리(묶음 가운데 기준)
+    Kd = np.ceil(De - 1e-9).astype(int)
+    czf, cxf = (L - 1) / 2, (W - 1) / 2                              # 발자국 상자 가운데(국소 칸)
+    jj_, ii_ = np.meshgrid(np.arange(Fpad.shape[1]), np.arange(Fpad.shape[0]))
+    fx_, fz_ = (jj_ - PADW) * g_ + (g_ - 1) / 2, (ii_ - PADW) * g_ + (g_ - 1) / 2
+    sec = (np.degrees(np.arctan2(fz_ - czf, fx_ - cxf)) % 360) / 45.0
+    S0 = np.floor(sec).astype(int) % 8; FQ = np.round((sec - np.floor(sec)) * 8).astype(int)
+    S0 = np.where(FQ == 8, (S0 + 1) % 8, S0); FQ = np.where(FQ == 8, 0, FQ)
+    # 발자국 위는 늘 비움(clr). 마당 칸은 '비우기만'일 때만 통째로 비우고(clr1), 마당·비탈 정리 때는 칸마다 깎으며 덮개를 옮김(colyard)
+    classes = {('clr', 0, 0, 0): Kd == 0, ('clr1', 0, 0, 0): (Kd >= 1) & (Kd <= YARD)}
+    for k in range(1, SLOPE + 1):
+        ring_k = Kd == k
+        if not ring_k.any(): continue
+        if k <= YARD:
+            classes[('col', k, 0, 0)] = ring_k
+            continue
+        for s in range(8):
+            for fq in range(8):
+                Mk = ring_k & (S0 == s) & (FQ == fq)
+                if Mk.any(): classes[('col', k, s, fq)] = Mk
     CL = {key: [((x1 - PADW) * g_, (z1 - PADW) * g_, (x2 - PADW) * g_ + g_ - 1, (z2 - PADW) * g_ + g_ - 1) for x1, z1, x2, z2 in rects(Mk)] for key, Mk in classes.items()}
+    # 방향 8곳 비탈 폭 표본: 가운데에서 45°마다 광선, 거리 12·18·24칸에 처음 닿는 칸(국소 칸 → 기준점 상대)
+    WS8 = []
+    for s in range(8):
+        th = math.radians(45 * s); pts_s = []
+        for dd in (12, 18, 24):
+            r_ = 0.0
+            while r_ < 400:
+                fx, fz = cxf + r_ * math.cos(th), czf + r_ * math.sin(th)
+                ci, cj = int(math.floor(fz / g_)) + PADW, int(math.floor(fx / g_)) + PADW
+                if not (0 <= ci < De.shape[0] and 0 <= cj < De.shape[1]): break
+                if De[ci, cj] >= dd: pts_s.append((int(round(fx)) - ax, int(round(fz)) - az)); break
+                r_ += 0.5
+        WS8.append(pts_s)
     gs, gcells, gdoors = ghost(B, solid)
     # 땅 높이 표본(바닥 발자국 열, 최대 48곳)
     fz, fx = np.nonzero(Fp)
@@ -415,7 +446,7 @@ for bi, (stem, f) in enumerate(BL):
     hs = sorted((x - ax, z - az) for x, z in pts)
     old = B['label']; label = short_name(stem, old)
     MAN.append(dict(n=n, stem=stem, g=g, label=label, old=old, W=W, H=H, L=L, a=B['a'], rb=B['rb'], tiles=tiles, cells=ncell,
-                    top=int(H - ay), bot=int(-ay), center=(cx_ - ax, cz_ - az), sym=sym, gs=gs, gcells=gcells, gdoors=gdoors, CL=CL, hs=hs, gtiles=gtiles, hg=hg, gd=int(stem in DEFAULT_GND)))
+                    top=int(H - ay), bot=int(-ay), center=(cx_ - ax, cz_ - az), sym=sym, gs=gs, gcells=gcells, gdoors=gdoors, CL=CL, hs=hs, gtiles=gtiles, hg=hg, gd=int(stem in DEFAULT_GND), ws8=WS8))
     np.savez_compressed(OUT.parent / f'{n}_발자국.npz', F=Fp_all, a=np.array(B['a']), rb=B['rb'], H=H, solid_bottom=np.where(Fp, np.argmax(solid, 0), -1))
     log(n, stem, label, f'{W}×{L}×{H}', '조각', len(tiles), '지면', int(G.sum()), len(gtiles), '유령', len(gcells), f'×{gs}', '정리 사각형', sum(len(v) for v in CL.values()), '대칭' if sym else '')
 # ---------------------------------------------------------------- 데이터팩 바탕
@@ -479,7 +510,7 @@ dtg = OUT / 'data' / 'minecraft' / 'tags' / 'dialog'; dtg.mkdir(parents=True, ex
 json.dump({'values': [f'{NS}:main']}, open(dtg / 'pause_screen_additions.json', 'w')); json.dump({'values': [f'{NS}:main']}, open(dtg / 'quick_actions.json', 'w'))
 # ---------------------------------------------------------------- 불러오기·틱
 w('load.mcfunction', ['scoreboard objectives add bt_p trigger', 'scoreboard objectives add bt_pt dummy', 'scoreboard players set #5 bt_pt 5', 'scoreboard players set #1000 bt_pt 1000', f'scoreboard players set #NS bt_pt {NSLOT}', 'scoreboard players add #n bt_pt 0',
-                      'scoreboard players set #2 bt_pt 2', 'scoreboard players set #4 bt_pt 4', 'scoreboard players set #3 bt_pt 3', 'scoreboard players set #-1 bt_pt -1',
+                      'scoreboard players set #2 bt_pt 2', 'scoreboard players set #4 bt_pt 4', 'scoreboard players set #8 bt_pt 8', 'scoreboard players set #3 bt_pt 3', 'scoreboard players set #-1 bt_pt -1',
                       'scoreboard objectives add bt_use minecraft.used:minecraft.carrot_on_a_stick', 'scoreboard objectives add bt_id dummy', 'scoreboard players add #ids bt_pt 0',
                       'scoreboard objectives add bt_left minecraft.custom:minecraft.leave_game',
                       f'execute unless data storage {ST} opt.ym run data modify storage {ST} opt.ym set value 3',
@@ -527,7 +558,28 @@ w('hsm.mcfunction', ['scoreboard players set #hc bt_pt 0', 'scoreboard players s
 w('h0.mcfunction', [f'tp {PROBE} ~ -2000 ~'])
 w('h1.mcfunction', [f'execute store result score #y bt_pt run data get entity {PROBE} Pos[1]', 'execute if score #y bt_pt matches ..-1000 run return 0',
                     'scoreboard players add #hc bt_pt 1', 'scoreboard players operation #hsum bt_pt += #y bt_pt',
+                    'execute if score #y bt_pt <= #cand bt_pt run scoreboard players add #cle bt_pt 1',      # 11-4: 가운데값 찾기용(후보 이하 표본 수)
                     'scoreboard players operation #hmin bt_pt < #y bt_pt', 'scoreboard players operation #hmax bt_pt > #y bt_pt'])
+# 11-4 안 A: 방향 표본 한 곳 → #d = |땅 높이 − 표지 발 높이(#ay)| (못 읽으면 0)
+w('ws1.mcfunction', ['scoreboard players set #d bt_pt 0', f'execute store result score #y bt_pt run data get entity {PROBE} Pos[1]', 'execute if score #y bt_pt matches ..-1000 run return 0',
+                     'scoreboard players operation #d bt_pt = #y bt_pt', 'scoreboard players operation #d bt_pt -= #ay bt_pt',
+                     'execute if score #d bt_pt matches ..-1 run scoreboard players operation #d bt_pt *= #-1 bt_pt'])
+# 11-4 안 A: 바닥 = 흙 옮김이 가장 적은 높이(발자국 땅 높이 표본의 가운데값). 최저–최고 사이 이분 찾기, 표본 읽기 몇 번
+w('gmed.mcfunction', ['scoreboard players operation #mlo bt_pt = #hmin bt_pt', 'scoreboard players operation #mhi bt_pt = #hmax bt_pt', f'function {NS}:gmedl',
+                      'scoreboard players operation #gy bt_pt = #mlo bt_pt'])
+w('gmedl.mcfunction', ['execute if score #mlo bt_pt >= #mhi bt_pt run return 0',
+                       'scoreboard players operation #cand bt_pt = #mhi bt_pt', 'scoreboard players operation #cand bt_pt -= #mlo bt_pt',   # 음수 나눗셈 피함: lo + (hi−lo)/2
+                       'scoreboard players operation #cand bt_pt /= #2 bt_pt', 'scoreboard players operation #cand bt_pt += #mlo bt_pt',
+                       'scoreboard players set #cle bt_pt 0', f'execute as {ANCH} at @s run function {NS}:hsm with storage {ST} sel',
+                       'scoreboard players operation #c2 bt_pt = #cle bt_pt', 'scoreboard players operation #c2 bt_pt *= #2 bt_pt',
+                       'execute if score #c2 bt_pt >= #hc bt_pt run scoreboard players operation #mhi bt_pt = #cand bt_pt',
+                       'execute if score #c2 bt_pt < #hc bt_pt run scoreboard players operation #mlo bt_pt = #cand bt_pt',
+                       'execute if score #c2 bt_pt < #hc bt_pt run scoreboard players add #mlo bt_pt 1', f'function {NS}:gmedl'])
+# 자리를 새로 잡을 때(건물 고르기·지팡이 좌클릭) 바닥 기본값을 가운데값으로
+w('gdef.mcfunction', [f'execute unless entity {ANCH} run return 0', f'execute as {ANCH} at @s unless entity {PROBE} run summon minecraft:marker ~ ~ ~ {{Tags:["bt_probe"]}}',
+                      f'execute as {ANCH} at @s run function {NS}:hsm with storage {ST} sel', 'execute if score #hc bt_pt matches 0 run return 0',
+                      f'function {NS}:gmed', f'execute store result storage {ST} gy.y int 1 run scoreboard players get #gy bt_pt',
+                      f'execute as {ANCH} at @s run function {NS}:groundm with storage {ST} gy'])
 # ---------------------------------------------------------------- 유령 소환·맞추기
 GTAGS = '"bt_ghost","bt_gnew"'
 GKIND = {0: ('', ''), 1: (',Glowing:1b,glow_color_override:16744448', ',"bt_gb"'), 2: (',Glowing:1b,glow_color_override:5635925', ',"bt_gd"')}   # 1 묻힘 주황, 2 문 연두
@@ -598,9 +650,10 @@ MENU += [{'text': '\n'}, btn('설치 기록', 8, 'gray', '이 세계에서 설�
          btn('건축 지팡이', 26, 'gold', '좌클릭 옮기기 · 우클릭 돌리기 · F 건물 고르기 · Q 설치 창'), SP, btn('창 열기', 5, 'green', '건물 고르기 창'), SP, btn('도움말', 3, 'gray', '표시 읽는 법')]
 HELP = [{'text': '\n표시 읽는 법\n', 'color': 'gold', 'bold': True},
         {'text': '유령 = 건물 겉모습(먼 건물은 2·4칸 묶음으로 성기게). 주황 테두리 = 땅에 묻히는 부분, 빨간 테두리 = 이미 설치한 건물과 겹침\n'
-                 '흰 점 = 건물 상자 12모서리, 초록 화살표 = 정면(입구), 하늘색 점 = 둘레 5칸 마당, 옅은 점 = 비탈 끝(12칸), 빨간 점 = 둘레 정리가 기존 건물에 걸려 건너뛰는 곳\n', 'color': 'white'},
+                 '흰 점 = 건물 상자 12모서리, 초록 화살표 = 정면(입구), 하늘색 점 = 둘레 3칸 마당, 옅은 점 = 비탈 끝(26칸), 빨간 점 = 둘레 정리가 기존 건물에 걸려 건너뛰는 곳\n', 'color': 'white'},
         {'text': '키(지팡이를 든 채): F = 건물 고르기 창, Q = 설치 창, 좌클릭 = 바라보는 곳으로 옮기기, 우클릭 = 돌리기, 웅크리고 좌/우클릭 = 1칸 위/아래. G(빠른 동작)·ESC 화면에서도 창을 엽니다.\n', 'color': 'aqua'},
-        {'text': '설치하면 둘레를 정리합니다(설치 창에서 고름): 마당+비탈(기본) = 둘레 5칸을 바닥 높이로 평평하게 + 6–12칸 계단식 비탈, 마당만, 비우기만(바닥보다 높은 것만 걷음), 안 함. '
+        {'text': '설치하면 둘레를 정리합니다(설치 창에서 고름): 마당+비탈(기본) = 둘레 3칸(둥글게)을 바닥 높이로 + 그 밖 최대 25칸까지 방향마다 땅 기울기에 맞춘 비탈(깎은 자리는 원래 겉흙을 옮겨 덮음), 마당만, 비우기만(바닥보다 높은 것만 걷음), 안 함. '
+                 '바닥 높이는 자리를 잡을 때 흙 옮김이 가장 적은 높이로 맞춰지고, [바닥: 낮은 곳/가운데/높은 곳]·위/아래 1로 바꿀 수 있습니다. '
                  '물은 메우지 않고, 이미 설치한 건물 상자는 건드리지 않습니다. 마무리 다듬기는 게임을 닫고 검토 세션에 "설치 끝"이라고 알려 주세요.\n'
                  '[↶ 되돌리기]: 설치 전 모습(둘레 정리 포함)으로. [설치 기록]에서 최근 20개 중 아무것이나 골라 되돌릴 수 있고, 뒤에 놓은 건물은 그대로 남습니다.\n', 'color': 'gray'}]
 w('hello.mcfunction', ['tag @s add bt_place_seen', 'tag @s add bt_place_seen2',
@@ -696,12 +749,13 @@ w('gap.mcfunction', [f'execute store result score #g bt_pt run data get storage 
                      'execute if score @s bt_p matches 31 run scoreboard players add #g bt_pt 1', 'execute if score #g bt_pt matches ..-1 run scoreboard players set #g bt_pt 0',
                      'execute if score #g bt_pt matches 33.. run scoreboard players set #g bt_pt 32', f'execute store result storage {ST} opt.gap int 1 run scoreboard players get #g bt_pt',
                      'title @s actionbar ' + J([{'text': '줄지어 놓기 간격 ', 'color': 'gold'}, {'nbt': 'opt.gap', 'storage': ST, 'color': 'white'}, {'text': '칸', 'color': 'gold'}])])
-# 땅 높이 맞추기: 바닥 발자국 아래 땅 높이(가장 낮은 곳 / 평균 / 가장 높은 곳)에 바닥을 맞춤
+# 땅 높이 맞추기: 바닥 발자국 아래 땅 높이(가장 낮은 곳 / 가운데값(11-4) / 가장 높은 곳)에 바닥을 맞춤
 w('ground.mcfunction', [BUSY, NOSEL, f'execute unless entity {ANCH} run return 0',
                         f'execute as {ANCH} at @s unless entity {PROBE} run summon minecraft:marker ~ ~ ~ {{Tags:["bt_probe"]}}',
                         f'execute as {ANCH} at @s run function {NS}:hsm with storage {ST} sel',
                         'execute if score #hc bt_pt matches 0 run return run tellraw @s ' + J({'text': '땅 높이를 읽지 못했습니다(그 자리가 아직 불러와지지 않음).', 'color': 'red'}),
                         'scoreboard players operation #gy bt_pt = #hsum bt_pt', 'scoreboard players operation #gy bt_pt /= #hc bt_pt',
+                        f'execute if score @s bt_p matches 33 run function {NS}:gmed',
                         'execute if score @s bt_p matches 32 run scoreboard players operation #gy bt_pt = #hmin bt_pt',
                         'execute if score @s bt_p matches 34 run scoreboard players operation #gy bt_pt = #hmax bt_pt',
                         f'execute store result storage {ST} gy.y int 1 run scoreboard players get #gy bt_pt',
@@ -727,7 +781,7 @@ CW = 110
 def cb(label, val, tip, adj=True): return dbtn(label, val + (500 if adj else 0), tip, CW)
 CTL_ROWS = [cb('설치', 23, '지금 자리에 설치(겹치면 한 번 더 물음)', False), cb('취소', 25, '유령·표시 지우기', False), cb('↶ 되돌리기', 4, '마지막 설치를 설치 전으로', False), cb('다른 건물', 39, '건물 고르기 창', False),
             cb('↻ 돌리기', 21, '가운데를 축으로 시계 방향 90°'), '$(mir)', '$(fav)', cb('내 앞으로', 22, '지금 바라보는 쪽 2칸 앞으로 다시', False),
-            cb('바닥: 낮은 곳', 32, '바닥을 발자국 아래 가장 낮은 땅에(뜨는 곳 없음)'), cb('바닥: 가운데', 33, '바닥을 발자국 아래 땅 평균 높이에'), cb('바닥: 높은 곳', 34, '바닥을 가장 높은 땅에(묻히는 곳 없음)'), '$(gnd)',
+            cb('바닥: 낮은 곳', 32, '바닥을 발자국 아래 가장 낮은 땅에(뜨는 곳 없음)'), cb('바닥: 가운데', 33, '바닥을 흙 옮김이 가장 적은 높이에(발자국 아래 땅 높이의 가운데값, 자리 잡을 때 기본값)'), cb('바닥: 높은 곳', 34, '바닥을 가장 높은 땅에(묻히는 곳 없음)'), '$(gnd)',
             cb('앞 1', 11, '건물 쪽으로 1칸'), cb('뒤 1', 12, '내 쪽으로 1칸'), cb('왼 1', 13, '왼쪽 1칸'), cb('오 1', 14, '오른쪽 1칸'),
             cb('앞 5', 15, '앞 5칸'), cb('뒤 5', 16, '뒤 5칸'), cb('위 1', 19, '1칸 위'), cb('아래 1', 20, '1칸 아래'),
             '$(y3)', '$(y2)', '$(y1)', '$(y0)',
@@ -781,6 +835,12 @@ w('install.mcfunction', [BUSY, NOSEL, f'execute unless entity {ANCH} run return 
                          f'kill {GH}', f'function {NS}:insm with storage {ST} sel'])
 # 칸별 자연 비탈: rr(사각형 w×h, 거리 d) → 줄마다 rx → 칸마다 col
 w('rr.mcfunction', ['$scoreboard players set #rw bt_pt $(w)', '$scoreboard players set #rh bt_pt $(h)', '$scoreboard players set #cd bt_pt $(d)',
+                    # 11-4 안 A: 이 칸 묶음의 비탈 폭 #aw = (W[s]·(8−f) + W[t]·f) / 8
+                    '$scoreboard players operation #aw bt_pt = #W$(s) bt_pt', '$scoreboard players operation #aw2 bt_pt = #W$(t) bt_pt',
+                    '$scoreboard players set #fa bt_pt $(fa)', '$scoreboard players set #fb bt_pt $(f)',
+                    'scoreboard players operation #aw bt_pt *= #fa bt_pt', 'scoreboard players operation #aw2 bt_pt *= #fb bt_pt',
+                    'scoreboard players operation #aw bt_pt += #aw2 bt_pt', 'scoreboard players operation #aw bt_pt /= #8 bt_pt',
+                    'execute if score #aw bt_pt matches ..0 run scoreboard players set #aw bt_pt 1',
                     'scoreboard players set #rj bt_pt 0', f'function {NS}:rz'])
 w('rz.mcfunction', ['scoreboard players set #ri bt_pt 0', f'function {NS}:rx', 'scoreboard players add #rj bt_pt 1',
                     f'execute if score #rj bt_pt < #rh bt_pt positioned ^ ^ ^1 run function {NS}:rz'])
@@ -793,14 +853,11 @@ w('col.mcfunction', [f'tp {PROBE} ~ -2000 ~', f'execute positioned over motion_b
                      'execute if score #ht bt_pt > #h bt_pt run scoreboard players add #ht bt_pt 6',
                      f'execute at {PROBE} if block ~ ~-1 ~ #{NS}:liquid run return 0', 'scoreboard players remove #h bt_pt 1', 'scoreboard players remove #ht bt_pt 1',
                      'scoreboard players operation #df bt_pt = #h bt_pt', 'scoreboard players operation #df bt_pt -= #G bt_pt',
-                     f'execute if score #cd bt_pt matches ..5 run return run function {NS}:colyard',
+                     f'execute if score #cd bt_pt matches ..{YARD} run return run function {NS}:colyard',
                      'execute unless score #ym bt_pt matches 3 run return 0',
-                     # 비탈 폭: 높이 차 2배(4–20칸) + 마당 5칸
-                     'scoreboard players operation #ad bt_pt = #df bt_pt', 'execute if score #ad bt_pt matches ..-1 run scoreboard players operation #ad bt_pt *= #-1 bt_pt',
-                     'scoreboard players operation #ad bt_pt *= #2 bt_pt', 'execute if score #ad bt_pt matches ..3 run scoreboard players set #ad bt_pt 4',
-                     'execute if score #ad bt_pt matches 21.. run scoreboard players set #ad bt_pt 20',
-                     'scoreboard players operation #u bt_pt = #cd bt_pt', 'scoreboard players remove #u bt_pt 5', 'scoreboard players operation #u bt_pt *= #1000 bt_pt',
-                     'scoreboard players operation #u bt_pt /= #ad bt_pt', 'execute if score #u bt_pt matches 1000.. run return 0',
+                     # 11-4 안 A: 비탈 폭 = 이 칸 방향의 #aw(rr에서 방향 8곳 값을 섞음) + 마당 YARD칸
+                     'scoreboard players operation #u bt_pt = #cd bt_pt', f'scoreboard players remove #u bt_pt {YARD}', 'scoreboard players operation #u bt_pt *= #1000 bt_pt',
+                     'scoreboard players operation #u bt_pt /= #aw bt_pt', 'execute if score #u bt_pt matches 1000.. run return 0',
                      # 부드러운 곡선 s = 3u² − 2u³ (천분율)
                      'scoreboard players operation #u2 bt_pt = #u bt_pt', 'scoreboard players operation #u2 bt_pt *= #u bt_pt',
                      'scoreboard players operation #sa bt_pt = #u2 bt_pt', 'scoreboard players operation #sa bt_pt *= #3 bt_pt',
@@ -814,11 +871,16 @@ w('col.mcfunction', [f'tp {PROBE} ~ -2000 ~', f'execute positioned over motion_b
 w('colsink.mcfunction', ['scoreboard players add #sk bt_pt 1', 'execute if score #sk bt_pt matches 64.. run return 0',
                          f'execute if block ~ ~-1 ~ #{NS}:tree run return run function {NS}:colsink1'])
 w('colsink1.mcfunction', ['tp @s ~ ~-1 ~', f'execute at @s run function {NS}:colsink'])
-w('colyard.mcfunction', ['scoreboard players operation #t bt_pt = #G bt_pt', f'execute if score #t bt_pt > #h bt_pt run function {NS}:colraise'])
+w('colyard.mcfunction', ['scoreboard players operation #t bt_pt = #G bt_pt', f'execute if score #t bt_pt > #h bt_pt run function {NS}:colraise',
+                         f'execute if score #t bt_pt < #h bt_pt run function {NS}:colcut',      # 11-4: 마당 깎기도 칸마다(덮개 옮김)
+                         f'execute if score #t bt_pt >= #h bt_pt if score #ht bt_pt > #h bt_pt run function {NS}:colcut'])   # 마당의 나무는 걷음
 # 깎기: 맨 위에서 목표 높이까지 자연 블록 걷기(드러난 면은 그대로)
 w('colcut.mcfunction', ['execute if score #ht bt_pt > #Yhi bt_pt run scoreboard players operation #ht bt_pt = #Yhi bt_pt',
                         'scoreboard players operation #a bt_pt = #t bt_pt', 'scoreboard players add #a bt_pt 1', 'execute if score #a bt_pt > #ht bt_pt run return 0',
                         f'execute store result storage {ST} cc.a int 1 run scoreboard players get #a bt_pt', f'execute store result storage {ST} cc.b int 1 run scoreboard players get #ht bt_pt',
+                        # 11-4 안 A: 깎기 전 원래 맨 위 땅 블록(#h)을 새 맨 위(#t)로 옮김 → 깎은 면에 흙·돌이 드러나지 않음
+                        f'execute store result storage {ST} cc.h int 1 run scoreboard players get #h bt_pt', f'execute store result storage {ST} cc.t int 1 run scoreboard players get #t bt_pt',
+                        f'execute if score #h bt_pt > #t bt_pt if score #t bt_pt >= #Ylo bt_pt run function {NS}:colcov with storage {ST} cc',
                         f'function {NS}:colcutm with storage {ST} cc',
                         # 09-3c: 깎은 밑이 빈 굴이면 땅이 목표보다 낮아짐 → 다시 읽어 낮으면 높이기(그 칸 맨 위 블록 복사, 6칸까지)
                         f'tp {PROBE} ~ -2000 ~', f'execute positioned over motion_blocking_no_leaves run tp {PROBE} ~ ~ ~',
@@ -826,6 +888,7 @@ w('colcut.mcfunction', ['execute if score #ht bt_pt > #Yhi bt_pt run scoreboard 
                         f'execute at {PROBE} if block ~ ~-1 ~ #{NS}:liquid run return 0', 'scoreboard players remove #h bt_pt 1',
                         f'execute if score #t bt_pt > #h bt_pt run function {NS}:colraise'])
 w('colcutm.mcfunction', [f'$fill ~ $(a) ~ ~ $(b) ~ minecraft:air replace #{NS}:yard_clear strict'])
+w('colcov.mcfunction', ['$clone from minecraft:overworld ~ $(h) ~ ~ $(h) ~ to minecraft:overworld ~ $(t) ~ strict'])
 # 높이기: 그 칸 맨 위 블록을 위로 이어 붙임(6칸 넘게 낮으면 절벽으로 보고 그대로)
 w('colraise.mcfunction', ['scoreboard players operation #k bt_pt = #t bt_pt', 'scoreboard players operation #k bt_pt -= #h bt_pt', 'execute if score #k bt_pt matches 7.. run return 0',
                           'execute if score #h bt_pt < #Ylo bt_pt run return 0', 'execute if score #t bt_pt > #Yhi bt_pt run return 0',
@@ -944,11 +1007,11 @@ w('wand/ray.mcfunction', [f'execute unless block ~ ~ ~ #{NS}:wand_pass run retur
 w('wand/hit.mcfunction', ['scoreboard players set #hit bt_pt 1',
                           'execute if score #mode bt_pt matches 0 align xyz run return run particle minecraft:dust{color:[0.2,0.75,1.0],scale:1.3} ~0.5 ~1.1 ~0.5 0.2 0 0.2 0 4 force @s',
                           f'execute unless entity {ANCH} align xyz run summon minecraft:marker ~ ~1 ~ {{Tags:["bt_anchor"]}}',
-                          f'execute align xyz run tp {ANCH} ~ ~1 ~'])
+                          f'execute align xyz run tp {ANCH} ~ ~1 ~', f'function {NS}:gdef'])   # 11-4: 바닥 기본값 = 흙 옮김이 가장 적은 높이
 # ---------------------------------------------------------------- 설치 기록: 창(이동·되돌리기) / 채팅(예비)
 # 11/26 B(09-3d) 판 가드: 기록(rec)에 설치 도구 판 번호 v를 넣음. 되돌리기 범위(보관 상자)를 바꾸는 판에서는 BT_VER를 올린다 →
 #   판 번호가 다른(없는) 예전 기록은 되돌리기를 거부하고(창에는 "예전 판 — 되돌리기 없음"), 순서 상관없는 되돌리기도 그 보관본을 고치지 않음.
-BT_VER = 2
+BT_VER = 3          # 11-4(11/27): 둘레 정리 안 A(둥근 마당 3칸·방향별 비탈 폭·덮개 옮김) — 되돌리기 범위는 같지만 정리 방식이 달라 판을 올림
 VOLD = '예전 판 설치 도구로 놓은 건물이라 게임 안에서 되돌릴 수 없습니다. 필요하면 직접 지워 주세요.'
 w('logd.mcfunction', [f'data modify storage {ST} d.a set value []', f'data remove storage {ST} it', f'data modify storage {ST} it set from storage {ST} log', 'scoreboard players set #li bt_pt 0',
                       f'function {NS}:logdl',
@@ -1065,7 +1128,7 @@ for ci, c in enumerate(CATL):
     w(f'cat/{100 + ci}.mcfunction', ['tellraw @s ' + J(line)])
 CTRL = [{'text': '\n'}, btn('앞 1', 11, 'aqua', '건물을 앞(건물 쪽)으로 1칸'), btn('뒤 1', 12, 'aqua', '내 쪽으로 1칸'), btn('왼 1', 13, 'aqua', '왼쪽 1칸'), btn('오 1', 14, 'aqua', '오른쪽 1칸'), SP,
         btn('앞 5', 15, 'dark_aqua', '앞 5칸'), btn('뒤 5', 16, 'dark_aqua', '뒤 5칸'), btn('위 1', 19, 'green', '1칸 위로'), btn('아래 1', 20, 'green', '1칸 아래로'), {'text': '\n'},
-        btn('↻ 돌리기', 21, 'yellow', '가운데를 축으로 시계 방향 90°'), btn('⇋ 뒤집기', 27, 'yellow', '좌우 거울 모양'), btn('바닥 맞추기', 33, 'yellow', '바닥을 땅 평균 높이에'), SP,
+        btn('↻ 돌리기', 21, 'yellow', '가운데를 축으로 시계 방향 90°'), btn('⇋ 뒤집기', 27, 'yellow', '좌우 거울 모양'), btn('바닥 맞추기', 33, 'yellow', '바닥을 흙 옮김이 가장 적은 높이에(땅 높이 가운데값)'), SP,
         btn('설치', 40, 'red', '설치 확인을 묻습니다'), SP, btn('취소', 25, 'gray', '표시 지우기'), SP, btn('설치 창', 6, 'green', '모든 버튼이 있는 창(Q)')]
 # ---------------------------------------------------------------- 건물마다
 FACE = [(0, 'y_rotation=135..180'), (0, 'y_rotation=-180..-135'), (1, 'y_rotation=-135..-45'), (2, 'y_rotation=-45..45'), (3, 'y_rotation=45..135')]
@@ -1099,11 +1162,11 @@ for mi, m in enumerate(MAN):
         selv = {'n': n, 'r': r, 'R': R, 'gm': 'a', 'm': 0, 'i': 1000 + mi, 'label': lab, 'dir': f'정면 {dv}', 'mtxt': '그대로', 'yaw': 90 * R, 'sym': m['sym'], 'W': W, 'fb': fb, 'rbt': rbt, 'hg': m['hg'], 'gd': m['gd']}
         w(f's/{n}_r{r}.mcfunction', [f'execute at @s align xyz positioned ~{fx} ~ ~{fz} run summon minecraft:marker ~ ~ ~ {{Tags:["bt_anchor"]}}', f'data remove storage {ST} last',
                                      f'data modify storage {ST} sel set value {snbt(selv)}',
-                                     f'function {NS}:recent with storage {ST} sel', f'function {NS}:gspawn', 'scoreboard players set #t bt_pt 10',
+                                     f'function {NS}:recent with storage {ST} sel', f'function {NS}:gdef', f'function {NS}:gspawn', 'scoreboard players set #t bt_pt 10',
                                      f'function {NS}:wand/givem', 'title @s times 5 40 10', 'title @s title ' + J({'text': m['label'], 'color': 'gold'}),
                                      'title @s subtitle ' + J({'text': f"{W}×{L}, 높이 {H} · 지팡이 Q = 설치 창", 'color': 'gray'}),
                                      'tellraw @s ' + J([{'text': f"\n▶ {m['label']}", 'color': 'gold', 'bold': True},
-                                                        {'text': f"  {W}×{L}×{H}  유령 = 건물 모양, 초록 화살표 = 정면, 하늘색 = 둘레 5칸", 'color': 'gray'}] + CTRL)])
+                                                        {'text': f"  {W}×{L}×{H}  유령 = 건물 모양, 초록 화살표 = 정면, 하늘색 = 둘레 3칸 마당", 'color': 'gray'}] + CTRL)])
     for gi, gm in enumerate(GMS):
         mm = gi == 1
         sx = -1 if mm else 1
@@ -1127,7 +1190,7 @@ for mi, m in enumerate(MAN):
             pv.append((WHITE, px, bot, pz)); pv.append((WHITE, px, top, pz))
         for (px, pz) in [(x1, z1), (x1, z2), (x2, z1), (x2, z2)]:
             for y in edge_pts(bot, top, st_)[1:-1]: pv.append((WHITE, px, y, pz))
-        for (px, pz) in ring(x1 - 5, x2 + 5, z1 - 5, z2 + 5, max(1.0, st_)): pv.append((BLUE, px, 0.15, pz))
+        for (px, pz) in ring(x1 - YARD, x2 + YARD, z1 - YARD, z2 + YARD, max(1.0, st_)): pv.append((BLUE, px, 0.15, pz))
         for (px, pz) in ring(x1 - EXT, x2 + EXT, z1 - EXT, z2 + EXT, max(2.0, st_ * 2)): pv.append((FAINT, px, 0.15, pz))
         for k in range(1, 5): pv.append((GREEN, 0, 0.4, k))
         for d_ in (0.5, 1.0): pv += [(GREEN, -d_, 0.4, 4 - d_), (GREEN, d_, 0.4, 4 - d_)]
@@ -1143,6 +1206,17 @@ for mi, m in enumerate(MAN):
         for (hx, hz) in m['hs']:
             hl += [f'function {NS}:h0', f'execute positioned ^{fmt(sx * hx)} ^ ^{fmt(hz)} positioned over motion_blocking_no_leaves run tp {PROBE} ~ ~ ~', f'function {NS}:h1']
         w(f'hs/{n}_{gm}.mcfunction', hl or ['return 0'])
+        # 11-4 안 A: 방향 8곳 비탈 폭(설치 순간, 둘레 정리 첫 단계 전). #W{s} = 표본 땅 높이 차 최대 × 1.6, WMIN–WMAX
+        wl8 = []
+        for s8, pts_s in enumerate(m['ws8']):
+            wl8.append(f'scoreboard players set #W{s8} bt_pt 0')
+            for (hx, hz) in pts_s:
+                wl8 += [f'function {NS}:h0', f'execute positioned ^{fmt(sx * hx)} ^ ^{fmt(hz)} positioned over motion_blocking_no_leaves run tp {PROBE} ~ ~ ~',
+                        f'function {NS}:ws1', f'scoreboard players operation #W{s8} bt_pt > #d bt_pt']
+            wl8 += [f'scoreboard players operation #W{s8} bt_pt *= #8 bt_pt', f'scoreboard players operation #W{s8} bt_pt /= #5 bt_pt',
+                    f'execute if score #W{s8} bt_pt matches ..{WMIN - 1} run scoreboard players set #W{s8} bt_pt {WMIN}',
+                    f'execute if score #W{s8} bt_pt matches {WMAX + 1}.. run scoreboard players set #W{s8} bt_pt {WMAX}']
+        w(f'wsm/{n}_{gm}.mcfunction', wl8)
         # 둘레 재질 표본 4곳(정면·뒤·왼·오, 상자 밖 3칸)
         mx_ = (W - 1) / 2 - ax
         msp = [(0, 3), (sx * mx_, -(L - 1) - 3), (sx * (-ax - 3), -(L - 1) / 2), (sx * (W - ax + 2), -(L - 1) / 2)]
@@ -1150,20 +1224,20 @@ for mi, m in enumerate(MAN):
         # 둘레 정리(11/25 다시 만듦). 1 비우기만 = 마당·발자국 위 자연 블록 걷기(지붕+5칸까지), 2 마당만 = + 마당(1–5칸) 낮은 칸을 그 칸 맨 위 블록으로 바닥 높이까지 높임,
         # 3 마당+비탈 = + 6–25칸 칸마다 원래 땅 높이를 읽어 바닥 높이와 부드럽게 섞음(높이 차에 따라 비탈 폭). 새 흙·잔디를 깔지 않음. 국소 좌표 ^좌 ^위 ^앞
         clines = []
-        for (kind, k), rl in sorted(m['CL'].items(), key=lambda kv: (kv[0][1], kv[0][0])):
+        for (kind, k, s8, fq), rl in sorted(m['CL'].items(), key=lambda kv: (kv[0][1], kv[0][0], kv[0][2], kv[0][3])):
             for (x1_, z1_, x2_, z2_) in rl:
                 a1, a2 = x1_ - ax, x2_ - ax
                 if mm: a1, a2 = -a2, -a1
                 c1, c2 = z1_ - az, z2_ - az
                 wdt, dep = a2 - a1 + 1, c2 - c1 + 1
-                if kind == 'clr':
-                    clines.append((f'execute if score #ym bt_pt matches 1.. run fill ^{a1} ^0 ^{c1} ^{a2} ^{ey2} ^{c2} minecraft:air replace #{NS}:yard_clear strict', wdt * dep * (ey2 + 1) // 60))
+                if kind in ('clr', 'clr1'):
+                    clines.append((f'execute if score #ym bt_pt matches {"1.." if kind == "clr" else "1"} run fill ^{a1} ^0 ^{c1} ^{a2} ^{ey2} ^{c2} minecraft:air replace #{NS}:yard_clear strict', wdt * dep * (ey2 + 1) // 60))
                 else:
-                    guard = 'matches 2..' if k <= 5 else 'matches 3'
+                    guard = 'matches 2..' if k <= YARD else 'matches 3'
                     rows = max(1, 1000 // wdt)
                     for r0 in range(0, dep, rows):
                         hh = min(rows, dep - r0)
-                        clines.append((f'execute if score #ym bt_pt {guard} positioned ^{a1} ^ ^{c1 + r0} run function {NS}:rr {{w:{wdt},h:{hh},d:{k}}}', wdt * hh * 32))
+                        clines.append((f'execute if score #ym bt_pt {guard} positioned ^{a1} ^ ^{c1 + r0} run function {NS}:rr {{w:{wdt},h:{hh},d:{k},s:{s8},t:{(s8 + 1) % 8},f:{fq},fa:{8 - fq}}}', wdt * hh * 32))
         clsteps = []; cur2 = []; bud = 0
         for line, vol in clines:
             cur2.append(line); bud += vol
@@ -1262,8 +1336,10 @@ for mi, m in enumerate(MAN):
                             # 09-3c: 깎기·높이기는 보관 높이 범위(#Ylo..#Yhi) 안에서만(밖을 바꾸면 되돌리기로 못 돌림)
                             'scoreboard players operation #Ylo bt_pt = #G bt_pt', f'scoreboard players remove #Ylo bt_pt {-ey1}',
                             'scoreboard players operation #Yhi bt_pt = #G bt_pt', f'scoreboard players add #Yhi bt_pt {ey2}',
-                            'scoreboard players remove #G bt_pt 1',
-                            f'execute at {BUSYA} positioned ~0.5 ~ ~0.5 rotated {90 * R} 0 run function {NS}:cl/{n}_{gm}_{si} with storage {ST} sel', f'execute as {BUSYA} run function {NS}:prot',
+                            'scoreboard players remove #G bt_pt 1'] + \
+                           ([f'execute store result score #ay bt_pt run data get entity {BUSYA} Pos[1]',          # 11-4: 첫 정리 단계 전에 방향 8곳 비탈 폭
+                             f'execute at {BUSYA} positioned ~0.5 ~ ~0.5 rotated {90 * R} 0 run function {NS}:wsm/{n}_{gm}'] if si == 0 else []) + \
+                           [f'execute at {BUSYA} positioned ~0.5 ~ ~0.5 rotated {90 * R} 0 run function {NS}:cl/{n}_{gm}_{si} with storage {ST} sel', f'execute as {BUSYA} run function {NS}:prot',
                             'title @a actionbar ' + J({'text': f"설치 중 {pct}% (둘레 정리)", 'color': 'gold'})]
                 else:
                     body = steps[si] + [f'execute at {BUSYA} run kill @e[type=minecraft:item,distance=..{KD},nbt={{Age:0s}}]', 'title @a actionbar ' + J({'text': f"설치 중 {pct}%", 'color': 'gold'})]
