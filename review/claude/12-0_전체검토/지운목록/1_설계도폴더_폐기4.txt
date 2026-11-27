@@ -1,0 +1,5 @@
+# 게임 설계도 폴더의 폐기 설계도(A8 수도원 3, A9 시가지 10차). 옛 바람 20은 C2-B라 남김
+%APPDATA%\.minecraft\shader-instance-26.2\config\worldedit\schematics\bt_wind_monastery.schem
+%APPDATA%\.minecraft\shader-instance-26.2\config\worldedit\schematics\bt_wind_monastery_ground.schem
+%APPDATA%\.minecraft\shader-instance-26.2\config\worldedit\schematics\bt_wind_monastery_자작3차.schem
+%APPDATA%\.minecraft\shader-instance-26.2\config\worldedit\schematics\bt_lob10_town.schem

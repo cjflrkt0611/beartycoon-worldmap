@@ -1,0 +1,199 @@
+<title>12-0 개선안 선택표</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style id="app-style">
+/* 한 줄 세로 목록: 위에 해석 질문, 아래 기준 카드, 바닥에 고정 저장 막대 */
+:root{
+  --bg:#f4f6f0; --surface:#ffffff; --fg:#1e2a1b; --muted:#5b6855; --line:#d6ddcd;
+  --accent:#3b7533; --accent-soft:#e2eedb; --edit:#9a5d14; --edit-soft:#f6ead6;
+  --drop:#94382f; --drop-soft:#f5e0dc;
+  --f-head:"IBM Plex Sans KR","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --f-body:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141a12; --surface:#1c2419; --fg:#e4ebdf; --muted:#9daa96; --line:#33402f;
+  --accent:#7cc06f; --accent-soft:#25371f; --edit:#e0a75a; --edit-soft:#3a2c17;
+  --drop:#e0857a; --drop-soft:#3b211d; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141a12; --surface:#1c2419; --fg:#e4ebdf; --muted:#9daa96; --line:#33402f;
+  --accent:#7cc06f; --accent-soft:#25371f; --edit:#e0a75a; --edit-soft:#3a2c17;
+  --drop:#e0857a; --drop-soft:#3b211d; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 140px;display:flex;flex-direction:column;gap:28px}
+h1,h2{font-family:var(--f-head);text-wrap:balance;margin:0}
+h1{font-size:1.55rem;line-height:1.3}
+h2{font-size:1.1rem}
+.lead{color:var(--muted);margin:6px 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.85rem;color:var(--muted);margin-top:10px}
+section{display:flex;flex-direction:column;gap:12px}
+.sec-note{color:var(--muted);font-size:.88rem;margin:0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card.done{border-left:4px solid var(--accent)}
+.card.edit{border-left:4px solid var(--edit)}
+.card.drop{border-left:4px solid var(--drop)}
+.top{display:flex;gap:10px;align-items:baseline}
+.id{font-family:var(--f-head);font-weight:700;font-size:.8rem;letter-spacing:.04em;color:var(--muted);flex:none}
+.title{font-weight:700;font-size:1rem}
+.amb{font-size:.86rem;color:var(--muted);margin:0}
+.prop{margin:0;padding:10px 12px;background:var(--bg);border-radius:8px;font-size:.93rem}
+.prop b{font-weight:700}
+.where{margin:0;font-size:.86rem;color:var(--muted);overflow-wrap:anywhere}
+.where b{color:var(--fg)}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{font:inherit;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:6px 14px;cursor:pointer;text-align:left}
+.opt:hover{border-color:var(--accent)}
+.opt:focus-visible,.btn:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.opt[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);font-weight:700}
+.opt.o-edit[aria-pressed="true"]{background:var(--edit-soft);border-color:var(--edit)}
+.opt.o-drop[aria-pressed="true"]{background:var(--drop-soft);border-color:var(--drop)}
+.rec{font-size:.75rem;color:var(--accent);font-weight:700;margin-left:4px}
+.choice-list{display:flex;flex-direction:column;gap:8px}
+.choice-list .opt{border-radius:8px;padding:8px 12px}
+textarea{font:inherit;font-size:.9rem;width:100%;box-sizing:border-box;min-height:44px;resize:vertical;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--bg);color:var(--fg)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);padding-top:10px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));z-index:5}
+.bar-in{max-width:760px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.count{font-variant-numeric:tabular-nums;font-weight:700}
+.status{font-size:.85rem;color:var(--muted);flex:1 1 180px;min-width:0}
+.btn{font:inherit;font-weight:700;border-radius:8px;padding:8px 16px;cursor:pointer;border:1px solid var(--accent);background:var(--accent);color:var(--surface)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn:disabled{opacity:.5;cursor:default}
+@media (prefers-reduced-motion:no-preference){.opt,.btn{transition:background .15s,border-color .15s}}
+</style>
+<div id="app"></div>
+<script type="application/json" id="state">{"answers":{},"savedAt":""}</script>
+<script id="app-js">
+(function(){
+var HEAD_BITS='<title>12-0 개선안 선택표</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">\n';
+var SKEL='<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body>';
+
+var SECTIONS=[{"key": "del", "name": "① 지울 목록", "note": "휴지통으로 보냅니다(영구 삭제 아님). 2번 세계(32차)를 만들고 새 정본 백업을 뜬 뒤에 지웁니다."}, {"key": "chk", "name": "② 폐기 \"확인 필요\" 7개", "note": "기록만으로는 폐기인지 갈리지 않는 것들입니다."}, {"key": "mv", "name": "③ 원본 세이브를 saves 밖으로", "note": "옮기기만 하고 지우지 않습니다."}, {"key": "M", "name": "④-M 맵", "note": "이미 확정하신 곳(03-1 북부 설산 9차, 05-0 화산 지면 투어 확정)은 품질 규칙 B7(✔한 것은 유지)에 따라 권장을 \"안 함\"으로 두고 부딪치는 점을 적었습니다. 큰 형태 변경은 고르신 뒤에도 시안 그림을 먼저 보여 드립니다."}, {"key": "B", "name": "④-B 건축물", "note": ""}, {"key": "X", "name": "④-X 묻지 않았지만 보인 문제", "note": ""}];
+var ITEMS=[{"sec": "del", "id": "D1", "kind": "choice", "title": "지울 목록 전체 약 1.78GB", "amb": "saves 통합30차 119MB·29차 117MB(31차는 직전 판으로 남김) / output/월드정본 _0328 864MB(새 백업을 뜨면 _0341이 직전) / 설치도구_교체전_20261126 203MB·_20261127 251MB(v3만 남김) / CLI작업장 09-4c 설치팩 중간 출력 220MB / 폐기 설계도 85개 2.2MB(옛 바람마을 20 포함 — C2를 B로 고르시면 그 20은 빠짐) + 옛 차수 출력 251개 4.3MB / 도감의 수도원 그림 3장. 백업·중간 설계도 사본 571개 5.8MB는 안정화 뒤로 미룸", "where": "1-1_세계목록.md · 1-2_폐기목록.md E표 · 우선 중", "options": [{"v": "A", "t": "전부 휴지통으로", "rec": 1}, {"v": "B", "t": "세계·백업만(설계도 옛 출력은 남김)"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "chk", "id": "C1", "kind": "choice", "title": "글 없는 매단 간판 14채", "amb": "11/21 폐기한 것은 \"정문 위 글 있는 간판\"이고, 이것은 그 전부터 있던 들보 끝 장식 간판(사막 여관·로비 식당·스팀 대장간 등)", "where": "1-2_폐기목록.md C1", "options": [{"v": "A", "t": "장식이라 그대로 둠", "rec": 1}, {"v": "B", "t": "간판으로 보이니 모두 뺌"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "chk", "id": "C2", "kind": "choice", "title": "옛 바람마을 20채(부탄풍)를 지금 걷을지", "amb": "아즈텍 교체는 11/25 확정. 다만 \"석재 통일 시안·대형 신전\"은 아직 선택 대기", "where": "설치 메뉴 \"바람\" 묶음", "options": [{"v": "A", "t": "지금 걷음(아즈텍을 메뉴에 넣으면서 같이, B1)", "rec": 1}, {"v": "B", "t": "석재 통일안을 정한 뒤 걷음"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "chk", "id": "C3", "kind": "choice", "title": "로비 시가지 5차", "amb": "11/18 \"로비 시가지 5차 확정\" 뒤, 11/19 \"로비 건축물을 참고 설계도 양식으로 통일\" 지시로 10·11차가 나옴. \"5차 폐기\"라는 직접 기록은 없음. 31차 세계에는 비교용으로 서 있음", "where": "31차 세계 로비 구역", "options": [{"v": "A", "t": "폐기(11차가 현역), 32차에 안 넣음", "rec": 1}, {"v": "B", "t": "비교용으로 32차에 남김"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "chk", "id": "C4", "kind": "choice", "title": "경유 구조물 원래 판 15종과 옛 왕국 덧입힌 판 15종", "amb": "덧입힌 판이 원래 판을 대신하는지, 골라 쓰는 짝인지 기록으로 갈리지 않음", "where": "설치 메뉴 경유 묶음", "options": [{"v": "A", "t": "둘 다 현역(자리마다 골라 씀)", "rec": 1}, {"v": "B", "t": "덧입힌 판이 대신함(원래 판은 툰드라·옛 왕국 땅에서 안 씀)"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "chk", "id": "C5", "kind": "choice", "title": "정본에 맵 단계부터 있던 경유 구조물·쉼터", "amb": "설치 기록 밖이라 09-2 때 남김. 1배 옛 판인지 블록 판독은 안 함", "where": "1-2_폐기목록.md C5", "options": [{"v": "A", "t": "그대로(지형 일부로 봄)", "rec": 1}, {"v": "B", "t": "판독해서 옛 판이면 2배 판으로 바꿈"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "chk", "id": "C6", "kind": "choice", "title": "받은 온실 설계도(ultimate-cottagecore…)", "amb": "베어타이쿤 건물이 아닌 받은 설계도. 사용자 파일일 수 있음", "where": "게임 설계도 폴더", "options": [{"v": "A", "t": "남김(32차에는 안 넣음)", "rec": 1}, {"v": "B", "t": "휴지통"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "chk", "id": "C7", "kind": "choice", "title": "쌍둥이 신전 지금 판(83×44×76)", "amb": "사당 안2는 보류됐고, 바람 고원 대사원 시안(238×178×69)이 대신할 예정. 아직 미정", "where": "31차 세계 아즈텍 구역", "options": [{"v": "A", "t": "대사원 확정 전까지 현역으로 32차에 넣음", "rec": 1}, {"v": "B", "t": "빼고 대사원을 기다림"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "mv", "id": "O1", "kind": "choice", "title": "사용자 원본 세이브 5개를 saves 밖 output/세이브보관/로", "amb": "확정 57MB · 마술학원_가져오기용 171MB · 바람의 수도원_가져오기용 43MB · BearTycoon_W07_6000 636MB · W07_20시분기_확인용 558MB. 마술학원은 2번 세계에 복사한 뒤 옮기고, 복사 스크립트(07-0C_세이브칸.py)의 경로도 고침. 바람고원_확인용은 확인 대기라 그대로", "where": "saves 폴더 · 우선 낮음", "options": [{"v": "A", "t": "5개 모두 옮김(2번 세계 만든 뒤)", "rec": 1}, {"v": "B", "t": "오래된 3개만(W07_6000·20시분기·확정)"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "M", "id": "M1", "kind": "choice", "title": "바람 북쪽 설원 들판 2칸 턱 몰림", "amb": "x 4600–5500, z 1200–1700 범위의 들판 2칸 턱 11.9%(100칸 칸 최고 47%). 툰드라 7.0%·바람 6.1%로 경고선 5%를 넘음. 부딪치는 점: 이 범위(리전 r.9.2·r.10.2 등)와 툰드라 중부(4750,1050)는 03-1B 9차에서 만든 곳으로, 11/14 게임 확인 뒤 \"이대로 마무리\"로 확정했고, 03-1 오르막은 11/16 \"계단식 턱 원함\"이라고 하셨습니다. 11/27에 정한 W1-가 기준(들판은 1칸 점프까지)과 서로 부딪칩니다", "where": "/tp @s 5240 112 1440 · 그림 그림/M1_비교_바람북쪽설원.png(위에서 본 높이 지도 미리보기) · 우선 낮음", "options": [{"v": "A", "t": "20% 넘는 100칸 칸의 들판만 다듬기(칸마다 최대 3칸 낮춤, 미리보기 11.9→5.5%, 바뀐 칸 약 1.1만) · 중, 눈높이 시안 먼저"}, {"v": "B", "t": "4단계 길 작업 때 길이 지나는 띠만 다듬기 · 소–중"}, {"v": "C", "t": "턱 아래 눈층·반블록 채우기 · 소"}, {"v": "안 함", "t": "그대로 두고 기록만", "rec": 1}]}, {"sec": "M", "id": "M2", "kind": "choice", "title": "로비 동쪽 산록 2칸 줄무늬 턱", "amb": "계단처럼 줄진 턱. 03-1 범위 밖", "where": "/tp @s 3700 79 3059 (x 3600–3800, z 3000–3150) · 우선 중", "options": [{"v": "A", "t": "모서리를 1칸씩 깎아 완만하게 · 소", "rec": 1}, {"v": "B", "t": "4단계 길 때 비스듬히 계단·반블록으로 · 소"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "M", "id": "M3", "kind": "choice", "title": "길이 없어 가장 쉬운 걸음길도 100칸마다 점프 5–18번", "amb": "원래 4단계(길)에서 풀 일", "where": "지형A/그림/W1다_W4_동선_연결_시야.png · 우선 낮음", "options": [{"v": "A", "t": "4단계 길을 지금 앞당김 · 대"}, {"v": "B", "t": "근사 경로의 2칸 턱만 계단으로 메움 · 소(나중 길과 어긋나면 다시 걷음)"}, {"v": "안 함", "t": "그대로 두고 기록만", "rec": 1}]}, {"sec": "M", "id": "M4", "kind": "choice", "title": "마을에서 다음 목적지가 안 보임", "amb": "320칸(20청크) 안에 다른 목적지가 보이는 마을 11곳 중 2곳(툰드라 성채·바람). 마을 사이 거리가 720–1,900칸이라 시야 20청크로는 안 보임", "where": "로비 광장 /tp @s 3088 170 3219 · 늪 학원 부지 /tp @s 1783 82 4440 · 우선 중", "options": [{"v": "A", "t": "진입로 관문마다 전망 언덕·탑을 두고 다음 목적지 쪽 시야 트기 · 중, 시안 먼저", "rec": 1}, {"v": "B", "t": "약 300칸 간격으로 경유 구조물·높은 바위(높이 20–40) 잇기 · 중–대"}, {"v": "C", "t": "서버·클라이언트 시야를 32청크 이상으로(또는 원거리 렌더 모드 안내) · 소, 서버 성능 부담"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "M", "id": "M5", "kind": "choice", "title": "걷는 길 250칸마다 새 볼거리 37%, 가운데 띠가 빔", "amb": "z 2000–2500 띠에 500칸 칸 6개 연속(가로 3,000칸) 볼거리 0. 마을을 배치하면 수치가 좋아질 수 있음", "where": "/tp @s 3000 89 2300 · /tp @s 1200 73 2200 · 지형A/그림/W4_500칸격자_볼거리.png · 우선 중", "options": [{"v": "A", "t": "마을 배치 뒤 다시 재고, 빈 칸의 절반쯤에 작은·중간 볼거리(폐허·바위 능선·둔덕·외딴 고목·작은 호수) · 중, 시안 먼저", "rec": 1}, {"v": "B", "t": "4단계 길 노선을 볼거리 옆으로 굽힘 · 소"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "M", "id": "M6", "kind": "choice", "title": "서봉 꼭대기 마지막 15칸을 못 오름", "amb": "정상 보상 공간도 없음. 쌍둥이산은 보스 공간이라 \"정상에서 보스 바닥 딜각 0\" 유지 조건이 걸림", "where": "/tp @s 1744 230 3790 · 지형A/그림/W1다_막힘1_서봉정상.png · 우선 중", "options": [{"v": "A", "t": "정상 9×9 평탄 + 둘레 계단·반블록, 딜각 다시 검사 · 소–중, 시안 먼저", "rec": 1}, {"v": "B", "t": "꼭대기 둘레의 짧은 사다리(지금 2칸, x 1749·Y245–246)를 꼭대기 Y248 위까지 이어 붙이고 둘레 턱도 사다리로 · 아주 소"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "M", "id": "M7", "kind": "choice", "title": "큰·작은 피라미드 꼭대기를 못 오름", "amb": "오를 길이 없음", "where": "/tp @s 4968 76 3610 · 우선 낮음", "options": [{"v": "A", "t": "한 면에 큰 계단 · 중(확정 외형이 바뀜)"}, {"v": "B", "t": "꼭대기는 두고 중턱에 오를 수 있는 전망 턱 하나 · 소"}, {"v": "안 함", "t": "그대로 두고 기록만", "rec": 1}]}, {"sec": "M", "id": "M8", "kind": "choice", "title": "바람마을 들어가는 길이 폭포 동굴 사다리 33칸 하나", "amb": "설정집의 서쪽·남서쪽 두 진입로가 아직 없음", "where": "/tp @s 4365 78 1967 · 우선 높음", "options": [{"v": "A", "t": "설정집 진입로(남서 지그재그 4–6번 꺾임 + 쉼터) 만들기 · 중, 바람 고원 확인 뒤·시안 먼저", "rec": 1}, {"v": "B", "t": "사다리를 나선 계단으로 · 소–중"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "M", "id": "M9", "kind": "choice", "title": "툰드라 북쪽 지형이 Y240을 넘음(최고 248)", "amb": "9차 반영 전부터 있던 지형이라 03-1에서 바꾼 칸은 아니지만, 품질 규칙 B11(높이 상한은 지역 전체로 잼)으로는 넘음. 황혼 최고점(3185,259,1285)은 툰드라 밖이라 상한 대상 아님", "where": "/tp @s 3740 250 390 · 우선 낮음", "options": [{"v": "A", "t": "툰드라 쪽만 240까지 깎기(약 1,300칸, 최대 8칸) · 소", "rec": 1}, {"v": "B", "t": "얼음 칼날처럼 \"랜드마크 예외\"로 정하고 설정집 상한 문구에 적기 · 소"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "M", "id": "M10", "kind": "choice", "title": "화산 둘레가 둥근 회색 돌 원판", "amb": "화산 땅의 29.7%가 평지 맨 돌판, 사면에 같은 간격 계단 띠(28.6%, 바닐라 18–23%). 부딪치는 점: 화산 지면은 05-0B2 투어 4에서 확정(11/15)했고, 화산 본체·미니화산 높이는 승인된 형태", "where": "/tp @s 1100 67 1700 · 지형B/그림/W2_후보지도.png 의 P03(빨간 원) · 우선 낮음", "options": [{"v": "A", "t": "높이 그대로, 평지 맨 돌만 잔디·흙으로 번지게(돌은 비탈·용암 둘레만, 품질 규칙 13행: 평지 주재질 85%↑·보조 2가지까지·거친 흙 안 씀) · 중, 시안 먼저"}, {"v": "B", "t": "A + 사면에 용암 흐름 능선·골을 넣어 계단 띠 깨기 · 대(승인 형태가 바뀜)"}, {"v": "안 함", "t": "그대로 두고 기록만", "rec": 1}]}, {"sec": "M", "id": "M11", "kind": "choice", "title": "엘프 숲 둥근 고리 언덕", "amb": "11/15 \"엘프 윤곽은 5단계 나무 때\"로 미뤄 둔 곳", "where": "/tp @s 985 202 2560 · 후보 그림 P04 · 우선 낮음", "options": [{"v": "A", "t": "고리를 2–3곳 끊고 높이·폭을 흔들기 · 중"}, {"v": "B", "t": "나무 단계에서 숲으로 덮어 가림(지금은 기록) · 소", "rec": 1}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "M", "id": "M12", "kind": "choice", "title": "늪 D자 외곽: 북쪽 한 줄 곧은 재질선, 서쪽 고른 흙벽 둑", "amb": "z=3992 한 줄에서 블록이 바뀌는 칸 209, 진흙 곧은 줄 최장 42칸", "where": "/tp @s 2050 69 3990 · /tp @s 1300 69 4300 · 후보 그림 P02 · 우선 중", "options": [{"v": "A", "t": "북쪽 줄과 서쪽 둑만 굽게·끊기 · 소–중", "rec": 1}, {"v": "B", "t": "늪 외곽 전체를 둔덕 군락형으로 다시 · 대"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "M", "id": "M13", "kind": "choice", "title": "북동 설산 남동 모서리 쐐기 모양 평판", "amb": "곧은 가장자리, 눈 블록 점무늬. 부딪치는 점: 03-1B 9차 확정 범위 안(9차 확인 때 \"패드 남동쪽\"은 지적 없음)", "where": "/tp @s 5600 79 1200 · 후보 그림 P01 · 우선 낮음", "options": [{"v": "A", "t": "주변 사면과 이어 붙이고 눈을 덩어리로 · 소–중"}, {"v": "B", "t": "그 모서리를 바람 고원 쪽 초지로 · 소"}, {"v": "안 함", "t": "그대로 두고 기록만", "rec": 1}]}, {"sec": "M", "id": "M14", "kind": "choice", "title": "화산 북·서 해안을 같은 폭으로 도는 회백토·자갈 띠", "amb": "해안에서 3–12칸 거리 칸의 68.9%. 11/15 \"동심 띠\" 금지 규칙에 걸림", "where": "/tp @s 904 63 156 · 후보 그림 P07 · 우선 중", "options": [{"v": "A", "t": "만·곶에만 남기고 나머지는 잔디·모래 · 소", "rec": 1}, {"v": "B", "t": "경사·높이로 재질 폭을 다르게 · 소–중"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "M", "id": "M15", "kind": "choice", "title": "화산 동쪽 곧은 용암 수로", "amb": "양쪽 가장자리가 ±1칸으로 94칸 평행", "where": "/tp @s 1190 225 1074 · 후보 그림 P08 · 우선 낮음", "options": [{"v": "A", "t": "가장자리를 굽히고 폭 바꾸기 · 소(불 번짐 주의)"}, {"v": "B", "t": "일부를 굳은 현무암 다리·섬으로 끊기 · 소", "rec": 1}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "M", "id": "M16", "kind": "choice", "title": "중앙 들판 공중 자갈 53덩어리", "amb": "낙차 1–9칸", "where": "/tp @s 2860 83 2045 · 후보 그림 P09 · 우선 중", "options": [{"v": "A", "t": "공중 자갈 지우기 · 소", "rec": 1}, {"v": "B", "t": "바로 아래 땅으로 내려 잔해 무더기로 · 소"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "M", "id": "M17", "kind": "choice", "title": "큰 강 같은 폭 모래 둑", "amb": "폭 13–16칸이 z1890–2095에서 이어짐", "where": "/tp @s 3892 64 1950 · 우선 낮음", "options": [{"v": "A", "t": "굽이 안쪽은 넓게, 바깥은 좁게 · 소", "rec": 1}, {"v": "B", "t": "일부를 자갈·잔디 둑으로 섞기 · 소"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "B", "id": "B1", "kind": "choice", "title": "아즈텍 23·옛 왕국 19가 설치 메뉴에 없음", "amb": "메뉴 \"바람\" 20칸은 폐기된 옛 바람마을(직접 세어 아즈텍·옛 왕국 0개 확인)", "where": "설치 도구 메뉴 · 우선 높음", "options": [{"v": "A", "t": "두 묶음 넣고 옛 바람 20 빼고 설치팩·도감 다시 만듦 · 소–중", "rec": 1}, {"v": "B", "t": "아즈텍만 먼저"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "B", "id": "B2", "kind": "choice", "title": "정본에 옛 판 3채(풍차 2·ㅁ자 길드 회관)", "amb": "11-1 오르기 보수 전 판. 길드 회관은 동쪽 문(3243,205,3231) 바깥이 흙에 묻혀 있고(정본 판독), 안뜰에 경유 우물(3223,205,3231)이 같이 놓여 있음", "where": "/tp @s 2888 178 3199 · /tp @s 3705 171 3287 · /tp @s 3212 207 3231 · 우선 높음", "options": [{"v": "A", "t": "설치 도구로 3채를 되돌리고 새 판으로 다시 설치, 안뜰 우물 다시 놓기, 동쪽 문 앞 흙 정리 · 소", "rec": 1}, {"v": "B", "t": "새 판과 다른 칸만 얹기(설치 기록 그대로, 우물 영향 없음) + 문 앞 흙 정리 · 소"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "B", "id": "B3", "kind": "choice", "title": "같은 바닥·높이 반복 건물", "amb": "아즈텍 연금술·중간 집·흑요석 가게가 바닥 겹침 0.95↑로 사실상 같은 껍데기. 스팀 창고↔찻집, 경유 정자↔오두막도 비슷", "where": "건축/전수검사표.md 마을별 요약 · 우선 중", "options": [{"v": "A", "t": "아즈텍 3채 중 2채의 평면·지붕을 바꿔 다시 만들고, 스팀·경유 반복은 배치 때 떨어뜨려 놓기 · 중, 시안 먼저", "rec": 1}, {"v": "B", "t": "설계도는 두고 배치 규칙만(같은 시야에 겹치지 않게)"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "B", "id": "B4", "kind": "choice", "title": "대표 건물 없는 마을: 아칼라·화산 마을", "amb": "아칼라 4채 모두 높이 12, 화산 최고 27칸(둘째의 1.12배)", "where": "건축/그림/정면_아칼라_바다_마을.png · 정면_화산_마을.png · 우선 중", "options": [{"v": "A", "t": "마을마다 대표 건물 새로(아칼라 등대·그물 망루, 화산 굴뚝 탑) · 중–대, 시안 먼저", "rec": 1}, {"v": "B", "t": "기존 건물 하나를 키우고 탑을 더해 대표로 · 중"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "B", "id": "B5", "kind": "choice", "title": "통행은 되지만 손볼 곳(현역 202채 중 보통 73채)", "amb": "층고 41·유리판 연결 모양 25·문 앞뒤 둘째 칸 막힘 13·창 없는 방 7·사다리 6. 유리판·창 없는 방은 예전 차수에서 0이었던 검사라, 이번 검사기가 더 엄격해서인지 회귀인지 원인부터 확인", "where": "건축/전수검사표.md 건물별 표 · 우선 중", "options": [{"v": "A", "t": "원인 확인 뒤 유리판 연결·문 앞·사다리·창 없는 방을 고쳐 다시 내보냄 · 중", "rec": 1}, {"v": "B", "t": "문 앞·사다리만 · 소"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "B", "id": "B6", "kind": "choice", "title": "로비에 생활 소품·길이 없음", "amb": "밭·시장 좌판·짐 더미가 없어 \"건물만 놓인 광장\"", "where": "/tp @s 3088 170 3219 · 우선 낮음", "options": [{"v": "A", "t": "소품 설계도를 지금 만들어 메뉴에 넣음 · 중"}, {"v": "B", "t": "4단계 길 작업 때 같이", "rec": 1}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "X", "id": "X1", "kind": "choice", "title": "서버 시야 거리", "amb": "서버 기본 10청크, 우리 기준은 20청크(320칸). 서버를 20으로 올려도 클라이언트 렌더 거리가 낮으면 그만큼만 보임", "where": "server.properties · 우선 높음", "options": [{"v": "A", "t": "운영 문서에 서버 view-distance=20과 클라이언트 렌더 거리 20 권장 안내 적기 · 소", "rec": 1}, {"v": "B", "t": "16청크로 타협하고 W4를 256칸 기준으로 다시 잼"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "X", "id": "X2", "kind": "choice", "title": "정본 저장 난이도가 평화로움", "amb": "서버 난이도는 server.properties가 정함", "where": "정본 level.dat · 우선 낮음", "options": [{"v": "A", "t": "운영 문서에 적고 정본은 그대로", "rec": 1}, {"v": "B", "t": "정본 난이도를 보통으로"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "X", "id": "X3", "kind": "choice", "title": "설계도 상자가 비고 깃발이 무늬 없는 단색", "amb": "설계상 블록 엔티티를 저장하지 않음(깃발 24·상자 60·통 82채)", "where": "schemlib.py 380–396줄 · 우선 낮음", "options": [{"v": "A", "t": "RPG 콘텐츠 단계 할 일 목록에 넣음", "rec": 1}, {"v": "B", "t": "지금 생성기에 깃발 무늬 넣기 · 중"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "X", "id": "X4", "kind": "choice", "title": "정본 설치 기록 정리", "amb": "천막 마굿간 같은 자리 2건, \"되돌리는 중\" 칸에 평야 성터 기록(블록은 없음)", "where": "정본 설치 기록 · 우선 중", "options": [{"v": "A", "t": "중복 1건과 되돌리는 중 칸 둘 다 지우기(블록은 안 건드림) · 소", "rec": 1}, {"v": "B", "t": "중복 1건만 지우기 · 소"}, {"v": "안 함", "t": "그대로 두고 기록만"}]}, {"sec": "X", "id": "X5", "kind": "choice", "title": "스팀 발전소 3채가 같은 설계도로 한 줄", "amb": "약 100칸 간격 한 줄(2984·3093·3169, z 5054→5021). 품질 규칙 B23 \"같은 간격 배치 금지\". 설치 도구로 직접 놓으신 것", "where": "/tp @s 3093 100 5035 · 우선 낮음", "options": [{"v": "A", "t": "한 채를 다른 스팀 건물로 바꾸고 한 채는 방향·자리를 틀기 · 소"}, {"v": "B", "t": "한 채만 자리를 옮겨 줄을 깨기 · 소", "rec": 1}, {"v": "안 함", "t": "그대로 두고 기록만"}]}];
+
+var state;
+try{state=JSON.parse(document.getElementById('state').textContent)}catch(e){state={answers:{},savedAt:''}}
+if(!state.answers)state.answers={};
+var draftKey='bt120sel-draft', usedDraft=false;
+try{var d=JSON.parse(sessionStorage.getItem(draftKey)||'null');if(d&&d.base===state.savedAt&&d.answers){state.answers=d.answers;usedDraft=true}}catch(e){}
+var dirty=false, readOnly=false, saving=false;
+
+function ans(id){return state.answers[id]||(state.answers[id]={s:'',memo:''})}
+function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function answeredCount(){var n=0;ITEMS.forEach(function(it){var a=state.answers[it.id];if(a&&a.s)n++});return n}
+function stash(){try{sessionStorage.setItem(draftKey,JSON.stringify({base:state.savedAt,answers:state.answers}))}catch(e){}}
+function markDirty(){dirty=true;stash();updateBar()}
+
+function cardFor(it){
+  var a=state.answers[it.id]||{s:'',memo:''};
+  var card=el('div','card'+(a.s?(a.s==='edit'?' edit':a.s==='drop'?' drop':' done'):''));
+  var top=el('div','top');top.appendChild(el('span','id',it.id));top.appendChild(el('span','title',it.title));card.appendChild(top);
+  if(it.kind==='crit'){
+    var amb=el('p','amb','모호한 점: '+it.amb);card.appendChild(amb);
+    var p=el('p','prop');var b=el('b',null,'제안 기준 ');p.appendChild(b);p.appendChild(document.createTextNode(it.prop));card.appendChild(p);
+    var row=el('div','opts');
+    CRIT_OPTS.forEach(function(o){row.appendChild(optBtn(it,o.v,o.t,'opt '+o.cls,a.s===o.v))});
+    card.appendChild(row);
+  }else{
+    if(it.amb){card.appendChild(el('p','amb',it.amb))}
+    if(it.where){var w=el('p','where');w.appendChild(el('b',null,'볼 곳 '));w.appendChild(document.createTextNode(it.where));card.appendChild(w)}
+    var list=el('div','choice-list');
+    it.options.forEach(function(o,i){
+      var btn=optBtn(it,o.v,o.v+' · '+o.t,'opt'+(o.v==='안 함'?' o-drop':''),a.s===o.v);
+      if(o.rec){btn.appendChild(el('span','rec','권장'))}
+      list.appendChild(btn);
+    });
+    card.appendChild(list);
+  }
+  var ta=document.createElement('textarea');
+  ta.id='memo-'+it.id;ta.value=a.memo||'';
+  ta.placeholder='메모 (선택): 다르게 하고 싶은 점';
+  ta.setAttribute('aria-label',it.id+' 메모');
+  ta.addEventListener('input',function(){ans(it.id).memo=ta.value;markDirty()});
+  card.appendChild(ta);
+  return card;
+}
+function optBtn(it,v,text,cls,on){
+  var btn=el('button',cls,text);btn.type='button';btn.setAttribute('aria-pressed',on?'true':'false');
+  btn.addEventListener('click',function(){var a=ans(it.id);a.s=(a.s===v?'':v);markDirty();render(it.id)});
+  return btn;
+}
+
+var countEl,statusEl,saveBtn;
+function render(focusId){
+  var app=document.getElementById('app');app.textContent='';
+  var wrap=el('div','wrap');
+  var head=el('header');head.appendChild(el('h1',null,'12-0 개선안 선택표'));
+  head.appendChild(el('p','lead','항목마다 하나를 고르고 아래 [저장]을 누르면 제가 이 페이지에서 답을 읽습니다. 고르지 않은 항목은 권장안대로 합니다. 답을 받기 전에는 아무것도 지우거나 바꾸지 않습니다.'));
+  var lg=el('div','legend');['권장 = 제가 권하는 안','안 함 = 그대로 두고 기록만','작업량 소 = 한두 시간 · 중 = 반나절 · 대 = 하루 이상'].forEach(function(t){lg.appendChild(el('span',null,t))});
+  head.appendChild(lg);wrap.appendChild(head);
+  SECTIONS.forEach(function(s){
+    var sec=el('section');sec.appendChild(el('h2',null,s.name));sec.appendChild(el('p','sec-note',s.note));
+    ITEMS.filter(function(it){return it.sec===s.key}).forEach(function(it){var c=cardFor(it);c.id='card-'+it.id;sec.appendChild(c)});
+    wrap.appendChild(sec);
+  });
+  app.appendChild(wrap);
+  var bar=el('div','bar');var bin=el('div','bar-in');
+  countEl=el('span','count');statusEl=el('span','status');statusEl.setAttribute('role','status');
+  saveBtn=el('button','btn','저장');saveBtn.type='button';saveBtn.addEventListener('click',save);
+  var copyBtn=el('button','btn ghost','답 요약 복사');copyBtn.type='button';copyBtn.addEventListener('click',copySummary);
+  bin.appendChild(countEl);bin.appendChild(statusEl);bin.appendChild(copyBtn);bin.appendChild(saveBtn);
+  bar.appendChild(bin);app.appendChild(bar);
+  updateBar();
+  if(focusId){var c=document.getElementById('card-'+focusId);var p=c&&c.querySelector('[aria-pressed="true"]')||c&&c.querySelector('button');if(p)p.focus({preventScroll:true})}
+}
+function updateBar(){
+  if(!countEl)return;
+  countEl.textContent=answeredCount()+' / '+ITEMS.length+' 답함';
+  if(saving){statusEl.textContent='저장 중…'}
+  else if(readOnly){statusEl.textContent='이 화면에서는 저장할 수 없어요. [답 요약 복사]로 채팅에 붙여 주세요.'}
+  else if(dirty){statusEl.textContent='저장하지 않은 변경이 있어요.'}
+  else if(state.savedAt){statusEl.textContent='저장됨 · '+state.savedAt}
+  else{statusEl.textContent='아직 저장하지 않았어요.'}
+  saveBtn.disabled=readOnly||saving||!dirty;
+}
+function summaryText(){
+  var lines=['12-0 결정 답 (답 없는 항목은 권장안대로)'];
+  ITEMS.forEach(function(it){
+    var a=state.answers[it.id]||{};var label='답 없음(권장안대로)';
+    if(it.kind==='crit'){CRIT_OPTS.forEach(function(o){if(o.v===a.s)label=o.t})}
+    else{it.options.forEach(function(o){if(o.v===a.s)label=o.v})}
+    lines.push(it.id+'-'+label+(a.memo?' (메모: '+a.memo+')':''));
+  });
+  return lines.join('\n');
+}
+function copySummary(){
+  var t=summaryText();
+  var done=function(){statusEl.textContent='답 요약을 복사했어요.'};
+  var fallback=function(){var ta=document.createElement('textarea');ta.value=t;ta.setAttribute('aria-label','답 요약');ta.style.minHeight='160px';var w=document.querySelector('.wrap');w.appendChild(ta);ta.focus();ta.select();statusEl.textContent='복사가 막혀 있어요. 맨 아래 상자의 글을 직접 복사해 주세요.'};
+  try{navigator.clipboard.writeText(t).then(done,fallback)}catch(e){fallback()}
+}
+function pad(n){return (n<10?'0':'')+n}
+function buildDoc(){
+  var dt=new Date();
+  var snap={answers:state.answers,savedAt:dt.getFullYear()+'-'+pad(dt.getMonth()+1)+'-'+pad(dt.getDate())+' '+pad(dt.getHours())+':'+pad(dt.getMinutes())};
+  var json=JSON.stringify(snap).replace(/</g,'\\u003c');
+  var css=document.getElementById('app-style').textContent;
+  var js=document.getElementById('app-js').textContent;
+  return SKEL+HEAD_BITS+'<style id="app-style">'+css+'</style>\n<div id="app"></div>\n<script type="application/json" id="state">'+json+'<\/script>\n<script id="app-js">'+js+'<\/script></body></html>';
+}
+var artifactNs=null;
+function save(){
+  if(!artifactNs){readOnly=true;updateBar();return}
+  saving=true;updateBar();
+  var html=buildDoc();
+  try{sessionStorage.removeItem(draftKey)}catch(e){}
+  artifactNs.publish(html).then(function(){saving=false;dirty=false;updateBar()},function(err){
+    saving=false;var c=err&&err.code;
+    if(c==='conflict'){statusEl.textContent='다른 곳에서 먼저 저장돼 새 판으로 바뀝니다.';return}
+    stash();
+    if(c==='not_writer'||c==='not_granted'||c==='not_declared'||c==='consent_required'||c==='capability_disabled'||c==='capability_removed'){readOnly=true;updateBar();return}
+    if(c==='rate_limited'){statusEl.textContent='저장이 너무 잦아요. 잠시 뒤 다시 눌러 주세요.';saveBtn.disabled=false;return}
+    statusEl.textContent='저장에 실패했어요. 다시 눌러 주세요.';saveBtn.disabled=false;
+  });
+}
+render();
+if(window.claude&&window.claude.use){
+  window.claude.use('artifact').then(function(ns){artifactNs=ns;if(!ns){readOnly=true}updateBar()},function(){readOnly=true;updateBar()});
+}else{readOnly=true;updateBar()}
+if(usedDraft){dirty=true;updateBar()}
+})();
+</script>

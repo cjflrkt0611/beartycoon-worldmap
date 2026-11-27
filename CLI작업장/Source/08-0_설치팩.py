@@ -21,7 +21,8 @@ t0 = time.time()
 def log(*a): print(f'[{time.time()-t0:5.0f}s]', *a, flush=True)
 GROUPS = [('lob', '로비'), ('hero', '로비'), ('vol', '화산'), ('aka', '바다'), ('mel', '바다'), ('sp', '스팀'), ('wind', '바람'), ('elf', '엘프'),
           ('des', '사막'), ('ruin', '유적'), ('way', '경유 구조물'), ('watchtower', '경유 구조물'), ('shrine', '경유 구조물'),
-          ('sluice', '경유 구조물'), ('brokenbridge', '경유 구조물'), ('emblem', '오브제'), ('raya', '레아루카리아')]
+          ('sluice', '경유 구조물'), ('brokenbridge', '경유 구조물'), ('emblem', '오브제'),
+          ('az', '아즈텍'), ('kd', '옛 왕국'), ('raya', '레아루카리아')]   # 12-0(11/27 B1-A): 아즈텍·옛 왕국 묶음 추가
 CATS = []
 for _, g in GROUPS:
     if g not in CATS: CATS.append(g)
@@ -222,10 +223,8 @@ SHORT = {
     'bt_wind3_w6_alchemy': '약초 연구소', 'bt_wind3_w7_pagoda': '5층 탑', 'bt_wind3_w8_stupa': '큰 불탑', 'bt_wind3_w9_dorm': '승려 숙소',
     'bt_wind_monastery': '수도원 원본', 'bt_wind_monastery_ground': '수도원 지면형', 'bt_wind_monastery_자작3차': '큰 수도원',
 }
-DROP = {'bt_lob10_town': '시가지 11차와 차수만 다름(최신 11차만 메뉴에 남김)',
-        # 11/27 사용자: 바람 고원 수도원 자리에 새 사원이 들어감 → 수도원 3종은 메뉴에서만 뺌(설계도 파일은 폴더에 그대로)
-        'bt_wind_monastery': '바람 고원 새 사원으로 바뀜(11/27)', 'bt_wind_monastery_ground': '바람 고원 새 사원으로 바뀜(11/27)',
-        'bt_wind_monastery_자작3차': '바람 고원 새 사원으로 바뀜(11/27)'}
+# 12-0(11/27): 시가지 10차·수도원 3종은 설계도 폴더에서도 뺌(휴지통, D1-A). 쌍둥이 신전은 대사원 확정 전까지 메뉴에서만 뺌(C7-B, 파일은 남김)
+DROP = {'bt_az_twin_temple': '대사원을 기다림(12-0 C7-B, 11/27)'}
 def short_name(stem, old):
     if stem in SHORT: return SHORT[stem]
     s = re.sub(r'\s*\(.*?\)', '', old); s = re.sub(r'\s*\d+차', '', s); s = re.sub(r'^[가-힣]+ \d+\. ', '', s)
@@ -332,7 +331,8 @@ def ground_mask(B):
     above = np.zeros_like(Gm); above[1:] = Gm[:-1]
     return Gm | (pl & above)
 # ---------------------------------------------------------------- 건물 목록
-files = sorted(f for f in SCH.glob('bt_*.schem'))
+# 12-0: 새 묶음(아즈텍·옛 왕국)은 번호 뒤쪽에 붙인다(정본 설치 기록이 쓰는 기존 번호 b001–b180이 밀리지 않게)
+files = sorted((f for f in SCH.glob('bt_*.schem')), key=lambda f: (f.stem.startswith(('bt_az_', 'bt_kd_')), f.name))
 BL = [('raya', None)] + [(f.stem, f) for f in files if f.stem not in DROP]
 if OUT.exists(): shutil.rmtree(OUT)
 for _f in OUT.parent.glob('b*_발자국.npz'): _f.unlink()

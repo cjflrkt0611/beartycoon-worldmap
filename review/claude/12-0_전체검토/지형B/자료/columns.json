@@ -1,0 +1,1268 @@
+{
+ "화산": {
+  "표본": 200,
+  "문법어긋남": 10,
+  "흔한단면": [
+   [
+    "SSSSSS",
+    143
+   ],
+   [
+    "GDDDSS",
+    33
+   ],
+   [
+    "GSSSSS",
+    9
+   ],
+   [
+    "GDDDDS",
+    8
+   ],
+   [
+    "GDDDDD",
+    2
+   ],
+   [
+    "SDDDSS",
+    1
+   ]
+  ],
+  "예": [
+   {
+    "x": 349,
+    "z": 762,
+    "y": 68,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 1224,
+    "z": 1972,
+    "y": 66,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "basalt"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 1867,
+    "z": 495,
+    "y": 70,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 1153,
+    "z": 461,
+    "y": 87,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 1888,
+    "z": 1370,
+    "y": 68,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 1457,
+    "z": 294,
+    "y": 67,
+    "층": [
+     "grass_block",
+     "basalt",
+     "basalt",
+     "basalt",
+     "basalt",
+     "basalt"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   }
+  ]
+ },
+ "황혼": {
+  "표본": 200,
+  "문법어긋남": 29,
+  "흔한단면": [
+   [
+    "GDDDSS",
+    141
+   ],
+   [
+    "SDDDSS",
+    26
+   ],
+   [
+    "SSSSSS",
+    24
+   ],
+   [
+    "GSSSSS",
+    3
+   ],
+   [
+    "GDDDDS",
+    2
+   ],
+   [
+    "WDDDSS",
+    2
+   ]
+  ],
+  "예": [
+   {
+    "x": 3043,
+    "z": 1741,
+    "y": 134,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 2514,
+    "z": 1809,
+    "y": 128,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 3323,
+    "z": 1373,
+    "y": 148,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 2914,
+    "z": 997,
+    "y": 109,
+    "층": [
+     "andesite",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 3269,
+    "z": 1031,
+    "y": 87,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 3036,
+    "z": 1770,
+    "y": 129,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   }
+  ]
+ },
+ "툰드라": {
+  "표본": 200,
+  "문법어긋남": 13,
+  "흔한단면": [
+   [
+    "WSSSSS",
+    109
+   ],
+   [
+    "SSSSSS",
+    31
+   ],
+   [
+    "WDDDSS",
+    13
+   ],
+   [
+    "GDDDSS",
+    10
+   ],
+   [
+    "WDDDDS",
+    9
+   ],
+   [
+    "GSSSSS",
+    6
+   ]
+  ],
+  "예": [
+   {
+    "x": 4385,
+    "z": 1243,
+    "y": 86,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 4714,
+    "z": 640,
+    "y": 163,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 4610,
+    "z": 893,
+    "y": 140,
+    "층": [
+     "andesite",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 3954,
+    "z": 1155,
+    "y": 91,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 4288,
+    "z": 393,
+    "y": 162,
+    "층": [
+     "packed_ice",
+     "air",
+     "air",
+     "snow_block",
+     "ice",
+     "stone"
+    ],
+    "이유": "4칸 안 빈칸(뜬 판)"
+   },
+   {
+    "x": 4655,
+    "z": 1247,
+    "y": 117,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   }
+  ]
+ },
+ "북동설산": {
+  "표본": 200,
+  "문법어긋남": 19,
+  "흔한단면": [
+   [
+    "WDDDSS",
+    43
+   ],
+   [
+    "WDDDDS",
+    42
+   ],
+   [
+    "SSSSSS",
+    40
+   ],
+   [
+    "GDDDSS",
+    20
+   ],
+   [
+    "SDDDSS",
+    9
+   ],
+   [
+    "GDDDDS",
+    7
+   ]
+  ],
+  "예": [
+   {
+    "x": 4873,
+    "z": 1245,
+    "y": 106,
+    "층": [
+     "cobblestone",
+     "gravel",
+     "gravel",
+     "gravel",
+     "gravel",
+     "gravel"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 5178,
+    "z": 616,
+    "y": 85,
+    "층": [
+     "grass_block",
+     "cobblestone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 4896,
+    "z": 929,
+    "y": 216,
+    "층": [
+     "andesite",
+     "dirt",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 5335,
+    "z": 857,
+    "y": 116,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 5605,
+    "z": 954,
+    "y": 95,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 5092,
+    "z": 1193,
+    "y": 140,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   }
+  ]
+ },
+ "바람": {
+  "표본": 200,
+  "문법어긋남": 14,
+  "흔한단면": [
+   [
+    "GDDDSS",
+    137
+   ],
+   [
+    "SSSSSS",
+    27
+   ],
+   [
+    "GSSSSS",
+    9
+   ],
+   [
+    "DDDDSS",
+    8
+   ],
+   [
+    "GDDDDS",
+    4
+   ],
+   [
+    "SDDDSS",
+    2
+   ]
+  ],
+  "예": [
+   {
+    "x": 5189,
+    "z": 1968,
+    "y": 90,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "andesite",
+     "andesite"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 5019,
+    "z": 2102,
+    "y": 88,
+    "층": [
+     "andesite",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 4554,
+    "z": 1676,
+    "y": 68,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 4701,
+    "z": 1703,
+    "y": 83,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 4776,
+    "z": 2406,
+    "y": 69,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 4632,
+    "z": 1849,
+    "y": 213,
+    "층": [
+     "spruce_planks",
+     "air",
+     "air",
+     "air",
+     "air",
+     "air"
+    ],
+    "이유": "4칸 안 빈칸(뜬 판)"
+   }
+  ]
+ },
+ "엘프": {
+  "표본": 200,
+  "문법어긋남": 5,
+  "흔한단면": [
+   [
+    "GDDDSS",
+    156
+   ],
+   [
+    "SSSSSS",
+    24
+   ],
+   [
+    "GDDDDD",
+    6
+   ],
+   [
+    "GGDDDS",
+    2
+   ],
+   [
+    "GDDDDS",
+    2
+   ],
+   [
+    "SSSDSS",
+    1
+   ]
+  ],
+  "예": [
+   {
+    "x": 1608,
+    "z": 2262,
+    "y": 81,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 1432,
+    "z": 2490,
+    "y": 73,
+    "층": [
+     "grass_block",
+     "grass_block",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 938,
+    "z": 3080,
+    "y": 70,
+    "층": [
+     "andesite",
+     "dirt",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 1522,
+    "z": 2515,
+    "y": 82,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 1352,
+    "z": 3177,
+    "y": 66,
+    "층": [
+     "grass_block",
+     "grass_block",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   }
+  ]
+ },
+ "로비": {
+  "표본": 200,
+  "문법어긋남": 12,
+  "흔한단면": [
+   [
+    "GDDDSS",
+    71
+   ],
+   [
+    "GDDSSS",
+    64
+   ],
+   [
+    "GDDDDS",
+    21
+   ],
+   [
+    "GDDDDD",
+    12
+   ],
+   [
+    "SDDDDS",
+    7
+   ],
+   [
+    "GDSSSS",
+    5
+   ]
+  ],
+  "예": [
+   {
+    "x": 2609,
+    "z": 3166,
+    "y": 165,
+    "층": [
+     "andesite",
+     "dirt",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 3613,
+    "z": 2803,
+    "y": 133,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 3550,
+    "z": 2721,
+    "y": 133,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 3527,
+    "z": 2742,
+    "y": 137,
+    "층": [
+     "tuff",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 2427,
+    "z": 3159,
+    "y": 114,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 2499,
+    "z": 3444,
+    "y": 112,
+    "층": [
+     "andesite",
+     "dirt",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   }
+  ]
+ },
+ "사막": {
+  "표본": 200,
+  "문법어긋남": 15,
+  "흔한단면": [
+   [
+    "ssssss",
+    74
+   ],
+   [
+    "GDDDSS",
+    36
+   ],
+   [
+    "CCCCCC",
+    35
+   ],
+   [
+    "ssCCCC",
+    14
+   ],
+   [
+    "DCCCCC",
+    12
+   ],
+   [
+    "GSSSSS",
+    7
+   ]
+  ],
+  "예": [
+   {
+    "x": 4411,
+    "z": 2699,
+    "y": 79,
+    "층": [
+     "terracotta",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "테라코타 밑 이상"
+   },
+   {
+    "x": 5613,
+    "z": 2843,
+    "y": 73,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 4258,
+    "z": 3959,
+    "y": 77,
+    "층": [
+     "grass_block",
+     "terracotta",
+     "terracotta",
+     "terracotta",
+     "terracotta",
+     "terracotta"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 5668,
+    "z": 2836,
+    "y": 73,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 5499,
+    "z": 2900,
+    "y": 77,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "terracotta"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 5608,
+    "z": 2888,
+    "y": 73,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   }
+  ]
+ },
+ "쌍둥이산": {
+  "표본": 200,
+  "문법어긋남": 34,
+  "흔한단면": [
+   [
+    "GDDDSS",
+    91
+   ],
+   [
+    "SSSSSS",
+    51
+   ],
+   [
+    "SDDDSS",
+    21
+   ],
+   [
+    "GSSSSS",
+    10
+   ],
+   [
+    "?SSSSS",
+    6
+   ],
+   [
+    "GDDSSS",
+    4
+   ]
+  ],
+  "예": [
+   {
+    "x": 1552,
+    "z": 3896,
+    "y": 80,
+    "층": [
+     "andesite",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 1592,
+    "z": 3910,
+    "y": 94,
+    "층": [
+     "grass_block",
+     "stone",
+     "andesite",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 1995,
+    "z": 3755,
+    "y": 107,
+    "층": [
+     "andesite",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 1491,
+    "z": 3726,
+    "y": 66,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 1586,
+    "z": 3867,
+    "y": 117,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   },
+   {
+    "x": 1945,
+    "z": 3813,
+    "y": 134,
+    "층": [
+     "stone",
+     "dirt",
+     "dirt",
+     "dirt",
+     "stone",
+     "stone"
+    ],
+    "이유": "돌 판이 흙 위(뒤집힌 층)"
+   }
+  ]
+ },
+ "늪": {
+  "표본": 200,
+  "문법어긋남": 13,
+  "흔한단면": [
+   [
+    "GDDDSS",
+    138
+   ],
+   [
+    "DSSSSS",
+    35
+   ],
+   [
+    "GSSSSS",
+    9
+   ],
+   [
+    "DDDDSS",
+    8
+   ],
+   [
+    "GDSSSS",
+    1
+   ],
+   [
+    "GDDDDD",
+    1
+   ]
+  ],
+  "예": [
+   {
+    "x": 1497,
+    "z": 4531,
+    "y": 69,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 1531,
+    "z": 4603,
+    "y": 67,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 1873,
+    "z": 4094,
+    "y": 69,
+    "층": [
+     "grass_block",
+     "andesite",
+     "andesite",
+     "andesite",
+     "andesite",
+     "andesite"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 1931,
+    "z": 4426,
+    "y": 82,
+    "층": [
+     "mossy_stone_bricks",
+     "stone_bricks",
+     "air",
+     "air",
+     "grass_block",
+     "dirt"
+    ],
+    "이유": "4칸 안 빈칸(뜬 판)"
+   },
+   {
+    "x": 1833,
+    "z": 4764,
+    "y": 69,
+    "층": [
+     "grass_block",
+     "andesite",
+     "andesite",
+     "andesite",
+     "andesite",
+     "andesite"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 1509,
+    "z": 4516,
+    "y": 69,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   }
+  ]
+ },
+ "바다섬": {
+  "표본": 200,
+  "문법어긋남": 2,
+  "흔한단면": [
+   [
+    "GDDDSS",
+    112
+   ],
+   [
+    "GDDDCC",
+    38
+   ],
+   [
+    "sTTTSS",
+    15
+   ],
+   [
+    "CCCCCC",
+    12
+   ],
+   [
+    "SSSSCC",
+    6
+   ],
+   [
+    "SSSSSS",
+    4
+   ]
+  ],
+  "예": [
+   {
+    "x": 3137,
+    "z": 5154,
+    "y": 72,
+    "층": [
+     "moss_block",
+     "terracotta",
+     "terracotta",
+     "orange_terracotta",
+     "orange_terracotta",
+     "orange_terracotta"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 2945,
+    "z": 5134,
+    "y": 67,
+    "층": [
+     "grass_block",
+     "red_terracotta",
+     "red_terracotta",
+     "white_terracotta",
+     "white_terracotta",
+     "white_terracotta"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   }
+  ]
+ },
+ "중앙들판": {
+  "표본": 200,
+  "문법어긋남": 2,
+  "흔한단면": [
+   [
+    "GDDDSS",
+    190
+   ],
+   [
+    "DDDDSS",
+    4
+   ],
+   [
+    "GSSSSS",
+    2
+   ],
+   [
+    "sTTTSS",
+    1
+   ],
+   [
+    "GDDDDS",
+    1
+   ],
+   [
+    "??DDDS",
+    1
+   ]
+  ],
+  "예": [
+   {
+    "x": 2493,
+    "z": 1984,
+    "y": 81,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   },
+   {
+    "x": 2988,
+    "z": 1955,
+    "y": 86,
+    "층": [
+     "grass_block",
+     "stone",
+     "stone",
+     "stone",
+     "stone",
+     "stone"
+    ],
+    "이유": "잔디 밑 흙 없음"
+   }
+  ]
+ }
+}
