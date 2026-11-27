@@ -13,6 +13,8 @@ import b31_io as io
 D = Path('dimensions/minecraft/overworld/region')
 JB = Path(os.environ['APPDATA']) / '.minecraft/saves/BearTycoon_W07_건축배치' / D
 BASE = ROOT / 'output/월드정본/BearTycoon_W07_건축배치_정본_20261127_1429' / D
+if '--기준' in sys.argv:   # 반영 전 백업 폴더 이름(output/월드정본 아래)을 바꿔 줄 때
+    BASE = ROOT / 'output/월드정본' / sys.argv[sys.argv.index('--기준') + 1] / D
 AFTER, NPZ, BK = Path(sys.argv[1]), Path(sys.argv[2]), ROOT / 'CLI작업장/백업/12-5' / sys.argv[3]
 RUN = '--실행' in sys.argv
 EXC = []

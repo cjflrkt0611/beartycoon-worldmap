@@ -1,0 +1,8 @@
+{
+ "light 블록 있는 건물 수(4만 칸 이하)": 37,
+ "차이": {
+  "ultimate-cottagecore-greenhouse-survival-base": {
+   "읽기 오류": "KeyError('WEOffsetX')"
+  }
+ }
+}

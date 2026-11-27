@@ -1,0 +1,6 @@
+s = open('M10b.py', encoding='utf8').read()
+s = s.replace("PLAN = {'작은안': dict(bay=150, cape=70, patch=0.0, seed=31), '큰안': dict(bay=300, cape=150, patch=0.16, seed=31)}", "PLAN = {'작은안': dict(bay=290, cape=130, patch=0.0, seed=31, t0=0.50), '큰안': dict(bay=480, cape=240, patch=0.16, seed=31, t0=0.43)}")
+s = s.replace("bayw = q((n-0.50)/0.38)", "bayw = q((n-P_['t0'])/0.38)").replace("capew = q((0.46-n)/0.36)", "capew = q((P_['t0']-0.04-n)/0.36)")
+s = s.replace("    B2[locked] = B[locked]; B2[~flatlow] = B[~flatlow]\n", "    B2[locked] = B[locked]; B2[~flatlow] = B[~flatlow]\n    bad = (B2 != B) & ~np.isin(B2, [ID[x] for x in ('pale_garden', 'meadow', 'forest', 'swamp')]); B2[bad] = B[bad]\n")
+s = s.replace("검사=dict(곧은경계_32칸이상=straight_runs(ch, 8),", "검사=dict(창백한정원경계_곧은32칸이상_전후=[straight_runs(B == ID['pale_garden'], 8), straight_runs(B2 == ID['pale_garden'], 8)], 새경계만_곧은32칸이상=straight_runs(ch & nd.binary_erosion(Dz['core'] | nd.binary_dilation(Dz['core'], iterations=80), iterations=2) & ~(nd.binary_dilation(~Dz['core']) & Dz['core']), 8),")
+open('M10b.py', 'w', encoding='utf8').write(s)
