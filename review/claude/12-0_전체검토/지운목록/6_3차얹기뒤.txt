@@ -1,0 +1,9 @@
+# 11/28 사용자 "휴지통으로" — 3차 얹기 뒤 정리
+C:\Users\처리\AppData\Roaming\.minecraft\saves\BearTycoon_M15용암_확인용
+C:\Users\처리\Desktop\베어타이쿤 월드맵\output\월드정본\BearTycoon_W07_건축배치_정본_20261127_1429
+C:\Users\처리\Desktop\베어타이쿤 월드맵\output\월드정본\BearTycoon_W07_건축배치_정본_20261127_1429_해시.txt
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-4\srv
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-8\srv
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\월드\정본작업본_12-1
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\월드\정본작업본_12-6
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\월드\정본작업본_12-9
