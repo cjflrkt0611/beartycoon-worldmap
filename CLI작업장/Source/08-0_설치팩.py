@@ -545,9 +545,9 @@ w('show.mcfunction', ['scoreboard players set #t bt_pt 0',
                       f'execute as {ANCH} at @s run function {NS}:ov',
                       'execute if score #ov bt_pt matches 1 run title @a actionbar ' + J(HUDW),
                       'execute unless score #ov bt_pt matches 1 run title @a actionbar ' + J(HUD)])
-w('pvm.mcfunction', ['$execute positioned ~0.5 ~ ~0.5 rotated $(yaw) 0 run function ' + NS + ':pv/$(n)_$(gm)'])
+w('pvm.mcfunction', ['$execute positioned ~0.5 ~ ~0.5 rotated $(yaw) 0 run function ' + NS + ':pv/$(n)_$(gm) {c:1}'])
 w('hsm.mcfunction', ['scoreboard players set #hc bt_pt 0', 'scoreboard players set #hsum bt_pt 0', 'scoreboard players set #hmin bt_pt 99999', 'scoreboard players set #hmax bt_pt -99999',
-                     '$execute positioned ~0.5 ~ ~0.5 rotated $(yaw) 0 run function ' + NS + ':hs/$(n)_$(gm)',
+                     '$execute positioned ~0.5 ~ ~0.5 rotated $(yaw) 0 run function ' + NS + ':hs/$(n)_$(gm) {v:0}',
                      'execute store result score #ay bt_pt run data get entity @s Pos[1]',
                      'scoreboard players set #dep bt_pt 0', 'scoreboard players set #flo bt_pt 0',
                      'execute if score #hc bt_pt matches 1.. run scoreboard players operation #dep bt_pt = #hmax bt_pt',
@@ -593,6 +593,11 @@ for sc in (1, 2, 4, 8, 16, 32):
                                                 'transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[' + xs + 'f,$(y)f,$(z)f],scale:[' + scl + 'f,' + scl + 'f,' + scl + 'f]}' + extra + '}'])
 w('gspawn.mcfunction', [f'kill {GH}', f'execute as {ANCH} at @s positioned ~0.5 ~ ~0.5 run function {NS}:gh/m with storage {ST} sel',
                         f'tag {GH} remove bt_gnew', 'scoreboard players set #ovp bt_pt 0', f'function {NS}:gsync'])
+for mi_, (xa, xb) in enumerate((('a', 'b'), ('p', 'q'))):   # 12-12: 정리 줄 공용 매크로(그대로 0 / 뒤집음 1)
+    w(f'cr{mi_}.mcfunction', ['$execute if score #ym bt_pt matches $(g) positioned ^$(' + xa + ') ^ ^$(c) run function ' + NS + ':rr {w:$(w),h:$(h),d:$(d),s:$(s),t:$(t),f:$(f),fa:$(e)}'])
+    w(f'cf{mi_}.mcfunction', ['$execute if score #ym bt_pt matches $(g) run fill ^$(' + xa + ') ^0 ^$(c) ^$(' + xb + ') ^$(y) ^$(e) minecraft:air replace #' + NS + ':yard_clear strict'])
+w('qrun.mcfunction', [f'function {NS}:qd with storage {ST} qs'])   # 12-12: 설치 단계 q/*를 매크로로 부르는 공용 예약 함수
+w('qd.mcfunction', ['$function ' + NS + ':q/$(f)_$(k) {v:0}'])   # 고정 인자: sel이 지워져도 설치가 끝까지 감
 w('gh/m.mcfunction', ['$function ' + NS + ':gh/$(n) with storage ' + ST + ' sel'])
 w('gsync.mcfunction', [f'execute if data storage {ST} sel.n as {ANCH} at @s run function {NS}:gsyncm with storage {ST} sel'])
 w('gsyncm.mcfunction', [f'$tp {GH} ~0.5 ~ ~0.5 $(yaw) 0'])
@@ -826,7 +831,7 @@ w('askc.mcfunction', [BUSY, NOSEL, f'execute as {ANCH} at @s run function {NS}:o
                                          {'text': '\n둘레 정리: 설치 창에서 고른 방식. 잘못 놓으면 [↶ 되돌리기](최근 20개, 순서 상관없음).\n', 'color': 'gray'}]),
                       'execute if score #ov bt_pt matches 1 run tellraw @s ' + J({'text': '⚠ 이미 설치한 건물과 겹칩니다(겹친 칸은 새 건물로 덮임).', 'color': 'red'}),
                       'tellraw @s ' + J([btn('설치 확정', 24, 'red', '지금 설치'), SP, btn('아니요', 0, 'gray', '계속 옮기기')])])
-w('cancel.mcfunction', ['kill @e[type=minecraft:marker,tag=bt_anchor,tag=!bt_busy]', f'kill {GH}', f'kill @e[type=minecraft:marker,tag=bt_probe]', f'data remove storage {ST} sel', 'title @s actionbar ""',
+w('cancel.mcfunction', [BUSY, 'kill @e[type=minecraft:marker,tag=bt_anchor,tag=!bt_busy]', f'kill {GH}', f'kill @e[type=minecraft:marker,tag=bt_probe]', f'data remove storage {ST} sel', 'title @s actionbar ""',
                         'tellraw @s ' + J({'text': '표시를 지웠습니다.', 'color': 'gray'})])
 # 설치: 겹침 검사 없이 바로(23·40에서 이미 물음)
 w('install.mcfunction', [BUSY, NOSEL, f'execute unless entity {ANCH} run return run tellraw @s ' + J({'text': '표시가 없습니다. 지팡이 좌클릭으로 자리를 정하세요.', 'color': 'red'}),
@@ -897,6 +902,7 @@ w('colraise.mcfunction', ['scoreboard players operation #k bt_pt = #t bt_pt', 's
 w('colr.mcfunction', ['scoreboard players add #y bt_pt 1', 'execute if score #y bt_pt > #t bt_pt run return 0',
                       f'execute store result storage {ST} cc.y int 1 run scoreboard players get #y bt_pt', f'function {NS}:colrm with storage {ST} cc', f'function {NS}:colr'])
 w('colrm.mcfunction', ['$clone from minecraft:overworld ~ $(h) ~ ~ $(h) ~ to minecraft:overworld ~ $(y) ~ strict'])
+w('wlud.mcfunction', ['$return run execute in ' + NS + ':undo$(slot) run function ' + NS + ':wlu/$(wf) {v:0}'])
 w('slotfree.mcfunction', ['$data remove storage ' + ST + ' log[{slot:$(slot)}].slot'])
 w('insm.mcfunction', ['$function ' + NS + ':ins/$(n)_r$(r)_$(gm) with storage ' + ST + ' sel'])
 # ---------------------------------------------------------------- 둘레 정리 재질(설치 순간 둘레 4곳의 땅을 읽음)
@@ -1144,6 +1150,15 @@ def ring(x1, x2, z1, z2, step):
     for x in edge_pts(x1, x2, step): pts += [(x, z1), (x, z2)]
     for z in edge_pts(z1, z2, step)[1:-1]: pts += [(x1, z), (x2, z)]
     return pts
+def DF(lines, v):
+    """12-12 가볍게: 줄을 매크로 줄로 바꿔 세계를 열 때 해석하지 않게 한다(부를 때 해석). 매크로 줄에는 변수가 있어야 해서 늘 참인 검사에 변수 $(v)를 넣는다."""
+    g = f'unless data storage {ST} _{{a:$({v})}}'
+    out = []
+    for l in lines:
+        if l.startswith('$'): out.append(l); continue
+        assert '$(' not in l, l
+        out.append(f'$execute {g} ' + l[8:] if l.startswith('execute ') else f'$execute {g} run ' + l)
+    return out
 EXT = SLOPE + 1                             # 보관·강제 로드 범위: 건물 상자 ±26
 for mi, m in enumerate(MAN):
     n = m['n']; ax, ay, az = m['a']; rb = m['rb']; W, H, L = m['W'], m['H'], m['L']
@@ -1154,20 +1169,20 @@ for mi, m in enumerate(MAN):
     NCL = {}
     # 고르기
     w(f'sel/{1000 + mi}.mcfunction', [f'kill @e[type=minecraft:marker,tag=bt_anchor,tag=!bt_busy]', f'kill {GH}'] +
-      [f'execute if entity @s[{sel}] run return run function {NS}:s/{n}_r{r}' for r, sel in FACE])
+      [f'execute if entity @s[{sel}] run return run function {NS}:s/{n}_r{r} {{v:0}}' for r, sel in FACE])
     fb = dbtn('★ ' + m['label'], 1000 + mi, tip_of(m), BW); rbt = dbtn('↺ ' + m['label'], 1000 + mi, '최근 고른 건물 · ' + tip_of(m), BW)
     for r in range(4):
         R = (r + rb) % 4
         fx, fz = rot(0, -2, r)
         dv = DIRW[rot(0, 1, R)]
         selv = {'n': n, 'r': r, 'R': R, 'gm': 'a', 'm': 0, 'i': 1000 + mi, 'label': lab, 'dir': f'정면 {dv}', 'mtxt': '그대로', 'yaw': 90 * R, 'sym': m['sym'], 'W': W, 'fb': fb, 'rbt': rbt, 'hg': m['hg'], 'gd': m['gd']}
-        w(f's/{n}_r{r}.mcfunction', [f'execute at @s align xyz positioned ~{fx} ~ ~{fz} run summon minecraft:marker ~ ~ ~ {{Tags:["bt_anchor"]}}', f'data remove storage {ST} last',
+        w(f's/{n}_r{r}.mcfunction', DF([f'execute at @s align xyz positioned ~{fx} ~ ~{fz} run summon minecraft:marker ~ ~ ~ {{Tags:["bt_anchor"]}}', f'data remove storage {ST} last',
                                      f'data modify storage {ST} sel set value {snbt(selv)}',
                                      f'function {NS}:recent with storage {ST} sel', f'function {NS}:gdef', f'function {NS}:gspawn', 'scoreboard players set #t bt_pt 10',
                                      f'function {NS}:wand/givem', 'title @s times 5 40 10', 'title @s title ' + J({'text': m['label'], 'color': 'gold'}),
                                      'title @s subtitle ' + J({'text': f"{W}×{L}, 높이 {H} · 지팡이 Q = 설치 창", 'color': 'gray'}),
                                      'tellraw @s ' + J([{'text': f"\n▶ {m['label']}", 'color': 'gold', 'bold': True},
-                                                        {'text': f"  {W}×{L}×{H}  유령 = 건물 모양, 초록 화살표 = 정면, 하늘색 = 둘레 3칸 마당", 'color': 'gray'}] + CTRL)])
+                                                        {'text': f"  {W}×{L}×{H}  유령 = 건물 모양, 초록 화살표 = 정면, 하늘색 = 둘레 3칸 마당", 'color': 'gray'}] + CTRL)], 'v'))
     for gi, gm in enumerate(GMS):
         mm = gi == 1
         sx = -1 if mm else 1
@@ -1201,12 +1216,12 @@ for mi, m in enumerate(MAN):
             hx, hz = dlx + ddx * 3.1, dlz + ddz * 3.1
             for d_ in (0.5, 0.9): pv += [(DOOR, hx - ddx * d_ + ddz * d_, dly + 0.6, hz - ddz * d_ + ddx * d_), (DOOR, hx - ddx * d_ - ddz * d_, dly + 0.6, hz - ddz * d_ - ddx * d_)]
             pv.append((DOOR, dlx, dly + 2.6, dlz))
-        w(f'pv/{n}_{gm}.mcfunction', [f'particle {c} ^{fmt(px)} ^{fmt(y)} ^{fmt(pz)} 0 0 0 0 1 force' for c, px, y, pz in pv])
+        w(f'pv/{n}_{gm}.mcfunction', [f'$particle {c} ^{fmt(px)} ^{fmt(y)} ^{fmt(pz)} 0 0 0 0 $(c) force' for c, px, y, pz in pv])
         # 땅 높이 표본
         hl = []
         for (hx, hz) in m['hs']:
             hl += [f'function {NS}:h0', f'execute positioned ^{fmt(sx * hx)} ^ ^{fmt(hz)} positioned over motion_blocking_no_leaves run tp {PROBE} ~ ~ ~', f'function {NS}:h1']
-        w(f'hs/{n}_{gm}.mcfunction', hl or ['return 0'])
+        w(f'hs/{n}_{gm}.mcfunction', DF(hl or ['return 0'], 'v'))
         # 11-4 안 A: 방향 8곳 비탈 폭(설치 순간, 둘레 정리 첫 단계 전). #W{s} = 표본 땅 높이 차 최대 × 1.6, WMIN–WMAX
         wl8 = []
         for s8, pts_s in enumerate(m['ws8']):
@@ -1217,28 +1232,30 @@ for mi, m in enumerate(MAN):
             wl8 += [f'scoreboard players operation #W{s8} bt_pt *= #8 bt_pt', f'scoreboard players operation #W{s8} bt_pt /= #5 bt_pt',
                     f'execute if score #W{s8} bt_pt matches ..{WMIN - 1} run scoreboard players set #W{s8} bt_pt {WMIN}',
                     f'execute if score #W{s8} bt_pt matches {WMAX + 1}.. run scoreboard players set #W{s8} bt_pt {WMAX}']
-        w(f'wsm/{n}_{gm}.mcfunction', wl8)
+        w(f'wsm/{n}_{gm}.mcfunction', DF(wl8 or ['return 0'], 'v'))
         # 둘레 재질 표본 4곳(정면·뒤·왼·오, 상자 밖 3칸)
         mx_ = (W - 1) / 2 - ax
         msp = [(0, 3), (sx * mx_, -(L - 1) - 3), (sx * (-ax - 3), -(L - 1) / 2), (sx * (W - ax + 2), -(L - 1) / 2)]
         w(f'mt/{n}_{gm}.mcfunction', [f'execute if score #mf bt_pt matches 0 positioned ^{fmt(px)} ^ ^{fmt(pz)} positioned over motion_blocking_no_leaves run function {NS}:matp' for px, pz in msp])
         # 둘레 정리(11/25 다시 만듦). 1 비우기만 = 마당·발자국 위 자연 블록 걷기(지붕+5칸까지), 2 마당만 = + 마당(1–5칸) 낮은 칸을 그 칸 맨 위 블록으로 바닥 높이까지 높임,
         # 3 마당+비탈 = + 6–25칸 칸마다 원래 땅 높이를 읽어 바닥 높이와 부드럽게 섞음(높이 차에 따라 비탈 폭). 새 흙·잔디를 깔지 않음. 국소 좌표 ^좌 ^위 ^앞
+        # 12-12 가볍게: 정리 줄은 두 뒤집기가 한 파일을 같이 쓴다(cl/<n>_<단계>). 줄마다 짧은 매크로 호출 cr$(m)/cf$(m), 그대로=a·b, 뒤집음=p·q
+        if gi == 1:
+            NCL[gm] = NCL[GMS[0]]; continue
         clines = []
         for (kind, k, s8, fq), rl in sorted(m['CL'].items(), key=lambda kv: (kv[0][1], kv[0][0], kv[0][2], kv[0][3])):
             for (x1_, z1_, x2_, z2_) in rl:
                 a1, a2 = x1_ - ax, x2_ - ax
-                if mm: a1, a2 = -a2, -a1
                 c1, c2 = z1_ - az, z2_ - az
                 wdt, dep = a2 - a1 + 1, c2 - c1 + 1
                 if kind in ('clr', 'clr1'):
-                    clines.append((f'execute if score #ym bt_pt matches {"1.." if kind == "clr" else "1"} run fill ^{a1} ^0 ^{c1} ^{a2} ^{ey2} ^{c2} minecraft:air replace #{NS}:yard_clear strict', wdt * dep * (ey2 + 1) // 60))
+                    clines.append((f'$function {NS}:cf$(m) {{a:{a1},b:{a2},p:{-a2},q:{-a1},c:{c1},e:{c2},y:{ey2},g:"{"1.." if kind == "clr" else "1"}"}}', wdt * dep * (ey2 + 1) // 60))
                 else:
-                    guard = 'matches 2..' if k <= YARD else 'matches 3'
+                    guard = '2..' if k <= YARD else '3'
                     rows = max(1, 1000 // wdt)
                     for r0 in range(0, dep, rows):
                         hh = min(rows, dep - r0)
-                        clines.append((f'execute if score #ym bt_pt {guard} positioned ^{a1} ^ ^{c1 + r0} run function {NS}:rr {{w:{wdt},h:{hh},d:{k},s:{s8},t:{(s8 + 1) % 8},f:{fq},fa:{8 - fq}}}', wdt * hh * 32))
+                        clines.append((f'$function {NS}:cr$(m) {{a:{a1},p:{-a2},c:{c1 + r0},w:{wdt},h:{hh},d:{k},s:{s8},t:{(s8 + 1) % 8},f:{fq},e:{8 - fq},g:"{guard}"}}', wdt * hh * 32))
         clsteps = []; cur2 = []; bud = 0
         for line, vol in clines:
             cur2.append(line); bud += vol
@@ -1246,7 +1263,7 @@ for mi, m in enumerate(MAN):
         if cur2: clsteps.append(cur2)
         NCL[gm] = len(clsteps)
         for ci_, cl in enumerate(clsteps):
-            w(f'cl/{n}_{gm}_{ci_}.mcfunction', cl + ([f'$data modify storage {ST} mat set value "$(T)"'] if not any(l.startswith('$') for l in cl) else []))
+            w(f'cl/{n}_{ci_}.mcfunction', cl)   # m만 받음(재질 T는 부르는 쪽이 sel.T에서 옮김 → 해석 결과가 파일당 2벌까지만)
     for r in range(4):
         R = (r + rb) % 4
         # 보관 범위: 두 뒤집기 상자의 합 ±12 (되돌리기·지키기 공통)
@@ -1275,9 +1292,10 @@ for mi, m in enumerate(MAN):
         for qx in pxs:
             for qz in pzs:
                 wl.append(f'execute at {BUSYA} unless loaded ~{qx} ~ ~{qz} run return 0')
-                wl.append(f'$execute at {BUSYA} in {UD} unless loaded ~{qx} ~ ~{qz} run return 0')
-        w(f'wl/{n}_r{r}.mcfunction', [f'execute unless entity {BUSYA} run return 0'] + wl + ['return 1'])   # 표지가 아직 안 보이면(불러오는 중) 기다림
-        w(f'wlt/{n}_r{r}.mcfunction', [f'execute unless entity {BUSYA} run return 0'] + [f'execute at {BUSYA} in {NS}:utmp unless loaded ~{qx} ~ ~{qz} run return 0' for qx in pxs for qz in pzs] + ['return 1'])
+        # 12-12: 보관 칸($(slot))마다 파일 전체가 다시 해석돼 쌓이지 않게, 보관 차원 검사는 wlu(고정 인자)로 빼고 차원만 wlud가 넘긴다
+        w(f'wl/{n}_r{r}.mcfunction', DF([f'execute unless entity {BUSYA} run return 0'] + wl + ['return 1'], 'v'))
+        w(f'wlu/{n}_r{r}.mcfunction', DF([f'execute positioned as {BUSYA} unless loaded ~{qx} ~ ~{qz} run return 0' for qx in pxs for qz in pzs] + ['return 1'], 'v'))   # 표지가 아직 안 보이면(불러오는 중) 기다림
+        w(f'wlt/{n}_r{r}.mcfunction', DF([f'execute unless entity {BUSYA} run return 0'] + [f'execute at {BUSYA} in {NS}:utmp unless loaded ~{qx} ~ ~{qz} run return 0' for qx in pxs for qz in pzs] + ['return 1'], 'v'))
         w(f'finm/{n}_r{r}.mcfunction', [f'$execute at {BUSYA} in {UD} run forceload remove ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl])
         for gi, gm in enumerate(GMS):
             mm = gi == 1
@@ -1321,14 +1339,16 @@ for mi, m in enumerate(MAN):
                   [f'$execute at {BUSYA} in {UD} run forceload add ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl] + \
                   ['tellraw @a ' + J({'text': f"설치 시작: {m['label']} (단계 {NT}개, 잠시 멈출 수 있음)", 'color': 'gold'}),
                    f'schedule function {NS}:qw/{n}_r{r}_{gm} 20t replace']
-            w(f'qw/{n}_r{r}_{gm}.mcfunction', [f'execute store result score #ok bt_pt run function {NS}:wl/{n}_r{r} with storage {ST} sel',
+            w(f'qw/{n}_r{r}_{gm}.mcfunction', [f'execute store result score #ok bt_pt run function {NS}:wl/{n}_r{r} {{v:0}}',
+            f'data modify storage {ST} sel.wf set value "{n}_r{r}"',
+            f'execute if score #ok bt_pt matches 1 store result score #ok bt_pt run function {NS}:wlud with storage {ST} sel',
                                                'execute if score #ok bt_pt matches 0 run title @a actionbar ' + J({'text': '설치 준비: 그 자리 땅을 불러오는 중…', 'color': 'gray'}),
                                                f'execute if score #ok bt_pt matches 0 run return run schedule function {NS}:qw/{n}_r{r}_{gm} 10t replace',
-                                               f'schedule function {NS}:q/{n}_r{r}_{gm}_0 1t replace'])
+                                               f'data modify storage {ST} qs set value {{f:"{n}_r{r}_{gm}",k:0}}', f'schedule function {NS}:qrun 1t replace'])
             w(f'ins/{n}_r{r}_{gm}.mcfunction', ins)
             KD = int(max(W, L, H) + EXT + 8)            # 설치 때 떨어진 꽃 등 새 아이템 지우기 범위
             for k_, (kind, si) in enumerate(allsteps):
-                nxt = f'schedule function {NS}:q/{n}_r{r}_{gm}_{k_ + 1} 3t replace' if k_ + 1 < NT else f'schedule function {NS}:fin/{n}_r{r}_{gm} 5t replace'
+                nxt = [f'data modify storage {ST} qs set value {{f:"{n}_r{r}_{gm}",k:{k_ + 1}}}', f'schedule function {NS}:qrun 3t replace'] if k_ + 1 < NT else [f'schedule function {NS}:fin/{n}_r{r}_{gm} 5t replace']
                 pct = int(round(100 * (k_ + 1) / NT))
                 if kind == 'sv':
                     body = [f'function {NS}:svm/{n}_r{r}_{si} with storage {ST} sel', 'title @a actionbar ' + J({'text': f"설치 중 {pct}% (설치 전 자리 보관)", 'color': 'gray'})]
@@ -1339,12 +1359,12 @@ for mi, m in enumerate(MAN):
                             'scoreboard players operation #Yhi bt_pt = #G bt_pt', f'scoreboard players add #Yhi bt_pt {ey2}',
                             'scoreboard players remove #G bt_pt 1'] + \
                            ([f'execute store result score #ay bt_pt run data get entity {BUSYA} Pos[1]',          # 11-4: 첫 정리 단계 전에 방향 8곳 비탈 폭
-                             f'execute at {BUSYA} positioned ~0.5 ~ ~0.5 rotated {90 * R} 0 run function {NS}:wsm/{n}_{gm}'] if si == 0 else []) + \
-                           [f'execute at {BUSYA} positioned ~0.5 ~ ~0.5 rotated {90 * R} 0 run function {NS}:cl/{n}_{gm}_{si} with storage {ST} sel', f'execute as {BUSYA} run function {NS}:prot',
+                             f'execute at {BUSYA} positioned ~0.5 ~ ~0.5 rotated {90 * R} 0 run function {NS}:wsm/{n}_{gm} {{v:0}}'] if si == 0 else []) + \
+                           [f'execute at {BUSYA} positioned ~0.5 ~ ~0.5 rotated {90 * R} 0 run function {NS}:cl/{n}_{si} {{m:{gi}}}', f'data modify storage {ST} mat set from storage {ST} sel.T', f'execute as {BUSYA} run function {NS}:prot',
                             'title @a actionbar ' + J({'text': f"설치 중 {pct}% (둘레 정리)", 'color': 'gold'})]
                 else:
                     body = steps[si] + [f'execute at {BUSYA} run kill @e[type=minecraft:item,distance=..{KD},nbt={{Age:0s}}]', 'title @a actionbar ' + J({'text': f"설치 중 {pct}%", 'color': 'gold'})]
-                w(f'q/{n}_r{r}_{gm}_{k_}.mcfunction', body + [nxt])
+                w(f'q/{n}_r{r}_{gm}_{k_}.mcfunction', DF(body + nxt, 'v'))
             # 끝: 기록, 강제 로드 풀기, 같은 건물 선택 유지(표지는 다시 보통 표시로)
             w(f'fin/{n}_r{r}_{gm}.mcfunction', [f'execute as {BUSYA} run function {NS}:rec'] + [f'execute at {BUSYA} run forceload remove ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl] +
               [f'function {NS}:finm/{n}_r{r} with storage {ST} sel', f'tag @e[type=minecraft:marker,tag=bt_busy] remove bt_busy', f'function {NS}:after',
@@ -1356,10 +1376,12 @@ for mi, m in enumerate(MAN):
           [f'execute at {UNDA} in {NS}:utmp run forceload add ~{a} ~{b} ~{c} ~{d}' for a, b, c, d in fl] +
           [f'function {NS}:grup', 'tellraw @a ' + J([{'text': '되돌리기 시작: ', 'color': 'light_purple'}, {'nbt': 'ucur.label', 'storage': ST, 'color': 'yellow'}]),
            f'schedule function {NS}:uw/{n}_r{r} 20t replace'])
-        w(f'uw/{n}_r{r}.mcfunction', [f'execute store result score #ok bt_pt run function {NS}:wl/{n}_r{r} with storage {ST} ucur',
+        w(f'uw/{n}_r{r}.mcfunction', [f'execute store result score #ok bt_pt run function {NS}:wl/{n}_r{r} {{v:0}}',
+            f'data modify storage {ST} ucur.wf set value "{n}_r{r}"',
+            f'execute if score #ok bt_pt matches 1 store result score #ok bt_pt run function {NS}:wlud with storage {ST} ucur',
                                       'execute if score #ok bt_pt matches 0 run title @a actionbar ' + J({'text': '되돌리기 준비: 그 자리 땅을 불러오는 중…', 'color': 'gray'}),
                                       f'execute if score #ok bt_pt matches 0 run return run schedule function {NS}:uw/{n}_r{r} 10t replace',
-                                      f'execute store result score #ok bt_pt run function {NS}:wlt/{n}_r{r}',
+                                      f'execute store result score #ok bt_pt run function {NS}:wlt/{n}_r{r} {{v:0}}',
                                       f'execute if score #ok bt_pt matches 0 run return run schedule function {NS}:uw/{n}_r{r} 10t replace',
                                       f'function {NS}:uprep', f'schedule function {NS}:uq/{n}_r{r}_0 1t replace'])
         for k_, bs in enumerate(usteps):

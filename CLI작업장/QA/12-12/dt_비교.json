@@ -1,0 +1,496 @@
+{
+ "옛↔새 S0": {
+  "다른칸": 0,
+  "블록엔티티차이": 0,
+  "예": [],
+  "종류": []
+ },
+ "옛↔새 S1": {
+  "다른칸": 0,
+  "블록엔티티차이": 0,
+  "예": [],
+  "종류": []
+ },
+ "옛↔새 S2": {
+  "다른칸": 0,
+  "블록엔티티차이": 0,
+  "예": [],
+  "종류": []
+ },
+ "옛↔새 S3": {
+  "다른칸": 0,
+  "블록엔티티차이": 0,
+  "예": [],
+  "종류": []
+ },
+ "옛↔새 S4": {
+  "다른칸": 0,
+  "블록엔티티차이": 0,
+  "예": [],
+  "종류": []
+ },
+ "옛↔새 S5": {
+  "다른칸": 0,
+  "블록엔티티차이": 0,
+  "예": [],
+  "종류": []
+ },
+ "옛↔새 U": {
+  "다른칸": 0,
+  "블록엔티티차이": 0,
+  "예": [],
+  "종류": []
+ },
+ "old S0→S1": {
+  "바뀐칸": 1445,
+  "블록엔티티": 10,
+  "종류": [
+   [
+    [
+     "air",
+     "grass_block[snowy=false]"
+    ],
+    234
+   ],
+   [
+    [
+     "air",
+     "hay_block[axis=y]"
+    ],
+    127
+   ],
+   [
+    [
+     "grass_block[snowy=false]",
+     "packed_mud"
+    ],
+    124
+   ],
+   [
+    [
+     "air",
+     "packed_mud"
+    ],
+    104
+   ],
+   [
+    [
+     "air",
+     "terracotta"
+    ],
+    97
+   ]
+  ]
+ },
+ "old S1→S2": {
+  "바뀐칸": 1595,
+  "블록엔티티": 10,
+  "종류": [
+   [
+    [
+     "grass_block[snowy=false]",
+     "packed_mud"
+    ],
+    180
+   ],
+   [
+    [
+     "air",
+     "red_terracotta"
+    ],
+    173
+   ],
+   [
+    [
+     "grass_block[snowy=false]",
+     "air"
+    ],
+    141
+   ],
+   [
+    [
+     "air",
+     "grass_block[snowy=false]"
+    ],
+    141
+   ],
+   [
+    [
+     "air",
+     "hay_block[axis=y]"
+    ],
+    127
+   ]
+  ]
+ },
+ "old S2→S3": {
+  "바뀐칸": 14373,
+  "블록엔티티": 2,
+  "종류": [
+   [
+    [
+     "air",
+     "spruce_planks"
+    ],
+    2071
+   ],
+   [
+    [
+     "air",
+     "white_terracotta"
+    ],
+    1168
+   ],
+   [
+    [
+     "dirt",
+     "cobblestone"
+    ],
+    1018
+   ],
+   [
+    [
+     "grass_block[snowy=false]",
+     "cobblestone"
+    ],
+    722
+   ],
+   [
+    [
+     "air",
+     "dark_oak_planks"
+    ],
+    702
+   ]
+  ]
+ },
+ "old S3→S4": {
+  "바뀐칸": 1928,
+  "블록엔티티": 3,
+  "종류": [
+   [
+    [
+     "grass_block[snowy=false]",
+     "sand"
+    ],
+    290
+   ],
+   [
+    [
+     "air",
+     "mangrove_planks"
+    ],
+    253
+   ],
+   [
+    [
+     "air",
+     "mangrove_log[axis=z]"
+    ],
+    207
+   ],
+   [
+    [
+     "air",
+     "mangrove_log[axis=x]"
+    ],
+    200
+   ],
+   [
+    [
+     "air",
+     "grass_block[snowy=false]"
+    ],
+    145
+   ]
+  ]
+ },
+ "old S4→S5": {
+  "바뀐칸": 417,
+  "블록엔티티": 3,
+  "종류": [
+   [
+    [
+     "air",
+     "hay_block[axis=y]"
+    ],
+    110
+   ],
+   [
+    [
+     "grass_block[snowy=false]",
+     "air"
+    ],
+    78
+   ],
+   [
+    [
+     "air",
+     "mud_bricks"
+    ],
+    58
+   ],
+   [
+    [
+     "grass_block[snowy=false]",
+     "packed_mud"
+    ],
+    50
+   ],
+   [
+    [
+     "dirt",
+     "packed_mud"
+    ],
+    33
+   ]
+  ]
+ },
+ "old 되돌린 뒤 ↔ 설치 전": {
+  "다른칸": 0,
+  "블록엔티티차이": 0,
+  "예": [],
+  "종류": []
+ },
+ "new S0→S1": {
+  "바뀐칸": 1445,
+  "블록엔티티": 10,
+  "종류": [
+   [
+    [
+     "air",
+     "grass_block[snowy=false]"
+    ],
+    234
+   ],
+   [
+    [
+     "air",
+     "hay_block[axis=y]"
+    ],
+    127
+   ],
+   [
+    [
+     "grass_block[snowy=false]",
+     "packed_mud"
+    ],
+    124
+   ],
+   [
+    [
+     "air",
+     "packed_mud"
+    ],
+    104
+   ],
+   [
+    [
+     "air",
+     "terracotta"
+    ],
+    97
+   ]
+  ]
+ },
+ "new S1→S2": {
+  "바뀐칸": 1595,
+  "블록엔티티": 10,
+  "종류": [
+   [
+    [
+     "grass_block[snowy=false]",
+     "packed_mud"
+    ],
+    180
+   ],
+   [
+    [
+     "air",
+     "red_terracotta"
+    ],
+    173
+   ],
+   [
+    [
+     "grass_block[snowy=false]",
+     "air"
+    ],
+    141
+   ],
+   [
+    [
+     "air",
+     "grass_block[snowy=false]"
+    ],
+    141
+   ],
+   [
+    [
+     "air",
+     "hay_block[axis=y]"
+    ],
+    127
+   ]
+  ]
+ },
+ "new S2→S3": {
+  "바뀐칸": 14373,
+  "블록엔티티": 2,
+  "종류": [
+   [
+    [
+     "air",
+     "spruce_planks"
+    ],
+    2071
+   ],
+   [
+    [
+     "air",
+     "white_terracotta"
+    ],
+    1168
+   ],
+   [
+    [
+     "dirt",
+     "cobblestone"
+    ],
+    1018
+   ],
+   [
+    [
+     "grass_block[snowy=false]",
+     "cobblestone"
+    ],
+    722
+   ],
+   [
+    [
+     "air",
+     "dark_oak_planks"
+    ],
+    702
+   ]
+  ]
+ },
+ "new S3→S4": {
+  "바뀐칸": 1928,
+  "블록엔티티": 3,
+  "종류": [
+   [
+    [
+     "grass_block[snowy=false]",
+     "sand"
+    ],
+    290
+   ],
+   [
+    [
+     "air",
+     "mangrove_planks"
+    ],
+    253
+   ],
+   [
+    [
+     "air",
+     "mangrove_log[axis=z]"
+    ],
+    207
+   ],
+   [
+    [
+     "air",
+     "mangrove_log[axis=x]"
+    ],
+    200
+   ],
+   [
+    [
+     "air",
+     "grass_block[snowy=false]"
+    ],
+    145
+   ]
+  ]
+ },
+ "new S4→S5": {
+  "바뀐칸": 417,
+  "블록엔티티": 3,
+  "종류": [
+   [
+    [
+     "air",
+     "hay_block[axis=y]"
+    ],
+    110
+   ],
+   [
+    [
+     "grass_block[snowy=false]",
+     "air"
+    ],
+    78
+   ],
+   [
+    [
+     "air",
+     "mud_bricks"
+    ],
+    58
+   ],
+   [
+    [
+     "grass_block[snowy=false]",
+     "packed_mud"
+    ],
+    50
+   ],
+   [
+    [
+     "dirt",
+     "packed_mud"
+    ],
+    33
+   ]
+  ]
+ },
+ "new 되돌린 뒤 ↔ 설치 전": {
+  "다른칸": 0,
+  "블록엔티티차이": 0,
+  "예": [],
+  "종류": []
+ },
+ "기록 S1": {
+  "옛": 33,
+  "새": 33,
+  "같음": true
+ },
+ "기록 S2": {
+  "옛": 34,
+  "새": 34,
+  "같음": true
+ },
+ "기록 S3": {
+  "옛": 35,
+  "새": 35,
+  "같음": true
+ },
+ "기록 S4": {
+  "옛": 36,
+  "새": 36,
+  "같음": true
+ },
+ "기록 S5": {
+  "옛": 37,
+  "새": 37,
+  "같음": true
+ },
+ "기록 U": {
+  "옛": 32,
+  "새": 32,
+  "같음": true
+ }
+}
