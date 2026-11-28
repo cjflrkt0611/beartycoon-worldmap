@@ -116,7 +116,7 @@ for gi, (g, ds) in enumerate(GROUPS):
 dropped += [k for k, t in big_keys if k in EXCL]
 big_keys = [(k, t) for k, t in big_keys if k not in EXCL]
 # 12-7(11/28): 30차 배치 기록에 없는 새 건물을 같은 묶음 끝에 넣는다
-ADD = [('aka_h5_beacon', 'aka_h4')]   # (새 건물, 같은 묶음에 든 기존 건물 머리)
+ADD = [('aka_h5_beacon', 'aka_h4'), ('vol_v11_stack', 'vol_v10')]   # (새 건물, 같은 묶음에 든 기존 건물 머리)
 for key, sib in ADD:
     for g, ds in GROUPS:
         if any(d[0].startswith(sib) for d in ds) and not any(d[0] == key for d in ds):

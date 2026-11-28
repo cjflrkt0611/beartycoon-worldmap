@@ -1,0 +1,2 @@
+# 34차를 만들어 33차가 직전 판 → 32차는 휴지통(직전 판만 남기기 규칙)
+%APPDATA%\.minecraft\saves\BearTycoon_건축물확인용_통합32차

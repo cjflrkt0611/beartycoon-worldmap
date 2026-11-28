@@ -1,0 +1,5562 @@
+{
+ "마을요약": {
+  "경유 구조물": {
+   "건물": 25,
+   "좋음": 22,
+   "보통": 3,
+   "문제": 0,
+   "층고만보통": 3,
+   "대표후보": [
+    "bt_watchtower_b(높이 3.18배·폭 0.88배)",
+    "bt_watchtower_a(높이 2.82배·폭 0.88배)",
+    "bt_brokenbridge_b(높이 0.73배·폭 2.12배)",
+    "bt_way2_w13_stone_circle(높이 1.27배·폭 2.06배)",
+    "bt_shrine_b(높이 1.82배·폭 1.25배)",
+    "bt_way2_w7_statue(높이 1.73배·폭 0.88배)"
+   ],
+   "가장높은": {
+    "키": "bt_watchtower_b",
+    "높이": 35,
+    "둘째높이": 31,
+    "배": 1.13
+   },
+   "반복쌍": [
+    "bt_way2_w3_pavilion ↔ bt_way2_w14_hut(바닥 겹침 0.98, 높이 맞음 0.91) 같음",
+    "bt_way2_w5_stone_bridge ↔ bt_way2_w6_plank_bridge(바닥 겹침 0.94, 높이 맞음 0.81) 같음",
+    "bt_way2_w3_pavilion ↔ bt_way2_w15_waterwheel(바닥 겹침 0.77, 높이 맞음 0.73) 비슷"
+   ],
+   "B1검사": true
+  },
+  "로비 시가지 배치": {
+   "건물": 3,
+   "좋음": 0,
+   "보통": 2,
+   "문제": 1,
+   "층고만보통": 0,
+   "대표후보": [],
+   "가장높은": {
+    "키": "bt_lob10_town",
+    "높이": 47,
+    "둘째높이": 47,
+    "배": 1.0
+   },
+   "반복쌍": [],
+   "B1검사": false
+  },
+  "로비 진입로": {
+   "건물": 4,
+   "좋음": 1,
+   "보통": 3,
+   "문제": 0,
+   "층고만보통": 1,
+   "대표후보": [],
+   "가장높은": {
+    "키": "bt_lob7_entry_tower4",
+    "높이": 80,
+    "둘째높이": 75,
+    "배": 1.07
+   },
+   "반복쌍": [],
+   "B1검사": true
+  },
+  "로비10 시가지": {
+   "건물": 28,
+   "좋음": 16,
+   "보통": 12,
+   "문제": 0,
+   "층고만보통": 0,
+   "대표후보": [
+    "bt_lob10_s14_keep(높이 1.92배·폭 0.84배)",
+    "bt_lob10_s10_market_u(높이 0.73배·폭 1.9배)",
+    "bt_lob10_s3_trade_u(높이 0.9배·폭 1.71배)"
+   ],
+   "가장높은": {
+    "키": "bt_lob10_s14_keep",
+    "높이": 47,
+    "둘째높이": 40,
+    "배": 1.18
+   },
+   "반복쌍": [],
+   "B1검사": true
+  },
+  "멜레멜레(고상 마을)": {
+   "건물": 6,
+   "좋음": 1,
+   "보통": 5,
+   "문제": 0,
+   "층고만보통": 1,
+   "대표후보": [
+    "bt_mel_h5_lookout(높이 1.82배·폭 1.12배)"
+   ],
+   "가장높은": {
+    "키": "bt_mel_h5_lookout",
+    "높이": 20,
+    "둘째높이": 13,
+    "배": 1.54
+   },
+   "반복쌍": [
+    "bt_mel_h1_small ↔ bt_mel_h4_loft(바닥 겹침 0.88, 높이 맞음 0.72) 비슷"
+   ],
+   "B1검사": true
+  },
+  "바람 마을": {
+   "건물": 20,
+   "좋음": 2,
+   "보통": 18,
+   "문제": 0,
+   "층고만보통": 1,
+   "대표후보": [
+    "bt_wind3_w7_pagoda(높이 2.51배·폭 0.9배)",
+    "bt_wind3_w6_alchemy(높이 2.0배·폭 1.43배)"
+   ],
+   "가장높은": {
+    "키": "bt_wind3_w7_pagoda",
+    "높이": 49,
+    "둘째높이": 39,
+    "배": 1.26
+   },
+   "반복쌍": [
+    "bt_wind3_w4_kitchen ↔ bt_wind3_w5_smithy(바닥 겹침 0.89, 높이 맞음 0.76) 비슷"
+   ],
+   "B1검사": true
+  },
+  "바람 수도원(큰 배치)": {
+   "건물": 3,
+   "좋음": 1,
+   "보통": 1,
+   "문제": 1,
+   "층고만보통": 0,
+   "대표후보": [],
+   "가장높은": {
+    "키": "bt_wind_monastery",
+    "높이": 75,
+    "둘째높이": 75,
+    "배": 1.0
+   },
+   "반복쌍": [],
+   "B1검사": false
+  },
+  "사막 도적 은신처": {
+   "건물": 1,
+   "좋음": 0,
+   "보통": 1,
+   "문제": 0,
+   "층고만보통": 0,
+   "대표후보": [],
+   "가장높은": {
+    "키": "bt_des3_c_hideout",
+    "높이": 44,
+    "둘째높이": null,
+    "배": null
+   },
+   "반복쌍": [],
+   "B1검사": false
+  },
+  "사막 마을": {
+   "건물": 15,
+   "좋음": 10,
+   "보통": 5,
+   "문제": 0,
+   "층고만보통": 2,
+   "대표후보": [],
+   "가장높은": {
+    "키": "bt_des3_d6_alchemy",
+    "높이": 22,
+    "둘째높이": 21,
+    "배": 1.05
+   },
+   "반복쌍": [],
+   "B1검사": true
+  },
+  "사막 오아시스": {
+   "건물": 1,
+   "좋음": 1,
+   "보통": 0,
+   "문제": 0,
+   "층고만보통": 0,
+   "대표후보": [],
+   "가장높은": {
+    "키": "bt_des_oasis_lake",
+    "높이": 13,
+    "둘째높이": null,
+    "배": null
+   },
+   "반복쌍": [],
+   "B1검사": false
+  },
+  "사막 캠프": {
+   "건물": 5,
+   "좋음": 4,
+   "보통": 1,
+   "문제": 0,
+   "층고만보통": 0,
+   "대표후보": [
+    "bt_des_c4_lookout(높이 2.62배·폭 0.41배)"
+   ],
+   "가장높은": {
+    "키": "bt_des_c4_lookout",
+    "높이": 21,
+    "둘째높이": 12,
+    "배": 1.75
+   },
+   "반복쌍": [],
+   "B1검사": true
+  },
+  "사막 피라미드": {
+   "건물": 2,
+   "좋음": 0,
+   "보통": 2,
+   "문제": 0,
+   "층고만보통": 0,
+   "대표후보": [],
+   "가장높은": {
+    "키": "bt_des4_pyr_great",
+    "높이": 133,
+    "둘째높이": 82,
+    "배": 1.62
+   },
+   "반복쌍": [],
+   "B1검사": false
+  },
+  "스팀펑크 마을": {
+   "건물": 21,
+   "좋음": 2,
+   "보통": 19,
+   "문제": 0,
+   "층고만보통": 4,
+   "대표후보": [
+    "bt_sp_p11_base(높이 3.22배·폭 3.57배)",
+    "bt_sp3_p6_mooring(높이 1.85배·폭 0.6배)",
+    "bt_sp3_p1_powerplant(높이 1.81배·폭 1.53배)",
+    "bt_sp3_p5_lighthouse(높이 1.78배·폭 0.9배)",
+    "bt_sp3_p2_trade(높이 1.0배·폭 1.77배)",
+    "bt_sp3_p7_clock(높이 1.74배·폭 0.57배)",
+    "bt_sp3_p12_smithy(높이 1.0배·폭 1.73배)"
+   ],
+   "가장높은": {
+    "키": "bt_sp_p11_base",
+    "높이": 87,
+    "둘째높이": 50,
+    "배": 1.74
+   },
+   "반복쌍": [
+    "bt_sp3_p15_warehouse ↔ bt_sp3_p4_shop_tea(바닥 겹침 0.88, 높이 맞음 0.99) 같음"
+   ],
+   "B1검사": true
+  },
+  "아즈텍 마을(10-1)": {
+   "건물": 23,
+   "좋음": 18,
+   "보통": 5,
+   "문제": 0,
+   "층고만보통": 3,
+   "대표후보": [
+    "bt_az_twin_temple(높이 4.3배·폭 3.95배)",
+    "bt_az_wind_temple(높이 3.0배·폭 1.43배)",
+    "bt_az_warrior_tower(높이 2.2배·폭 0.76배)",
+    "bt_az_ballcourt(높이 0.8배·폭 2.14배)",
+    "bt_az_aqueduct(높이 0.8배·폭 1.95배)",
+    "bt_az_causeway(높이 0.6배·폭 1.9배)",
+    "bt_az_market(높이 0.9배·폭 1.86배)"
+   ],
+   "가장높은": {
+    "키": "bt_az_twin_temple",
+    "높이": 43,
+    "둘째높이": 30,
+    "배": 1.43
+   },
+   "반복쌍": [
+    "bt_az_alchemy ↔ bt_az_house_m(바닥 겹침 0.97, 높이 맞음 1.0) 같음",
+    "bt_az_shop_obsidian ↔ bt_az_alchemy(바닥 겹침 0.96, 높이 맞음 0.96) 같음",
+    "bt_az_shop_obsidian ↔ bt_az_house_m(바닥 겹침 0.95, 높이 맞음 0.89) 같음",
+    "bt_az_shop_cacao ↔ bt_az_shop_obsidian(바닥 겹침 0.77, 높이 맞음 0.99) 비슷",
+    "bt_az_shop_cacao ↔ bt_az_alchemy(바닥 겹침 0.75, 높이 맞음 0.95) 비슷"
+   ],
+   "B1검사": true
+  },
+  "아칼라(바다 마을)": {
+   "건물": 4,
+   "좋음": 4,
+   "보통": 0,
+   "문제": 0,
+   "층고만보통": 0,
+   "대표후보": [],
+   "가장높은": {
+    "키": "bt_aka_h2_netshed",
+    "높이": 12,
+    "둘째높이": 12,
+    "배": 1.0
+   },
+   "반복쌍": [],
+   "B1검사": true
+  },
+  "엘프 마을": {
+   "건물": 10,
+   "좋음": 7,
+   "보통": 3,
+   "문제": 0,
+   "층고만보통": 2,
+   "대표후보": [
+    "bt_elf_e10_lookout(높이 2.5배·폭 0.9배)",
+    "bt_elf_e4_treehouse(높이 2.0배·폭 0.9배)",
+    "bt_elf_e5_twin_treehouse(높이 1.8배·폭 1.87배)"
+   ],
+   "가장높은": {
+    "키": "bt_elf_e10_lookout",
+    "높이": 25,
+    "둘째높이": 20,
+    "배": 1.25
+   },
+   "반복쌍": [
+    "bt_elf_e1_stump ↔ bt_elf_e9_creek_stump(바닥 겹침 0.76, 높이 맞음 0.97) 비슷"
+   ],
+   "B1검사": true
+  },
+  "역할 오브제": {
+   "건물": 10,
+   "좋음": 9,
+   "보통": 1,
+   "문제": 0,
+   "층고만보통": 0,
+   "대표후보": [
+    "bt_emblem_trade(높이 1.6배·폭 2.2배)"
+   ],
+   "가장높은": {
+    "키": "bt_emblem_trade",
+    "높이": 24,
+    "둘째높이": 22,
+    "배": 1.09
+   },
+   "반복쌍": [],
+   "B1검사": false
+  },
+  "영웅 석상": {
+   "건물": 4,
+   "좋음": 4,
+   "보통": 0,
+   "문제": 0,
+   "층고만보통": 0,
+   "대표후보": [],
+   "가장높은": {
+    "키": "bt_hero_statue_e",
+    "높이": 48,
+    "둘째높이": 48,
+    "배": 1.0
+   },
+   "반복쌍": [],
+   "B1검사": false
+  },
+  "옛왕국 경유 2배(10-2)": {
+   "건물": 15,
+   "좋음": 13,
+   "보통": 2,
+   "문제": 0,
+   "층고만보통": 2,
+   "대표후보": [
+    "bt_kd_way_way2_w13_stone_circle(높이 1.27배·폭 2.27배)",
+    "bt_kd_way_way2_w7_statue(높이 1.73배·폭 1.18배)"
+   ],
+   "가장높은": {
+    "키": "bt_kd_way_way2_w7_statue",
+    "높이": 19,
+    "둘째높이": 18,
+    "배": 1.06
+   },
+   "반복쌍": [],
+   "B1검사": true
+  },
+  "옛왕국 흔적(10-2)": {
+   "건물": 4,
+   "좋음": 4,
+   "보통": 0,
+   "문제": 0,
+   "층고만보통": 0,
+   "대표후보": [],
+   "가장높은": {
+    "키": "bt_kd_arch",
+    "높이": 21,
+    "둘째높이": 17,
+    "배": 1.24
+   },
+   "반복쌍": [],
+   "B1검사": true
+  },
+  "외부·기타": {
+   "건물": 1,
+   "좋음": 0,
+   "보통": 0,
+   "문제": 1,
+   "층고만보통": 0,
+   "대표후보": [],
+   "가장높은": {
+    "키": "ultimate-cottagecore-greenhouse-survival-base",
+    "높이": 48,
+    "둘째높이": null,
+    "배": null
+   },
+   "반복쌍": [],
+   "B1검사": false
+  },
+  "큰 폐허": {
+   "건물": 2,
+   "좋음": 2,
+   "보통": 0,
+   "문제": 0,
+   "층고만보통": 0,
+   "대표후보": [],
+   "가장높은": {
+    "키": "bt_ruin5_hyrule",
+    "높이": 103,
+    "둘째높이": 92,
+    "배": 1.12
+   },
+   "반복쌍": [],
+   "B1검사": false
+  },
+  "화산 마을": {
+   "건물": 10,
+   "좋음": 4,
+   "보통": 6,
+   "문제": 0,
+   "층고만보통": 4,
+   "대표후보": [],
+   "가장높은": {
+    "키": "bt_vol_v4_temple",
+    "높이": 27,
+    "둘째높이": 24,
+    "배": 1.12
+   },
+   "반복쌍": [],
+   "B1검사": true
+  },
+  "화산 폐허": {
+   "건물": 10,
+   "좋음": 7,
+   "보통": 3,
+   "문제": 0,
+   "층고만보통": 2,
+   "대표후보": [],
+   "가장높은": {
+    "키": "bt_vol_s2_house_buried",
+    "높이": 19,
+    "둘째높이": 16,
+    "배": 1.19
+   },
+   "반복쌍": [],
+   "B1검사": true
+  }
+ },
+ "건물": {
+  "bt_brokenbridge_a": {
+   "키": "bt_brokenbridge_a",
+   "묶음": "경유 구조물",
+   "이름": "무너진 다리 1",
+   "크기": [
+    12,
+    30,
+    14
+   ],
+   "블록": 1394,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_brokenbridge_a.schem"
+  },
+  "bt_brokenbridge_b": {
+   "키": "bt_brokenbridge_b",
+   "묶음": "경유 구조물",
+   "이름": "무너진 다리 2",
+   "크기": [
+    12,
+    34,
+    14
+   ],
+   "블록": 1453,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_brokenbridge_b.schem"
+  },
+  "bt_shrine_a": {
+   "키": "bt_shrine_a",
+   "묶음": "경유 구조물",
+   "이름": "도로 사당 1",
+   "크기": [
+    24,
+    28,
+    22
+   ],
+   "블록": 2016,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 12칸, 예 바닥 [-3, 0, -14])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_shrine_a.schem"
+  },
+  "bt_shrine_b": {
+   "키": "bt_shrine_b",
+   "묶음": "경유 구조물",
+   "이름": "도로 사당 2",
+   "크기": [
+    28,
+    32,
+    24
+   ],
+   "블록": 2605,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_shrine_b.schem"
+  },
+  "bt_sluice_a": {
+   "키": "bt_sluice_a",
+   "묶음": "경유 구조물",
+   "이름": "수로 폐허 1",
+   "크기": [
+    26,
+    24,
+    20
+   ],
+   "블록": 1774,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sluice_a.schem"
+  },
+  "bt_sluice_b": {
+   "키": "bt_sluice_b",
+   "묶음": "경유 구조물",
+   "이름": "수로 폐허 2",
+   "크기": [
+    32,
+    22,
+    20
+   ],
+   "블록": 2028,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sluice_b.schem"
+  },
+  "bt_watchtower_a": {
+   "키": "bt_watchtower_a",
+   "묶음": "경유 구조물",
+   "이름": "전망 망루 1",
+   "크기": [
+    24,
+    14,
+    36
+   ],
+   "블록": 2290,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_watchtower_a.schem"
+  },
+  "bt_watchtower_b": {
+   "키": "bt_watchtower_b",
+   "묶음": "경유 구조물",
+   "이름": "전망 망루 2",
+   "크기": [
+    18,
+    16,
+    40
+   ],
+   "블록": 2492,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_watchtower_b.schem"
+  },
+  "bt_way2_w10_coach_stop": {
+   "키": "bt_way2_w10_coach_stop",
+   "묶음": "경유 구조물",
+   "이름": "마차 정류장",
+   "크기": [
+    15,
+    9,
+    7
+   ],
+   "블록": 350,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w10_coach_stop.schem"
+  },
+  "bt_way2_w11_pilgrim_altar": {
+   "키": "bt_way2_w11_pilgrim_altar",
+   "묶음": "경유 구조물",
+   "이름": "순례자 제단",
+   "크기": [
+    18,
+    14,
+    18
+   ],
+   "블록": 1533,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w11_pilgrim_altar.schem"
+  },
+  "bt_way2_w12_checkpoint": {
+   "키": "bt_way2_w12_checkpoint",
+   "묶음": "경유 구조물",
+   "이름": "검문 초소",
+   "크기": [
+    19,
+    9,
+    9
+   ],
+   "블록": 453,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w12_checkpoint.schem"
+  },
+  "bt_way2_w13_stone_circle": {
+   "키": "bt_way2_w13_stone_circle",
+   "묶음": "경유 구조물",
+   "이름": "거석 고리",
+   "크기": [
+    38,
+    38,
+    18
+   ],
+   "블록": 6213,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w13_stone_circle.schem"
+  },
+  "bt_way2_w14_hut": {
+   "키": "bt_way2_w14_hut",
+   "묶음": "경유 구조물",
+   "이름": "여행자 오두막",
+   "크기": [
+    13,
+    11,
+    14
+   ],
+   "블록": 572,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 8칸, 예 바닥 [0, 0, -6])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w14_hut.schem"
+  },
+  "bt_way2_w15_waterwheel": {
+   "키": "bt_way2_w15_waterwheel",
+   "묶음": "경유 구조물",
+   "이름": "물레방아",
+   "크기": [
+    19,
+    13,
+    14
+   ],
+   "블록": 1031,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 2곳(최대 9칸, 예 바닥 [-1, 0, -1])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w15_waterwheel.schem"
+  },
+  "bt_way2_w1_signpost": {
+   "키": "bt_way2_w1_signpost",
+   "묶음": "경유 구조물",
+   "이름": "갈림길 이정표",
+   "크기": [
+    7,
+    7,
+    11
+   ],
+   "블록": 131,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w1_signpost.schem"
+  },
+  "bt_way2_w2_well": {
+   "키": "bt_way2_w2_well",
+   "묶음": "경유 구조물",
+   "이름": "길가 우물",
+   "크기": [
+    9,
+    10,
+    12
+   ],
+   "블록": 288,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w2_well.schem"
+  },
+  "bt_way2_w3_pavilion": {
+   "키": "bt_way2_w3_pavilion",
+   "묶음": "경유 구조물",
+   "이름": "쉼터 정자",
+   "크기": [
+    11,
+    9,
+    13
+   ],
+   "블록": 494,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w3_pavilion.schem"
+  },
+  "bt_way2_w4_camp": {
+   "키": "bt_way2_w4_camp",
+   "묶음": "경유 구조물",
+   "이름": "여행자 야영지",
+   "크기": [
+    15,
+    12,
+    6
+   ],
+   "블록": 417,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w4_camp.schem"
+  },
+  "bt_way2_w5_stone_bridge": {
+   "키": "bt_way2_w5_stone_bridge",
+   "묶음": "경유 구조물",
+   "이름": "돌 아치 다리",
+   "크기": [
+    13,
+    18,
+    7
+   ],
+   "블록": 438,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w5_stone_bridge.schem"
+  },
+  "bt_way2_w6_plank_bridge": {
+   "키": "bt_way2_w6_plank_bridge",
+   "묶음": "경유 구조물",
+   "이름": "나무 다리",
+   "크기": [
+    11,
+    17,
+    6
+   ],
+   "블록": 690,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w6_plank_bridge.schem"
+  },
+  "bt_way2_w7_statue": {
+   "키": "bt_way2_w7_statue",
+   "묶음": "경유 구조물",
+   "이름": "기사 성상",
+   "크기": [
+    14,
+    14,
+    24
+   ],
+   "블록": 1336,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w7_statue.schem"
+  },
+  "bt_way2_w8_cairn": {
+   "키": "bt_way2_w8_cairn",
+   "묶음": "경유 구조물",
+   "이름": "돌무덤",
+   "크기": [
+    22,
+    14,
+    16
+   ],
+   "블록": 1875,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w8_cairn.schem"
+  },
+  "bt_way2_w9_ruin_arch": {
+   "키": "bt_way2_w9_ruin_arch",
+   "묶음": "경유 구조물",
+   "이름": "폐허 아치 문",
+   "크기": [
+    26,
+    10,
+    22
+   ],
+   "블록": 1881,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_way2_w9_ruin_arch.schem"
+  },
+  "bt_waystone_a": {
+   "키": "bt_waystone_a",
+   "묶음": "경유 구조물",
+   "이름": "표석 1",
+   "크기": [
+    12,
+    12,
+    14
+   ],
+   "블록": 344,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_1.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_waystone_a.schem"
+  },
+  "bt_waystone_b": {
+   "키": "bt_waystone_b",
+   "묶음": "경유 구조물",
+   "이름": "표석 2",
+   "크기": [
+    12,
+    16,
+    16
+   ],
+   "블록": 360,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_경유_구조물_2.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_waystone_b.schem"
+  },
+  "bt_lob10_town": {
+   "키": "bt_lob10_town",
+   "묶음": "로비 시가지 배치",
+   "이름": "(메뉴에서 뺌)",
+   "크기": [
+    269,
+    269,
+    50
+   ],
+   "블록": 258263,
+   "메뉴": true,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 3"
+   ],
+   "오르기": [
+    "사다리 통행 1",
+    "사다리 못 탐 2(예 [18, 10, -24])"
+   ],
+   "기타": [
+    "큰 배치: 문·유리판·사다리·오르기(방 빼고)만 검사",
+    "유리판 반쪽1·상태 틀림3·막힘3·갈래2"
+   ],
+   "B3": [
+    "사다리가 방 가운데 기둥에 매달림 [-110, 5, 17](길이 12)",
+    "사다리가 방 가운데 기둥에 매달림 [-38, 5, 55](길이 12)",
+    "사다리가 방 가운데 기둥에 매달림 [-21, 5, 65](길이 12)"
+   ],
+   "판정": "문제",
+   "층고만": false,
+   "문제이유": [
+    "사다리 못 탐"
+   ],
+   "근거": "review/claude/12-0_전체검토/건축/그림/큰배치_bt_lob10_town.png ; review/claude/12-0_전체검토/건축/그림/후보/bt_lob10_town_사다리못닿음.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_town.schem"
+  },
+  "bt_lob11_fountain": {
+   "키": "bt_lob11_fountain",
+   "묶음": "로비 시가지 배치",
+   "이름": "광장 분수",
+   "크기": [
+    69,
+    69,
+    39
+   ],
+   "블록": 14262,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "원형 창 1"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비_시가지_배치.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob11_fountain.schem"
+  },
+  "bt_lob11_town": {
+   "키": "bt_lob11_town",
+   "묶음": "로비 시가지 배치",
+   "이름": "시가지",
+   "크기": [
+    269,
+    269,
+    50
+   ],
+   "블록": 261451,
+   "메뉴": true,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 3"
+   ],
+   "오르기": [],
+   "기타": [
+    "큰 배치: 문·유리판·사다리·오르기(방 빼고)만 검사",
+    "유리판 반쪽1·상태 틀림3·막힘3·갈래2"
+   ],
+   "B3": [
+    "사다리가 방 가운데 기둥에 매달림 [-110, 5, 17](길이 12)",
+    "사다리가 방 가운데 기둥에 매달림 [-38, 5, 55](길이 12)",
+    "사다리가 방 가운데 기둥에 매달림 [-21, 5, 65](길이 12)"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/큰배치_bt_lob11_town.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob11_town.schem"
+  },
+  "bt_lob6_stable": {
+   "키": "bt_lob6_stable",
+   "묶음": "로비 진입로",
+   "이름": "천막 마굿간",
+   "크기": [
+    48,
+    52,
+    35
+   ],
+   "블록": 5616,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 4곳(최대 13칸, 예 바닥 [2, 0, -20])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비_진입로.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob6_stable.schem"
+  },
+  "bt_lob6_terraced_wheat": {
+   "키": "bt_lob6_terraced_wheat",
+   "묶음": "로비 진입로",
+   "이름": "계단식 밀밭",
+   "크기": [
+    64,
+    56,
+    25
+   ],
+   "블록": 39377,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비_진입로.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob6_terraced_wheat.schem"
+  },
+  "bt_lob7_entry_tower4": {
+   "키": "bt_lob7_entry_tower4",
+   "묶음": "로비 진입로",
+   "이름": "진입로 망루",
+   "크기": [
+    60,
+    31,
+    82
+   ],
+   "블록": 9789,
+   "메뉴": true,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 1"
+   ],
+   "오르기": [],
+   "기타": [
+    "유리판 갈래10",
+    "원형 창 1"
+   ],
+   "B3": [
+    "계단이 벽에 안 붙고 방 가운데 [4, 2, -15]",
+    "층고 7칸 초과 2곳(최대 11칸, 예 바닥 [0, 40, -12])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비_진입로.png ; review/claude/12-0_전체검토/건축/그림/후보/bt_lob7_entry_tower4_계단.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob7_entry_tower4.schem"
+  },
+  "bt_lob7_entry_windmill3": {
+   "키": "bt_lob7_entry_windmill3",
+   "묶음": "로비 진입로",
+   "이름": "진입로 풍차",
+   "크기": [
+    69,
+    41,
+    77
+   ],
+   "블록": 12363,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "원형 창 3"
+   ],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 12칸, 예 바닥 [0, 37, -20])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비_진입로.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob7_entry_windmill3.schem"
+  },
+  "bt_lob10_h1_cottage": {
+   "키": "bt_lob10_h1_cottage",
+   "묶음": "로비10 시가지",
+   "이름": "박공집",
+   "크기": [
+    13,
+    20,
+    22
+   ],
+   "블록": 1808,
+   "메뉴": true,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 1"
+   ],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_집.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h1_cottage.schem"
+  },
+  "bt_lob10_h2_l_house": {
+   "키": "bt_lob10_h2_l_house",
+   "묶음": "로비10 시가지",
+   "이름": "ㄱ자 집",
+   "크기": [
+    25,
+    23,
+    26
+   ],
+   "블록": 3502,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_집.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h2_l_house.schem"
+  },
+  "bt_lob10_h3_t_tower": {
+   "키": "bt_lob10_h3_t_tower",
+   "묶음": "로비10 시가지",
+   "이름": "탑 집",
+   "크기": [
+    27,
+    30,
+    33
+   ],
+   "블록": 4112,
+   "메뉴": true,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 1"
+   ],
+   "오르기": [],
+   "기타": [
+    "유리판 갈래20",
+    "대칭 면 창·문 어긋남 1"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_집.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h3_t_tower.schem"
+  },
+  "bt_lob10_h4_veranda": {
+   "키": "bt_lob10_h4_veranda",
+   "묶음": "로비10 시가지",
+   "이름": "베란다 집",
+   "크기": [
+    29,
+    28,
+    26
+   ],
+   "블록": 4502,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_집.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h4_veranda.schem"
+  },
+  "bt_lob10_h5_mansard": {
+   "키": "bt_lob10_h5_mansard",
+   "묶음": "로비10 시가지",
+   "이름": "망사르드 집",
+   "크기": [
+    27,
+    20,
+    30
+   ],
+   "블록": 4050,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 갈래4"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_집.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h5_mansard.schem"
+  },
+  "bt_lob10_h6_manor": {
+   "키": "bt_lob10_h6_manor",
+   "묶음": "로비10 시가지",
+   "이름": "큰 저택",
+   "크기": [
+    44,
+    35,
+    37
+   ],
+   "블록": 9191,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_집.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h6_manor.schem"
+  },
+  "bt_lob10_h7_townhouse": {
+   "키": "bt_lob10_h7_townhouse",
+   "묶음": "로비10 시가지",
+   "이름": "좁은 집",
+   "크기": [
+    11,
+    18,
+    30
+   ],
+   "블록": 2136,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "대칭 면 창·문 어긋남 2"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_집.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h7_townhouse.schem"
+  },
+  "bt_lob10_h8_twin_gable": {
+   "키": "bt_lob10_h8_twin_gable",
+   "묶음": "로비10 시가지",
+   "이름": "쌍둥이 박공집",
+   "크기": [
+    24,
+    26,
+    30
+   ],
+   "블록": 4621,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_집.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_h8_twin_gable.schem"
+  },
+  "bt_lob10_s10_market_u": {
+   "키": "bt_lob10_s10_market_u",
+   "묶음": "로비10 시가지",
+   "이름": "ㄷ자 시장 회랑",
+   "크기": [
+    59,
+    23,
+    20
+   ],
+   "블록": 6407,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s10_market_u.schem"
+  },
+  "bt_lob10_s11_h_library": {
+   "키": "bt_lob10_s11_h_library",
+   "묶음": "로비10 시가지",
+   "이름": "H자 도서관",
+   "크기": [
+    31,
+    29,
+    24
+   ],
+   "블록": 6497,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s11_h_library.schem"
+  },
+  "bt_lob10_s12_kitchen_t": {
+   "키": "bt_lob10_s12_kitchen_t",
+   "묶음": "로비10 시가지",
+   "이름": "ㅗ자 큰 식당",
+   "크기": [
+    31,
+    42,
+    22
+   ],
+   "블록": 5138,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s12_kitchen_t.schem"
+  },
+  "bt_lob10_s13_e_workshops": {
+   "키": "bt_lob10_s13_e_workshops",
+   "묶음": "로비10 시가지",
+   "이름": "E자 공방",
+   "크기": [
+    25,
+    31,
+    20
+   ],
+   "블록": 5097,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s13_e_workshops.schem"
+  },
+  "bt_lob10_s14_keep": {
+   "키": "bt_lob10_s14_keep",
+   "묶음": "로비10 시가지",
+   "이름": "탑 본채",
+   "크기": [
+    26,
+    24,
+    49
+   ],
+   "블록": 4801,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "원형 창 3"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s14_keep.schem"
+  },
+  "bt_lob10_s15_twin_bridge": {
+   "키": "bt_lob10_s15_twin_bridge",
+   "묶음": "로비10 시가지",
+   "이름": "쌍둥이 동",
+   "크기": [
+    33,
+    23,
+    23
+   ],
+   "블록": 5715,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s15_twin_bridge.schem"
+  },
+  "bt_lob10_s16_gatehouse": {
+   "키": "bt_lob10_s16_gatehouse",
+   "묶음": "로비10 시가지",
+   "이름": "ㄴ자 문루",
+   "크기": [
+    31,
+    25,
+    26
+   ],
+   "블록": 4535,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 막힘1·갈래1·상태 틀림1"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s16_gatehouse.schem"
+  },
+  "bt_lob10_s17_mansion_o": {
+   "키": "bt_lob10_s17_mansion_o",
+   "묶음": "로비10 시가지",
+   "이름": "ㅁ자 저택",
+   "크기": [
+    29,
+    29,
+    21
+   ],
+   "블록": 6033,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s17_mansion_o.schem"
+  },
+  "bt_lob10_s18_u_towers": {
+   "키": "bt_lob10_s18_u_towers",
+   "묶음": "로비10 시가지",
+   "이름": "ㄷ자 쌍탑 학당",
+   "크기": [
+    31,
+    29,
+    32
+   ],
+   "블록": 5457,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 막힘1",
+    "원형 창 2"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s18_u_towers.schem"
+  },
+  "bt_lob10_s19_terrace": {
+   "키": "bt_lob10_s19_terrace",
+   "묶음": "로비10 시가지",
+   "이름": "계단식 세 동",
+   "크기": [
+    33,
+    21,
+    28
+   ],
+   "블록": 5776,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "사다리가 방 가운데 기둥에 매달림 [6, 5, -17](길이 12)"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png ; review/claude/12-0_전체검토/건축/그림/후보/bt_lob10_s19_terrace_사다리.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s19_terrace.schem"
+  },
+  "bt_lob10_s1_corner_shop": {
+   "키": "bt_lob10_s1_corner_shop",
+   "묶음": "로비10 시가지",
+   "이름": "ㄱ자 상점",
+   "크기": [
+    25,
+    36,
+    24
+   ],
+   "블록": 4692,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 막힘1·갈래1·상태 틀림1"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s1_corner_shop.schem"
+  },
+  "bt_lob10_s20_warehouse_l": {
+   "키": "bt_lob10_s20_warehouse_l",
+   "묶음": "로비10 시가지",
+   "이름": "ㄱ자 창고",
+   "크기": [
+    33,
+    27,
+    22
+   ],
+   "블록": 4674,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s20_warehouse_l.schem"
+  },
+  "bt_lob10_s2_l_inn": {
+   "키": "bt_lob10_s2_l_inn",
+   "묶음": "로비10 시가지",
+   "이름": "ㄴ자 여관",
+   "크기": [
+    31,
+    28,
+    37
+   ],
+   "블록": 5567,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s2_l_inn.schem"
+  },
+  "bt_lob10_s3_trade_u": {
+   "키": "bt_lob10_s3_trade_u",
+   "묶음": "로비10 시가지",
+   "이름": "ㄷ자 교역관",
+   "크기": [
+    53,
+    29,
+    24
+   ],
+   "블록": 9231,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s3_trade_u.schem"
+  },
+  "bt_lob10_s4_guild_o": {
+   "키": "bt_lob10_s4_guild_o",
+   "묶음": "로비10 시가지",
+   "이름": "ㅁ자 길드 회관",
+   "크기": [
+    33,
+    33,
+    38
+   ],
+   "블록": 8817,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽1·상태 틀림1",
+    "창 없는 방 1"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s4_guild_o.schem"
+  },
+  "bt_lob10_s5_smithy_t": {
+   "키": "bt_lob10_s5_smithy_t",
+   "묶음": "로비10 시가지",
+   "이름": "T자 대장간",
+   "크기": [
+    29,
+    37,
+    20
+   ],
+   "블록": 4439,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s5_smithy_t.schem"
+  },
+  "bt_lob10_s6_cross_hall": {
+   "키": "bt_lob10_s6_cross_hall",
+   "묶음": "로비10 시가지",
+   "이름": "십자 시청",
+   "크기": [
+    31,
+    31,
+    42
+   ],
+   "블록": 6019,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s6_cross_hall.schem"
+  },
+  "bt_lob10_s7_z_row": {
+   "키": "bt_lob10_s7_z_row",
+   "묶음": "로비10 시가지",
+   "이름": "Z자 연립",
+   "크기": [
+    35,
+    28,
+    28
+   ],
+   "블록": 5453,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "사다리가 방 가운데 기둥에 매달림 [-6, 5, -17](길이 12)"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png ; review/claude/12-0_전체검토/건축/그림/후보/bt_lob10_s7_z_row_사다리.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s7_z_row.schem"
+  },
+  "bt_lob10_s8_step_house": {
+   "키": "bt_lob10_s8_step_house",
+   "묶음": "로비10 시가지",
+   "이름": "엇갈린 큰 집",
+   "크기": [
+    28,
+    27,
+    27
+   ],
+   "블록": 4947,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s8_step_house.schem"
+  },
+  "bt_lob10_s9_alchemy_l": {
+   "키": "bt_lob10_s9_alchemy_l",
+   "묶음": "로비10 시가지",
+   "이름": "ㄱ자 연금술 연구소",
+   "크기": [
+    44,
+    25,
+    40
+   ],
+   "블록": 6244,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "원형 창 2"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_로비10_특수_상점.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_lob10_s9_alchemy_l.schem"
+  },
+  "bt_mel_h1_small": {
+   "키": "bt_mel_h1_small",
+   "묶음": "멜레멜레(고상 마을)",
+   "이름": "작은 오두막",
+   "크기": [
+    21,
+    23,
+    13
+   ],
+   "블록": 1568,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_멜레멜레_고상_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_mel_h1_small.schem"
+  },
+  "bt_mel_h2_wrap": {
+   "키": "bt_mel_h2_wrap",
+   "묶음": "멜레멜레(고상 마을)",
+   "이름": "두른 마루 오두막",
+   "크기": [
+    25,
+    23,
+    13
+   ],
+   "블록": 1852,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "어두운 층 1"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_멜레멜레_고상_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_mel_h2_wrap.schem"
+  },
+  "bt_mel_h3_l": {
+   "키": "bt_mel_h3_l",
+   "묶음": "멜레멜레(고상 마을)",
+   "이름": "ㄱ자 오두막",
+   "크기": [
+    25,
+    25,
+    13
+   ],
+   "블록": 2134,
+   "메뉴": true,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 1"
+   ],
+   "오르기": [],
+   "기타": [
+    "반 칸 틈 301"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_멜레멜레_고상_마을.png ; review/claude/12-0_전체검토/건축/그림/후보/bt_mel_h3_l_반칸틈.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_mel_h3_l.schem"
+  },
+  "bt_mel_h4_loft": {
+   "키": "bt_mel_h4_loft",
+   "묶음": "멜레멜레(고상 마을)",
+   "이름": "다락 오두막",
+   "크기": [
+    23,
+    23,
+    15
+   ],
+   "블록": 1838,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "대칭 면 창·문 어긋남 2"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_멜레멜레_고상_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_mel_h4_loft.schem"
+  },
+  "bt_mel_h5_lookout": {
+   "키": "bt_mel_h5_lookout",
+   "묶음": "멜레멜레(고상 마을)",
+   "이름": "망대 오두막",
+   "크기": [
+    27,
+    23,
+    22
+   ],
+   "블록": 2265,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 9칸, 예 바닥 [5, 3, -13])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_멜레멜레_고상_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_mel_h5_lookout.schem"
+  },
+  "bt_mel_h6_long": {
+   "키": "bt_mel_h6_long",
+   "묶음": "멜레멜레(고상 마을)",
+   "이름": "긴 오두막",
+   "크기": [
+    33,
+    22,
+    13
+   ],
+   "블록": 2405,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 막힘1"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_멜레멜레_고상_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_mel_h6_long.schem"
+  },
+  "bt_wind3_w10_library": {
+   "키": "bt_wind3_w10_library",
+   "묶음": "바람 마을",
+   "이름": "경전 서고",
+   "크기": [
+    28,
+    26,
+    22
+   ],
+   "블록": 4998,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "대칭 면 창·문 어긋남 2"
+   ],
+   "B3": [
+    "사다리가 방 가운데 기둥에 매달림 [-6, 2, -17](길이 5)"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png ; review/claude/12-0_전체검토/건축/그림/후보/bt_wind3_w10_library_사다리.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w10_library.schem"
+  },
+  "bt_wind3_w11_bell": {
+   "키": "bt_wind3_w11_bell",
+   "묶음": "바람 마을",
+   "이름": "종루",
+   "크기": [
+    22,
+    19,
+    24
+   ],
+   "블록": 2056,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 9칸, 예 바닥 [-2, 5, -9])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w11_bell.schem"
+  },
+  "bt_wind3_w12_gate": {
+   "키": "bt_wind3_w12_gate",
+   "묶음": "바람 마을",
+   "이름": "산문",
+   "크기": [
+    35,
+    15,
+    22
+   ],
+   "블록": 2815,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽12"
+   ],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 8칸, 예 바닥 [0, 0, -7])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w12_gate.schem"
+  },
+  "bt_wind3_w13_meditation": {
+   "키": "bt_wind3_w13_meditation",
+   "묶음": "바람 마을",
+   "이름": "명상 정자",
+   "크기": [
+    23,
+    22,
+    23
+   ],
+   "블록": 2826,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽18"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w13_meditation.schem"
+  },
+  "bt_wind3_w14_stable": {
+   "키": "bt_wind3_w14_stable",
+   "묶음": "바람 마을",
+   "이름": "마구간",
+   "크기": [
+    40,
+    27,
+    17
+   ],
+   "블록": 3908,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽10·막힘6"
+   ],
+   "B3": [
+    "층고 7칸 초과 2곳(최대 10칸, 예 바닥 [0, 0, -15])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w14_stable.schem"
+  },
+  "bt_wind3_w15_wind_tower": {
+   "키": "bt_wind3_w15_wind_tower",
+   "묶음": "바람 마을",
+   "이름": "바퀴 탑",
+   "크기": [
+    23,
+    23,
+    31
+   ],
+   "블록": 2697,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽6"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w15_wind_tower.schem"
+  },
+  "bt_wind3_w16_wheel_gallery": {
+   "키": "bt_wind3_w16_wheel_gallery",
+   "묶음": "바람 마을",
+   "이름": "마니차 회랑",
+   "크기": [
+    45,
+    17,
+    16
+   ],
+   "블록": 2669,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽6"
+   ],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 8칸, 예 바닥 [-4, 0, -9])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w16_wheel_gallery.schem"
+  },
+  "bt_wind3_w17_house": {
+   "키": "bt_wind3_w17_house",
+   "묶음": "바람 마을",
+   "이름": "마을 집",
+   "크기": [
+    23,
+    19,
+    16
+   ],
+   "블록": 1769,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽2"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w17_house.schem"
+  },
+  "bt_wind3_w18_lookout": {
+   "키": "bt_wind3_w18_lookout",
+   "묶음": "바람 마을",
+   "이름": "전망대",
+   "크기": [
+    21,
+    21,
+    35
+   ],
+   "블록": 2355,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w18_lookout.schem"
+  },
+  "bt_wind3_w19_granary": {
+   "키": "bt_wind3_w19_granary",
+   "묶음": "바람 마을",
+   "이름": "곡물 창고",
+   "크기": [
+    33,
+    25,
+    18
+   ],
+   "블록": 2781,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽2"
+   ],
+   "B3": [
+    "계단이 창 앞을 지남 [-3, 5, -9]"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png ; review/claude/12-0_전체검토/건축/그림/후보/bt_wind3_w19_granary_계단창.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w19_granary.schem"
+  },
+  "bt_wind3_w1_trade": {
+   "키": "bt_wind3_w1_trade",
+   "묶음": "바람 마을",
+   "이름": "교역소",
+   "크기": [
+    40,
+    54,
+    19
+   ],
+   "블록": 11230,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽12",
+    "창 없는 방 1"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w1_trade.schem"
+  },
+  "bt_wind3_w20_glider": {
+   "키": "bt_wind3_w20_glider",
+   "묶음": "바람 마을",
+   "이름": "활공 발판",
+   "크기": [
+    23,
+    33,
+    21
+   ],
+   "블록": 2998,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽4"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w20_glider.schem"
+  },
+  "bt_wind3_w2_shop_incense": {
+   "키": "bt_wind3_w2_shop_incense",
+   "묶음": "바람 마을",
+   "이름": "향 가게",
+   "크기": [
+    36,
+    22,
+    20
+   ],
+   "블록": 5306,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 막힘5·반쪽6"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w2_shop_incense.schem"
+  },
+  "bt_wind3_w3_shop_kite": {
+   "키": "bt_wind3_w3_shop_kite",
+   "묶음": "바람 마을",
+   "이름": "연 가게",
+   "크기": [
+    34,
+    25,
+    33
+   ],
+   "블록": 5282,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 갈래4",
+    "대칭 면 창·문 어긋남 2"
+   ],
+   "B3": [
+    "계단이 창 앞을 지남 [-12, 5, -14]"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png ; review/claude/12-0_전체검토/건축/그림/후보/bt_wind3_w3_shop_kite_계단창.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w3_shop_kite.schem"
+  },
+  "bt_wind3_w4_kitchen": {
+   "키": "bt_wind3_w4_kitchen",
+   "묶음": "바람 마을",
+   "이름": "공양간",
+   "크기": [
+    54,
+    28,
+    20
+   ],
+   "블록": 8095,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽6",
+    "대칭 면 창·문 어긋남 2"
+   ],
+   "B3": [
+    "층고 7칸 초과 4곳(최대 9칸, 예 바닥 [0, 2, -9])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w4_kitchen.schem"
+  },
+  "bt_wind3_w5_smithy": {
+   "키": "bt_wind3_w5_smithy",
+   "묶음": "바람 마을",
+   "이름": "대장간",
+   "크기": [
+    51,
+    25,
+    21
+   ],
+   "블록": 6237,
+   "메뉴": true,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 1(옆으로도 못 빠짐 1)"
+   ],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽6·갈래3"
+   ],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 8칸, 예 바닥 [-3, 1, -17])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png ; review/claude/12-0_전체검토/건축/그림/후보/bt_wind3_w5_smithy_문앞.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w5_smithy.schem"
+  },
+  "bt_wind3_w6_alchemy": {
+   "키": "bt_wind3_w6_alchemy",
+   "묶음": "바람 마을",
+   "이름": "약초 연구소",
+   "크기": [
+    30,
+    48,
+    41
+   ],
+   "블록": 8370,
+   "메뉴": true,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 1"
+   ],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽6",
+    "원형 창 2"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w6_alchemy.schem"
+  },
+  "bt_wind3_w7_pagoda": {
+   "키": "bt_wind3_w7_pagoda",
+   "묶음": "바람 마을",
+   "이름": "5층 탑",
+   "크기": [
+    29,
+    31,
+    51
+   ],
+   "블록": 7779,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w7_pagoda.schem"
+  },
+  "bt_wind3_w8_stupa": {
+   "키": "bt_wind3_w8_stupa",
+   "묶음": "바람 마을",
+   "이름": "큰 불탑",
+   "크기": [
+    33,
+    33,
+    26
+   ],
+   "블록": 5986,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽8"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w8_stupa.schem"
+  },
+  "bt_wind3_w9_dorm": {
+   "키": "bt_wind3_w9_dorm",
+   "묶음": "바람 마을",
+   "이름": "승려 숙소",
+   "크기": [
+    36,
+    23,
+    28
+   ],
+   "블록": 6442,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽10"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_바람_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind3_w9_dorm.schem"
+  },
+  "bt_wind_monastery": {
+   "키": "bt_wind_monastery",
+   "묶음": "바람 수도원(큰 배치)",
+   "이름": "(메뉴에서 뺌)",
+   "크기": [
+    233,
+    169,
+    111
+   ],
+   "블록": 179103,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "큰 배치: 문·유리판·사다리·오르기(방 빼고)만 검사"
+   ],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/큰배치_bt_wind_monastery.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind_monastery.schem"
+  },
+  "bt_wind_monastery_ground": {
+   "키": "bt_wind_monastery_ground",
+   "묶음": "바람 수도원(큰 배치)",
+   "이름": "(메뉴에서 뺌)",
+   "크기": [
+    233,
+    136,
+    78
+   ],
+   "블록": 182744,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "큰 배치: 문·유리판·사다리·오르기(방 빼고)만 검사",
+    "유리판 갈래20"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/큰배치_bt_wind_monastery_ground.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind_monastery_ground.schem"
+  },
+  "bt_wind_monastery_자작3차": {
+   "키": "bt_wind_monastery_자작3차",
+   "묶음": "바람 수도원(큰 배치)",
+   "이름": "(메뉴에서 뺌)",
+   "크기": [
+    314,
+    290,
+    71
+   ],
+   "블록": 377370,
+   "메뉴": true,
+   "문": [
+    "문 통행 4건(예 [-124, 32, -101] 문이 바깥에서 걸어서 닿지 않음)",
+    "바깥문 [1, 13, -116] 점프해야 닿음",
+    "문 앞뒤 둘째 칸 막힘 2"
+   ],
+   "오르기": [
+    "사다리 못 탐 5(예 [-124, 32, -93])"
+   ],
+   "기타": [
+    "큰 배치: 문·유리판·사다리·오르기(방 빼고)만 검사",
+    "유리판 반쪽24·갈래64·막힘6"
+   ],
+   "B3": [
+    "사다리가 방 가운데 기둥에 매달림 [1, 7, -198](길이 35)",
+    "사다리가 방 가운데 기둥에 매달림 [-60, 7, -160](길이 36)",
+    "사다리가 방 가운데 기둥에 매달림 [62, 7, -160](길이 36)",
+    "사다리가 방 가운데 기둥에 매달림 [-64, 7, -92](길이 28)",
+    "사다리가 방 가운데 기둥에 매달림 [66, 7, -92](길이 28)",
+    "사다리가 방 가운데 기둥에 매달림 [-25, 7, -55](길이 26)",
+    "사다리가 방 가운데 기둥에 매달림 [27, 7, -55](길이 26)",
+    "사다리가 방 가운데 기둥에 매달림 [-124, 32, -93](길이 27)",
+    "사다리가 방 가운데 기둥에 매달림 [-140, 35, -138](길이 27)",
+    "사다리가 방 가운데 기둥에 매달림 [139, 36, -147](길이 28)",
+    "사다리가 방 가운데 기둥에 매달림 [1, 38, -266](길이 28)",
+    "사다리가 방 가운데 기둥에 매달림 [1, 40, -132](길이 9)",
+    "계단이 창 앞을 지남 [4, 29, -148]"
+   ],
+   "판정": "문제",
+   "층고만": false,
+   "문제이유": [
+    "문 통행 막힘",
+    "사다리 못 탐"
+   ],
+   "근거": "review/claude/12-0_전체검토/건축/그림/큰배치_bt_wind_monastery_자작3차.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_wind_monastery_자작3차.schem"
+  },
+  "bt_des3_c_hideout": {
+   "키": "bt_des3_c_hideout",
+   "묶음": "사막 도적 은신처",
+   "이름": "도적 협곡 은신처",
+   "크기": [
+    137,
+    178,
+    46
+   ],
+   "블록": 348546,
+   "메뉴": true,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 3"
+   ],
+   "오르기": [],
+   "기타": [
+    "큰 배치: 문·유리판·사다리·오르기(방 빼고)만 검사"
+   ],
+   "B3": [
+    "사다리가 방 가운데 기둥에 매달림 [10, 0, -62](길이 17)"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/큰배치_bt_des3_c_hideout.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_c_hideout.schem"
+  },
+  "bt_des3_d10_bath": {
+   "키": "bt_des3_d10_bath",
+   "묶음": "사막 마을",
+   "이름": "목욕탕",
+   "크기": [
+    22,
+    16,
+    14
+   ],
+   "블록": 1799,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d10_bath.schem"
+  },
+  "bt_des3_d11_windcatcher": {
+   "키": "bt_des3_d11_windcatcher",
+   "묶음": "사막 마을",
+   "이름": "바람탑 집",
+   "크기": [
+    15,
+    15,
+    22
+   ],
+   "블록": 1487,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 9칸, 예 바닥 [-3, 9, -10])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d11_windcatcher.schem"
+  },
+  "bt_des3_d12_inn": {
+   "키": "bt_des3_d12_inn",
+   "묶음": "사막 마을",
+   "이름": "여관",
+   "크기": [
+    25,
+    18,
+    13
+   ],
+   "블록": 2331,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d12_inn.schem"
+  },
+  "bt_des3_d13_garden": {
+   "키": "bt_des3_d13_garden",
+   "묶음": "사막 마을",
+   "이름": "야자 정원",
+   "크기": [
+    21,
+    21,
+    11
+   ],
+   "블록": 1254,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d13_garden.schem"
+  },
+  "bt_des3_d14_gate": {
+   "키": "bt_des3_d14_gate",
+   "묶음": "사막 마을",
+   "이름": "마을 문",
+   "크기": [
+    27,
+    11,
+    23
+   ],
+   "블록": 1950,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 2곳(최대 14칸, 예 바닥 [-10, 0, -4])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d14_gate.schem"
+  },
+  "bt_des3_d15_shrine": {
+   "키": "bt_des3_d15_shrine",
+   "묶음": "사막 마을",
+   "이름": "사당",
+   "크기": [
+    17,
+    17,
+    18
+   ],
+   "블록": 1332,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "창 없는 방 1"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d15_shrine.schem"
+  },
+  "bt_des3_d1_trade": {
+   "키": "bt_des3_d1_trade",
+   "묶음": "사막 마을",
+   "이름": "교역소",
+   "크기": [
+    26,
+    36,
+    19
+   ],
+   "블록": 4181,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d1_trade.schem"
+  },
+  "bt_des3_d2_shop_fabric": {
+   "키": "bt_des3_d2_shop_fabric",
+   "묶음": "사막 마을",
+   "이름": "천 가게",
+   "크기": [
+    18,
+    22,
+    16
+   ],
+   "블록": 2195,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d2_shop_fabric.schem"
+  },
+  "bt_des3_d3_shop_spice": {
+   "키": "bt_des3_d3_shop_spice",
+   "묶음": "사막 마을",
+   "이름": "향신료 가게",
+   "크기": [
+    26,
+    16,
+    15
+   ],
+   "블록": 1898,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d3_shop_spice.schem"
+  },
+  "bt_des3_d4_kitchen": {
+   "키": "bt_des3_d4_kitchen",
+   "묶음": "사막 마을",
+   "이름": "화덕 요리장",
+   "크기": [
+    28,
+    18,
+    12
+   ],
+   "블록": 2265,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d4_kitchen.schem"
+  },
+  "bt_des3_d5_smithy": {
+   "키": "bt_des3_d5_smithy",
+   "묶음": "사막 마을",
+   "이름": "대장간",
+   "크기": [
+    20,
+    24,
+    14
+   ],
+   "블록": 1909,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d5_smithy.schem"
+  },
+  "bt_des3_d6_alchemy": {
+   "키": "bt_des3_d6_alchemy",
+   "묶음": "사막 마을",
+   "이름": "연금술 공방",
+   "크기": [
+    20,
+    26,
+    24
+   ],
+   "블록": 3207,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "창 없는 방 1"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d6_alchemy.schem"
+  },
+  "bt_des3_d7_oasis": {
+   "키": "bt_des3_d7_oasis",
+   "묶음": "사막 마을",
+   "이름": "오아시스 정자",
+   "크기": [
+    29,
+    29,
+    15
+   ],
+   "블록": 2204,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d7_oasis.schem"
+  },
+  "bt_des3_d8_house_dome": {
+   "키": "bt_des3_d8_house_dome",
+   "묶음": "사막 마을",
+   "이름": "둥근 지붕 집",
+   "크기": [
+    15,
+    17,
+    16
+   ],
+   "블록": 1235,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "창 없는 방 1"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d8_house_dome.schem"
+  },
+  "bt_des3_d9_house_court": {
+   "키": "bt_des3_d9_house_court",
+   "묶음": "사막 마을",
+   "이름": "안뜰 집",
+   "크기": [
+    19,
+    19,
+    15
+   ],
+   "블록": 2457,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des3_d9_house_court.schem"
+  },
+  "bt_des_oasis_lake": {
+   "키": "bt_des_oasis_lake",
+   "묶음": "사막 오아시스",
+   "이름": "오아시스 호수",
+   "크기": [
+    132,
+    105,
+    21
+   ],
+   "블록": 41830,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "큰 배치: 문·유리판·사다리·오르기(방 빼고)만 검사"
+   ],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/큰배치_bt_des_oasis_lake.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des_oasis_lake.schem"
+  },
+  "bt_des_c1_chief_tent": {
+   "키": "bt_des_c1_chief_tent",
+   "묶음": "사막 캠프",
+   "이름": "도적 두목 천막",
+   "크기": [
+    24,
+    18,
+    10
+   ],
+   "블록": 1243,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_캠프.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des_c1_chief_tent.schem"
+  },
+  "bt_des_c2_tent_row": {
+   "키": "bt_des_c2_tent_row",
+   "묶음": "사막 캠프",
+   "이름": "도적 천막 숙소",
+   "크기": [
+    26,
+    14,
+    6
+   ],
+   "블록": 959,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_캠프.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des_c2_tent_row.schem"
+  },
+  "bt_des_c3_palisade_gate": {
+   "키": "bt_des_c3_palisade_gate",
+   "묶음": "사막 캠프",
+   "이름": "도적 목책 관문",
+   "크기": [
+    27,
+    11,
+    14
+   ],
+   "블록": 891,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_캠프.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des_c3_palisade_gate.schem"
+  },
+  "bt_des_c4_lookout": {
+   "키": "bt_des_c4_lookout",
+   "묶음": "사막 캠프",
+   "이름": "도적 망루",
+   "크기": [
+    13,
+    13,
+    23
+   ],
+   "블록": 731,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_캠프.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des_c4_lookout.schem"
+  },
+  "bt_des_c5_loot": {
+   "키": "bt_des_c5_loot",
+   "묶음": "사막 캠프",
+   "이름": "도적 약탈품 창고",
+   "크기": [
+    22,
+    16,
+    10
+   ],
+   "블록": 1183,
+   "메뉴": true,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 3"
+   ],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_사막_캠프.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des_c5_loot.schem"
+  },
+  "bt_des4_pyr_great": {
+   "키": "bt_des4_pyr_great",
+   "묶음": "사막 피라미드",
+   "이름": "큰 피라미드",
+   "크기": [
+    375,
+    340,
+    201
+   ],
+   "블록": 1140606,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "큰 배치: 문·유리판·사다리·오르기(방 빼고)만 검사"
+   ],
+   "B3": [
+    "사다리가 방 가운데 기둥에 매달림 [28, 16, -174](길이 53)"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/큰배치_bt_des4_pyr_great.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des4_pyr_great.schem"
+  },
+  "bt_des4_pyr_lesser": {
+   "키": "bt_des4_pyr_lesser",
+   "묶음": "사막 피라미드",
+   "이름": "작은 피라미드",
+   "크기": [
+    229,
+    216,
+    126
+   ],
+   "블록": 408857,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "큰 배치: 문·유리판·사다리·오르기(방 빼고)만 검사"
+   ],
+   "B3": [
+    "사다리가 방 가운데 기둥에 매달림 [15, 10, -111](길이 35)"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/큰배치_bt_des4_pyr_lesser.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_des4_pyr_lesser.schem"
+  },
+  "bt_sp3_p10_watertower": {
+   "키": "bt_sp3_p10_watertower",
+   "묶음": "스팀펑크 마을",
+   "이름": "급수탑",
+   "크기": [
+    16,
+    16,
+    37
+   ],
+   "블록": 983,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "원형 창 1"
+   ],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 10칸, 예 바닥 [0, 20, -8])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p10_watertower.schem"
+  },
+  "bt_sp3_p12_smithy": {
+   "키": "bt_sp3_p12_smithy",
+   "묶음": "스팀펑크 마을",
+   "이름": "증기 대장간",
+   "크기": [
+    52,
+    24,
+    29
+   ],
+   "블록": 5145,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 7곳(최대 14칸, 예 바닥 [0, 0, -12])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p12_smithy.schem"
+  },
+  "bt_sp3_p13_alchemy": {
+   "키": "bt_sp3_p13_alchemy",
+   "묶음": "스팀펑크 마을",
+   "이름": "증류 연구소",
+   "크기": [
+    46,
+    20,
+    20
+   ],
+   "블록": 5000,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽32·외톨이8·갈래36"
+   ],
+   "B3": [
+    "층고 7칸 초과 3곳(최대 12칸, 예 바닥 [24, 0, -14])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p13_alchemy.schem"
+  },
+  "bt_sp3_p14_kitchen": {
+   "키": "bt_sp3_p14_kitchen",
+   "묶음": "스팀펑크 마을",
+   "이름": "선원 식당",
+   "크기": [
+    41,
+    20,
+    22
+   ],
+   "블록": 3723,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 15곳(최대 15칸, 예 바닥 [0, 0, -15])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p14_kitchen.schem"
+  },
+  "bt_sp3_p15_warehouse": {
+   "키": "bt_sp3_p15_warehouse",
+   "묶음": "스팀펑크 마을",
+   "이름": "부두 창고",
+   "크기": [
+    36,
+    19,
+    22
+   ],
+   "블록": 3469,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 9칸, 예 바닥 [1, 7, -16])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p15_warehouse.schem"
+  },
+  "bt_sp3_p16_drydock": {
+   "키": "bt_sp3_p16_drydock",
+   "묶음": "스팀펑크 마을",
+   "이름": "수리 도크",
+   "크기": [
+    17,
+    33,
+    20
+   ],
+   "블록": 2168,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p16_drydock.schem"
+  },
+  "bt_sp3_p17_observatory": {
+   "키": "bt_sp3_p17_observatory",
+   "묶음": "스팀펑크 마을",
+   "이름": "관측소",
+   "크기": [
+    24,
+    21,
+    25
+   ],
+   "블록": 2289,
+   "메뉴": true,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 1(옆으로도 못 빠짐 1)"
+   ],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 2곳(최대 14칸, 예 바닥 [0, 7, -5])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png ; review/claude/12-0_전체검토/건축/그림/후보/bt_sp3_p17_observatory_문앞.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p17_observatory.schem"
+  },
+  "bt_sp3_p18_telegraph": {
+   "키": "bt_sp3_p18_telegraph",
+   "묶음": "스팀펑크 마을",
+   "이름": "무선 전신탑",
+   "크기": [
+    16,
+    17,
+    45
+   ],
+   "블록": 1155,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 8칸, 예 바닥 [-1, 0, -1])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p18_telegraph.schem"
+  },
+  "bt_sp3_p19_engineer": {
+   "키": "bt_sp3_p19_engineer",
+   "묶음": "스팀펑크 마을",
+   "이름": "기술자의 집",
+   "크기": [
+    18,
+    18,
+    25
+   ],
+   "블록": 1721,
+   "메뉴": true,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 1"
+   ],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 10칸, 예 바닥 [-1, 5, -4])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p19_engineer.schem"
+  },
+  "bt_sp3_p1_powerplant": {
+   "키": "bt_sp3_p1_powerplant",
+   "묶음": "스팀펑크 마을",
+   "이름": "발전소",
+   "크기": [
+    48,
+    38,
+    52
+   ],
+   "블록": 12699,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 갈래13·막힘4",
+    "창 없는 방 2",
+    "원형 창 2"
+   ],
+   "B3": [
+    "층고 7칸 초과 4곳(최대 13칸, 예 바닥 [23, 0, -28])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p1_powerplant.schem"
+  },
+  "bt_sp3_p20_subhangar": {
+   "키": "bt_sp3_p20_subhangar",
+   "묶음": "스팀펑크 마을",
+   "이름": "잠수정 격납고",
+   "크기": [
+    22,
+    29,
+    16
+   ],
+   "블록": 3380,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 갈래193"
+   ],
+   "B3": [
+    "층고 7칸 초과 2곳(최대 8칸, 예 바닥 [1, 0, -25])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p20_subhangar.schem"
+  },
+  "bt_sp3_p21_arcade": {
+   "키": "bt_sp3_p21_arcade",
+   "묶음": "스팀펑크 마을",
+   "이름": "시장 아케이드",
+   "크기": [
+    37,
+    39,
+    21
+   ],
+   "블록": 8367,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 상태 틀림91·막힘13·갈래459·반쪽56·외톨이6",
+    "반 칸 틈 7",
+    "창 없는 방 2"
+   ],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 12칸, 예 바닥 [0, 0, -16])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p21_arcade.schem"
+  },
+  "bt_sp3_p2_trade": {
+   "키": "bt_sp3_p2_trade",
+   "묶음": "스팀펑크 마을",
+   "이름": "교역소",
+   "크기": [
+    54,
+    24,
+    29
+   ],
+   "블록": 8267,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 상태 틀림14·반쪽2"
+   ],
+   "B3": [
+    "계단이 창 앞을 지남 [-19, 4, -15]"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png ; review/claude/12-0_전체검토/건축/그림/후보/bt_sp3_p2_trade_계단창.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p2_trade.schem"
+  },
+  "bt_sp3_p3_shop_parts": {
+   "키": "bt_sp3_p3_shop_parts",
+   "묶음": "스팀펑크 마을",
+   "이름": "부품 상점",
+   "크기": [
+    19,
+    34,
+    31
+   ],
+   "블록": 4619,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 막힘2"
+   ],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 11칸, 예 바닥 [0, 11, -10])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p3_shop_parts.schem"
+  },
+  "bt_sp3_p4_shop_tea": {
+   "키": "bt_sp3_p4_shop_tea",
+   "묶음": "스팀펑크 마을",
+   "이름": "찻집",
+   "크기": [
+    34,
+    22,
+    24
+   ],
+   "블록": 3647,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽12·상태 틀림12"
+   ],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 9칸, 예 바닥 [0, 6, -8])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p4_shop_tea.schem"
+  },
+  "bt_sp3_p5_lighthouse": {
+   "키": "bt_sp3_p5_lighthouse",
+   "묶음": "스팀펑크 마을",
+   "이름": "등대",
+   "크기": [
+    27,
+    18,
+    50
+   ],
+   "블록": 3075,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 갈래8·반쪽33·상태 틀림1",
+    "원형 창 2"
+   ],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 12칸, 예 바닥 [-2, 2, -5])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p5_lighthouse.schem"
+  },
+  "bt_sp3_p6_mooring": {
+   "키": "bt_sp3_p6_mooring",
+   "묶음": "스팀펑크 마을",
+   "이름": "비행선 계류탑",
+   "크기": [
+    18,
+    18,
+    53
+   ],
+   "블록": 1348,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "원형 창 1"
+   ],
+   "B3": [
+    "층고 7칸 초과 3곳(최대 10칸, 예 바닥 [1, 30, -14])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p6_mooring.schem"
+  },
+  "bt_sp3_p7_clock": {
+   "키": "bt_sp3_p7_clock",
+   "묶음": "스팀펑크 마을",
+   "이름": "시계탑",
+   "크기": [
+    17,
+    17,
+    49
+   ],
+   "블록": 2939,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p7_clock.schem"
+  },
+  "bt_sp3_p8_foundry": {
+   "키": "bt_sp3_p8_foundry",
+   "묶음": "스팀펑크 마을",
+   "이름": "주조 공방",
+   "크기": [
+    30,
+    30,
+    39
+   ],
+   "블록": 4116,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 갈래126·막힘97·상태 틀림113"
+   ],
+   "B3": [
+    "층고 7칸 초과 2곳(최대 11칸, 예 바닥 [-1, 1, -19])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p8_foundry.schem"
+  },
+  "bt_sp3_p9_row": {
+   "키": "bt_sp3_p9_row",
+   "묶음": "스팀펑크 마을",
+   "이름": "연립주택",
+   "크기": [
+    16,
+    22,
+    33
+   ],
+   "블록": 3452,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽1·상태 틀림1·갈래30"
+   ],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 8칸, 예 바닥 [1, 17, -19])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_스팀펑크_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp3_p9_row.schem"
+  },
+  "bt_sp_p11_base": {
+   "키": "bt_sp_p11_base",
+   "묶음": "스팀펑크 마을",
+   "이름": "부유 기지",
+   "크기": [
+    107,
+    107,
+    91
+   ],
+   "블록": 34913,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 갈래55·상태 틀림24·막힘12",
+    "어두운 층 1",
+    "원형 창 11"
+   ],
+   "B3": [
+    "층고 7칸 초과 7곳(최대 10칸, 예 바닥 [-23, 1, -17])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/큰배치_bt_sp_p11_base.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_sp_p11_base.schem"
+  },
+  "bt_az_alchemy": {
+   "키": "bt_az_alchemy",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    15,
+    13,
+    12
+   ],
+   "블록": 738,
+   "메뉴": false,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 1"
+   ],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_alchemy.schem"
+  },
+  "bt_az_aqueduct": {
+   "키": "bt_az_aqueduct",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    41,
+    5,
+    9
+   ],
+   "블록": 1272,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_aqueduct.schem"
+  },
+  "bt_az_ballcourt": {
+   "키": "bt_az_ballcourt",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    31,
+    45,
+    10
+   ],
+   "블록": 6781,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_ballcourt.schem"
+  },
+  "bt_az_calmecac": {
+   "키": "bt_az_calmecac",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    27,
+    22,
+    13
+   ],
+   "블록": 3177,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_calmecac.schem"
+  },
+  "bt_az_causeway": {
+   "키": "bt_az_causeway",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    7,
+    40,
+    8
+   ],
+   "블록": 1236,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_causeway.schem"
+  },
+  "bt_az_chinampa": {
+   "키": "bt_az_chinampa",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    30,
+    30,
+    7
+   ],
+   "블록": 3541,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_chinampa.schem"
+  },
+  "bt_az_gate": {
+   "키": "bt_az_gate",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    25,
+    6,
+    10
+   ],
+   "블록": 576,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_gate.schem"
+  },
+  "bt_az_granary": {
+   "키": "bt_az_granary",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    13,
+    11,
+    12
+   ],
+   "블록": 533,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_granary.schem"
+  },
+  "bt_az_house_m": {
+   "키": "bt_az_house_m",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    15,
+    13,
+    10
+   ],
+   "블록": 550,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_house_m.schem"
+  },
+  "bt_az_house_s": {
+   "키": "bt_az_house_s",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    12,
+    10,
+    9
+   ],
+   "블록": 333,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_house_s.schem"
+  },
+  "bt_az_house_yard": {
+   "키": "bt_az_house_yard",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    27,
+    25,
+    10
+   ],
+   "블록": 1661,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_house_yard.schem"
+  },
+  "bt_az_kitchen": {
+   "키": "bt_az_kitchen",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    19,
+    15,
+    15
+   ],
+   "블록": 1085,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 8칸, 예 바닥 [0, 0, -6])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_kitchen.schem"
+  },
+  "bt_az_market": {
+   "키": "bt_az_market",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    39,
+    30,
+    10
+   ],
+   "블록": 3802,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_market.schem"
+  },
+  "bt_az_palace": {
+   "키": "bt_az_palace",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    35,
+    31,
+    14
+   ],
+   "블록": 5622,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 8칸, 예 바닥 [0, 2, -25])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_palace.schem"
+  },
+  "bt_az_shop_cacao": {
+   "키": "bt_az_shop_cacao",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    19,
+    13,
+    13
+   ],
+   "블록": 838,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_shop_cacao.schem"
+  },
+  "bt_az_shop_obsidian": {
+   "키": "bt_az_shop_obsidian",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    15,
+    13,
+    13
+   ],
+   "블록": 744,
+   "메뉴": false,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 1"
+   ],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_shop_obsidian.schem"
+  },
+  "bt_az_shrine": {
+   "키": "bt_az_shrine",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    11,
+    16,
+    11
+   ],
+   "블록": 763,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_shrine.schem"
+  },
+  "bt_az_smithy": {
+   "키": "bt_az_smithy",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    17,
+    13,
+    12
+   ],
+   "블록": 1014,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_smithy.schem"
+  },
+  "bt_az_telpochcalli": {
+   "키": "bt_az_telpochcalli",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    21,
+    14,
+    11
+   ],
+   "블록": 1340,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_telpochcalli.schem"
+  },
+  "bt_az_temazcal": {
+   "키": "bt_az_temazcal",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    12,
+    11,
+    6
+   ],
+   "블록": 253,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_temazcal.schem"
+  },
+  "bt_az_twin_temple": {
+   "키": "bt_az_twin_temple",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    83,
+    76,
+    44
+   ],
+   "블록": 108522,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "큰 배치: 문·유리판·사다리·오르기(방 빼고)만 검사"
+   ],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/큰배치_bt_az_twin_temple.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_twin_temple.schem"
+  },
+  "bt_az_warrior_tower": {
+   "키": "bt_az_warrior_tower",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    11,
+    16,
+    23
+   ],
+   "블록": 1248,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_warrior_tower.schem"
+  },
+  "bt_az_wind_temple": {
+   "키": "bt_az_wind_temple",
+   "묶음": "아즈텍 마을(10-1)",
+   "이름": "",
+   "크기": [
+    27,
+    31,
+    31
+   ],
+   "블록": 5913,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 2곳(최대 9칸, 예 바닥 [0, 8, -16])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아즈텍_마을_10-1.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-1\\schem\\bt_az_wind_temple.schem"
+  },
+  "bt_aka_h1_fisher": {
+   "키": "bt_aka_h1_fisher",
+   "묶음": "아칼라(바다 마을)",
+   "이름": "어부의 집",
+   "크기": [
+    27,
+    43,
+    14
+   ],
+   "블록": 3844,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아칼라_바다_마을.png ; review/claude/12-0_전체검토/건축/그림/후보/bt_aka_h1_fisher_사다리.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_aka_h1_fisher.schem"
+  },
+  "bt_aka_h2_netshed": {
+   "키": "bt_aka_h2_netshed",
+   "묶음": "아칼라(바다 마을)",
+   "이름": "그물 창고",
+   "크기": [
+    33,
+    31,
+    15
+   ],
+   "블록": 3521,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아칼라_바다_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_aka_h2_netshed.schem"
+  },
+  "bt_aka_h3_lodge": {
+   "키": "bt_aka_h3_lodge",
+   "묶음": "아칼라(바다 마을)",
+   "이름": "낚시 산장",
+   "크기": [
+    31,
+    41,
+    15
+   ],
+   "블록": 4158,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아칼라_바다_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_aka_h3_lodge.schem"
+  },
+  "bt_aka_h4_smoke": {
+   "키": "bt_aka_h4_smoke",
+   "묶음": "아칼라(바다 마을)",
+   "이름": "훈제실",
+   "크기": [
+    29,
+    37,
+    14
+   ],
+   "블록": 3304,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_아칼라_바다_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_aka_h4_smoke.schem"
+  },
+  "bt_elf_e10_lookout": {
+   "키": "bt_elf_e10_lookout",
+   "묶음": "엘프 마을",
+   "이름": "나무 위 망루",
+   "크기": [
+    13,
+    14,
+    26
+   ],
+   "블록": 622,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 11칸, 예 바닥 [1, 1, -6])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_엘프_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e10_lookout.schem"
+  },
+  "bt_elf_e1_stump": {
+   "키": "bt_elf_e1_stump",
+   "묶음": "엘프 마을",
+   "이름": "그루터기 집",
+   "크기": [
+    15,
+    13,
+    11
+   ],
+   "블록": 487,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_엘프_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e1_stump.schem"
+  },
+  "bt_elf_e2_stump_big": {
+   "키": "bt_elf_e2_stump_big",
+   "묶음": "엘프 마을",
+   "이름": "큰 그루터기 집",
+   "크기": [
+    19,
+    17,
+    17
+   ],
+   "블록": 1200,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "창 없는 방 1",
+    "원형 창 1"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_엘프_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e2_stump_big.schem"
+  },
+  "bt_elf_e3_twin_stump": {
+   "키": "bt_elf_e3_twin_stump",
+   "묶음": "엘프 마을",
+   "이름": "두 그루터기 집",
+   "크기": [
+    24,
+    14,
+    12
+   ],
+   "블록": 850,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_엘프_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e3_twin_stump.schem"
+  },
+  "bt_elf_e4_treehouse": {
+   "키": "bt_elf_e4_treehouse",
+   "묶음": "엘프 마을",
+   "이름": "나무 위 오두막",
+   "크기": [
+    13,
+    14,
+    21
+   ],
+   "블록": 579,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 8칸, 예 바닥 [0, 1, -7])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_엘프_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e4_treehouse.schem"
+  },
+  "bt_elf_e5_twin_treehouse": {
+   "키": "bt_elf_e5_twin_treehouse",
+   "묶음": "엘프 마을",
+   "이름": "쌍둥이 나무집",
+   "크기": [
+    29,
+    12,
+    19
+   ],
+   "블록": 782,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_엘프_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e5_twin_treehouse.schem"
+  },
+  "bt_elf_e6_log_burrow": {
+   "키": "bt_elf_e6_log_burrow",
+   "묶음": "엘프 마을",
+   "이름": "통나무 집",
+   "크기": [
+    20,
+    9,
+    10
+   ],
+   "블록": 670,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_엘프_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e6_log_burrow.schem"
+  },
+  "bt_elf_e7_mushroom": {
+   "키": "bt_elf_e7_mushroom",
+   "묶음": "엘프 마을",
+   "이름": "버섯 지붕 집",
+   "크기": [
+    13,
+    13,
+    12
+   ],
+   "블록": 634,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_엘프_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e7_mushroom.schem"
+  },
+  "bt_elf_e8_moss_mound": {
+   "키": "bt_elf_e8_moss_mound",
+   "묶음": "엘프 마을",
+   "이름": "이끼 언덕 집",
+   "크기": [
+    15,
+    14,
+    9
+   ],
+   "블록": 670,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_엘프_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e8_moss_mound.schem"
+  },
+  "bt_elf_e9_creek_stump": {
+   "키": "bt_elf_e9_creek_stump",
+   "묶음": "엘프 마을",
+   "이름": "개울가 그루터기",
+   "크기": [
+    17,
+    17,
+    12
+   ],
+   "블록": 654,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_엘프_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_elf_e9_creek_stump.schem"
+  },
+  "bt_emblem_alchemy": {
+   "키": "bt_emblem_alchemy",
+   "묶음": "역할 오브제",
+   "이름": "연금술 큰",
+   "크기": [
+    10,
+    10,
+    20
+   ],
+   "블록": 720,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_역할_오브제.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_alchemy.schem"
+  },
+  "bt_emblem_alchemy_small": {
+   "키": "bt_emblem_alchemy_small",
+   "묶음": "역할 오브제",
+   "이름": "연금술 작은",
+   "크기": [
+    5,
+    5,
+    10
+   ],
+   "블록": 90,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 반쪽4·상태 틀림4"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_역할_오브제.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_alchemy_small.schem"
+  },
+  "bt_emblem_kitchen": {
+   "키": "bt_emblem_kitchen",
+   "묶음": "역할 오브제",
+   "이름": "요리 큰",
+   "크기": [
+    14,
+    10,
+    18
+   ],
+   "블록": 656,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_역할_오브제.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_kitchen.schem"
+  },
+  "bt_emblem_kitchen_small": {
+   "키": "bt_emblem_kitchen_small",
+   "묶음": "역할 오브제",
+   "이름": "요리 작은",
+   "크기": [
+    7,
+    5,
+    9
+   ],
+   "블록": 82,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_역할_오브제.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_kitchen_small.schem"
+  },
+  "bt_emblem_shop": {
+   "키": "bt_emblem_shop",
+   "묶음": "역할 오브제",
+   "이름": "상점 큰",
+   "크기": [
+    10,
+    6,
+    18
+   ],
+   "블록": 568,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_역할_오브제.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_shop.schem"
+  },
+  "bt_emblem_shop_small": {
+   "키": "bt_emblem_shop_small",
+   "묶음": "역할 오브제",
+   "이름": "상점 작은",
+   "크기": [
+    5,
+    3,
+    9
+   ],
+   "블록": 71,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_역할_오브제.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_shop_small.schem"
+  },
+  "bt_emblem_smithy": {
+   "키": "bt_emblem_smithy",
+   "묶음": "역할 오브제",
+   "이름": "대장간 큰",
+   "크기": [
+    14,
+    6,
+    22
+   ],
+   "블록": 584,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_역할_오브제.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_smithy.schem"
+  },
+  "bt_emblem_smithy_small": {
+   "키": "bt_emblem_smithy_small",
+   "묶음": "역할 오브제",
+   "이름": "대장간 작은",
+   "크기": [
+    7,
+    3,
+    11
+   ],
+   "블록": 73,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_역할_오브제.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_smithy_small.schem"
+  },
+  "bt_emblem_trade": {
+   "키": "bt_emblem_trade",
+   "묶음": "역할 오브제",
+   "이름": "무역 큰",
+   "크기": [
+    22,
+    6,
+    24
+   ],
+   "블록": 480,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_역할_오브제.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_trade.schem"
+  },
+  "bt_emblem_trade_small": {
+   "키": "bt_emblem_trade_small",
+   "묶음": "역할 오브제",
+   "이름": "무역 작은",
+   "크기": [
+    11,
+    3,
+    12
+   ],
+   "블록": 60,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_역할_오브제.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_emblem_trade_small.schem"
+  },
+  "bt_hero_statue_e": {
+   "키": "bt_hero_statue_e",
+   "묶음": "영웅 석상",
+   "이름": "용사 동상 동",
+   "크기": [
+    32,
+    27,
+    48
+   ],
+   "블록": 3613,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_영웅_석상.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_hero_statue_e.schem"
+  },
+  "bt_hero_statue_n": {
+   "키": "bt_hero_statue_n",
+   "묶음": "영웅 석상",
+   "이름": "용사 동상 북",
+   "크기": [
+    27,
+    32,
+    48
+   ],
+   "블록": 3613,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_영웅_석상.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_hero_statue_n.schem"
+  },
+  "bt_hero_statue_s": {
+   "키": "bt_hero_statue_s",
+   "묶음": "영웅 석상",
+   "이름": "용사 동상 남",
+   "크기": [
+    27,
+    32,
+    48
+   ],
+   "블록": 3613,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_영웅_석상.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_hero_statue_s.schem"
+  },
+  "bt_hero_statue_w": {
+   "키": "bt_hero_statue_w",
+   "묶음": "영웅 석상",
+   "이름": "용사 동상 서",
+   "크기": [
+    32,
+    27,
+    48
+   ],
+   "블록": 3613,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_영웅_석상.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_hero_statue_w.schem"
+  },
+  "bt_kd_way_way2_w10_coach_stop": {
+   "키": "bt_kd_way_way2_w10_coach_stop",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    22,
+    13,
+    8
+   ],
+   "블록": 436,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w10_coach_stop.schem"
+  },
+  "bt_kd_way_way2_w11_pilgrim_altar": {
+   "키": "bt_kd_way_way2_w11_pilgrim_altar",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    30,
+    20,
+    17
+   ],
+   "블록": 1736,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w11_pilgrim_altar.schem"
+  },
+  "bt_kd_way_way2_w12_checkpoint": {
+   "키": "bt_kd_way_way2_w12_checkpoint",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    31,
+    15,
+    9
+   ],
+   "블록": 528,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w12_checkpoint.schem"
+  },
+  "bt_kd_way_way2_w13_stone_circle": {
+   "키": "bt_kd_way_way2_w13_stone_circle",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    50,
+    43,
+    18
+   ],
+   "블록": 6410,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w13_stone_circle.schem"
+  },
+  "bt_kd_way_way2_w14_hut": {
+   "키": "bt_kd_way_way2_w14_hut",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    19,
+    17,
+    14
+   ],
+   "블록": 654,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 8칸, 예 바닥 [0, 0, -6])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w14_hut.schem"
+  },
+  "bt_kd_way_way2_w15_waterwheel": {
+   "키": "bt_kd_way_way2_w15_waterwheel",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    31,
+    19,
+    14
+   ],
+   "블록": 1215,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 2곳(최대 9칸, 예 바닥 [-1, 0, -1])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w15_waterwheel.schem"
+  },
+  "bt_kd_way_way2_w1_signpost": {
+   "키": "bt_kd_way_way2_w1_signpost",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    19,
+    11,
+    11
+   ],
+   "블록": 217,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w1_signpost.schem"
+  },
+  "bt_kd_way_way2_w2_well": {
+   "키": "bt_kd_way_way2_w2_well",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    19,
+    14,
+    12
+   ],
+   "블록": 358,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w2_well.schem"
+  },
+  "bt_kd_way_way2_w3_pavilion": {
+   "키": "bt_kd_way_way2_w3_pavilion",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    20,
+    13,
+    13
+   ],
+   "블록": 578,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w3_pavilion.schem"
+  },
+  "bt_kd_way_way2_w4_camp": {
+   "키": "bt_kd_way_way2_w4_camp",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    21,
+    16,
+    7
+   ],
+   "블록": 492,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w4_camp.schem"
+  },
+  "bt_kd_way_way2_w5_stone_bridge": {
+   "키": "bt_kd_way_way2_w5_stone_bridge",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    21,
+    22,
+    8
+   ],
+   "블록": 514,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w5_stone_bridge.schem"
+  },
+  "bt_kd_way_way2_w6_plank_bridge": {
+   "키": "bt_kd_way_way2_w6_plank_bridge",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    19,
+    23,
+    8
+   ],
+   "블록": 761,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w6_plank_bridge.schem"
+  },
+  "bt_kd_way_way2_w7_statue": {
+   "키": "bt_kd_way_way2_w7_statue",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    26,
+    20,
+    23
+   ],
+   "블록": 1513,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w7_statue.schem"
+  },
+  "bt_kd_way_way2_w8_cairn": {
+   "키": "bt_kd_way_way2_w8_cairn",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    34,
+    20,
+    15
+   ],
+   "블록": 2088,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w8_cairn.schem"
+  },
+  "bt_kd_way_way2_w9_ruin_arch": {
+   "키": "bt_kd_way_way2_w9_ruin_arch",
+   "묶음": "옛왕국 경유 2배(10-2)",
+   "이름": "",
+   "크기": [
+    35,
+    15,
+    22
+   ],
+   "블록": 2009,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_경유_2배_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_way_way2_w9_ruin_arch.schem"
+  },
+  "bt_kd_aqueduct": {
+   "키": "bt_kd_aqueduct",
+   "묶음": "옛왕국 흔적(10-2)",
+   "이름": "",
+   "크기": [
+    37,
+    6,
+    14
+   ],
+   "블록": 1116,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_흔적_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_aqueduct.schem"
+  },
+  "bt_kd_arch": {
+   "키": "bt_kd_arch",
+   "묶음": "옛왕국 흔적(10-2)",
+   "이름": "",
+   "크기": [
+    26,
+    12,
+    22
+   ],
+   "블록": 1639,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_흔적_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_arch.schem"
+  },
+  "bt_kd_colossus": {
+   "키": "bt_kd_colossus",
+   "묶음": "옛왕국 흔적(10-2)",
+   "이름": "",
+   "크기": [
+    32,
+    20,
+    18
+   ],
+   "블록": 2058,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_흔적_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_colossus.schem"
+  },
+  "bt_kd_milestone": {
+   "키": "bt_kd_milestone",
+   "묶음": "옛왕국 흔적(10-2)",
+   "이름": "",
+   "크기": [
+    9,
+    9,
+    17
+   ],
+   "블록": 298,
+   "메뉴": false,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_옛왕국_흔적_10-2.png",
+   "경로": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\10-2\\schem\\bt_kd_milestone.schem"
+  },
+  "ultimate-cottagecore-greenhouse-survival-base": {
+   "키": "ultimate-cottagecore-greenhouse-survival-base",
+   "묶음": "외부·기타",
+   "이름": "",
+   "크기": [
+    128,
+    112,
+    72
+   ],
+   "블록": 132459,
+   "메뉴": false,
+   "문": [
+    "문 통행 12건(예 [63, 7, 28] 문 앞 발밑 빔)",
+    "문 앞뒤 둘째 칸 막힘 4(옆으로도 못 빠짐 4)"
+   ],
+   "오르기": [
+    "사다리 못 탐 1(예 [44, 8, 44])"
+   ],
+   "기타": [
+    "큰 배치: 문·유리판·사다리·오르기(방 빼고)만 검사",
+    "유리판 반쪽52·상태 틀림208·갈래50"
+   ],
+   "B3": [
+    "사다리 뒤 받침 없음 [44, 8, 44]"
+   ],
+   "판정": "문제",
+   "층고만": false,
+   "문제이유": [
+    "문 통행 막힘",
+    "사다리 못 탐"
+   ],
+   "근거": "review/claude/12-0_전체검토/건축/그림/큰배치_ultimate-cottagecore-greenhouse-survival-base.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\ultimate-cottagecore-greenhouse-survival-base.schem"
+  },
+  "bt_ruin5_hyrule": {
+   "키": "bt_ruin5_hyrule",
+   "묶음": "큰 폐허",
+   "이름": "평야 성터",
+   "크기": [
+    493,
+    373,
+    107
+   ],
+   "블록": 504999,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "큰 배치: 문·유리판·사다리·오르기(방 빼고)만 검사"
+   ],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/큰배치_bt_ruin5_hyrule.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_ruin5_hyrule.schem"
+  },
+  "bt_ruin5_snow_mohgwyn": {
+   "키": "bt_ruin5_snow_mohgwyn",
+   "묶음": "큰 폐허",
+   "이름": "설원 모그윈 왕조",
+   "크기": [
+    388,
+    405,
+    95
+   ],
+   "블록": 1556891,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "큰 배치: 문·유리판·사다리·오르기(방 빼고)만 검사"
+   ],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/큰배치_bt_ruin5_snow_mohgwyn.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_ruin5_snow_mohgwyn.schem"
+  },
+  "bt_vol_v10_baths": {
+   "키": "bt_vol_v10_baths",
+   "묶음": "화산 마을",
+   "이름": "목욕탕",
+   "크기": [
+    30,
+    29,
+    18
+   ],
+   "블록": 4050,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 2곳(최대 8칸, 예 바닥 [-4, 0, -21])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v10_baths.schem"
+  },
+  "bt_vol_v1_trade": {
+   "키": "bt_vol_v1_trade",
+   "묶음": "화산 마을",
+   "이름": "교역소",
+   "크기": [
+    42,
+    54,
+    16
+   ],
+   "블록": 9010,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [
+    "유리판 갈래4"
+   ],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v1_trade.schem"
+  },
+  "bt_vol_v2_shop_food": {
+   "키": "bt_vol_v2_shop_food",
+   "묶음": "화산 마을",
+   "이름": "음식 판매대",
+   "크기": [
+    28,
+    19,
+    19
+   ],
+   "블록": 2530,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_마을.png ; review/claude/12-0_전체검토/건축/그림/후보/bt_vol_v2_shop_food_사다리.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v2_shop_food.schem"
+  },
+  "bt_vol_v3_shop_bakery": {
+   "키": "bt_vol_v3_shop_bakery",
+   "묶음": "화산 마을",
+   "이름": "빵집",
+   "크기": [
+    23,
+    38,
+    20
+   ],
+   "블록": 2860,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v3_shop_bakery.schem"
+  },
+  "bt_vol_v4_temple": {
+   "키": "bt_vol_v4_temple",
+   "묶음": "화산 마을",
+   "이름": "신전",
+   "크기": [
+    29,
+    33,
+    29
+   ],
+   "블록": 5140,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v4_temple.schem"
+  },
+  "bt_vol_v5_domus": {
+   "키": "bt_vol_v5_domus",
+   "묶음": "화산 마을",
+   "이름": "저택",
+   "크기": [
+    43,
+    28,
+    17
+   ],
+   "블록": 4370,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v5_domus.schem"
+  },
+  "bt_vol_v6_gate": {
+   "키": "bt_vol_v6_gate",
+   "묶음": "화산 마을",
+   "이름": "성문",
+   "크기": [
+    46,
+    24,
+    19
+   ],
+   "블록": 5101,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 1곳(최대 8칸, 예 바닥 [1, -1, -13])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v6_gate.schem"
+  },
+  "bt_vol_v7_smithy": {
+   "키": "bt_vol_v7_smithy",
+   "묶음": "화산 마을",
+   "이름": "대장간",
+   "크기": [
+    46,
+    25,
+    17
+   ],
+   "블록": 4352,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 11곳(최대 12칸, 예 바닥 [-6, 0, -13])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v7_smithy.schem"
+  },
+  "bt_vol_v8_alchemy": {
+   "키": "bt_vol_v8_alchemy",
+   "묶음": "화산 마을",
+   "이름": "연금술 연구소",
+   "크기": [
+    46,
+    19,
+    26
+   ],
+   "블록": 4266,
+   "메뉴": true,
+   "문": [
+    "문 앞뒤 둘째 칸 막힘 1"
+   ],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v8_alchemy.schem"
+  },
+  "bt_vol_v9_kitchen": {
+   "키": "bt_vol_v9_kitchen",
+   "묶음": "화산 마을",
+   "이름": "공동 취사장",
+   "크기": [
+    42,
+    26,
+    18
+   ],
+   "블록": 3259,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 10곳(최대 11칸, 예 바닥 [-9, 0, -17])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_마을.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_v9_kitchen.schem"
+  },
+  "bt_vol_s10_winepress": {
+   "키": "bt_vol_s10_winepress",
+   "묶음": "화산 폐허",
+   "이름": "포도주 압착장",
+   "크기": [
+    18,
+    14,
+    9
+   ],
+   "블록": 856,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_폐허.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s10_winepress.schem"
+  },
+  "bt_vol_s1_house_blast": {
+   "키": "bt_vol_s1_house_blast",
+   "묶음": "화산 폐허",
+   "이름": "폭발 맞은 집",
+   "크기": [
+    22,
+    21,
+    18
+   ],
+   "블록": 1685,
+   "메뉴": true,
+   "문": [
+    "바깥문 [0, 0, -4] 점프해야 닿음",
+    "문 앞뒤 둘째 칸 막힘 1"
+   ],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 2곳(최대 8칸, 예 바닥 [-2, 5, -7])"
+   ],
+   "판정": "보통",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_폐허.png ; review/claude/12-0_전체검토/건축/그림/후보/bt_vol_s1_house_blast_정문.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s1_house_blast.schem"
+  },
+  "bt_vol_s2_house_buried": {
+   "키": "bt_vol_s2_house_buried",
+   "묶음": "화산 폐허",
+   "이름": "재에 묻힌 집",
+   "크기": [
+    26,
+    24,
+    21
+   ],
+   "블록": 3122,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 3곳(최대 11칸, 예 바닥 [4, 5, -12])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_폐허.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s2_house_buried.schem"
+  },
+  "bt_vol_s3_colonnade": {
+   "키": "bt_vol_s3_colonnade",
+   "묶음": "화산 폐허",
+   "이름": "열주 잔해",
+   "크기": [
+    23,
+    15,
+    14
+   ],
+   "블록": 819,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_폐허.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s3_colonnade.schem"
+  },
+  "bt_vol_s4_aqueduct": {
+   "키": "bt_vol_s4_aqueduct",
+   "묶음": "화산 폐허",
+   "이름": "수도교 잔해",
+   "크기": [
+    34,
+    9,
+    15
+   ],
+   "블록": 1090,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_폐허.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s4_aqueduct.schem"
+  },
+  "bt_vol_s5_tomb": {
+   "키": "bt_vol_s5_tomb",
+   "묶음": "화산 폐허",
+   "이름": "길가 무덤",
+   "크기": [
+    11,
+    11,
+    9
+   ],
+   "블록": 416,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_폐허.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s5_tomb.schem"
+  },
+  "bt_vol_s6_crater": {
+   "키": "bt_vol_s6_crater",
+   "묶음": "화산 폐허",
+   "이름": "화산탄 자리",
+   "크기": [
+    25,
+    25,
+    10
+   ],
+   "블록": 1122,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_폐허.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s6_crater.schem"
+  },
+  "bt_vol_s7_fountain": {
+   "키": "bt_vol_s7_fountain",
+   "묶음": "화산 폐허",
+   "이름": "길가 분수",
+   "크기": [
+    11,
+    8,
+    7
+   ],
+   "블록": 250,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_폐허.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s7_fountain.schem"
+  },
+  "bt_vol_s8_tower_stump": {
+   "키": "bt_vol_s8_tower_stump",
+   "묶음": "화산 폐허",
+   "이름": "무너진 감시탑",
+   "크기": [
+    22,
+    23,
+    17
+   ],
+   "블록": 1014,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [],
+   "판정": "좋음",
+   "층고만": false,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_폐허.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s8_tower_stump.schem"
+  },
+  "bt_vol_s9_horrea": {
+   "키": "bt_vol_s9_horrea",
+   "묶음": "화산 폐허",
+   "이름": "곡물 창고",
+   "크기": [
+    28,
+    15,
+    16
+   ],
+   "블록": 1808,
+   "메뉴": true,
+   "문": [],
+   "오르기": [],
+   "기타": [],
+   "B3": [
+    "층고 7칸 초과 5곳(최대 11칸, 예 바닥 [-9, 0, -11])"
+   ],
+   "판정": "보통",
+   "층고만": true,
+   "문제이유": [],
+   "근거": "review/claude/12-0_전체검토/건축/그림/정면_화산_폐허.png",
+   "경로": "C:\\Users\\처리\\AppData\\Roaming\\.minecraft\\shader-instance-26.2\\config\\worldedit\\schematics\\bt_vol_s9_horrea.schem"
+  }
+ },
+ "검사못함": []
+}

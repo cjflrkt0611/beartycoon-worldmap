@@ -1,0 +1,16 @@
+s = open('fullmap.py', encoding='utf8').read()
+s = s.replace("def stand(d, x, z, R=8):", "def stand(d, x, z, R=8, natural=False):")
+s = s.replace("                if t-g <= 1:\n", "                if natural and str(names[d['gname'][Z, X]]) not in ('grass_block', 'dirt', 'stone', 'sand', 'podzol', 'coarse_dirt', 'red_sand', 'terracotta', 'gravel'): continue\n                if t-g <= 1:\n")
+s = s.replace("        st = stand(d, x, z)\n", "        st = stand(d, x, z, natural=(nme == '스팀 발전소'), R=30 if nme == '스팀 발전소' else 8) or stand(d, x, z, R=70)\n        if nme in FIXTP: st = FIXTP[nme]\n")
+s = s.replace("def labeled(im, d):", "FIXTP = {}\ndef labeled(im, d):")
+s = s.replace("    d, out = render()\n", """    d, out = render()
+    # 동굴 입구 홀은 땅속이라 열 판독으로는 못 찾는다 → 3차원으로 직접 확인
+    V, keys = read_volume('전체_동굴입구', 4355, 1957, 4376, 1978, 70, 90)
+    nm = [k.split('[')[0].split(':')[-1] for k in keys]; col = [nm[V[y-70, 1967-1957, 4365-4355]] for y in range(74, 84)]
+    print('동굴 입구 (4365, y74..83, 1967):', col)
+    if col[3] != 'air' and col[4].endswith('air') and col[5].endswith('air'): FIXTP['유성의 폭포 동굴 입구'] = (4365, 78, 1967, col[3], str(d['biomes'][d['biome'][1967, 4365]]))
+    else: PLACES[:] = [p for p in PLACES if p[0] != '유성의 폭포 동굴 입구']; print('동굴 입구 확인 실패 → 뺌')
+    bi = d['biome']; print('남서 바다 (900,5400) 바이옴', str(d['biomes'][bi[5400, 900]]), '맨 위', str(d['names'][d['topname'][5400, 900]]), '(1300,5700)', str(d['biomes'][bi[5700, 1300]]), str(d['names'][d['topname'][5700, 1300]]), d['top'][5700, 1300], d['ground'][5700, 1300])
+""")
+s = s.replace("    small.resize((1000, 1000), Image.BOX).save(ED/'v_full.png'); lab.resize((1500, 1500), Image.LANCZOS).save(ED/'v_full_lab.png')", "    lab.crop((500, 1650, 1300, 2150)).save(ED/'v_full_a.png'); lab.crop((1750, 100, 2850, 1050)).save(ED/'v_full_b.png'); lab.crop((300, 200, 1100, 800)).save(ED/'v_full_c.png'); big.crop((2876, 3064, 3276, 3364)).resize((800, 600), Image.NEAREST).save(ED/'v_full_d.png')")
+open('fullmap.py', 'w', encoding='utf8').write(s)

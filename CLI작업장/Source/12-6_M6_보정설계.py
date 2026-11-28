@@ -19,6 +19,7 @@ BOX = (1660, 3720, 1830, 3812, 150, 262); SEED = [(1733, 230, 3796)]
 H, W = EZ1 - EZ0, EX1 - EX0
 zz, xx = np.mgrid[EZ0:EZ1, EX0:EX1]
 
+C.SRC = C.ROOT.parent / 'output/월드정본/BearTycoon_W07_건축배치_정본_20261128_0100/dimensions/minecraft/overworld/region'   # 4차: 새 기준
 V = C.Box(M.X0, M.Z0, M.X1, M.Z1, M.Y0, M.Y1, src=True).V
 G_ = lambda n, **p: C.R.get(n, **p)
 AIR = C.AIR; ST = G_('stone'); TF = G_('tuff'); CB = G_('cobblestone'); MCB = G_('mossy_cobblestone')
@@ -34,6 +35,11 @@ gb = nm[V[G - Y0, zz - Z0, xx - X0]]
 cnt0 = collections.Counter(gb[G >= 225].tolist()); print('둘레 정상부 원래 지표(Y225↑)', cnt0.most_common(8))
 P_TUFF = cnt0.get('tuff', 0) / max(1, cnt0.get('tuff', 0) + cnt0.get('stone', 0)); print('돌:응회암 중 응회암 비율', round(P_TUFF, 2))
 fpts, nfloor = M.floor_points(V, nm)
+_gy = (V.shape[0] - 1 - np.argmax(S0[::-1], 0)) + Y0
+_zz, _xx = np.mgrid[Z0:M.Z1, X0:M.X1]
+_gm = (_xx >= 1760) & (_xx <= 1800) & (_zz < 3804) & (_zz >= 3720) & (_gy == 64) & (_xx % 2 == 0) & (_zz % 2 == 0)
+_p = np.stack([_xx[_gm] + .5, np.full(int(_gm.sum()), 65.0), _zz[_gm] + .5], 1)
+fpts = np.concatenate([fpts, (_p + [0, 1.5, 0]).astype(np.float32), (_p + [0, 3.0, 0]).astype(np.float32)]); print('북쪽 골 바닥 과녁', int(_gm.sum()) * 2, '점 추가, 과녁 합계', len(fpts))
 R0, st0 = M.reach(S0, np.zeros_like(S0), water[V], SEED, BOX)
 by0, bz0, bx0 = BOX[4], BOX[1], BOX[0]
 bd = np.array([M.C[0] - (SUM[0] + .5), M.C[1] - (SUM[1] + .5)]); bd /= np.linalg.norm(bd)
@@ -83,6 +89,10 @@ def build(seed, rim_min=2, matfix=None):
         for x in (1748, 1749): path.append((x, z, 247 + i, 'stairs', 'south'))
     path.append((1750, 3784, 245, 'slab', None)); path.append((1750, 3785, 245, 'slab', None))
     path.append((1748, 3788, 248, 'floor', None)); path.append((1749, 3788, 248, 'floor', None))
+    zsel = int(rng.integers(3789, 3792)); i = 3792 - zsel            # 단 폭 2–3칸 섞기(5차: 덧단 3개 = 북행 1칸 + 동행 이어진 2칸)
+    path.append((1742, zsel, 234 + i, 'stairs', 'north'))
+    x0e = int(rng.integers(1743, 1746))
+    for x in (x0e, x0e + 1): path.append((x, 3786, 241 + (x - 1742), 'stairs', 'east'))
     pm = np.zeros((H, W), bool); pfeet = np.zeros((H, W), np.int32)
     for x, z, f, k, d in path: pm[z - EZ0, x - EX0] = True; pfeet[z - EZ0, x - EX0] = f
     # --- 난간: 보스 쪽 가장자리의 바위 덩이(마루 바닥 위 2–4칸, 한 곳은 5칸 뾰족 바위). 1칸은 올라설 수 있어 딜각이 깨지므로 쓰지 않는다
@@ -147,7 +157,46 @@ def build(seed, rim_min=2, matfix=None):
     for x in (1740, 1741):
         if G[3793 - EZ0, x - EX0] == 233: Hn[3793 - EZ0, x - EX0] = 232
     # 트인 쪽 마루 밑은 통째로 채우지 않고 안쪽으로 갈수록 두꺼워지는 바위 턱(처마)으로: 두께 = 3 + (2.5–4)×가장자리에서의 거리
-    cap_reg = PL | rim | lump
+    # --- 4차: 낙하 막는 바위 턱. 걷는 칸(마루·계단) 옆 열이 4칸 넘게 낮으면 그 열을 '옆 걷는 칸 중 가장 높은 발 높이 + 2~3'까지 올린다(올라설 수 없게)
+    walk = np.full((H, W), -999); walk[PL] = FL + 1; walk[pm] = pfeet[pm]
+
+    def nbmax(a, eight):
+        o = np.full(a.shape, -999)
+        for dz_ in (-1, 0, 1):
+            for dx_ in (-1, 0, 1):
+                if (dz_ == 0 and dx_ == 0) or (not eight and dz_ and dx_): continue
+                o = np.maximum(o, np.roll(np.roll(a, dz_, 0), dx_, 1))
+        return o
+    ngd = C.noise((H, W), 1.7, seed * 7 + 11, 1)
+    w4, w8 = nbmax(walk, False), nbmax(walk, True)
+    gall = (walk == -999) & (w4 > -999) & ~rim & (zz >= 3784) & (zz < 3800) & ((w4 - (Hn + 1)) > 4)
+    stw = np.full((H, W), -999); stw[pm] = pfeet[pm]; stw[PL] = -999
+    st4 = nbmax(np.where(pm & (pfeet < 248), pfeet, -999), False)
+    gst = gall & (st4 > -999)                             # 계단 구간 옆(걷다 미끄러지지 않게)
+    gpl = gall & ~gst                                     # 마루 가장자리만 닿는 자리
+    west = gst & (xx <= 1747) & (zz >= 3786)              # 전망을 가리는 서쪽 계단 턱 → 1칸
+    tall = gst & ~west
+    ncb = C.noise((H, W), 1.4, seed * 7 + 13, 1); ncb /= ncb.std()
+    curb = gpl & (ncb > 0.0) & ~EXC                       # 마루 북·서 가장자리: 절반쯤 자리에만 1칸 턱(1–3칸 덩이)
+    lb_, n_ = nd.label(curb, structure=np.ones((3, 3)))
+    for i_ in range(1, n_ + 1):
+        c_ = np.argwhere(lb_ == i_)
+        for z_, x_ in c_[3:]: curb[z_, x_] = False
+    Hn = np.where(tall, w8 + 1 + (ngd > 0.2), Hn)
+    Hn = np.where(west & ~EXC, w8, Hn)                    # 옆 걷는 칸 발 높이와 같은 블록 = 1칸 턱
+    Hn = np.where(curb, FL + 1, Hn)
+    guard = tall | (west & ~EXC) | curb
+    guard_pl = curb
+    par = tall                                            # 계단 옆 높은 턱(바닥까지 채움)
+    if par.any():                                         # 밑동 넓히기: 계단 옆 턱 바깥 두 줄을 낮은 덩이로(민벽을 끊음)
+        dpar, (pz, px) = nd.distance_transform_edt(~par, return_indices=True)
+        hp = Hn[pz, px]
+        nb1 = C.noise((H, W), 1.6, seed * 7 + 12, 1); nb1 /= nb1.std()
+        free = (walk == -999) & ~guard & ~rim & ~PL & ~lump & (zz >= 3786) & (zz < 3800) & ~apron
+        r1 = free & (dpar > 0) & (dpar < 1.5); r2 = free & (dpar >= 1.5) & (dpar < 2.6)
+        Hn = np.where(r1, np.maximum(Hn, hp - 3 - np.rint(1.5 * np.clip(nb1, -1, 1) + 1.5).astype(int)), Hn)
+        if R2: Hn = np.where(r2 & (nb1 > -0.3), np.maximum(Hn, hp - 8 - np.rint(2 * np.clip(nb1, -1, 1) + 2).astype(int)), Hn)
+    cap_reg = PL | rim | lump | guard_pl
     e_in = nd.distance_transform_edt(cap_reg)
     md = C.noise((H, W), 4.5, seed * 7 + 8, 1); md /= md.std()
     msl = np.clip(0.30 + 0.20 * md, 0.0, 0.55)                 # 한 층에 안으로 들어가는 칸 수(0 = 수직 갈비, 평균 약 0.3)
@@ -171,7 +220,7 @@ def build(seed, rim_min=2, matfix=None):
         ok = np.zeros((H, W), bool)
         for dz_ in (-1, 0, 1):
             for dx_ in (-1, 0, 1):
-                if dz_ == 0 and dx_ == 0: continue
+                if (dz_ == 0) == (dx_ == 0): continue          # 4방향(면)으로만 받침을 인정
                 gsh = np.roll(np.roll(G, dz_, 0), dx_, 1); bsh = np.roll(np.roll(np.where(cap_reg, bot, 999), dz_, 0), dx_, 1)
                 ok |= (gsh >= bot - 1) | (bsh <= bot - 1)
         need = cap_reg & (bot > G + 1) & ~ok
@@ -213,7 +262,7 @@ def build(seed, rim_min=2, matfix=None):
                 if PL[a, b]: col[h1 - Y0] = mat[a, b]
                 elif nm[col[h1 - Y0]] == 'dirt': col[h1 - Y0] = G_('grass_block', snowy='false')
             if PL[a, b]: col[FL + 1 - Y0:FL + 4 - Y0] = AIR; col[FL - Y0] = mat[a, b]
-    return dict(V2=V2, PL=PL, rim=rim, rh=rh, Hn=Hn, path=path, pm=pm, spike=spike, lump=lump, mir=mir, circ=circ, area=area, mat=mat), None
+    return dict(V2=V2, PL=PL, rim=rim, rh=rh, Hn=Hn, path=path, pm=pm, pfeet=pfeet, spike=spike, lump=lump, guard=guard, curb=curb, tall=tall, west=west & ~EXC, mir=mir, circ=circ, area=area, mat=mat), None
 
 
 def check(D):
@@ -227,9 +276,28 @@ def check(D):
     pl = np.array([(EX0 <= x < EX1 and EZ0 <= z < EZ1 and bool(D['PL'][z - EZ0, x - EX0]) and y == FL + 1) for x, y, z in zip(Xw, Yf, Zw)])
     chk = new | (pl & rch)
     eyes = np.stack([Xw + .5, Yf + 1.62, Zw + .5], 1).astype(np.float32)[chk]
-    vis = M.sightcheck(S1, eyes, fpts); visj = M.sightcheck(S1, eyes + np.array([0, 1.25, 0], np.float32), fpts)
+    vis = np.zeros(len(eyes), np.int32); visj = np.zeros(len(eyes), np.int32)
+    for ox_, oz_ in ((0, 0), (.45, .45), (.45, -.45), (-.45, .45), (-.45, -.45)):     # 칸 가운데 + 네 귀
+        e2 = eyes + np.array([ox_, 0, oz_], np.float32)
+        vis += M.sightcheck(S1, e2, fpts); visj += M.sightcheck(S1, e2 + np.array([0, 1.25, 0], np.float32), fpts)
     bad = [(int(x), int(y), int(z)) for (x, y, z), a, b in zip(zip(Xw[chk], Yf[chk], Zw[chk]), vis, visj) if a > 0 or b > 0]
     return dict(마루=int(D['PL'].sum()), 마루닿음=int((pl & rch).sum()), 새칸=int(new.sum()), 보임=int((vis > 0).sum()), 뛰어보임=int((visj > 0).sum())), bad
+
+
+def view_open(S1, PL, far=24.0):
+    """마루 칸마다 눈높이에서 북서 90° 부채꼴(서→북) 수평선 46개 중 far 칸 안에 막히지 않는 비율."""
+    zs_, xs_ = np.nonzero(PL); out = []
+    th = np.radians(np.arange(180, 271, 2)); dxs, dzs = np.cos(th), np.sin(th)
+    for a_, b_ in zip(zs_, xs_):
+        ex, ey, ez = b_ + EX0 + .5, FL + 1 + 1.62, a_ + EZ0 + .5
+        open_ = np.ones(len(th), bool)
+        for t in np.arange(0.3, far, 0.25):
+            ix = np.floor(ex + dxs * t).astype(int) - X0; iz = np.floor(ez + dzs * t).astype(int) - Z0; iy = int(np.floor(ey)) - Y0
+            open_ &= ~S1[iy, iz, ix]
+        out.append(open_.mean())
+    out = np.array(out)
+    c = np.argmin(np.hypot(zs_ - zs_.mean(), xs_ - xs_.mean()))
+    return float(out.mean()), float(out[c]), float(out.min())
 
 
 def shape_checks(D):
@@ -253,29 +321,66 @@ def shape_checks(D):
             pl_ = ex[:, :, i] if ax == 2 else ex[:, i, :]
             if pl_.sum() >= 25: faces += int(nd.binary_erosion(pl_, structure=np.ones((5, 5), bool)).sum() > 0)
     used = (D['V2'][sub] != V[sub]).any(0)
+    faces = 0
+    for ax, sh in ((2, 1), (2, -1), (1, 1), (1, -1)):
+        ex = A & ~np.roll(A, sh, ax)
+        for i in range(1, A.shape[ax] - 1):
+            pa = ex[:, :, i] if ax == 2 else ex[:, i, :]
+            if pa.sum() < 25: continue
+            pn = (new[:, :, i] if ax == 2 else new[:, i, :]) & pa
+            full = nd.uniform_filter(pa.astype(np.float32), 5, mode='constant') > 0.999
+            cntn = nd.uniform_filter(pn.astype(np.float32), 5, mode='constant') * 25
+            faces += int((full & (cntn >= 13)).any())
+    walk = np.full((H, W), -999); walk[D['PL']] = FL + 1; walk[D['pm']] = D['pfeet'][D['pm']]
+    drops = []
+    for a_, b_ in zip(*np.nonzero((walk > -999) & (walk < FL + 1))):
+        f = int(walk[a_, b_])
+        for dz_, dx_ in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            a2, b2 = a_ + dz_, b_ + dx_
+            col = A[:, a2, b2]
+            if col[f - 200] or col[f + 1 - 200]: continue
+            below = np.nonzero(col[:f - 200])[0]
+            d = f - (int(below.max()) + 200 + 1) if len(below) else 99
+            if d > 4: drops.append((int(b_ + EX0), f, int(a_ + EZ0), dz_, dx_, d))
+    D['drops'] = drops
     return int(ov.sum()), int(ov2.sum()), faces, used
 
 
+EXC = np.zeros((H, W), bool); R2 = False
 start = int(sys.argv[1]) if len(sys.argv) > 1 else 1
 for seed in range(start, start + 400):
-    D, why = build(seed)
-    if D is None: continue
-    ov, ov2, faces, used = shape_checks(D)
-    D, _ = build(seed, 2, matfix=used)
-    ov, ov2, faces, used = shape_checks(D)
-    print('씨앗', seed, '넓이', D['area'], '처마', ov, '2칸↑ 처마', ov2, '5×5 수직면', faces, flush=True)
-    if ov2 or faces: continue
-    for rim_min in (2, 3):
-        if rim_min == 3: D, _ = build(seed, 3, matfix=used)
-        o, bad = check(D)
-        print('씨앗', seed, '난간 최소', rim_min, '넓이', D['area'], '대칭', D['mir'], '원형도', round(D['circ'], 2), o, bad[:3], flush=True)
-        if o['마루닿음'] == o['마루'] and o['보임'] == 0 and o['뛰어보임'] == 0: break
-    else: continue
+    done = False
+    for r2 in (False, True):
+        R2 = r2; EXC = np.zeros((H, W), bool)
+        for attempt in range(8):
+            D, why = build(seed)
+            if D is None: break
+            ov, ov2, faces, used = shape_checks(D)
+            D, _ = build(seed, 2, matfix=used)
+            ov, ov2, faces, used = shape_checks(D)
+            vw = view_open(solid[D['V2']], D['PL'])
+            print('씨앗', seed, '밑동 둘째 줄', r2, '시도', attempt, '넓이', D['area'], '처마', ov, '2칸↑ 처마', ov2, '5×5 수직면', faces, '계단 낙하 변', len(D['drops']), '전망(평균/가운데/최소)', [round(v, 2) for v in vw], flush=True)
+            if ov2 or faces or D['drops']: break
+            o, bad = check(D)
+            print('   ', o, bad[:4], flush=True)
+            if o['마루닿음'] != o['마루']: break
+            if o['보임'] == 0 and o['뛰어보임'] == 0:
+                if vw[1] >= 0.6 and vw[0] >= 0.6: done = True
+                break
+            # 바닥이 보이는 자리가 1칸 턱 꼭대기면 그 턱을 뺀다
+            hit = False
+            for x_, y_, z_ in bad:
+                a_, b_ = z_ - EZ0, x_ - EX0
+                if 0 <= a_ < H and 0 <= b_ < W and (D['curb'][a_, b_] or D['west'][a_, b_]): EXC[a_, b_] = True; hit = True
+            if not hit: break
+        if done: break
+    if not done: continue
     ch2 = (D['V2'] != V)
     sub = (slice(200 - Y0, 262 - Y0), slice(EZ0 - Z0, EZ1 - Z0), slice(EX0 - X0, EX1 - X0))
     out_of = int(ch2.sum()) - int(ch2[sub].sum())
-    print('바뀐 블록', int(ch2.sum()), '설계 상자 밖', out_of, '뾰족 바위', D['spike'], '난간 높이', collections.Counter(D['rh'][D['rim']].tolist()))
+    print('바뀐 블록', int(ch2.sum()), '설계 상자 밖', out_of, '뾰족 바위', D['spike'], '난간 높이', collections.Counter(D['rh'][D['rim']].tolist()), '1칸 턱', int(D['curb'].sum()), '서쪽 계단 1칸 턱', int(D['west'].sum()), '계단 옆 높은 턱', int(D['tall'].sum()), '뺀 턱', int(EXC.sum()))
     assert out_of == 0
     np.savez_compressed(ED / 'M6_설계_보정.npz', vol_origin_xyz=np.array([EX0, 200, EZ0]), vol_before=V[sub], vol_after=D['V2'][sub], vol_keys=np.array(io.REG.keys),
-                        plateau=D['PL'], rim=D['rim'], rim_h=D['rh'], path=np.array([(x, z, f) for x, z, f, k, d in D['path']]), seed=np.array(seed), spike=np.array(D['spike'] or (0, 0)))
+                        plateau=D['PL'], rim=D['rim'], rim_h=D['rh'], guard=D['guard'], curb=D['curb'], tall=D['tall'], west=D['west'], pfeet=D['pfeet'], pm=D['pm'],
+                        path=np.array([(x, z, f) for x, z, f, k, d in D['path']]), seed=np.array(seed), spike=np.array(D['spike'] or (0, 0)), view=np.array(vw))
     break

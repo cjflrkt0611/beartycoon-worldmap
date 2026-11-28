@@ -44,9 +44,13 @@ for f in sorted(glob.glob(str(NPZ / '바뀐칸_r.*.npz'))):
     ci = ((x >> 4) & 31) + ((z >> 4) & 31) * 32
     exc_ch = set(ci[~keep].tolist())
     chunks = sorted(set(ci[keep].tolist()) - exc_ch)
+    raw_j = (JB / f'{r}.mca').read_bytes(); raw_b = (BASE / f'{r}.mca').read_bytes(); raw_a = (AFTER / f'{r}.mca').read_bytes()
+    if '--다른청크모두' in sys.argv:   # 바이옴만 바뀐 청크도 얹기: 후 리전이 기준과 다른 청크 전부
+        extra = [i for i in range(1024) if i not in exc_ch and io.payload(raw_a, i) != io.payload(raw_b, i)]
+        tot['바이옴만청크'] = tot.get('바이옴만청크', 0) + len(set(extra) - set(chunks))
+        chunks = sorted(set(chunks) | set(extra))
     if not chunks:
         continue
-    raw_j = (JB / f'{r}.mca').read_bytes(); raw_b = (BASE / f'{r}.mca').read_bytes(); raw_a = (AFTER / f'{r}.mca').read_bytes()
     patches, skip = {}, []
     for i in chunks:
         pj, pb = io.payload(raw_j, i), io.payload(raw_b, i)
@@ -77,6 +81,7 @@ for f in sorted(glob.glob(str(NPZ / '바뀐칸_r.*.npz'))):
         if (~ok).any() and tot['후불일치'] < 12:
             j = np.nonzero(~ok)[0][0]
             print('  불일치 예', got[j], '≠', want[j])
+    tot['후청크일치'] = tot.get('후청크일치', 0) + sum(1 for i in patches if io.payload(raw_n, i) == patches[i])
     # 얹지 않은 청크는 그대로인지
     same = sum(1 for i in range(1024) if i not in patches and io.payload(raw_n, i) == io.payload(raw_j, i))
     print('  그대로인 청크', same, '/', 1024 - len(patches))

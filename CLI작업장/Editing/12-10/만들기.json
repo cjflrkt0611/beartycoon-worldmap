@@ -1,0 +1,225 @@
+{
+ "vol": {
+  "규칙이 바꾼 칸": [
+   [
+    [
+     -12,
+     1,
+     -9
+    ],
+    "stone_bricks",
+    "glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+   ],
+   [
+    [
+     -12,
+     1,
+     -8
+    ],
+    "cracked_stone_bricks",
+    "glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+   ],
+   [
+    [
+     -12,
+     2,
+     -9
+    ],
+    "terracotta",
+    "glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+   ],
+   [
+    [
+     -12,
+     2,
+     -8
+    ],
+    "red_terracotta",
+    "glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+   ],
+   [
+    [
+     -8,
+     1,
+     -14
+    ],
+    "cracked_deepslate_tiles",
+    "glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+   ],
+   [
+    [
+     -8,
+     2,
+     -14
+    ],
+    "cracked_deepslate_tiles",
+    "glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+   ],
+   [
+    [
+     -7,
+     1,
+     -14
+    ],
+    "cracked_deepslate_tiles",
+    "glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+   ],
+   [
+    [
+     -7,
+     2,
+     -14
+    ],
+    "cracked_deepslate_tiles",
+    "glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+   ],
+   [
+    [
+     -7,
+     5,
+     -14
+    ],
+    "cracked_stone_bricks",
+    "glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+   ],
+   [
+    [
+     -7,
+     6,
+     -14
+    ],
+    "stone_bricks",
+    "glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+   ],
+   [
+    [
+     7,
+     1,
+     -14
+    ],
+    "stone_bricks",
+    "glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+   ],
+   [
+    [
+     7,
+     2,
+     -14
+    ],
+    "stone_bricks",
+    "glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+   ],
+   [
+    [
+     7,
+     5,
+     -14
+    ],
+    "cracked_stone_bricks",
+    "glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+   ],
+   [
+    [
+     7,
+     6,
+     -14
+    ],
+    "stone_bricks",
+    "glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+   ],
+   [
+    [
+     10,
+     2,
+     -14
+    ],
+    "cracked_stone_bricks",
+    "glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+   ],
+   [
+    [
+     10,
+     3,
+     -14
+    ],
+    "tuff",
+    "glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]"
+   ],
+   [
+    [
+     12,
+     1,
+     -7
+    ],
+    "stone_bricks",
+    "glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+   ],
+   [
+    [
+     12,
+     2,
+     -7
+    ],
+    "red_terracotta",
+    "glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]"
+   ]
+  ],
+  "규칙": {
+   "굴뚝 걷음": 0,
+   "대칭 창·문": 0,
+   "역할 표식": null,
+   "계단·사다리": [
+    0,
+    0
+   ],
+   "창·톱니": {
+    "앞단계": null,
+    "메움": 0,
+    "새 창 칸": 18,
+    "창": 9,
+    "보충": 0,
+    "창 없는 방(9칸↑)": 0
+   },
+   "광원 추가": 0,
+   "통행 보수": 0,
+   "갇힌 사다리 문": 0,
+   "계단 꼭대기 비움": 0,
+   "문 가운데로": 0,
+   "반칸틈 보수(전·후)": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "aka": {
+  "모닥불": [
+   0,
+   22,
+   -11
+  ],
+  "바뀐 칸": [
+   [
+    [
+     0,
+     21,
+     -11
+    ],
+    "cobblestone",
+    "hay_block[axis=y]"
+   ]
+  ],
+  "불 둘레 블록": {
+   "(-1, -1, -1)": "mangrove_fence[east=true,north=false,south=false,waterlogged=false,west=false]",
+   "(0, -1, -1)": "mangrove_fence[east=true,north=false,south=true,waterlogged=false,west=true]",
+   "(0, -1, 0)": "hay_block[axis=y]",
+   "(0, 0, 0)": "campfire[facing=north,lit=true,signal_fire=true,waterlogged=false]",
+   "(1, -1, -1)": "mangrove_fence[east=true,north=false,south=false,waterlogged=false,west=true]"
+  }
+ }
+}

@@ -8,6 +8,7 @@ import numpy as np
 sp = importlib.util.spec_from_file_location('c121', str(Path(__file__).with_name('12-1_공통.py'))); C = importlib.util.module_from_spec(sp); sp.loader.exec_module(C)
 from scipy import ndimage as nd
 io = C.io
+C.SRC = C.ROOT.parent / 'output/월드정본/BearTycoon_W07_건축배치_정본_20261128_0100/dimensions/minecraft/overworld/region'   # 4차부터 새 기준
 C.DST = C.ROOT / '월드/정본작업본_12-6/region'; C.ED = C.ROOT / 'Editing/12-6'; C.PV = C.ROOT / 'Preview/12-6'
 for p in (C.DST, C.ED, C.PV): p.mkdir(parents=True, exist_ok=True)
 mode = sys.argv[1] if len(sys.argv) > 1 else 'verify'
@@ -107,7 +108,54 @@ for dz_ in (-1, 0, 1):
     for dx_ in (-1, 0, 1):
         if dz_ or dx_: nb_ |= np.roll(np.roll(A_, dz_, 1), dx_, 2)
 nbl_ = np.zeros_like(A_); nbl_[1:] = nb_[:-1]
-print('처마(밑이 빈 새 고체)', int(ov_.sum()), '· 2칸 이상 내민 처마', int((ov_ & ~nbl_).sum()))
+nb4_ = np.zeros_like(A_)
+for ax_, sh_ in ((1, 1), (1, -1), (2, 1), (2, -1)): nb4_ |= np.roll(A_, sh_, ax_)
+nb4l_ = np.zeros_like(A_); nb4l_[1:] = nb4_[:-1]
+print('처마(밑이 빈 새 고체)', int(ov_.sum()), '· 2칸 이상 내민 처마', int((ov_ & ~nbl_).sum()), '· 대각으로만 받쳐진 처마(밑 층 4방 이웃이 모두 빔)', int((ov_ & ~nb4l_).sum()))
+out['대각처마'] = int((ov_ & ~nb4l_).sum())
+# 5×5 민면(새 블록이 절반 넘게 낀 드러난 수직면)
+faces_ = []
+for ax_, sh_, nm_ in ((2, 1, '동'), (2, -1, '서'), (1, 1, '남'), (1, -1, '북')):
+    ex_ = A_ & ~np.roll(A_, -sh_, ax_)
+    for i_ in range(1, A_.shape[ax_] - 1):
+        pa_ = ex_[:, :, i_] if ax_ == 2 else ex_[:, i_, :]
+        if pa_.sum() < 25: continue
+        pn_ = (new_[:, :, i_] if ax_ == 2 else new_[:, i_, :]) & pa_
+        full_ = nd.uniform_filter(pa_.astype(np.float32), 5, mode='constant') > 0.999
+        cn_ = nd.uniform_filter(pn_.astype(np.float32), 5, mode='constant') * 25
+        if (full_ & (cn_ >= 13)).any(): faces_.append((nm_, int(i_ + (OX if ax_ == 2 else OZ))))
+print('5×5 민면(새 블록 13칸↑ 낀 것)', len(faces_), faces_)
+out['민면5x5'] = faces_
+# 낙하: 걷는 칸(마루·계단)에서 4방 이웃으로 4칸 넘게 떨어지는 변
+if 'pfeet' in DZ.files:
+    walk_ = np.full(DZ['plateau'].shape, -999); walk_[DZ['plateau']] = 248; walk_[DZ['pm']] = DZ['pfeet'][DZ['pm']]
+    drops_ = []; dmax_ = 0
+    for a_, b_ in zip(*np.nonzero(walk_ > -999)):
+        f_ = int(walk_[a_, b_])
+        for dz_, dx_ in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            col_ = A_[:, a_ + dz_, b_ + dx_]
+            if col_[f_ - OY] or col_[f_ + 1 - OY]: continue
+            bl_ = np.nonzero(col_[:f_ - OY])[0]; d_ = f_ - (int(bl_.max()) + OY + 1) if len(bl_) else 99
+            dmax_ = max(dmax_, d_)
+            if d_ > 4: drops_.append((int(b_ + OX), f_, int(a_ + OZ), d_))
+    st_ = [d for d in drops_ if d[1] < 248]; pl_d = [d for d in drops_ if d[1] >= 248]
+    print('걷는 칸', int((walk_ > -999).sum()), '· 계단 구간에서 4칸 넘게 떨어지는 변', len(st_), st_[:5], '· 마루 가장자리에서 4칸 넘게 떨어지는 변(허용)', len(pl_d), '가장 큰', max([d[3] for d in pl_d] + [0]))
+    out['낙하'] = dict(계단변=len(st_), 마루변=len(pl_d), 마루최대=max([d[3] for d in pl_d] + [0]))
+    if 'curb' in DZ.files:
+        print('턱: 마루 가장자리 1칸', int(DZ['curb'].sum()), '· 계단 서쪽 1칸', int(DZ['west'].sum()), '· 계단 옆 높은(2–3칸)', int(DZ['tall'].sum()))
+        out['턱'] = dict(마루1칸=int(DZ['curb'].sum()), 계단서쪽1칸=int(DZ['west'].sum()), 계단옆높은=int(DZ['tall'].sum()))
+    # 전망: 마루 칸마다 눈높이 수평선(북서 90°, 2° 간격 46개)이 24칸 안에 막히지 않는 비율
+    PLv = DZ['plateau']; zs_v, xs_v = np.nonzero(PLv); th_ = np.radians(np.arange(180, 271, 2)); vals_ = []
+    Bv = C.Box(OX - 30, OZ - 30, OX + NX + 30, OZ + NZ + 30, OY, OY + NY); Sv = kd_[Bv.V] >= 4
+    for a_, b_ in zip(zs_v, xs_v):
+        ex_, ey_, ez_ = b_ + OX + .5, 248 + 1.62, a_ + OZ + .5; op_ = np.ones(len(th_), bool)
+        for t_ in np.arange(0.3, 24.0, 0.25):
+            ix_ = np.floor(ex_ + np.cos(th_) * t_).astype(int) - (OX - 30); iz_ = np.floor(ez_ + np.sin(th_) * t_).astype(int) - (OZ - 30)
+            op_ &= ~Sv[int(ey_) - OY, iz_, ix_]
+        vals_.append(op_.mean())
+    vals_ = np.array(vals_); c_ = int(np.argmin(np.hypot(zs_v - zs_v.mean(), xs_v - xs_v.mean())))
+    print('전망(북서 90° 수평선이 24칸 안에 안 막히는 비율): 마루 평균', round(float(vals_.mean()), 2), '가운데 칸', round(float(vals_[c_]), 2), '최소', round(float(vals_.min()), 2), '· 60%↑인 마루 칸', int((vals_ >= 0.6).sum()), '/', len(vals_))
+    out['전망'] = dict(평균=round(float(vals_.mean()), 2), 가운데=round(float(vals_[c_]), 2), 최소=round(float(vals_.min()), 2), 칸60=int((vals_ >= 0.6).sum()))
 out['처마'] = [int(ov_.sum()), int((ov_ & ~nbl_).sum())]
 for nm_ in ('cobblestone', 'mossy_cobblestone'):
     m3 = DIFF & (names[GA] == nm_); m2 = m3.any(0); lab2, n2_ = nd.label(m2)
@@ -144,7 +192,13 @@ def volume(src):
 V1 = volume(False); V0 = volume(True)
 keysl = list(io.REG.keys)
 nm, solid, climb, water = M.classify(keysl)
-fpts, nfloor = M.floor_points(V0, nm); print('보스 바닥 칸', nfloor, '검사 점', len(fpts))
+fpts, nfloor = M.floor_points(V0, nm)
+_S0 = solid[V0]; _gy = (V0.shape[0] - 1 - np.argmax(_S0[::-1], 0)) + M.Y0
+_zz, _xx = np.mgrid[M.Z0:M.Z1, M.X0:M.X1]
+_gm = (_xx >= 1760) & (_xx <= 1800) & (_zz < 3804) & (_zz >= 3720) & (_gy == 64) & (_xx % 2 == 0) & (_zz % 2 == 0)
+_p = np.stack([_xx[_gm] + .5, np.full(int(_gm.sum()), 65.0), _zz[_gm] + .5], 1)
+fpts = np.concatenate([fpts, (_p + [0, 1.5, 0]).astype(np.float32), (_p + [0, 3.0, 0]).astype(np.float32)])
+print('보스 바닥 칸', nfloor, '+ 북쪽 골 바닥', int(_gm.sum()), '열 · 검사 점', len(fpts))
 SUM, FL, BOX, SEED = M6s.SUM, M6s.FL, M6s.BOX, M6s.SEED
 PL = DZ['plateau']
 
@@ -165,9 +219,12 @@ for rad in (16, 40):
     chk = new | pl | c1['rch']
     eyes = np.stack([c1['X'] + .5, c1['Y'] + 1.62, c1['Z'] + .5], 1).astype(np.float32)
     vis = np.zeros(len(eyes), np.int32); visj = np.zeros(len(eyes), np.int32)
-    vis[chk] = M.sightcheck(S1, eyes[chk], fpts); visj[chk] = M.sightcheck(S1, eyes[chk] + np.array([0, 1.25, 0], np.float32), fpts)
+    for ox_, oz_ in ((0, 0), (.45, .45), (.45, -.45), (-.45, .45), (-.45, -.45)):       # 칸 가운데 + 네 귀
+        e2_ = eyes[chk] + np.array([ox_, 0, oz_], np.float32)
+        vis[chk] += M.sightcheck(S1, e2_, fpts); visj[chk] += M.sightcheck(S1, e2_ + np.array([0, 1.25, 0], np.float32), fpts)
     eyes0 = np.stack([c0['X'] + .5, c0['Y'] + 1.62, c0['Z'] + .5], 1).astype(np.float32)[c0['rch']]
-    vis0 = M.sightcheck(S0, eyes0, fpts)
+    vis0 = np.zeros(len(eyes0), np.int32)
+    for ox_, oz_ in ((0, 0), (.45, .45), (.45, -.45), (-.45, .45), (-.45, -.45)): vis0 += M.sightcheck(S0, eyes0 + np.array([ox_, 0, oz_], np.float32), fpts)
     o = dict(반지름=rad, 설자리=int(len(c1['X'])), 걸어서닿음_전=int(c0['rch'].sum()), 걸어서닿음_후=int(c1['rch'].sum()), 새로닿는칸=int(new.sum()),
              새로닿는칸_바닥보임=int((new & (vis > 0)).sum()), 새로닿는칸_뛰어서_바닥보임=int((new & (visj > 0)).sum()),
              마루칸=int(PL.sum()), 마루칸_닿음=int((pl & c1['rch']).sum()), 마루칸_바닥보임=int((pl & (vis > 0)).sum()), 마루칸_뛰어서_바닥보임=int((pl & (visj > 0)).sum()),
@@ -231,7 +288,7 @@ Sb = C.Box(x0, z0, x1, z1, y0, y1, src=True); Bb = C.Box(x0, z0, x1, z1, y0, y1)
 rows = []
 a = [C.top_image(b.V[:, 26:76, 38:98], y0, 8) for b in (Sb, Bb)]
 rows.append([(a[0], '전 위에서 x1718–1778 z3766–3816'), (a[1], '후 위에서(같은 범위)')])
-for eye, look, cap in [((1733, 231.6, 3799), (1748, 246, 3790), '서쪽 능선 출발점에서 올려다봄'), ((1748, 245.6, 3781), (1748, 247, 3792), '북쪽 선반에서 남쪽 정상'), ((1712, 226, 3770), (1748, 244, 3791), '북서쪽 아래에서 본 실루엣'), ((1745.5, 249.62, 3790.5), (1751, 249.5, 3796), '마루 위에서 보스 쪽 난간·뾰족 바위'), ((1738.5, 234.62, 3795.5), (1741, 238, 3789), '입구(계단 아래 평지)에서 계단'), ((1697.5, 222, 3802.5), (1748, 244, 3792), '서쪽 멀리(50칸) 아래에서 본 실루엣'), ((1752.5, 222, 3842.5), (1748, 244, 3792), '남쪽 멀리(50칸) 아래에서 본 실루엣')]:
+for eye, look, cap in [((1733, 231.6, 3799), (1748, 246, 3790), '서쪽 능선 출발점에서 올려다봄'), ((1748, 245.6, 3781), (1748, 247, 3792), '북쪽 선반에서 남쪽 정상'), ((1712, 226, 3770), (1748, 244, 3791), '북서쪽 아래에서 본 실루엣'), ((1745.5, 249.62, 3790.5), (1751, 249.5, 3796), '마루 위에서 보스 쪽 난간·뾰족 바위'), ((1738.5, 234.62, 3795.5), (1741, 238, 3789), '입구(계단 아래 평지)에서 계단'), ((1748.5, 249.62, 3787.5), (1740, 247, 3787), '계단 끝에서 서쪽'), ((1748.5, 249.62, 3791.5), (1748.5, 248, 3760), '마루에서 북쪽'), ((1748.5, 249.62, 3791.5), (1715, 248, 3791.5), '마루에서 서쪽'), ((1748.5, 249.62, 3791.5), (1722, 248, 3765), '마루에서 북서쪽'), ((1740.5, 235.62, 3794.5), (1746, 240, 3786), '입구에서 동쪽 계단 밑 벽'), ((1697.5, 222, 3802.5), (1748, 244, 3792), '서쪽 멀리(50칸) 아래에서 본 실루엣'), ((1752.5, 222, 3842.5), (1748, 244, 3792), '남쪽 멀리(50칸) 아래에서 본 실루엣')]:
     im = [C.eye_image(b.V, x0, y0, z0, eye, look, maxd=130) for b in (Sb, Bb)]
     rows.append([(im[0], f'전 {cap} {eye}'), (im[1], '후(같은 시점)')])
 C.compose(rows, C.PV / 'M6_전후.png', '12-6 M6 쌍둥이산 서봉 정상 — 난간 있는 안')

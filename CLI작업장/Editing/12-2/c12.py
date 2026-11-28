@@ -5,7 +5,8 @@ from pathlib import Path
 import numpy as np
 ROOT = Path(r'C:\Users\처리\Desktop\베어타이쿤 월드맵')
 sys.path.insert(0, str(ROOT/'CLI작업장'/'Source'))
-REGION = ROOT/'output'/'월드정본'/'BearTycoon_W07_건축배치_정본_20261127_1429'/'dimensions'/'minecraft'/'overworld'/'region'
+import os as _os
+REGION = Path(_os.environ['C12_REGION']) if _os.environ.get('C12_REGION') else ROOT/'output'/'월드정본'/'BearTycoon_W07_건축배치_정본_20261127_1429'/'dimensions'/'minecraft'/'overworld'/'region'
 ED = ROOT/'CLI작업장'/'Editing'/'12-2'
 OUT = ROOT/'review'/'claude'/'12-0_전체검토'/'시안'
 NONE = -64

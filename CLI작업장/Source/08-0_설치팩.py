@@ -332,8 +332,8 @@ def ground_mask(B):
     return Gm | (pl & above)
 # ---------------------------------------------------------------- 건물 목록
 # 12-0: 새 묶음(아즈텍·옛 왕국)은 번호 뒤쪽에 붙인다(정본 설치 기록이 쓰는 기존 번호 b001–b180이 밀리지 않게)
-LATE = ('bt_aka_h5_beacon',)   # 12-7(11/28): 뒤에 생긴 건물은 맨 뒤 번호로(기존 번호 유지). 새 건물은 여기에 차례로 추가
-files = sorted((f for f in SCH.glob('bt_*.schem')), key=lambda f: (2 if f.stem in LATE else int(f.stem.startswith(('bt_az_', 'bt_kd_'))), f.name))
+LATE = ('bt_aka_h5_beacon', 'bt_vol_v11_stack')   # 12-7(11/28): 뒤에 생긴 건물은 맨 뒤 번호로(기존 번호 유지). 새 건물은 여기에 차례로 추가
+files = sorted((f for f in SCH.glob('bt_*.schem')), key=lambda f: (2 + LATE.index(f.stem) if f.stem in LATE else int(f.stem.startswith(('bt_az_', 'bt_kd_'))), f.name))
 BL = [('raya', None)] + [(f.stem, f) for f in files if f.stem not in DROP]
 if OUT.exists(): shutil.rmtree(OUT)
 for _f in OUT.parent.glob('b*_발자국.npz'): _f.unlink()
