@@ -1,0 +1,20 @@
+# 12-12 설치 도구 가볍게: 시험 서버·실험 팩·옛 설치 도구 백업(v3). 사용자 확인 11/29 "휴지통으로"
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\pack_E1
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\pack_E2
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\snap
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\srv_E1
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\srv_E2
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\srv_m1280
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\srv_new
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\srv_old
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\srv_v3
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\sv_acc
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\sv_acc15
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\sv_acc2
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\sv_f1
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\sv_f2
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\sv_n2
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\sv_n3
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\sv_new
+C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\QA\12-12\sv_old
+C:\Users\처리\Desktop\베어타이쿤 월드맵\output\월드정본\설치도구_교체전_20261127_v3
