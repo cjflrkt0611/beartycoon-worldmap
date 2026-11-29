@@ -884,6 +884,9 @@ w('colyard.mcfunction', ['scoreboard players operation #t bt_pt = #G bt_pt', f'e
 w('colcut.mcfunction', ['execute if score #ht bt_pt > #Yhi bt_pt run scoreboard players operation #ht bt_pt = #Yhi bt_pt',
                         'scoreboard players operation #a bt_pt = #t bt_pt', 'scoreboard players add #a bt_pt 1', 'execute if score #a bt_pt > #ht bt_pt run return 0',
                         f'execute store result storage {ST} cc.a int 1 run scoreboard players get #a bt_pt', f'execute store result storage {ST} cc.b int 1 run scoreboard players get #ht bt_pt',
+                        # 12-16: 깎은 칸 위에 남아 공중에 뜨던 풀·꽃·눈층(땅 위 1–2칸)도 같이 걷음
+                        'scoreboard players operation #a bt_pt = #ht bt_pt', 'scoreboard players add #a bt_pt 1', f'execute store result storage {ST} cc.c int 1 run scoreboard players get #a bt_pt',
+                        'scoreboard players add #a bt_pt 1', f'execute store result storage {ST} cc.d int 1 run scoreboard players get #a bt_pt',
                         # 11-4 안 A: 깎기 전 원래 맨 위 땅 블록(#h)을 새 맨 위(#t)로 옮김 → 깎은 면에 흙·돌이 드러나지 않음
                         f'execute store result storage {ST} cc.h int 1 run scoreboard players get #h bt_pt', f'execute store result storage {ST} cc.t int 1 run scoreboard players get #t bt_pt',
                         f'execute if score #h bt_pt > #t bt_pt if score #t bt_pt >= #Ylo bt_pt run function {NS}:colcov with storage {ST} cc',
@@ -893,7 +896,7 @@ w('colcut.mcfunction', ['execute if score #ht bt_pt > #Yhi bt_pt run scoreboard 
                         f'execute store result score #h bt_pt run data get entity {PROBE} Pos[1]', 'execute if score #h bt_pt matches ..-1000 run return 0',
                         f'execute at {PROBE} if block ~ ~-1 ~ #{NS}:liquid run return 0', 'scoreboard players remove #h bt_pt 1',
                         f'execute if score #t bt_pt > #h bt_pt run function {NS}:colraise'])
-w('colcutm.mcfunction', [f'$fill ~ $(a) ~ ~ $(b) ~ minecraft:air replace #{NS}:yard_clear strict'])
+w('colcutm.mcfunction', [f'$fill ~ $(a) ~ ~ $(b) ~ minecraft:air replace #{NS}:yard_clear strict', f'$fill ~ $(c) ~ ~ $(d) ~ minecraft:air replace #{NS}:plants strict'])
 w('colcov.mcfunction', ['$clone from minecraft:overworld ~ $(h) ~ ~ $(h) ~ to minecraft:overworld ~ $(t) ~ strict'])
 # 높이기: 그 칸 맨 위 블록을 위로 이어 붙임(6칸 넘게 낮으면 절벽으로 보고 그대로)
 w('colraise.mcfunction', ['scoreboard players operation #k bt_pt = #t bt_pt', 'scoreboard players operation #k bt_pt -= #h bt_pt', 'execute if score #k bt_pt matches 7.. run return 0',
@@ -939,6 +942,7 @@ json.dump({'values': opt_(['#minecraft:dirt', '#minecraft:substrate_overworld', 
                            'blackstone', 'dripstone_block', 'pointed_dripstone', 'amethyst_block', 'dirt_path', 'farmland', 'mangrove_roots', 'muddy_mangrove_roots',
                            'brown_mushroom_block', 'red_mushroom_block', 'mushroom_stem', 'suspicious_sand', 'suspicious_gravel'] + PLANTS)}, open(btag / 'yard_clear.json', 'w'))
 json.dump({'values': ['#minecraft:air'] + opt_(['#minecraft:leaves', '#minecraft:flowers', '#minecraft:saplings'] + PLANTS)}, open(btag / 'yard_fill.json', 'w'))
+json.dump({'values': opt_(['#minecraft:flowers', '#minecraft:saplings'] + PLANTS)}, open(btag / 'plants.json', 'w'))   # 12-16: 깎은 칸 위에 뜨는 것
 json.dump({'values': opt_(['water', 'lava', 'bubble_column'])}, open(btag / 'liquid.json', 'w'))
 # 09-3c: 칸별 비탈에서 땅 높이를 읽을 때 지나칠 나무 블록
 json.dump({'values': opt_(['#minecraft:logs', '#minecraft:leaves', 'brown_mushroom_block', 'red_mushroom_block', 'mushroom_stem', 'bamboo', 'bee_nest', 'cocoa', 'vine',
