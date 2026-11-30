@@ -1,0 +1,5 @@
+# 12-17 뒤 옛 정본 백업 정리. 사용자 확인 11/30 "휴지통으로". 남김: …_20261129_2222(직전), …_20261130_1502(최신)
+C:\Users\처리\Desktop\베어타이쿤 월드맵\output\월드정본\BearTycoon_W07_건축배치_정본_20261128_0100
+C:\Users\처리\Desktop\베어타이쿤 월드맵\output\월드정본\BearTycoon_W07_건축배치_정본_20261128_0100_해시.txt
+C:\Users\처리\Desktop\베어타이쿤 월드맵\output\월드정본\BearTycoon_W07_건축배치_정본_20261128_2014
+C:\Users\처리\Desktop\베어타이쿤 월드맵\output\월드정본\BearTycoon_W07_건축배치_정본_20261128_2014_해시.txt
