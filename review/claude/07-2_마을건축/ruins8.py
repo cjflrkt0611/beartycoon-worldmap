@@ -468,7 +468,24 @@ def _wrap(fn, d):
     return g
 
 
+def _wrap_snow(fn, d):
+    """12/01 사용자 "설원 신전·교회 퀄리티, 신전 기둥이 너무 많음": 열주 신전 → 거대 기둥 8개 성소, 고딕 교회 → 쌍탑·장미창 교회(snow2)."""
+    import snow2
+
+    def g(*a, **k):
+        ruins3.done = d
+        old_t, old_c = ruins7.colonnade_temple, ruins7.gothic_church
+        ruins7.colonnade_temple = snow2.pillar_sanctum
+        ruins7.gothic_church = snow2.cathedral
+        try:
+            return fn(*a, **k)
+        finally:
+            ruins3.done = _orig_done
+            ruins7.colonnade_temple, ruins7.gothic_church = old_t, old_c
+    return g
+
+
 DESIGNS = [
     ('ruin5_hyrule', '평야 성터 9차(아랫마을·안뜰 불규칙·길 위 건물 없음 + 무너진 만큼 잔해·큰 고목)', _wrap(ruins9.hyrule_ruin9, _hyrule_done)),
-    ('ruin5_snow_mohgwyn', '설원 모그윈 6차(절벽 바위 무덤·무너진 만큼 잔해·교회 틈 정리)', _wrap(ruins7.snow_mohgwyn, _mog_done)),
+    ('ruin5_snow_mohgwyn', '설원 모그윈 7차(거대 기둥 8개 성소·쌍탑 장미창 교회 + 절벽 바위 무덤·잔해)', _wrap_snow(ruins7.snow_mohgwyn, _mog_done)),
 ]

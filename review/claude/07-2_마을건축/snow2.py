@@ -156,7 +156,7 @@ def cathedral(b, cx, cz, y0, rot=False):
                     elif bay == 4 and (y - y0) % 4 == 0:
                         b.set(x, y, z, 'stone_brick_wall')                  # 가로 창살
                     else:
-                        b.set(x, y, z, 'light_blue_stained_glass_pane' if rng.random() < 0.55 else None)
+                        b.set(x, y, z, 'light_blue_stained_glass_pane')        # 창은 빈틈없이(외톨이·반쪽 판 없게)
                 elif z == z1 and abs(x - cx) <= 2 and y < y0 + 9:
                     b.set(x, y, z, None)                                    # 정문
                 else:
@@ -218,15 +218,19 @@ def cathedral(b, cx, cz, y0, rot=False):
             x = cx + round(10 * math.cos(math.radians(a)))
             z = z0 - round(10 * math.sin(math.radians(a)))
             win = a % 36 == 18 and y0 + 5 <= y <= y0 + 15
-            b.set(x, y, z, 'light_blue_stained_glass_pane' if win else S())
+            b.set(x, y, z, 'light_blue_stained_glass' if win else S())          # 둥근 벽 창은 유리 블록
     for x in range(cx - 10, cx + 11):
         for z in range(z0 - 10, z0):
             if math.hypot(x - cx, (z - z0)) <= 9.5:
                 b.set(x, y0 - 1, z, 'polished_andesite')
     # 가파른 지붕(반쯤 무너짐) + 용마루 장식 + 가운데 첨탑
+    zr = z1 - 8                                                         # 지붕은 쌍탑 뒷면에서 끝나고, 탑 사이는 박공벽
     for k in range(W // 2 + 2):
         y = y0 + H + int(k * 1.6)
-        for z in range(z0 - 1, z1 + 1):
+        for x in range(x0 - 1 + k, x1 + 2 - k):
+            for yy in range(y0 + H, y + 1):
+                b.set(x, yy, zr, S())
+        for z in range(z0 - 1, zr):
             if z < cz - 4 and math.sin(k * 0.9 + z * 0.37) > -0.1:
                 continue
             for x in (x0 - 1 + k, x1 + 1 - k):

@@ -14,6 +14,7 @@ def groups():
     import volcano2, steampunk2, lobby6, waystone2, lobby10, lobby11, lobby_entry4, steam3
     import wind3, wind_ground, desert3, desert2, desert_camp3, desert_pyr4, hero_statue, island_houses, ruins8, emblem_set
     import elf
+    import maya
     G = [
         ('경유 구조물', [(k, t, f) for k, t, f in waymake.DESIGNS] + list(waystone2.DESIGNS)),
         ('화산', list(volcano2.DESIGNS)),
@@ -28,6 +29,7 @@ def groups():
         ('유적', list(ruins8.DESIGNS)),
         ('오브제(특수)', list(emblem_set.DESIGNS)),
         ('엘프', list(elf.DESIGNS)),
+        ('바람(마야)', list(maya.DESIGNS)),
     ]
     # 로비 시가지 10차도 11차처럼 놓이는 건물마다 규칙(굴뚝·대칭·계단·창·통행)
     import lobby5 as L5

@@ -22,7 +22,7 @@ def log(*a): print(f'[{time.time()-t0:5.0f}s]', *a, flush=True)
 GROUPS = [('lob', '로비'), ('hero', '로비'), ('vol', '화산'), ('aka', '바다'), ('mel', '바다'), ('sp', '스팀'), ('wind', '바람'), ('elf', '엘프'),
           ('des', '사막'), ('ruin', '유적'), ('way', '경유 구조물'), ('watchtower', '경유 구조물'), ('shrine', '경유 구조물'),
           ('sluice', '경유 구조물'), ('brokenbridge', '경유 구조물'), ('emblem', '오브제'),
-          ('az', '아즈텍'), ('kd', '옛 왕국'), ('raya', '레아루카리아')]   # 12-0(11/27 B1-A): 아즈텍·옛 왕국 묶음 추가
+          ('az', '아즈텍'), ('kd', '옛 왕국'), ('maya', '바람'), ('raya', '레아루카리아')]   # 13-1(12/01): 마야·마추픽추 바람마을   # 12-0(11/27 B1-A): 아즈텍·옛 왕국 묶음 추가
 CATS = []
 for _, g in GROUPS:
     if g not in CATS: CATS.append(g)
@@ -173,6 +173,8 @@ def split_vol(x1, z1, x2, z2, y1, y2, lim=32768):
 # ---------------------------------------------------------------- 짧은 이름(11/23, 메뉴·도감·설치 기록 공통)
 SHORT = {
     'raya': '레아루카리아',
+    'bt_maya_great_temple': '바람신 대신전', 'bt_maya_house_s': '작은 돌집', 'bt_maya_house_m': '중간 돌집', 'bt_maya_house_l': '마당 돌집',
+    'bt_maya_terrace': '계단밭 마을', 'bt_maya_shrine': '마야 사당',
     'bt_aka_h1_fisher': '어부의 집', 'bt_aka_h2_netshed': '그물 창고', 'bt_aka_h3_lodge': '낚시 산장', 'bt_aka_h4_smoke': '훈제실',
     'bt_mel_h1_small': '작은 오두막', 'bt_mel_h2_wrap': '두른 마루 오두막', 'bt_mel_h3_l': 'ㄱ자 오두막', 'bt_mel_h4_loft': '다락 오두막',
     'bt_mel_h5_lookout': '망대 오두막', 'bt_mel_h6_long': '긴 오두막',
