@@ -458,7 +458,7 @@ def dungeon(b, D, seed=5):
                 put(x, B2F + h, z, 'cut_sandstone' if (x + z) % 3 else 'chiseled_sandstone')
     for x in (-4, 0, 4):
         CHEST.append((x, B2F + 3, -20, 'south'))
-    for (x, z) in ((-7, -22), (7, -22)):
+    for (x, z) in ((-6, -22), (6, -22)):
         put(x, B2F + 3, z, 'gold_block')
     # 상자(비어 있음)
     for (x, y, z, f) in CHEST:
