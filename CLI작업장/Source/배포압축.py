@@ -4,7 +4,7 @@ python -I -X utf8 배포압축.py <세계 폴더> <출력 zip> <zip 안 폴더 �
 - 빼는 것: session.lock, 플레이어 개인 기록(players/·ec_player_profiles/·modplayerdata/·essentialcommands/·playerdata/·stats/·advancements/)
 - 끝에 zip을 다시 열어 파일 수·CRC 검사(testzip)를 하고 SHA256을 출력한다.
 """
-import hashlib, os, subprocess, sys, zipfile
+import hashlib, os, shutil, subprocess, sys, tempfile, zipfile
 
 src, out, top = sys.argv[1], sys.argv[2], sys.argv[3]
 if b'javaw.exe' in subprocess.run(['tasklist', '/FI', 'IMAGENAME eq javaw.exe', '/NH'], capture_output=True).stdout.lower():
@@ -20,7 +20,12 @@ with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as z:
             if f == 'session.lock':
                 continue
             p = os.path.join(dp, f)
-            z.write(p, os.path.join(top, os.path.relpath(p, src)).replace('\\', '/'))
+            if rel == '.' and f in ('level.dat', 'level.dat_old'):  # 계정 UUID(singleplayer_uuid) 등 개인 정보 뺀 사본으로
+                tmp = os.path.join(tempfile.mkdtemp(), f)
+                shutil.copy2(p, tmp)
+                subprocess.run([sys.executable, '-I', '-X', 'utf8', os.path.join(os.path.dirname(os.path.abspath(__file__)), '레벨개인정보빼기.py'), tmp], check=True)
+                p = tmp
+            z.write(p, os.path.join(top, os.path.relpath(os.path.join(dp, f), src)).replace('\\', '/'))
             n += 1
 with zipfile.ZipFile(out) as z:
     bad = z.testzip()
