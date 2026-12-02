@@ -10,7 +10,7 @@
 실행: python -I -X utf8 13-2_성터앉히기.py preview   → 작업본 CLI작업장/월드/정본작업본_13-2/region/r.6.4.mca + Preview/13-2/
       python -I -X utf8 13-2_성터앉히기.py write     → 정본에 씀(사용자 허락·세계잠금·게임 닫힘·백업 뒤에만)
 """
-import sys, os, shutil, json, time, hashlib
+import sys, os, shutil, json, time, hashlib, struct
 from pathlib import Path
 import numpy as np
 WS = Path(__file__).resolve().parents[1]; ROOT = WS.parent
@@ -32,8 +32,10 @@ t0 = time.time()
 def log(*a): print(f'[{time.time()-t0:5.0f}s]', *a, flush=True)
 
 src = AR/REGF
-raw = src.read_bytes()
+base = BK/REGF if (BK/REGF).exists() else src            # 13차 배치 뒤에는 배치 전 백업에서 다시 만든다
+raw = base.read_bytes()
 src_hash = hashlib.sha256(raw).hexdigest()
+cur_hash = hashlib.sha256(src.read_bytes()).hexdigest()
 V = np.full((384, SZ, SX), io.AIR, np.int32)
 for cz in range(SZ//16):
     for cx in range(SX//16):
@@ -112,49 +114,17 @@ for _ in range(60):
         m = min([Lm[q] for q in ((x+1, z), (x-1, z), (x, z+1), (x, z-1)) if q in Lm] + [L + 1]) + 1
         if L > m: Lm[(x, z)] = m; ch += 1
     if not ch: break
-# 물은 평평한 구간에만: 이웃 해자 칸과 물 높이가 다르거나 옆이 비면 마른 도랑(풀 바닥)으로
-wet = set(Lm)
-def wpos(c): return CX + c[0] - X0, CZ + c[1] - Z0
-for _ in range(200):
-    drop = set()
-    for c in wet:
-        L = Lm[c]
-        for q in ((c[0]+1, c[1]), (c[0]-1, c[1]), (c[0], c[1]+1), (c[0], c[1]-1)):
-            if q in wet:
-                if Lm[q] != L: drop.add(c); break
-            elif q in Lm:
-                if Lm[q] < L: drop.add(c); break
-            else:
-                qx, qz = wpos(q)
-                if not (0 <= qx < SX and 0 <= qz < SZ) or Gt[qz, qx] < L: drop.add(c); break
-    if not drop: break
-    wet -= drop
-# 작은 웅덩이(30칸 미만)는 말리기
-seen = set()
-for c in list(wet):
-    if c in seen: continue
-    comp = [c]; seen.add(c); k = 0
-    while k < len(comp):
-        u = comp[k]; k += 1
-        for q in ((u[0]+1, u[1]), (u[0]-1, u[1]), (u[0], u[1]+1), (u[0], u[1]-1)):
-            if q in wet and q not in seen: seen.add(q); comp.append(q)
-    if len(comp) < 30: wet -= set(comp)
-COARSE = R('coarse_dirt')
-rngd = np.random.default_rng(1302)
+# 해자 전부 물(계단 높이) — 계단 진 곳은 위 물이 아래로 넘쳐 흐르게(흐르는 물 + 물 틱), 넘칠 둑은 흙으로 높임
 for (x, z), L in Lm.items():
     wx, wz = CX + x - X0, CZ + z - Z0
     g = int(Gt[wz, wx]); dep = moat[(x, z)]
-    for y in range(L + 1, g + 1): V[y + 64, wz, wx] = AIR            # 물(도랑) 위 둑 깎기
+    for y in range(L + 1, g + 1): V[y + 64, wz, wx] = AIR
     for y in range(L + 1, L + 4):
         if openm[V[y + 64, wz, wx]]: V[y + 64, wz, wx] = AIR
-    if (x, z) in wet:
-        for y in range(L - dep + 1, L + 1): V[y + 64, wz, wx] = WATER
-        V[L - dep + 64, wz, wx] = MUD
-    else:
-        V[L + 64, wz, wx] = COARSE if rngd.random() < 0.12 else GRASS
-        if N[V[L + 63, wz, wx]] == 'air': V[L + 63, wz, wx] = DIRT
+    for y in range(L - dep + 1, L + 1): V[y + 64, wz, wx] = WATER
+    V[L - dep + 64, wz, wx] = MUD
     cols.add((wz, wx))
-log('물 칸', len(wet), '마른 도랑 칸', len(Lm) - len(wet))
+MOATW = {(CZ + z - Z0, CX + x - X0) for (x, z) in Lm}
 # 해자 가 언덕: 물 칸에서 이웃 땅이 물보다 2칸 넘게 높으면 비탈(1칸씩 깎기)
 log('놓은 블록', placed, '해자 칸', len(Lm), '물 높이', min(Lm.values()), '–', max(Lm.values()))
 # 설계 길 칸: 위 풀 걷기 / 돌 기둥 위 풀 걷기
@@ -162,18 +132,46 @@ for (wz, wx) in cols:
     top = 383 - np.argmax((~openm[V[:, wz, wx]])[::-1])
     for y in range(top + 1, top + 3):
         if openm[V[y, wz, wx]] and N[V[y, wz, wx]] != 'air' and N[V[y, wz, wx]] != 'moss_carpet': V[y, wz, wx] = AIR
-# 남은 샐 곳: 물 옆 공기 → 돌 보(이끼 돌)
-WEIR = R('mossy_cobblestone')
-for it in range(6):
-    wm = V == WATER
-    n = 0
-    for dz_, dx_ in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-        bad = np.roll(wm, (dz_, dx_), axis=(1, 2)) & openm[V]
-        if bad.any(): V[bad] = WEIR; n += int(bad.sum())
-    below = np.roll(wm, -1, axis=0) & openm[V]
-    if below.any(): V[below] = MUD; n += int(below.sum())
-    if not n: break
-    log('물 보', it, n)
+# 흐름 흉내: 물 옆 빈칸으로 퍼짐(7칸), 아래가 비면 떨어짐. 해자 밖으로 나가면 그 칸 둑을 흙으로 높이고 다시
+def simulate():
+    isw = V == WATER
+    fl = {}
+    from collections import deque
+    dq = deque()
+    ys, zs_, xs_ = np.nonzero(isw)
+    for y, z, x in zip(ys, zs_, xs_):
+        for dz_, dx_ in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            q = (y, z + dz_, x + dx_)
+            if 0 <= q[1] < SZ and 0 <= q[2] < SX and openm[V[q]] and q not in fl:
+                fl[q] = 1; dq.append(q)
+    while dq:
+        q = dq.popleft(); k = fl[q]; y, z, x = q
+        b_ = (y - 1, z, x)
+        if openm[V[b_]]:
+            if fl.get(b_, 99) > 8 or fl.get(b_) is None: fl[b_] = 8; dq.append(b_)
+            continue
+        kk = 1 if k == 8 else k + 1
+        if kk > 7: continue
+        for dz_, dx_ in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            n_ = (y, z + dz_, x + dx_)
+            if 0 <= n_[1] < SZ and 0 <= n_[2] < SX and openm[V[n_]] and (n_ not in fl or (fl[n_] != 8 and fl[n_] > kk)):
+                fl[n_] = kk; dq.append(n_)
+    return fl
+raised = 0
+for it in range(30):
+    fl = simulate()
+    out = {(z, x): y for (y, z, x) in fl if (z, x) not in MOATW}
+    if not out: break
+    for (z, x), y in out.items():
+        g = 383 - int(np.argmax((~openm[V[:, z, x]])[::-1]))
+        for yy in range(g + 1, y + 1): V[yy, z, x] = DIRT
+        if openm[V[y + 1, z, x]]: V[y + 1, z, x] = AIR
+        V[y, z, x] = GRASS; raised += 1
+    log('둑 높임', it, len(out))
+FLOW = {}
+for (y, z, x), k in fl.items():
+    V[y, z, x] = R('water', level=str(k)); FLOW[(y, z, x)] = k
+log('흐르는 물 칸', len(FLOW), '둑 높인 칸', raised)
 D = V != V0
 log('바뀐 칸', int(D.sum()))
 # ---- 검사 기록
@@ -181,11 +179,8 @@ qa = {'원본해시': src_hash, '받침높이': P, '바뀐칸': int(D.sum()), '�
       '땅높이_최소최대': [int(G.min()), int(G.max())], '바뀐칸_최고y': int(np.nonzero(D.any((1, 2)))[0].max() - 64),
       '창': [X0, Z0, X0 + SX - 1, Z0 + SZ - 1]}
 # 물이 공기 옆에 남았는지
-wm = V == WATER
-leak = 0
-for dz_, dx_ in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-    leak += int((np.roll(wm, (dz_, dx_), axis=(1, 2)) & openm[V]).sum())
-qa['물_샐곳'] = leak
+qa['물_샐곳'] = len([1 for (y, z, x) in simulate() if (z, x) not in MOATW])
+qa['흐르는물'] = len(FLOW)
 json.dump(qa, open(QA/f'{MODE}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 log(qa)
 np.save(PV/'V_after_top.npy', np.stack([G, Gt]))
@@ -216,12 +211,15 @@ log('그림', PV/f'성터13_{MODE}.png')
 regs = [REGF]
 if MODE == 'preview':
     dst = WORK/REGF
-    shutil.copy2(src, dst); raw_t = dst.read_bytes()
+    shutil.copy2(src, dst); raw_t = dst.read_bytes()      # 지금 정본 위에 덮어 비교
     target = dst
 elif MODE == 'write':
     BK.mkdir(parents=True, exist_ok=True)
     if not (BK/REGF).exists(): shutil.copy2(src, BK/REGF)
     assert hashlib.sha256((BK/REGF).read_bytes()).hexdigest() == src_hash
+    BK2 = WS/'백업/13-2/정본_해자고침전'; BK2.mkdir(parents=True, exist_ok=True)
+    if not (BK2/REGF).exists(): shutil.copy2(src, BK2/REGF)
+    assert hashlib.sha256((BK2/REGF).read_bytes()).hexdigest() == cur_hash
     raw_t = raw; target = src
 else:
     sys.exit('preview|write')
@@ -230,18 +228,23 @@ for cz in range(SZ//16):
     for cx in range(SX//16):
         X, Z = X0+cx*16, Z0+cz*16
         sl = (slice(None), slice(cz*16, cz*16+16), slice(cx*16, cx*16+16))
-        d_ = D[sl]
-        if not d_.any(): continue
         i = (Z % 512//16)*32 + X % 512//16
         name, root = io.parse(io.payload(raw_t, i)); v = io.chunk_volume(root)
-        assert (v == V0[sl]).all()
         new = V[sl].astype(np.int32)
+        d_ = new != v
+        if not d_.any(): continue
         for tag in ('fluid_ticks', 'block_ticks'):
             if tag in root:
                 et, arr = root[tag][1]; root[tag] = (9, (et, [e for e in arr if not d_[io.gint(e, 'y')+64, io.gint(e, 'z') % 16, io.gint(e, 'x') % 16]]))
         if 'block_entities' in root:
             et, arr = root['block_entities'][1]; root['block_entities'] = (9, (et, [e for e in arr if not d_[io.gint(e, 'y')+64, io.gint(e, 'z') % 16, io.gint(e, 'x') % 16]]))
         io.store_volume(root, new, v)
+        tk = [(y, z, x) for (y, z, x) in FLOW if cz*16 <= z < cz*16+16 and cx*16 <= x < cx*16+16]
+        if tk:
+            I4 = lambda n: (3, struct.pack('>i', int(n)))
+            ent = [{'i': (8, 'minecraft:water'), 'x': I4(x + X0), 'y': I4(y - 64), 'z': I4(z + Z0), 't': I4(5), 'p': I4(0)} for (y, z, x) in tk]
+            et, arr = root['fluid_ticks'][1] if 'fluid_ticks' in root else (10, [])
+            root['fluid_ticks'] = (9, (10, list(arr) + [{k: v_ for k, v_ in e.items()} for e in ent]))
         nn = ~air_[new]; t_ = 384-np.argmax(nn[::-1], axis=0); t_[~nn.any(0)] = 0
         hms = root['Heightmaps'][1]; hms['WORLD_SURFACE'] = (12, io.pack_heightmap(t_))
         for kk in ('MOTION_BLOCKING', 'MOTION_BLOCKING_NO_LEAVES', 'OCEAN_FLOOR'): hms.pop(kk, None)
@@ -260,5 +263,5 @@ for cz in range(SZ//16):
         if (io.chunk_volume(io.parse(p)[1]) != V[:, cz*16:cz*16+16, cx*16:cx*16+16]).any(): bad += 1
 log('다시 읽기 불일치 청크', bad)
 if MODE == 'preview':
-    assert hashlib.sha256(src.read_bytes()).hexdigest() == src_hash, '정본이 바뀜!'
+    assert hashlib.sha256(src.read_bytes()).hexdigest() == cur_hash, '정본이 바뀜!'
     log('정본 해시 그대로')
