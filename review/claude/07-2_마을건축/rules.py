@@ -574,7 +574,7 @@ def apply_rules(b, title='', key=''):
     if key.startswith('emblem_'):                         # 따로 놓는 오브제 설계도는 규칙 없이 그대로
         _drop_none(b)
         return {}
-    layout = key.endswith('_town') or 'ranch' in key       # 09-1: 'townhouse'(집)가 배치로 잘못 잡히던 것 고침
+    layout = key.endswith('_town') or 'ranch' in key or key == 'maya_sky_temple'      # 09-1: 'townhouse'(집)가 배치로 잘못 잡히던 것 고침
     _drop_none(b)
     r = {}
     if not layout and special_of(title):

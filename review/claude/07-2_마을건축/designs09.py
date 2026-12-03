@@ -16,6 +16,8 @@ def groups():
     import elf
     import maya
     import wind_sky
+    import wind_village
+    import wind_village2
     G = [
         ('경유 구조물', [(k, t, f) for k, t, f in waymake.DESIGNS] + list(waystone2.DESIGNS)),
         ('화산', list(volcano2.DESIGNS)),
@@ -30,7 +32,7 @@ def groups():
         ('유적', list(ruins8.DESIGNS)),
         ('오브제(특수)', list(emblem_set.DESIGNS)),
         ('엘프', list(elf.DESIGNS)),
-        ('바람(마야)', [d for d in maya.DESIGNS if d[0] != 'maya_great_temple'] + list(wind_sky.DESIGNS)),   # 14-1: 대신전 → 하늘 신전
+        ('바람(마야)', [d for d in maya.DESIGNS if d[0] != 'maya_great_temple'] + list(wind_sky.DESIGNS) + list(wind_village.DESIGNS) + list(wind_village2.DESIGNS)),   # 14-1: 대신전 → 하늘 신전
         ('설원', list(wind_sky.SNOW_DESIGNS)),
     ]
     # 로비 시가지 10차도 11차처럼 놓이는 건물마다 규칙(굴뚝·대칭·계단·창·통행)

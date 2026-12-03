@@ -63,7 +63,7 @@ if __name__ == '__main__':
     can.save(os.path.join(OUT, '01_위에서_지금과_새시안.png'))
     top_img(B, 3, '바람 하늘 신전 위에서(가운데 탑·창 기둥 고리·연못, 동 해 제단, 서 달 제단, 돌집 16채)').save(os.path.join(OUT, '02_위에서_새시안.png'))
     near = shell({k: v for k, v in B.items() if abs(k[0]) <= 142 and abs(k[2]) <= 56 and k[1] >= 20})
-    render(near, os.path.join(OUT, '03_가운데_등각.png'), '가운데: 하늘 탑(높이 약 64) · 창 기둥 12개 · 해 제단(동) · 달 제단(서)', a=5)
+    render(near, os.path.join(OUT, '03_가운데_등각.png'), '가운데: 하늘 탑(광장에서 첨탑 끝까지 약 53, 세계 Y318) · 창 기둥 12개 · 해 제단(동) · 달 제단(서)', a=5)
     tw = {k: v for k, v in B.items() if math.hypot(k[0], k[2]) <= 18 and k[2] >= 0 and k[1] >= 30}
     render(tw, os.path.join(OUT, '04_탑_반쪽단면.png'), '하늘 탑 남쪽 반 잘라 본 속: 벽 따라 도는 나선 계단 → 꼭대기 전망 단', a=7)
     for nm, cx in (('05_해제단', 112), ('06_달제단', -112)):

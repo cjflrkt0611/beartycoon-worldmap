@@ -19,9 +19,9 @@ from kit2 import Build, stairs, slab, st
 import maya
 from maya import STONE, PAVE, stone_house
 
-NT, TS, TH, SCALE = 4, 11, 8, 0.8
+NT, TS, TH, SCALE = 4, 11, 6, 0.8      # 14-1: 세계 높이 상한(Y319 = 고원 241+78) 때문에 단 높이 8→6
 SY = NT * TH                      # 꼭대기 단 걷는 높이(32)
-TOWER_R, TOPF = 14, 86            # 탑 반지름, 꼭대기 전망 단 바닥(블록) 높이
+TOWER_R, TOPF = 14, 68             # 꼭대기 첨탑 끝 = TOPF+9 = 77(세계 Y318)            # 탑 반지름, 꼭대기 전망 단 바닥(블록) 높이
 TOWER_STONE = {'stone_bricks': 4, 'mossy_stone_bricks': 3, 'cracked_stone_bricks': 2, 'andesite': 1, 'polished_andesite': 1}
 FACE = {(1, 0): 'east', (-1, 0): 'west', (0, 1): 'south', (0, -1): 'north'}
 
@@ -224,14 +224,14 @@ def tower(b):
                 B[(X, SY, Z)] = 'polished_andesite' if r > R - 1.5 else ('calcite' if int(r) % 4 == 0 else 'stone_bricks')
                 for y in range(SY + 1, TOPF):
                     if r > R - 1.6:
-                        band = y in (46, 47, 62, 63, 76, 77)
+                        band = y - SY in (13, 14, 26, 27, 38, 39)
                         B[(X, y, Z)] = 'waxed_oxidized_cut_copper' if band and r > R - 0.6 else pick(TOWER_STONE)
                     else:
                         B.pop((X, y, Z), None)
     # 갈빗대 버팀벽 8개(높이 들쭉날쭉: 하늘을 찌르는 계단꼴 실루엣)
     for i in range(8):
         a = math.radians(22.5 + 45 * i)
-        top = SY + (54, 42, 48, 36)[i % 4]
+        top = SY + (42, 30, 36, 24)[i % 4]
         for rr in (R + .6, R + 1.6, R + 2.6):
             x, z = round(rr * math.cos(a)), round(rr * math.sin(a))
             yt = top - int((rr - R - .6) * 7)
@@ -253,7 +253,7 @@ def tower(b):
     # 좁은 창(8방, 세 높이)
     for i in range(8):
         a = math.radians(45 * i)
-        for y0 in (44, 58, 72):
+        for y0 in (SY + 10, SY + 22, SY + 34):
             for rr in (R - 1, R):
                 x, z = round(rr * math.cos(a)), round(rr * math.sin(a))
                 if i in (2, 6) and y0 == 44:
@@ -262,7 +262,7 @@ def tower(b):
                     B.pop((x, y, z), None)
     # 부서진 구멍(바깥벽, Y+60 위)
     for _ in range(7):
-        a = rng.uniform(0, 2 * math.pi); y0 = rng.randint(60, TOPF - 6)
+        a = rng.uniform(0, 2 * math.pi); y0 = rng.randint(SY + 20, TOPF - 6)
         for dy in range(rng.randint(2, 4)):
             for da in (-0.06, 0, 0.06):
                 x, z = round(R * math.cos(a + da)), round(R * math.sin(a + da))

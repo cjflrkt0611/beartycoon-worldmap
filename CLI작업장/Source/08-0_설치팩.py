@@ -175,7 +175,7 @@ SHORT = {
     'raya': '레아루카리아',
     'bt_maya_great_temple': '바람신 대신전', 'bt_maya_house_s': '작은 돌집', 'bt_maya_house_m': '중간 돌집', 'bt_maya_house_l': '마당 돌집',
     'bt_maya_terrace': '계단밭 마을', 'bt_maya_shrine': '하늘 사당',
-    'bt_maya_sky_temple': '바람 하늘 신전', 'bt_snow_sanctum': '거대 기둥 성소', 'bt_snow_cathedral': '쌍탑 교회',
+    'bt_maya_sky_temple': '바람 하늘 신전', 'bt_maya_trade': '교역소', 'bt_maya_smithy': '대장간', 'bt_maya_kitchen': '부엌집', 'bt_maya_alchemy': '약초 연구소', 'bt_maya_shop': '상점', 'bt_maya_granary': '곡물 창고', 'bt_maya_gate': '마을 문', 'bt_maya_watchtower': '바람 망루', 'bt_maya_fountain': '물길 샘', 'bt_maya_observatory': '달 관측소', 'bt_maya_inn': '여관', 'bt_maya_hall': '장로 회관', 'bt_maya_weaver': '직조 공방', 'bt_maya_pottery': '도자기 공방', 'bt_maya_llama': '라마 우리', 'bt_maya_library': '바람 서고', 'bt_maya_glider': '활공 발판', 'bt_maya_condor': '콘도르 석상', 'bt_maya_sunplaza': '해 광장', 'bt_maya_belltower': '바람 종탑', 'bt_snow_sanctum': '거대 기둥 성소', 'bt_snow_cathedral': '쌍탑 교회',
     'bt_aka_h1_fisher': '어부의 집', 'bt_aka_h2_netshed': '그물 창고', 'bt_aka_h3_lodge': '낚시 산장', 'bt_aka_h4_smoke': '훈제실',
     'bt_mel_h1_small': '작은 오두막', 'bt_mel_h2_wrap': '두른 마루 오두막', 'bt_mel_h3_l': 'ㄱ자 오두막', 'bt_mel_h4_loft': '다락 오두막',
     'bt_mel_h5_lookout': '망대 오두막', 'bt_mel_h6_long': '긴 오두막',
@@ -335,7 +335,7 @@ def ground_mask(B):
     return Gm | (pl & above)
 # ---------------------------------------------------------------- 건물 목록
 # 12-0: 새 묶음(아즈텍·옛 왕국)은 번호 뒤쪽에 붙인다(정본 설치 기록이 쓰는 기존 번호 b001–b180이 밀리지 않게)
-LATE = ('bt_aka_h5_beacon', 'bt_vol_v11_stack', 'bt_maya_sky_temple', 'bt_snow_sanctum', 'bt_snow_cathedral')   # 12-7(11/28): 뒤에 생긴 건물은 맨 뒤 번호로(기존 번호 유지). 새 건물은 여기에 차례로 추가
+LATE = ('bt_aka_h5_beacon', 'bt_vol_v11_stack', 'bt_maya_sky_temple', 'bt_snow_sanctum', 'bt_snow_cathedral', 'bt_maya_trade', 'bt_maya_smithy', 'bt_maya_kitchen', 'bt_maya_alchemy', 'bt_maya_shop', 'bt_maya_granary', 'bt_maya_gate', 'bt_maya_watchtower', 'bt_maya_fountain', 'bt_maya_observatory', 'bt_maya_inn', 'bt_maya_hall', 'bt_maya_weaver', 'bt_maya_pottery', 'bt_maya_llama', 'bt_maya_library', 'bt_maya_glider', 'bt_maya_condor', 'bt_maya_sunplaza', 'bt_maya_belltower')   # 12-7(11/28): 뒤에 생긴 건물은 맨 뒤 번호로(기존 번호 유지). 새 건물은 여기에 차례로 추가
 # 14-1(12/04 사용자 "이전 바람마을 건축물 폐기"): 옛 바람 부탄 양식·아즈텍·옛 바람신 대신전 설계도는 WorldEdit 폴더에서 빼서 RETIRED 로 옮김.
 # 번호(b…)·메뉴 값은 그대로 두려고 팩에는 숨긴 채 넣는다(메뉴·도감에 안 보임, 이미 설치한 기록의 되돌리기·이동은 됨).
 RETIRED = WS/'백업'/'14-1'/'설계도_폐기_바람'
