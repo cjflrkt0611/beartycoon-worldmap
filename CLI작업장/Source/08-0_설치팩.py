@@ -22,7 +22,7 @@ def log(*a): print(f'[{time.time()-t0:5.0f}s]', *a, flush=True)
 GROUPS = [('lob', '로비'), ('hero', '로비'), ('vol', '화산'), ('aka', '바다'), ('mel', '바다'), ('sp', '스팀'), ('wind', '바람'), ('elf', '엘프'),
           ('des', '사막'), ('ruin', '유적'), ('way', '경유 구조물'), ('watchtower', '경유 구조물'), ('shrine', '경유 구조물'),
           ('sluice', '경유 구조물'), ('brokenbridge', '경유 구조물'), ('emblem', '오브제'),
-          ('az', '아즈텍'), ('kd', '옛 왕국'), ('maya', '바람'), ('raya', '레아루카리아')]   # 13-1(12/01): 마야·마추픽추 바람마을   # 12-0(11/27 B1-A): 아즈텍·옛 왕국 묶음 추가
+          ('az', '아즈텍'), ('kd', '옛 왕국'), ('maya', '바람'), ('raya', '레아루카리아'), ('snow', '설원')]   # 14-1(12/04): 설원 신전·교회 따로(지형 없이)   # 13-1(12/01): 마야·마추픽추 바람마을   # 12-0(11/27 B1-A): 아즈텍·옛 왕국 묶음 추가
 CATS = []
 for _, g in GROUPS:
     if g not in CATS: CATS.append(g)
@@ -174,7 +174,8 @@ def split_vol(x1, z1, x2, z2, y1, y2, lim=32768):
 SHORT = {
     'raya': '레아루카리아',
     'bt_maya_great_temple': '바람신 대신전', 'bt_maya_house_s': '작은 돌집', 'bt_maya_house_m': '중간 돌집', 'bt_maya_house_l': '마당 돌집',
-    'bt_maya_terrace': '계단밭 마을', 'bt_maya_shrine': '마야 사당',
+    'bt_maya_terrace': '계단밭 마을', 'bt_maya_shrine': '하늘 사당',
+    'bt_maya_sky_temple': '바람 하늘 신전', 'bt_snow_sanctum': '거대 기둥 성소', 'bt_snow_cathedral': '쌍탑 교회',
     'bt_aka_h1_fisher': '어부의 집', 'bt_aka_h2_netshed': '그물 창고', 'bt_aka_h3_lodge': '낚시 산장', 'bt_aka_h4_smoke': '훈제실',
     'bt_mel_h1_small': '작은 오두막', 'bt_mel_h2_wrap': '두른 마루 오두막', 'bt_mel_h3_l': 'ㄱ자 오두막', 'bt_mel_h4_loft': '다락 오두막',
     'bt_mel_h5_lookout': '망대 오두막', 'bt_mel_h6_long': '긴 오두막',
@@ -334,8 +335,11 @@ def ground_mask(B):
     return Gm | (pl & above)
 # ---------------------------------------------------------------- 건물 목록
 # 12-0: 새 묶음(아즈텍·옛 왕국)은 번호 뒤쪽에 붙인다(정본 설치 기록이 쓰는 기존 번호 b001–b180이 밀리지 않게)
-LATE = ('bt_aka_h5_beacon', 'bt_vol_v11_stack')   # 12-7(11/28): 뒤에 생긴 건물은 맨 뒤 번호로(기존 번호 유지). 새 건물은 여기에 차례로 추가
-files = sorted((f for f in SCH.glob('bt_*.schem')), key=lambda f: (2 + LATE.index(f.stem) if f.stem in LATE else int(f.stem.startswith(('bt_az_', 'bt_kd_'))), f.name))
+LATE = ('bt_aka_h5_beacon', 'bt_vol_v11_stack', 'bt_maya_sky_temple', 'bt_snow_sanctum', 'bt_snow_cathedral')   # 12-7(11/28): 뒤에 생긴 건물은 맨 뒤 번호로(기존 번호 유지). 새 건물은 여기에 차례로 추가
+# 14-1(12/04 사용자 "이전 바람마을 건축물 폐기"): 옛 바람 부탄 양식·아즈텍·옛 바람신 대신전 설계도는 WorldEdit 폴더에서 빼서 RETIRED 로 옮김.
+# 번호(b…)·메뉴 값은 그대로 두려고 팩에는 숨긴 채 넣는다(메뉴·도감에 안 보임, 이미 설치한 기록의 되돌리기·이동은 됨).
+RETIRED = WS/'백업'/'14-1'/'설계도_폐기_바람'
+files = sorted(list(SCH.glob('bt_*.schem')) + (list(RETIRED.glob('bt_*.schem')) if RETIRED.exists() else []), key=lambda f: (2 + LATE.index(f.stem) if f.stem in LATE else int(f.stem.startswith(('bt_az_', 'bt_kd_'))), f.name))
 BL = [('raya', None)] + [(f.stem, f) for f in files if f.stem not in DROP]
 if OUT.exists(): shutil.rmtree(OUT)
 for _f in OUT.parent.glob('b*_발자국.npz'): _f.unlink()
@@ -448,7 +452,7 @@ for bi, (stem, f) in enumerate(BL):
         for k in np.linspace(0, len(fz) - 1, min(16, len(fz))).astype(int): pts.add((int(fx[k]), int(fz[k])))
     hs = sorted((x - ax, z - az) for x, z in pts)
     old = B['label']; label = short_name(stem, old)
-    MAN.append(dict(n=n, stem=stem, g=g, label=label, old=old, W=W, H=H, L=L, a=B['a'], rb=B['rb'], tiles=tiles, cells=ncell,
+    MAN.append(dict(n=n, stem=stem, g=g, hide=bool(f is not None and f.parent == RETIRED), label=label, old=old, W=W, H=H, L=L, a=B['a'], rb=B['rb'], tiles=tiles, cells=ncell,
                     top=int(H - ay), bot=int(-ay), center=(cx_ - ax, cz_ - az), sym=sym, gs=gs, gcells=gcells, gdoors=gdoors, CL=CL, hs=hs, gtiles=gtiles, hg=hg, gd=int(stem in DEFAULT_GND), ws8=WS8))
     np.savez_compressed(OUT.parent / f'{n}_발자국.npz', F=Fp_all, a=np.array(B['a']), rb=B['rb'], H=H, solid_bottom=np.where(Fp, np.argmax(solid, 0), -1))
     log(n, stem, label, f'{W}×{L}×{H}', '조각', len(tiles), '지면', int(G.sum()), len(gtiles), '유령', len(gcells), f'×{gs}', '정리 사각형', sum(len(v) for v in CL.values()), '대칭' if sym else '')
@@ -467,7 +471,7 @@ ANCH = '@e[type=minecraft:marker,tag=bt_anchor,tag=!bt_busy,limit=1]'
 BUSYA = '@e[type=minecraft:marker,tag=bt_busy,limit=1]'
 GH = '@e[type=minecraft:block_display,tag=bt_ghost]'
 PROBE = '@e[type=minecraft:marker,tag=bt_probe,limit=1]'
-CAT_OF = {c: [m for m in MAN if m['g'] == c] for c in CATS}
+CAT_OF = {c: [m for m in MAN if m['g'] == c and not m.get('hide')] for c in CATS}
 CATL = [c for c in CATS if CAT_OF[c]]
 def snbt(o):
     """파이썬 값 → SNBT(대화창 inline 용)"""

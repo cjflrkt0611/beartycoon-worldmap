@@ -82,6 +82,8 @@ def render(V, keys, maxw=880):
 MAN = json.load(open(OUTD/'목록.json', encoding='utf-8'))
 out = []
 for m in MAN:
+    if m.get('hide'):
+        continue                                                # 14-1: 폐기(숨김) 건물은 도감에서 뺌
     B = ns['load_raya']() if m['stem'] == 'raya' else ns['load_schem'](SCH/f"{m['stem']}.schem")
     im = render(B['V'], B['keys'])
     im.save(DG/f"{m['n']}.png", optimize=True)

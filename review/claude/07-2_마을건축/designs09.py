@@ -15,13 +15,14 @@ def groups():
     import wind3, wind_ground, desert3, desert2, desert_camp3, desert_pyr4, hero_statue, island_houses, ruins8, emblem_set
     import elf
     import maya
+    import wind_sky
     G = [
         ('경유 구조물', [(k, t, f) for k, t, f in waymake.DESIGNS] + list(waystone2.DESIGNS)),
         ('화산', list(volcano2.DESIGNS)),
         ('스팀', list(steam3.DESIGNS) + [d for d in steampunk2.DESIGNS if d[0] == 'sp_p11_base']),
         ('로비', [d for d in lobby10.DESIGNS if d[0].startswith(('lob10_s', 'lob10_h', 'lob10_town'))] + list(lobby11.DESIGNS)
          + [d for d in lobby6.DESIGNS if d[0] in ('lob6_stable', 'lob6_terraced_wheat')] + list(lobby_entry4.DESIGNS)),
-        ('바람', list(wind3.DESIGNS) + list(wind_ground.DESIGNS)),
+        # 14-1(12/04): 옛 바람 부탄 양식(wind3·wind_ground)은 폐기
         ('사막', list(desert3.DESIGNS) + [d for d in desert2.DESIGNS if d[0].startswith('des_c')] + list(desert_camp3.DESIGNS)
          + list(desert_pyr4.DESIGNS)),
         ('오브제', list(hero_statue.DESIGNS)),
@@ -29,7 +30,8 @@ def groups():
         ('유적', list(ruins8.DESIGNS)),
         ('오브제(특수)', list(emblem_set.DESIGNS)),
         ('엘프', list(elf.DESIGNS)),
-        ('바람(마야)', list(maya.DESIGNS)),
+        ('바람(마야)', [d for d in maya.DESIGNS if d[0] != 'maya_great_temple'] + list(wind_sky.DESIGNS)),   # 14-1: 대신전 → 하늘 신전
+        ('설원', list(wind_sky.SNOW_DESIGNS)),
     ]
     # 로비 시가지 10차도 11차처럼 놓이는 건물마다 규칙(굴뚝·대칭·계단·창·통행)
     import lobby5 as L5

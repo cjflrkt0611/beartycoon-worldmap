@@ -11,7 +11,7 @@ maya_house_s/m/l, maya_terrace, maya_shrine : 마을 돌집(마추픽추 돌쌓�
 """
 import math, os
 import numpy as np
-from kit2 import Build, stairs, slab, st, door  # noqa: F401
+from kit2 import Build, stairs, slab, st, door, ladder  # noqa: F401
 from kit import render  # noqa: F401
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -194,19 +194,41 @@ def maya_great_temple(seed=1301):
 
 
 # ------------------------------------------------------------------ 마을 돌집
+# 14-1(12/04 사용자 "최근 건물도 신전과 같은 모티브로, 신전과 어울리게"): 하늘 신전(wind_sky)과 같은 돌·흰 띠·녹슨 구리,
+# 동쪽 박공 해 무늬·서쪽 박공 달 무늬(해·달 제단), 용마루 끝 창끝 장식(창 기둥), 작은 하늘 탑(하늘 탑), 둥근 사당(제단).
+def _emblem(b, x, y, z, kind):
+    """박공벽에 박는 해(금·주황 십자) / 달(청금석 + 흰 테) 무늬. 칸이 이미 벽일 때만 바꿈."""
+    c, arm = ('gold_block', 'orange_terracotta') if kind == 'sun' else ('lapis_block', 'calcite')
+    if (x, y, z) in b.b:
+        b.set(x, y, z, c)
+    for dy, dz in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+        if (x, y + dy, z + dz) in b.b and 'hay' not in b.b[(x, y + dy, z + dz)]:
+            b.set(x, y + dy, z + dz, arm)
+
+
 def stone_house(b, x0, y0, z0, W=9, L=7, h=4):
-    """돌집: 돌쌓기 벽, 사다리꼴 문(남, 위가 좁은 2단), 사다리꼴 창(벽감), 가파른 초가 박공(동서 용마루), 박공벽 돌."""
+    """돌집: 돌쌓기 벽(아래 받침돌·위 흰 띠), 사다리꼴 문(남), 사다리꼴 창, 가파른 초가 박공(동서 용마루),
+    동쪽 박공 해 무늬·서쪽 박공 달 무늬, 용마루 양 끝 창끝 장식."""
     for x in range(x0, x0 + W):
         for z in range(z0, z0 + L):
             b.set(x, y0 - 1, z, 'polished_andesite')
             if x in (x0, x0 + W - 1) or z in (z0, z0 + L - 1):
+                corner = x in (x0, x0 + W - 1) and z in (z0, z0 + L - 1)
                 for y in range(y0, y0 + h):
-                    b.set(x, y, z, b.pick(STONE))
+                    m = 'polished_andesite' if y == y0 else ('calcite' if y == y0 + h - 1 else b.pick(STONE))
+                    b.set(x, y, z, 'chiseled_stone_bricks' if corner and y > y0 else m)
     mx, zf = x0 + W // 2, z0 + L - 1
     door(b, mx, y0, zf, 'south', 'dark_oak')
-    b.set(mx, y0 + 2, zf, 'chiseled_tuff')
+    for dx in (-1, 1):                                                   # 사다리꼴 문틀: 양옆 다듬은 돌, 위 좁은 상인방
+        b.set(mx + dx, y0, zf, 'polished_andesite'); b.set(mx + dx, y0 + 1, zf, 'polished_andesite')
+        b.set(mx + dx, y0 + 2, zf, 'chiseled_stone_bricks')
+    b.set(mx, y0 + 2, zf, 'chiseled_stone_bricks')
     for wx in (x0 + 2, x0 + W - 3):
-        b.set(wx, y0 + 1, zf, 'glass_pane'); b.set(wx, y0 + 2, zf, 'chiseled_tuff')
+        if abs(wx - mx) >= 2:
+            b.set(wx, y0 + 1, zf, 'glass_pane'); b.set(wx, y0 + 2, zf, 'chiseled_stone_bricks')
+    for wz in range(z0 + 2, z0 + L - 2, 3):                              # 옆벽 사다리꼴 창
+        for wx in (x0, x0 + W - 1):
+            b.set(wx, y0 + 1, wz, 'glass_pane'); b.set(wx, y0 + 2, wz, 'chiseled_stone_bricks')
     half = L // 2 + 1
     for k in range(half + 1):
         yk = y0 + h + (k * 3) // 2
@@ -218,12 +240,60 @@ def stone_house(b, x0, y0, z0, W=9, L=7, h=4):
             for x in (x0, x0 + W - 1):
                 for yy in range(y0 + h, yk + 1):
                     b.set(x, yy, z, b.pick(STONE))
+    ytop = y0 + h + (half * 3) // 2
+    zc = z0 + L // 2
+    _emblem(b, x0 + W - 1, y0 + h + 1, zc, 'sun')
+    _emblem(b, x0, y0 + h + 1, zc, 'moon')
+    for x in (x0 - 1, x0 + W):                                           # 창끝 장식(용마루 양 끝)
+        if (x, ytop, zc) in b.b:
+            b.set(x, ytop + 1, zc, 'stone_brick_wall'); b.set(x, ytop + 2, zc, 'end_rod[facing=up]')
     for x in range(x0 + 1, x0 + W - 1):                                 # 천장(초가 속 막음)
         for z in range(z0 + 1, z0 + L - 1):
             b.set(x, y0 + h, z, 'dark_oak_planks')
     b.set(x0 + 1, y0, z0 + 1, 'crafting_table'); b.set(x0 + W - 2, y0, z0 + 1, st('barrel', facing='up', open=False))
     b.set(x0 + 1, y0, z0 + 2, st('red_bed', facing='north', occupied=False, part='head'))
     b.set(x0 + 1, y0, z0 + 3, st('red_bed', facing='north', occupied=False, part='foot'))
+    b.set(x0 + W - 2, y0 + h - 1, z0 + 1, st('lantern', hanging=True, waterlogged=False))
+
+
+def sun_stone(b, x, y, z):
+    """마당의 해 묶는 돌(작은 인티와타나 꼴): 3×3 받침 + 깎은 기둥 + 꺾인 턱."""
+    for dx in (-1, 0, 1):
+        for dz in (-1, 0, 1):
+            b.set(x + dx, y, z + dz, 'polished_andesite')
+    b.set(x, y + 1, z, 'chiseled_stone_bricks'); b.set(x, y + 2, z, 'polished_andesite')
+    b.set(x + 1, y + 1, z, stairs('polished_andesite', 'west')); b.set(x, y + 1, z - 1, 'gold_block')
+
+
+def mini_sky_tower(b, tx, y0, tz, H=14):
+    """작은 하늘 탑(망루): 반지름 3 둥근 돌탑, 남쪽 문, 안 사다리(북쪽 벽), 꼭대기 단 + 창끝 첨탑 4·녹슨 구리 띠."""
+    for x in range(tx - 3, tx + 4):
+        for z in range(tz - 3, tz + 4):
+            r = math.hypot(x - tx, z - tz)
+            if r > 3.3:
+                continue
+            b.set(x, y0 - 1, z, 'polished_andesite')
+            for y in range(y0, y0 + H):
+                if r > 1.6:
+                    band = y in (y0 + 5, y0 + 10)
+                    b.set(x, y, z, 'waxed_oxidized_cut_copper' if band else b.pick({'stone_bricks': 3, 'mossy_stone_bricks': 2, 'polished_andesite': 1}))
+            b.set(x, y0 + H, z, 'polished_andesite' if r > 1.6 else 'smooth_stone')
+    for y in range(y0, y0 + 3):                                          # 남쪽 문
+        b.b.pop((tx, y, tz + 2), None); b.b.pop((tx, y, tz + 3), None)
+    b.set(tx, y0 + 3, tz + 3, 'chiseled_stone_bricks')
+    for y in range(y0, y0 + H + 1):                                      # 사다리(북쪽 벽에 붙음) + 꼭대기 바닥 구멍
+        b.set(tx, y, tz - 1, ladder('south'))
+    for (dx, dz) in ((2, 0), (-2, 0)):                                   # 좁은 창
+        for y in (y0 + 7, y0 + 8):
+            b.b.pop((tx + dx, y, tz + dz), None)
+    for x in range(tx - 3, tx + 4):                                      # 꼭대기 성가퀴
+        for z in range(tz - 3, tz + 4):
+            r = math.hypot(x - tx, z - tz)
+            if 2.4 < r <= 3.3 and (x + z) % 2 == 0:
+                b.set(x, y0 + H + 1, z, 'stone_brick_wall')
+    for (dx, dz) in ((2, 2), (-2, 2), (2, -2), (-2, -2)):
+        b.set(tx + dx, y0 + H + 1, tz + dz, 'chiseled_stone_bricks'); b.set(tx + dx, y0 + H + 2, tz + dz, 'stone_brick_wall')
+        b.set(tx + dx, y0 + H + 3, tz + dz, 'end_rod[facing=up]')
 
 
 def maya_house_s(seed=1311):
@@ -235,7 +305,7 @@ def maya_house_m(seed=1312):
 
 
 def maya_house_l(seed=1313):
-    """큰 돌집: 2채를 ㄱ자로 이은 마당 집 + 낮은 돌담."""
+    """마당 돌집: 2채를 ㄱ자로 이은 마당 집 + 낮은 돌담 + 마당 가운데 해 묶는 돌."""
     b = Build('마추픽추 마당 돌집', seed)
     stone_house(b, -10, 0, -18, W=13, L=9, h=5)
     stone_house(b, 4, 0, -18, W=9, L=13, h=5)
@@ -246,10 +316,17 @@ def maya_house_l(seed=1313):
     for z in range(-8, 1):
         for x in (-11, 14):
             b.set(x, 0, z, b.pick(STONE)); b.set(x, 1, z, slab('polished_andesite'))
+    for x in range(-10, 14):                                             # 마당 바닥
+        for z in range(-8, 0):
+            b.set(x, -1, z, 'polished_andesite' if (x + z) % 3 else 'smooth_stone')
+    sun_stone(b, -3, 0, -4)
+    for (x, z) in ((-10, -1), (13, -1)):                                 # 담 끝 창끝 기둥
+        b.set(x, 2, z, 'stone_brick_wall'); b.set(x, 3, z, 'end_rod[facing=up]')
     return b
 
 
 def maya_terrace(seed=1314):
+    """계단밭 마을: 3단 계단밭 + 돌집 3채 + 맨 위 단 작은 하늘 탑(망루)."""
     b = Build('마추픽추 계단밭 마을', seed)
     for i in range(3):
         y, z1 = 3 * i, -12 * i
@@ -282,48 +359,80 @@ def maya_terrace(seed=1314):
         for x in (-1, 0):                                                # 위 단 앞 석축 꼭대기 칸 비움(올라설 자리)
             for yy in (yb, yb + 1):
                 b.b.pop((x, yy, edge), None)
+    mini_sky_tower(b, 11, 9, -28, H=14)                                  # 맨 위 단 동쪽 작은 하늘 탑
     return b
 
 
 def maya_shrine(seed=1315):
-    b = Build('마야 사당', seed)
-    for t in range(3):
-        s = 10 - 2 * t
-        for x in range(-s, s + 1):
-            for z in range(-s - 6, s - 6 + 1):
-                for y in range(3 * t, 3 * t + 3):
-                    edge = max(abs(x), abs(z + 6)) == s
-                    b.set(x, y, z, ('calcite' if y % 3 == 2 else 'smooth_stone') if edge else 'stone_bricks')
-    for k in range(9):
-        for x in (-1, 0, 1):
-            b.set(x, k, 4 - k, stairs('smooth_stone', 'north'))
-            for yy in range(k + 1, k + 4):
-                b.b.pop((x, yy, 4 - k), None)
-        for x in (-2, 2):
-            b.set(x, k, 4 - k, 'calcite')
-    y0 = 9
-    for x in range(-3, 4):
-        for z in range(-9, -2):
-            edge = x in (-3, 3) or z in (-9, -3)
-            for y in range(y0, y0 + 4):
-                b.set(x, y, z, 'calcite' if edge else None)
-            b.set(x, y0 + 4, z, 'smooth_stone')
-            b.set(x, y0 + 5, z, slab('smooth_stone') if edge else 'smooth_stone')
-    b.set(0, y0, -3, None); b.set(0, y0 + 1, -3, None); b.set(0, y0 + 2, -3, 'red_terracotta')
-    for y in range(y0 + 6, y0 + 11):
-        for x in range(-3, 4):
-            if not ((x + y) % 2 == 0 and y < y0 + 10):
-                b.set(x, y, -6, 'calcite')
-    b.set(0, y0, -7, 'chiseled_stone_bricks'); b.set(0, y0 + 1, -7, st('candle', candles=3, lit=True, waterlogged=False))
+    """하늘 사당: 해·달 제단을 줄인 둥근 2단 단(반지름 9·6, 축 계단) + 바닥 반은 햇살·반은 초승달 무늬
+    + 가운데 창 모양 기둥(창끝 빛) + 둘레 빛 기둥 4 + 북쪽 작은 돌 감실."""
+    b = Build('하늘 사당', seed)
+    cz = -11
+    levels = [(9, 2), (6, 2)]
+    prev = -1
+    tops = []
+    for (R, hgt) in levels:
+        topy = prev + hgt
+        for x in range(-R - 1, R + 2):
+            for z in range(cz - R - 1, cz + R + 2):
+                r = math.hypot(x, z - cz)
+                if r <= R + 0.5:
+                    for y in range(prev + 1, topy + 1):
+                        b.set(x, y, z, 'polished_andesite' if r > R - 0.6 else 'stone_bricks')
+        for (ax, az, f) in ((1, 0, 'west'), (-1, 0, 'east'), (0, 1, 'north'), (0, -1, 'south')):
+            for j in range(hgt):
+                d = R + 1 + j
+                y = topy - j
+                for w in (-1, 0, 1):
+                    x, z = ax * d + (az != 0) * w, cz + az * d + (ax != 0) * w
+                    b.set(x, y, z, stairs('stone_brick', f))
+                    for yy in range(prev + 1, y):
+                        b.set(x, yy, z, 'stone_bricks')
+                    for yy in range(y + 1, y + 4):
+                        b.b.pop((x, yy, z), None)
+        tops.append((R, topy))
+        prev = topy
+    (RA, ya), (RB, yb) = tops
+    for x in range(-RB, RB + 1):
+        for z in range(cz - RB, cz + RB + 1):
+            r = math.hypot(x, z - cz)
+            if r > RB - 0.6:
+                continue
+            if x > 0:                                                    # 동쪽 반: 햇살
+                ray = int((math.atan2(z - cz, x) + math.pi) / (2 * math.pi) * 16) % 2 == 0
+                m = 'yellow_terracotta' if ray else 'calcite'
+            elif x < 0:                                                  # 서쪽 반: 초승달
+                m = 'lapis_block' if (r > 2.5 and math.hypot(x + 2, z - cz - 1) > 3.2) else 'blue_terracotta'
+            else:
+                m = 'chiseled_stone_bricks'
+            b.set(x, yb, z, m)
+    for x in range(-RA, RA + 1):
+        for z in range(cz - RA, cz + RA + 1):
+            r = math.hypot(x, z - cz)
+            if RB + 0.5 < r <= RA - 0.6:
+                b.set(x, ya, z, 'smooth_stone' if int(r) % 2 else 'calcite')
+    top = yb + 14                                                        # 가운데 창 모양 기둥
+    for y in range(yb + 1, top):
+        frac = (y - yb) / 14
+        cells = [(dx, dz) for dx in (-1, 0, 1) for dz in (-1, 0, 1)] if frac < 0.5 else ([(0, 0), (1, 0), (-1, 0), (0, 1), (0, -1)] if frac < 0.8 else [(0, 0)])
+        for dx, dz in cells:
+            b.set(dx, y, cz + dz, 'chiseled_stone_bricks' if (y - yb) % 5 == 0 else ('calcite' if (y // 2) % 2 else 'polished_diorite'))
+    b.set(0, top, cz, 'end_rod[facing=up]')
+    for i in range(4):                                                   # 빛 기둥 4(대각)
+        a = math.radians(45 + 90 * i)
+        x, z = round(7.5 * math.cos(a)), cz + round(7.5 * math.sin(a))
+        for y in range(ya + 1, ya + 4):
+            b.set(x, y, z, 'calcite')
+        b.set(x, ya + 4, z, 'shroomlight' if x > 0 else 'sea_lantern')
     b.b = {k: v for k, v in b.b.items() if v is not None}
     return b
 
 
 DESIGNS = [
-    ('maya_great_temple', '바람신 대신전 — 마야·마추픽추(중앙 고원 65%, 세계 5062 241 1780 에 정북으로)', maya_great_temple),
-    ('maya_house_s', '마추픽추 작은 돌집', maya_house_s),
-    ('maya_house_m', '마추픽추 중간 돌집', maya_house_m),
-    ('maya_house_l', '마추픽추 마당 돌집', maya_house_l),
-    ('maya_terrace', '마추픽추 계단밭 마을', maya_terrace),
-    ('maya_shrine', '마야 사당', maya_shrine),
+    ('maya_great_temple', '바람신 대신전 — 마야·마추픽추(중앙 고원 65%, 세계 5062 241 1780 에 정북으로) [14-1 폐기: 바람 하늘 신전으로 바뀜]', maya_great_temple),
+    ('maya_house_s', '마추픽추 작은 돌집(해·달 박공 무늬·창끝 장식)', maya_house_s),
+    ('maya_house_m', '마추픽추 중간 돌집(해·달 박공 무늬·창끝 장식)', maya_house_m),
+    ('maya_house_l', '마추픽추 마당 돌집(해 묶는 돌 마당)', maya_house_l),
+    ('maya_terrace', '마추픽추 계단밭 마을(작은 하늘 탑)', maya_terrace),
+    ('maya_shrine', '하늘 사당(해·달 둥근 단·창 기둥)', maya_shrine),
 ]
