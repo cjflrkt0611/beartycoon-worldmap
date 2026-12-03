@@ -17,7 +17,12 @@ from PIL import Image, ImageDraw, ImageFont
 WS = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(WS/'Source'))
 import b31_io as io, b94_lib as L
 X0w, Z0w, X1w, Z1w = 2528, 2816, 3743, 3663
-V, (X0, Z0) = L.read_box(X0w, Z0w, X1w, Z1w); SY, SZ, SX = V.shape
+# 인자: [base=리전폴더] [out=이름] [ex=목적지1,목적지2]  (12/03 수정: 경유지·탑 본채 길 빼고 다시 계산)
+ARG = dict(a.split('=', 1) for a in sys.argv[1:] if '=' in a)
+BASE = Path(ARG['base']) if 'base' in ARG else None
+OUTN = ARG.get('out', '길')
+EXCL = set(ARG['ex'].split(',')) if 'ex' in ARG else set()
+V, (X0, Z0) = L.read_box(X0w, Z0w, X1w, Z1w, base=BASE); SY, SZ, SX = V.shape
 N = io.REG.names
 lut = lambda f: np.array([bool(f(n)) for n in N])
 OPEN = lut(lambda n: n in ('air', 'cave_air', 'short_grass', 'tall_grass', 'fern', 'large_fern', 'bush', 'snow', 'leaf_litter', 'wildflowers', 'firefly_bush', 'dandelion', 'poppy',
@@ -94,6 +99,7 @@ def build_graph(roadbonus):
     return csr_matrix((np.concatenate(vals), (np.concatenate(rows), np.concatenate(cols))), shape=(SZ*SX, SZ*SX))
 ROAD = RING.copy()
 # 목적지 정렬: 중앙에서 가까운 것부터
+DEST = [d for d in DEST if d['name'] not in EXCL]
 for d in DEST: d['r'] = math.hypot(d['x'] - CX, d['z'] - CZ)
 DEST.sort(key=lambda d: d['r'])
 paths = []
@@ -153,8 +159,8 @@ st = dict(목적지=len(DEST), 이음성공=sum(1 for d in DEST if d.get('ok')),
           길칸=int(ALLROAD.sum()), 고리칸=int(RING.sum()), 깎을칸=cut, 쌓을칸=fill, 나무와겹치는길칸=int((ALLROAD & tree).sum()),
           폭별_중심선칸={'3칸': int(((W == 3) & CEN).sum()), '4칸': int(((W == 4) & CEN).sum()), '5칸': int(((W == 5) & CEN).sum())},
           고리=dict(가운데=[CX, CZ], 안반지름=RI, 폭=RW))
-np.savez_compressed(WS/'Editing/14-0/길.npz', ROAD=ALLROAD, RING=RING, CEN=CEN, W=W, RH=RH, G=G, BOXM=BOXM, tree=tree, wet=wet, farm=farm, origin=np.array([X0, Z0]))
-json.dump(dict(통계=st, 목적지=[{k: v for k, v in d.items() if k in ('name', 'x', 'z', 'kind', 'ok', 'len')} for d in DEST]), open(WS/'QA/14-0/길_설계.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1, default=int)
+np.savez_compressed(WS/f'Editing/14-0/{OUTN}.npz', ROAD=ALLROAD, RING=RING, CEN=CEN, W=W, RH=RH, G=G, BOXM=BOXM, tree=tree, wet=wet, farm=farm, origin=np.array([X0, Z0]))
+json.dump(dict(통계=st, 목적지=[{k: v for k, v in d.items() if k in ('name', 'x', 'z', 'kind', 'ok', 'len')} for d in DEST]), open(WS/f'QA/14-0/{OUTN}_설계.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1, default=int)
 print(json.dumps(st, ensure_ascii=False, default=int))
 # ---------------------------------------------------------------- 구조도
 gy, gx = np.gradient(Gs)
@@ -191,6 +197,6 @@ d_.polygon([(sx_+9, sz_), (sx_, sz_-5), (sx_, sz_+5)], fill=(255, 0, 255))
 lg = ['범례: 주황 굵은 길 5칸 · 노랑 4칸 · 흰 3칸 · 빨강 = 중앙 고리 · 초록 선 = t367 수관(0.7배)', '노란 점 = 건물 입구 · 하늘 점 = 바깥 길 끝 · 분홍 화살 = 스폰(제안 3082,3219, 동쪽 보기)']
 cv = Image.new('RGB', (im.width, im.height + 44), (250, 250, 250)); cv.paste(im, (0, 44)); dd = ImageDraw.Draw(cv)
 for k, t_ in enumerate(lg): dd.text((8, 4 + 19*k), t_, fill=(0, 0, 0), font=ft2)
-cv.save(WS/'Preview/14-0/길_구조도.png')
+cv.save(WS/f'Preview/14-0/{OUTN}_구조도.png')
 # 중앙 확대
-c0 = im.crop((CX-X0-140, CZ-Z0-120, CX-X0+160, CZ-Z0+120)).resize((900, 720), Image.NEAREST); c0.save(WS/'Preview/14-0/길_중앙확대.png')
+c0 = im.crop((CX-X0-140, CZ-Z0-120, CX-X0+160, CZ-Z0+120)).resize((900, 720), Image.NEAREST); c0.save(WS/f'Preview/14-0/{OUTN}_중앙확대.png')

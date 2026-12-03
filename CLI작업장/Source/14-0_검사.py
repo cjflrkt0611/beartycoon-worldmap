@@ -7,7 +7,7 @@ import numpy as np
 from scipy import ndimage as nd
 WS = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(WS/'Source'))
 import b31_io as io, b94_lib as L
-BK = WS/'백업/14-0/정본_조경전/region'
+BK = WS/'백업/14-0'/(sys.argv[1] if len(sys.argv) > 1 else '정본_조경전')/'region'
 R = np.load(WS/'Editing/14-0/길.npz'); RX0, RZ0 = [int(v) for v in R['origin']]; ROAD, RH = R['ROAD'], R['RH']; SZ, SX = ROAD.shape
 _, root = io.parse(gzip.decompress((L.AW/'data/bt_place/command_storage.dat').read_bytes()))
 BOX = []
@@ -57,5 +57,5 @@ _, lv = io.parse(gzip.decompress((L.AW/'level.dat').read_bytes()))
 sp = lv['Data'][1]['spawn'][1]; st['스폰'] = list(struct.unpack('>3i', sp['pos'][1])); st['스폰_yaw'] = struct.unpack('>f', sp['yaw'][1])[0]
 st['나무목록_수'] = len(json.load(open(WS/'Editing/09-4/샘플나무목록.json')))
 out = dict(통계=dict(st), 건물상자_변경=dict(boxch))
-json.dump(out, open(WS/'QA/14-0/검사.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+json.dump(out, open(WS/f'QA/14-0/검사_{BK.parent.name}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 print(json.dumps(out, ensure_ascii=False)[:2500])
