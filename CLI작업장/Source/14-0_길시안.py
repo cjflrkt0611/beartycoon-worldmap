@@ -20,6 +20,19 @@ def noise2(shape, sig, seed):
     a = nd.gaussian_filter(np.random.default_rng(seed).standard_normal(shape).astype(np.float32), sig); return a / (a.std() + 1e-6)
 OPENSET = ('air', 'cave_air', 'short_grass', 'tall_grass', 'fern', 'large_fern', 'bush', 'snow', 'leaf_litter', 'wildflowers', 'firefly_bush', 'dandelion', 'poppy',
            'cornflower', 'oxeye_daisy', 'azure_bluet', 'pink_petals', 'short_dry_grass', 'tall_dry_grass', 'sweet_berry_bush', 'dead_bush', 'moss_carpet')
+# ---------------------------------------------------------------- 희미함(12/03 사용자 "길에 랜덤성, 희미해진 느낌")
+# 길 전체에 한 번 계산(타일이 달라도 같은 결과). 풀 틈 = 덩어리 잡음 + 가장자리 + 희미한 구간, 그 둘레 1칸은 닳은 땅(거친 흙·뿌리 흙·이끼)
+from scipy.stats import norm as _norm
+_d = nd.distance_transform_edt(ROAD)                                     # 1 = 가장자리
+_cls = np.where(RING, 0, np.where(nd.grey_dilation(W, size=(5, 5)) >= 5, 1, 2))
+_p = np.where(_cls == 0, 0.03, np.where(_cls == 1, 0.06, 0.10)).astype(np.float32)
+_p += np.where(_d <= 1, 0.32, np.where(_d <= 2, 0.10, 0.0)) * np.where(_cls == 0, 0.25, 1.0)
+_stretch = noise2(ROAD.shape, 7.0, 31)
+_p += np.clip(_stretch - 0.5, 0, None) * 0.35 * (_cls != 0)              # 몇몇 구간은 더 희미(쓰지 않게 된 길처럼)
+_p = np.clip(_p, 0, 0.85)
+_score = 0.75 * noise2(ROAD.shape, 1.6, 32) + 0.66 * np.random.default_rng(33).standard_normal(ROAD.shape)
+GAP = ROAD & (_score > _norm.ppf(1 - _p))
+WORN = ROAD & ~GAP & nd.binary_dilation(GAP, iterations=1) & (np.random.default_rng(34).random(ROAD.shape) < 0.6)
 def mats(variant, cls, nz, nz2):
     """cls: 0 고리 1 큰길(5) 2 작은 길(3–4). 반환 (윗면 블록, 턱 반블록)"""
     if variant == 'A' or (variant == 'C' and cls == 2):
@@ -55,8 +68,10 @@ def apply(V, origin, variant, stats=None, tree=True):
     zs, xs = np.nonzero(road)
     for z, x in zip(zs.tolist(), xs.tolist()):
         c = int(cls[z, x])
-        if edge[z, x] and c != 0 and variant in ('A', 'C') and w[z, x] >= 4 and rr[z, x] < 0.15: continue
         top, slab = mats(variant, c, nz[z, x], nz2[z, x])
+        gz_, gx_ = z + zi0, x + xi0
+        gap = variant in ('A', 'C') and 0 <= gz_ < GAP.shape[0] and 0 <= gx_ < GAP.shape[1] and GAP[gz_, gx_]
+        worn = variant in ('A', 'C') and not gap and 0 <= gz_ < GAP.shape[0] and 0 <= gx_ < GAP.shape[1] and WORN[gz_, gx_]
         if edge[z, x] and variant == 'B' and c != 0: top = S('andesite')
         if edge[z, x] and variant == 'C' and c == 1 and rr[z, x] < 0.5: top = S('gravel')
         y = int(rh[z, x]) + 64
@@ -64,9 +79,12 @@ def apply(V, origin, variant, stats=None, tree=True):
         g = SY - 1 - int(np.argmax((~openl[col] & ~tre[col])[::-1]))
         if g > y: col[y+1:g+1] = S('air')                       # 깎음
         elif g < y: col[g+1:y] = S('dirt')                     # 메움
+        if gap: top = S('grass_block', snowy='false')
+        elif worn: top = [S('coarse_dirt'), S('rooted_dirt'), S('coarse_dirt'), S('moss_block') if c == 0 else S('dirt_path')][int(rr[z, x] * 4)]
         col[y] = top
         for k in range(1, 5):                                  # 위 풀·나무 걷음
             if openl[col[y+k]] or tre[col[y+k]]: col[y+k] = S('air')
+        if gap and rr[z, x] < 0.45: col[y+1] = S('short_grass') if rr[z, x] < 0.38 else S('fern')
         # 턱: 이웃 길 칸이 1 높으면 이 칸 위에 반블록
         for dz, dx in ((0, 1), (0, -1), (1, 0), (-1, 0)):
             z2, x2 = z+dz, x+dx
