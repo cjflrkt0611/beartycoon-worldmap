@@ -320,7 +320,7 @@ def maya_house_l(seed=1313):
         for z in range(-8, 0):
             b.set(x, -1, z, 'polished_andesite' if (x + z) % 3 else 'smooth_stone')
     sun_stone(b, -3, 0, -4)
-    for (x, z) in ((-10, -1), (13, -1)):                                 # 담 끝 창끝 기둥
+    for (x, z) in ((-11, 0), (14, 0)):                                   # 담 끝 창끝 기둥(14-2: 담 모서리 위로 옮김 — 옛 자리는 담 안쪽 대각선이라 떠 있었음)
         b.set(x, 2, z, 'stone_brick_wall'); b.set(x, 3, z, 'end_rod[facing=up]')
     return b
 

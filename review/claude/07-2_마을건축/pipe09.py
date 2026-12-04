@@ -17,11 +17,23 @@ def norm(b):
     return b
 
 
-def build(entry):
+# 14-2(12/04 사용자 "현재 바람마을 건축물의 크기도 1.7배로"): 바람 마을 건물은 규칙을 적용한 뒤 1.7배로 키움(scale17.py).
+# 빼는 것: 기둥 신전(b230, 이미 거대), 계단밭 마을(b094, 지형 조각). 콘도르 자리(b250)는 똬리 뱀 석상으로 바뀜.
+SCALE = {k: 1.7 for k in ('maya_house_l', 'maya_house_m', 'maya_house_s', 'maya_shrine',
+                          'maya_trade', 'maya_smithy', 'maya_kitchen', 'maya_alchemy', 'maya_shop', 'maya_granary', 'maya_gate', 'maya_watchtower',
+                          'maya_fountain', 'maya_observatory', 'maya_inn', 'maya_hall', 'maya_weaver', 'maya_pottery', 'maya_llama', 'maya_library',
+                          'maya_glider', 'maya_condor', 'maya_sunplaza', 'maya_belltower')}
+
+
+def build(entry, scale=True):
     g, key, title, fn = entry
     b = fn()
     rr = rules.apply_rules(b, title, key)
     norm(b)
+    if scale and key in SCALE:
+        import scale17
+        b.b = scale17.scale(b.b, SCALE[key])
+        rr = dict(rr or {}, 배율=SCALE[key])
     return b, rr
 
 

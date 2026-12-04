@@ -534,6 +534,42 @@
   "new": "진입로 풍차"
  },
  {
+  "stem": "bt_maya_great_temple",
+  "g": "바람",
+  "old": "바람신 대신전 — 마야·마추픽추(중앙 고원 65%, 세계 5062 241 1780 에 정북으로)",
+  "new": "바람신 대신전"
+ },
+ {
+  "stem": "bt_maya_house_l",
+  "g": "바람",
+  "old": "마추픽추 마당 돌집",
+  "new": "마당 돌집"
+ },
+ {
+  "stem": "bt_maya_house_m",
+  "g": "바람",
+  "old": "마추픽추 중간 돌집",
+  "new": "중간 돌집"
+ },
+ {
+  "stem": "bt_maya_house_s",
+  "g": "바람",
+  "old": "마추픽추 작은 돌집",
+  "new": "작은 돌집"
+ },
+ {
+  "stem": "bt_maya_shrine",
+  "g": "바람",
+  "old": "하늘 사당",
+  "new": "하늘 사당"
+ },
+ {
+  "stem": "bt_maya_terrace",
+  "g": "바람",
+  "old": "마추픽추 계단밭 마을",
+  "new": "계단밭 마을"
+ },
+ {
   "stem": "bt_mel_h1_small",
   "g": "바다",
   "old": "멜레멜레 1. 작은 오두막(3칸 고상)",
@@ -578,7 +614,7 @@
  {
   "stem": "bt_ruin5_snow_mohgwyn",
   "g": "유적",
-  "old": "설원 모그윈 6차(절벽 바위 무덤·무너진 만큼 잔해·교회 틈 정리)",
+  "old": "설원 모그윈 7차(거대 기둥 8개 성소·쌍탑 장미창 교회 + 절벽 바위 무덤·잔해)",
   "new": "설원 모그윈 왕조"
  },
  {
@@ -1342,6 +1378,162 @@
   "g": "화산",
   "old": "화산 중턱 11. 무너진 굴뚝 탑",
   "new": "화산 중턱 11. 무너"
+ },
+ {
+  "stem": "bt_maya_sky_temple",
+  "g": "바람",
+  "old": "바람 기둥 신전 샘플 B — 창기둥 대성역(3단 돌 대지 위 거대한 돌기둥 숲, 가장 높은 단에 하늘기둥 탑 밑동)",
+  "new": "바람 기둥 신전"
+ },
+ {
+  "stem": "bt_snow_sanctum",
+  "g": "설원",
+  "old": "설원 거대 기둥 성소",
+  "new": "거대 기둥 성소"
+ },
+ {
+  "stem": "bt_snow_cathedral",
+  "g": "설원",
+  "old": "설원 쌍탑 교회",
+  "new": "쌍탑 교회"
+ },
+ {
+  "stem": "bt_maya_trade",
+  "g": "바람",
+  "old": "바람 교역소",
+  "new": "교역소"
+ },
+ {
+  "stem": "bt_maya_smithy",
+  "g": "바람",
+  "old": "바람 대장간",
+  "new": "대장간"
+ },
+ {
+  "stem": "bt_maya_kitchen",
+  "g": "바람",
+  "old": "바람 부엌집",
+  "new": "부엌집"
+ },
+ {
+  "stem": "bt_maya_alchemy",
+  "g": "바람",
+  "old": "바람 약초 연구소",
+  "new": "약초 연구소"
+ },
+ {
+  "stem": "bt_maya_shop",
+  "g": "바람",
+  "old": "바람 상점",
+  "new": "상점"
+ },
+ {
+  "stem": "bt_maya_granary",
+  "g": "바람",
+  "old": "바람 곡물 창고",
+  "new": "곡물 창고"
+ },
+ {
+  "stem": "bt_maya_gate",
+  "g": "바람",
+  "old": "바람 마을 문",
+  "new": "마을 문"
+ },
+ {
+  "stem": "bt_maya_watchtower",
+  "g": "바람",
+  "old": "바람 망루",
+  "new": "바람 망루"
+ },
+ {
+  "stem": "bt_maya_fountain",
+  "g": "바람",
+  "old": "바람 물길 샘",
+  "new": "물길 샘"
+ },
+ {
+  "stem": "bt_maya_observatory",
+  "g": "바람",
+  "old": "바람 달 관측소",
+  "new": "달 관측소"
+ },
+ {
+  "stem": "bt_maya_inn",
+  "g": "바람",
+  "old": "바람 여관",
+  "new": "여관"
+ },
+ {
+  "stem": "bt_maya_hall",
+  "g": "바람",
+  "old": "바람 장로 회관",
+  "new": "장로 회관"
+ },
+ {
+  "stem": "bt_maya_weaver",
+  "g": "바람",
+  "old": "바람 직조 공방",
+  "new": "직조 공방"
+ },
+ {
+  "stem": "bt_maya_pottery",
+  "g": "바람",
+  "old": "바람 도자기 공방",
+  "new": "도자기 공방"
+ },
+ {
+  "stem": "bt_maya_llama",
+  "g": "바람",
+  "old": "바람 라마 우리",
+  "new": "라마 우리"
+ },
+ {
+  "stem": "bt_maya_library",
+  "g": "바람",
+  "old": "바람 서고",
+  "new": "바람 서고"
+ },
+ {
+  "stem": "bt_maya_glider",
+  "g": "바람",
+  "old": "바람 활공 발판",
+  "new": "활공 발판"
+ },
+ {
+  "stem": "bt_maya_condor",
+  "g": "바람",
+  "old": "바람 똬리 뱀 석상",
+  "new": "뱀 석상"
+ },
+ {
+  "stem": "bt_maya_sunplaza",
+  "g": "바람",
+  "old": "바람 해 광장",
+  "new": "해 광장"
+ },
+ {
+  "stem": "bt_maya_belltower",
+  "g": "바람",
+  "old": "바람 종탑",
+  "new": "바람 종탑"
+ },
+ {
+  "stem": "bt_maya_nomad_na",
+  "g": "바람",
+  "old": "유목 큰 천막",
+  "new": "유목 큰 천막"
+ },
+ {
+  "stem": "bt_maya_nomad_nb",
+  "g": "바람",
+  "old": "유목 야영지",
+  "new": "유목 야영지"
+ },
+ {
+  "stem": "bt_maya_nomad_nc",
+  "g": "바람",
+  "old": "유목 수레 천막",
+  "new": "유목 수레 천막"
  },
  {
   "stem": "bt_az_twin_temple",

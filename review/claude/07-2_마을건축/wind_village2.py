@@ -354,7 +354,7 @@ DESIGNS = [
     ('maya_llama', '바람 라마 우리(둥근 돌담·쉼터)', wv_llama),
     ('maya_library', '바람 서고(책장 돌집·읽기 탑)', wv_library),
     ('maya_glider', '바람 활공 발판(내민 나무 발판)', wv_glider),
-    ('maya_condor', '바람 콘도르 석상(날개 편 큰 새)', wv_condor),
+    ('maya_condor', '바람 똬리 뱀 석상(초록, 혀 없음)', __import__('wind_serpent').sp_coiled_final),   # 14-2(12/04): 콘도르 → 똬리 뱀(옛 wv_condor 함수는 남김)
     ('maya_sunplaza', '바람 해 광장(햇살 바닥·둘레 앉음 단)', wv_sunplaza),
     ('maya_belltower', '바람 종탑(열린 종루·종)', wv_belltower),
 ]

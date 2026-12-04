@@ -62,7 +62,7 @@ def _plinth(b, rx=6.4, rz=6.4, cx=0, step=True):
                 b.set(x, 1, z, 'calcite' if r > 4.1 else 'polished_andesite')
 
 
-def _head(b, hx, hy, hz, w=1.6, h=1.3, l=2.7, crest=True, hood=0.0):
+def _head(b, hx, hy, hz, w=1.6, h=1.3, l=2.7, crest=True, hood=0.0, tongue=True):
     """머리: 남쪽을 보는 길쭉한 타원. 입 벌림(아래턱 한 칸 내림), 눈 노랑, 혀 빨강 두 갈래, 송곳니 흰 돌."""
     cells = set()
     for x in range(int(hx - w - 1), int(hx + w + 2)):
@@ -78,8 +78,9 @@ def _head(b, hx, hy, hz, w=1.6, h=1.3, l=2.7, crest=True, hood=0.0):
     X, Y = int(round(hx)), int(round(hy))
     YJ = max(c[1] for c in cells if c[0] == X and c[1] < Y)               # 아래턱 줄
     zj = max(c[2] for c in cells if c[0] == X and c[1] == YJ)             # 아래턱 앞 끝
-    b.set(X, YJ, zj + 1, 'red_terracotta'); b.set(X, YJ, zj + 2, 'red_terracotta')   # 혀(아래턱에 붙음) + 두 갈래
-    b.set(X - 1, YJ, zj + 2, 'red_terracotta'); b.set(X + 1, YJ, zj + 2, 'red_terracotta')
+    if tongue:
+        b.set(X, YJ, zj + 1, 'red_terracotta'); b.set(X, YJ, zj + 2, 'red_terracotta')   # 혀(아래턱에 붙음) + 두 갈래
+        b.set(X - 1, YJ, zj + 2, 'red_terracotta'); b.set(X + 1, YJ, zj + 2, 'red_terracotta')
     for s in (-1, 1):
         b.set(int(round(hx + s * (w - 0.6))), int(round(hy)), zf - 1, 'calcite')    # 송곳니(윗턱에서 내려옴)
         b.set(int(round(hx + s * (w - 0.6))), int(round(hy + 0.7)), int(round(hz + 0.4 * l)), 'yellow_concrete')   # 눈
@@ -142,7 +143,7 @@ def sp_feathered(seed=1501):
 
 
 # B 똬리 튼 뱀(날개 없음): 굵은 몸 세 겹 똬리 → 목을 세우고 넓은 목덜미, 남쪽을 내려다봄
-def sp_coiled(seed=1502):
+def sp_coiled(seed=1502, tongue=True):
     b = Build('바람 똬리 뱀 석상', seed)
     _plinth(b)
     coil = []
@@ -156,7 +157,7 @@ def sp_coiled(seed=1502):
     neck = _bez(e, (0, 9.5, CZ - 0.5), (0, 12.0, CZ - 1.2), (0, 13.0, CZ + 0.8), 50)
     pts = coil + neck[1:]
     _tube(b, pts, lambda u: 0.75 + 0.7 * min(1, u * 5) if u < 0.8 else 1.45 - (u - 0.8) * 1.2)
-    _head(b, 0, 13.0, CZ + 3.3, w=1.9, h=1.7, l=2.8, crest=False, hood=4.4)
+    _head(b, 0, 13.0, CZ + 3.3, w=1.9, h=1.7, l=2.8, crest=False, hood=4.4, tongue=tongue)
     for (x, z) in ((-5, CZ + 3), (5, CZ + 3)):
         _spear_post(b, x, z, 1, 2)
     return b
@@ -181,6 +182,13 @@ def sp_wave(seed=1503):
     for s in (-1, 1):
         _wing(b, 6.5 + s * 1.0, 10.0, CZ - 1, s, span=7, lift=0.6, sweep=0.25)
     _head(b, 6.5, 14.6, CZ + 3.8)
+    return b
+
+
+def sp_coiled_final():
+    """12/04 사용자 "뱀 석상은 똬리 튼 모습으로, 혀는 없애줘" → B, 혀 없음. 콘도르 석상 자리(b250 maya_condor)에 들어감."""
+    b = sp_coiled(tongue=False)
+    b.name = '바람 똬리 뱀 석상'
     return b
 
 
