@@ -478,8 +478,14 @@ def snow_cathedral(seed=1406):
     return _front_to_origin(b)
 
 
+def wind_pillar_temple():
+    """14-1(12/04 사용자 'B대성역이 제일 맘에 들어'): 하늘 신전 자리(b230)를 기둥 신전 B 창기둥 대성역으로 교체."""
+    import wind_sky_pillar as WP
+    return WP.pillar_b()
+
+
 DESIGNS = [
-    ('maya_sky_temple', '바람 하늘 신전 — 마추픽추 계단 성역·하늘 탑·창 기둥 고리·해달 제단(대신전 0.8배, 세계 5062 241 1780 에 정북으로)', wind_sky_temple),
+    ('maya_sky_temple', '바람 기둥 신전 — 창기둥 대성역(3단 돌 대지·거대한 돌기둥 숲·하늘기둥 탑 밑동, 세계 5062 241 1780 에 정북으로)', wind_pillar_temple),   # 옛 해·달 제단판: wind_sky_temple
 ]
 SNOW_DESIGNS = [
     ('snow_sanctum', '설원 거대 기둥 성소(모그윈 7차에서 지형 빼고 건물만)', snow_sanctum),

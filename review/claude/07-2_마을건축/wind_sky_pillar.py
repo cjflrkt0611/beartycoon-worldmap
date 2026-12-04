@@ -134,7 +134,7 @@ def giant_spear(b, cx, cz, y0, H, broken=None, seed=0):
     for k in range(int(rng.integers(3, 7))):                             # 부러진 조각
         a = rng.uniform(0, 2 * math.pi); r = rng.uniform(3.5, 7)
         X, Z = cx + round(r * math.cos(a)), cz + round(r * math.sin(a))
-        if (X, y0, Z) not in B:
+        if (X, y0, Z) not in B and (X, y0 - 1, Z) in B:                    # 받침 없는 허공엔 놓지 않음
             B[(X, y0, Z)] = b.pick({'cracked_stone_bricks': 2, 'mossy_cobblestone': 1, 'stone_bricks': 1})
     return cut
 
@@ -159,6 +159,8 @@ def fallen(b, x0, z0, y0, L, ax, az):
             continue
         X, Z = x0 + ax * t, z0 + az * t
         px, pz = az, ax
+        if any((X + px * u, y0 - 1, Z + pz * u) not in B for u in (-1, 0, 1)):   # 단 밖으로 삐져나간 토막은 놓지 않음
+            continue
         for (u, v) in ((0, 0), (1, 0), (-1, 0), (0, 1)):
             B[(X + px * u, y0 + v, Z + pz * u)] = 'calcite' if t % 7 == 0 else b.pick(WEATHER)
 
