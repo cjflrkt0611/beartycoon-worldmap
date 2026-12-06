@@ -23,6 +23,8 @@ SCALE = {k: 1.7 for k in ('maya_house_l', 'maya_house_m', 'maya_house_s', 'maya_
                           'maya_trade', 'maya_smithy', 'maya_kitchen', 'maya_alchemy', 'maya_shop', 'maya_granary', 'maya_gate', 'maya_watchtower',
                           'maya_fountain', 'maya_observatory', 'maya_inn', 'maya_hall', 'maya_weaver', 'maya_pottery', 'maya_llama', 'maya_library',
                           'maya_glider', 'maya_condor', 'maya_sunplaza', 'maya_belltower')}
+# 14-3(12/05): 바람 마을 23종은 유목 천막 양식(wind_tents)으로 바뀌어 키우지 않음(문·침대 사람 크기). 석상만 1.7배 그대로
+SCALE = {k: v for k, v in SCALE.items() if k == 'maya_condor'}
 
 
 def build(entry, scale=True):

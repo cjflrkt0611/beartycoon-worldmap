@@ -36,6 +36,9 @@ def groups():
         ('바람(마야)', [d for d in maya.DESIGNS if d[0] != 'maya_great_temple'] + list(wind_sky.DESIGNS) + list(wind_village.DESIGNS) + list(wind_village2.DESIGNS) + list(wind_nomad.DESIGNS)),   # 14-2: 유목 천막 셋   # 14-1: 대신전 → 하늘 신전
         ('설원', list(wind_sky.SNOW_DESIGNS)),
     ]
+    # 14-3(12/05 사용자 "바람마을 건축물들을 유목민 천막 스타일로 교체해줘"): 바람 마을 23종을 같은 키의 천막 양식으로(메뉴 번호 그대로). 석상(maya_condor)은 시안 고른 뒤
+    import wind_tents
+    G = [(g, [(k, *wind_tents.DESIGNS_BY_KEY[k]) if k in wind_tents.DESIGNS_BY_KEY else (k, t, f) for (k, t, f) in ds]) for g, ds in G]
     # 로비 시가지 10차도 11차처럼 놓이는 건물마다 규칙(굴뚝·대칭·계단·창·통행)
     import lobby5 as L5
 
