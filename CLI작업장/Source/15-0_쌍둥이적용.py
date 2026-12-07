@@ -3,6 +3,10 @@
 지킴: 인공 열(돌벽돌 바닥 등)·나무 줄기 열·물 열과 그 둘레 8칸에서 바뀜을 0으로 서서히 줄임, 상자 가장자리 12칸도 서서히 0.
 열마다: 윗면을 d칸 올리거나 내림. 꼬리 열은 윗면 잔디·밑 흙 3칸, 그 밖은 원래 윗면 재질 유지(잔디류 밑은 흙, 바위 밑은 같은 바위).
 윗면 위 풀·눈 등 얇은 것은 새 윗면 위로 옮김. 줄기·인공 블록을 만나면 그 자리에서 멈춤.
+2차(독립 검토 1-1·1-2 보정): 백업(쌍둥이_전)을 바탕으로 다시 만들어 정본과 다른 칸만 씀.
+ · 물(해자 등) 5칸 안은 바뀜 0, 5–15칸에서 서서히(해자 골짜기 벽 흙·새 단차 방지).
+ · 원래 가파른 열(이웃차 3↑ 또는 기울기 0.6↑)은 꼬리라도 원래 바위 재질 유지(높이만 따름).
+ · 높이가 그대로인 꼬리 열도 윗면 잔디·밑 3칸 흙(물 7칸 안·Y67 이하 둑/물가·지킴 둘레·가파른 열 제외).
 실행: python -I -X utf8 CLI작업장/Source/15-0_쌍둥이적용.py [plan|write]"""
 import sys, json, subprocess, collections
 from pathlib import Path
@@ -21,7 +25,17 @@ P = q['ART'] | nd.binary_dilation(q['LOG'], iterations=2) | q['WAT'] | (G < -100
 t = np.clip((nd.distance_transform_edt(~P) - 1) / 8.0, 0, 1)
 zz, xx = np.mgrid[0:SZ, 0:SX]
 t *= np.clip(np.minimum.reduce([zz, xx, SZ - 1 - zz, SX - 1 - xx]) / 12.0, 0, 1)
+mW = np.load(WS/'Editing/15-0/쌍둥이_지도.npz', allow_pickle=True)['W']; distW = nd.distance_transform_edt(~mW)
+t *= np.clip((distW - 5) / 10.0, 0, 1)
+gy0, gx0 = np.gradient(nd.gaussian_filter(G.astype(float), 1.5))
+dd4 = lambda A: np.maximum.reduce([np.abs(A - np.roll(A, s_, a_)) for a_ in (0, 1) for s_ in (1, -1)])
+STEEP = ((dd4(G) >= 3) | (np.hypot(gx0, gy0) > 0.6)) & (distW <= 25)  # 해자 골짜기 벽만
+BK = WS/'백업/15-0/쌍둥이_전/region'
 D = np.round((Hn - H) * t).astype(int)
+PAINT = TAIL & (D == 0) & ~STEEP & (distW > 7) & (H > 67) & ~nd.binary_dilation(P, iterations=2)
+TAILG = TAIL & ~STEEP
+OLD = np.load(WS/'Editing/15-0/쌍둥이_적용GT.npz')['D'] != 0
+st['칠할꼬리열'] = int(PAINT.sum()); st['되돌아갈열(1차만 바뀜)'] = int((OLD & (D == 0)).sum())
 st['시안바뀐열'] = int((Hn != H).sum()); st['적용바뀔열'] = int((D != 0).sum()); st['지킴으로0된열'] = int(((Hn != H) & (D == 0)).sum())
 # 블록
 R = io.REG
@@ -44,15 +58,26 @@ nch = 0
 for tz in range(0, SZ, 256):
     for tx in range(0, SX, 256):
         sl = (slice(tz, min(tz + 256, SZ)), slice(tx, min(tx + 256, SX)))
-        if not (D[sl] != 0).any(): continue
-        V, (X0, Z0) = L.read_box(x0 + tx, z0 + tz, x0 + min(tx + 255, SX - 1), z0 + min(tz + 255, SZ - 1)); V0 = V.copy(); luts()
+        if not ((D[sl] != 0) | PAINT[sl] | OLD[sl]).any(): continue
+        bx = (x0 + tx, z0 + tz, x0 + min(tx + 255, SX - 1), z0 + min(tz + 255, SZ - 1))
+        V0, (X0, Z0) = L.read_box(*bx); VBk, _ = L.read_box(*bx, base=BK); luts()
+        own = np.zeros(V0.shape[1:], bool); own[z0 + tz - Z0:z0 + sl[0].stop - Z0, x0 + tx - X0:x0 + sl[1].stop - X0] = True
+        V = np.where(own[None], VBk, V0)  # 자기 열만 백업에서(겹치는 청크의 이웃 타일 열은 지금 정본 그대로)
+        for zi, xi in zip(*np.nonzero(PAINT[sl])):
+            Z, X = tz + zi, tx + xi; col = V[:, z0 + Z - Z0, x0 + X - X0]; y = 64 + int(G[Z, X])
+            if not nat[col[y]] or grassy[col[y]] or soil[col[y]]: continue
+            col[y] = GRASS
+            for yy in range(y - 1, y - 4, -1):
+                if nat[col[yy]]: col[yy] = DIRT
+            if air[col[y + 1]] and rng.random() < 0.3: col[y + 1] = SG
+            st['칠한꼬리열'] += 1
         for zi, xi in zip(*np.nonzero(D[sl] != 0)):
             Z, X = tz + zi, tx + xi
             dz = int(D[Z, X]); col = V[:, z0 + Z - Z0, x0 + X - X0]
             g = 64 + int(G[Z, X])
             if not nat[col[g]]: st['윗면안맞음건넘'] += 1; continue
             top = int(col[g])
-            if TAIL[Z, X]: newtop, under = GRASS, DIRT; st['꼬리열'] += 1
+            if TAILG[Z, X]: newtop, under = GRASS, DIRT; st['꼬리열'] += 1
             elif grassy[top] or soil[top]: newtop, under = top, DIRT
             else: newtop, under = top, top
             # 윗면 위 얇은 것(최대 2칸)
@@ -75,14 +100,14 @@ for tz in range(0, SZ, 256):
                     col[y] = AIR
                 col[ny] = newtop
                 for y in range(ny - 1, ny - 4, -1):
-                    if nat[col[y]] and (TAIL[Z, X] or grassy[top] or soil[top]): col[y] = under
+                    if nat[col[y]] and (TAILG[Z, X] or grassy[top] or soil[top]): col[y] = under
                 st['내린열'] += 1; st['내린칸'] += g - ny
             # 얇은 것 다시 얹기
             for i, b in enumerate(stk):
                 if air[col[ny + 1 + i]]: col[ny + 1 + i] = b
-            if TAIL[Z, X] and not stk and air[col[ny + 1]] and rng.random() < 0.3: col[ny + 1] = SG
+            if TAILG[Z, X] and not stk and air[col[ny + 1]] and rng.random() < 0.3: col[ny + 1] = SG
             Gn[Z, X] = ny - 64; TOPN[Z, X] = col[ny]
-        st['바뀐칸'] += int((V != V0).sum())
+        st['정본과다른칸'] += int((V != V0).sum())
         if MODE == 'write': nch += L.write_box(V, V0, (X0, Z0), log=lambda *a: None)
         print('타일', x0 + tx, z0 + tz, flush=True)
 st['쓴청크'] = nch
@@ -90,7 +115,8 @@ dd = lambda A: np.maximum(np.abs(np.diff(A, axis=0, append=A[-1:])), np.abs(np.d
 ring = (nd.distance_transform_edt(~d['body']) <= 70) & ~d['river']
 st['3칸이상단차_전'] = int(((dd(G) >= 3) & ring).sum()); st['3칸이상단차_후'] = int(((dd(Gn) >= 3) & ring).sum())
 st['시안일치열'] = int(((Gn - G) == (Hn - H))[Hn != H].sum())
-np.savez_compressed(WS/'Editing/15-0/쌍둥이_적용GT.npz', G=G, Gn=Gn, D=D, origin=(x0, z0))
+st['새3칸이상단차(원래없던곳)'] = int(((dd4(Gn) >= 3) & (dd4(G) < 3) & ring).sum())
+np.savez_compressed(WS/f'Editing/15-0/쌍둥이_적용GT{"2" if MODE == "write" else "_시험"}.npz', G=G, Gn=Gn, D=D, origin=(x0, z0))
 def shade(A):
     gy, gx = np.gradient(A.astype(float)); Lm = np.clip(0.6 - 0.35 * gx - 0.35 * gy, 0.1, 1)
     img = np.zeros(A.shape + (3,)); img[...] = (70, 150, 60); img = img * Lm[..., None]
@@ -98,6 +124,6 @@ def shade(A):
     return img.clip(0, 255).astype(np.uint8)
 cz, cx = slice(3500 - z0, 4030 - z0), slice(1440 - x0, 2100 - x0)
 a, b = shade(G)[cz, cx], shade(Gn)[cz, cx]
-Image.fromarray(np.concatenate([a, np.zeros((a.shape[0], 8, 3), np.uint8), b], 1)).save(WS/'Preview/15-0/쌍둥이_적용_전후.png')
+Image.fromarray(np.concatenate([a, np.zeros((a.shape[0], 8, 3), np.uint8), b], 1)).save(WS/'Preview/15-0/쌍둥이_적용2차_전후.png')
 print(json.dumps(st, ensure_ascii=False))
-json.dump(st, open(WS/f'QA/15-0/쌍둥이적용{"" if MODE == "write" else "_시험"}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+json.dump(st, open(WS/f'QA/15-0/쌍둥이적용2차{"" if MODE == "write" else "_시험"}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
