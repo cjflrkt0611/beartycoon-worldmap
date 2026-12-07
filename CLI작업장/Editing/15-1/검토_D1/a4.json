@@ -1,0 +1,1300 @@
+{
+ "되살린열(다리밖 바뀐열)": 4000,
+ "3칸이상단_수": 16,
+ "3칸이상단_예": [
+  [
+   4005,
+   2537,
+   4006,
+   2537,
+   71,
+   66,
+   71,
+   66
+  ],
+  [
+   4135,
+   2537,
+   4136,
+   2537,
+   67,
+   71,
+   67,
+   71
+  ],
+  [
+   4005,
+   2538,
+   4006,
+   2538,
+   71,
+   66,
+   71,
+   66
+  ],
+  [
+   4135,
+   2538,
+   4136,
+   2538,
+   67,
+   71,
+   67,
+   71
+  ],
+  [
+   4005,
+   2539,
+   4006,
+   2539,
+   71,
+   66,
+   71,
+   66
+  ],
+  [
+   4135,
+   2539,
+   4136,
+   2539,
+   67,
+   71,
+   67,
+   71
+  ],
+  [
+   4005,
+   2540,
+   4006,
+   2540,
+   71,
+   66,
+   71,
+   66
+  ],
+  [
+   4135,
+   2540,
+   4136,
+   2540,
+   67,
+   71,
+   67,
+   71
+  ],
+  [
+   4005,
+   2541,
+   4006,
+   2541,
+   71,
+   66,
+   71,
+   66
+  ],
+  [
+   4135,
+   2541,
+   4136,
+   2541,
+   67,
+   71,
+   67,
+   71
+  ],
+  [
+   4005,
+   2542,
+   4006,
+   2542,
+   71,
+   66,
+   71,
+   66
+  ],
+  [
+   4135,
+   2542,
+   4136,
+   2542,
+   67,
+   71,
+   67,
+   71
+  ],
+  [
+   4005,
+   2543,
+   4006,
+   2543,
+   71,
+   66,
+   71,
+   66
+  ],
+  [
+   4135,
+   2543,
+   4136,
+   2543,
+   66,
+   71,
+   66,
+   71
+  ],
+  [
+   4136,
+   2754,
+   4137,
+   2754,
+   71,
+   68,
+   71,
+   71
+  ],
+  [
+   4153,
+   2754,
+   4154,
+   2754,
+   70,
+   67,
+   70,
+   70
+  ]
+ ],
+ "3칸이상단_덩어리": [
+  [
+   7,
+   4135,
+   4135,
+   2537,
+   2543
+  ],
+  [
+   7,
+   4005,
+   4005,
+   2537,
+   2543
+  ],
+  [
+   1,
+   4153,
+   4153,
+   2754,
+   2754
+  ],
+  [
+   1,
+   4136,
+   4136,
+   2754,
+   2754
+  ]
+ ],
+ "남쪽테두리높이차": {
+  "2768→2769:-1": 2,
+  "2768→2769:0": 264,
+  "2769→2770:-1": 1,
+  "2769→2770:0": 265
+ },
+ "윗면재질줄": {
+  "2740": {
+   "서둑": {
+    "지금": {
+     "grass_block": 67,
+     "gravel": 16,
+     "dirt_path": 3
+    },
+    "전": {
+     "grass_block": 67,
+     "gravel": 16,
+     "dirt_path": 3
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 52,
+     "sand": 10,
+     "coarse_dirt": 4
+    },
+    "전": {
+     "terracotta": 52,
+     "sand": 10,
+     "coarse_dirt": 4
+    }
+   }
+  },
+  "2741": {
+   "서둑": {
+    "지금": {
+     "grass_block": 65,
+     "gravel": 18,
+     "dirt_path": 3
+    },
+    "전": {
+     "grass_block": 65,
+     "gravel": 18,
+     "dirt_path": 3
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 52,
+     "sand": 10,
+     "coarse_dirt": 4
+    },
+    "전": {
+     "terracotta": 52,
+     "sand": 10,
+     "coarse_dirt": 4
+    }
+   }
+  },
+  "2742": {
+   "서둑": {
+    "지금": {
+     "grass_block": 64,
+     "gravel": 18,
+     "dirt_path": 4
+    },
+    "전": {
+     "grass_block": 64,
+     "gravel": 18,
+     "dirt_path": 4
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 52,
+     "sand": 10,
+     "coarse_dirt": 4
+    },
+    "전": {
+     "terracotta": 52,
+     "sand": 10,
+     "coarse_dirt": 4
+    }
+   }
+  },
+  "2743": {
+   "서둑": {
+    "지금": {
+     "grass_block": 64,
+     "gravel": 17,
+     "dirt_path": 3,
+     "rooted_dirt": 2
+    },
+    "전": {
+     "grass_block": 64,
+     "gravel": 17,
+     "dirt_path": 3,
+     "rooted_dirt": 2
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 52,
+     "sand": 10,
+     "coarse_dirt": 4
+    },
+    "전": {
+     "terracotta": 52,
+     "sand": 10,
+     "coarse_dirt": 4
+    }
+   }
+  },
+  "2744": {
+   "서둑": {
+    "지금": {
+     "grass_block": 63,
+     "gravel": 17,
+     "dirt_path": 3,
+     "coarse_dirt": 2
+    },
+    "전": {
+     "grass_block": 63,
+     "gravel": 17,
+     "dirt_path": 3,
+     "coarse_dirt": 2
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 49,
+     "sand": 9,
+     "coarse_dirt": 8
+    },
+    "전": {
+     "terracotta": 49,
+     "sand": 9,
+     "coarse_dirt": 8
+    }
+   }
+  },
+  "2745": {
+   "서둑": {
+    "지금": {
+     "grass_block": 61,
+     "gravel": 17,
+     "dirt_path": 5,
+     "coarse_dirt": 2
+    },
+    "전": {
+     "grass_block": 61,
+     "gravel": 17,
+     "dirt_path": 5,
+     "coarse_dirt": 2
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 50,
+     "sand": 8,
+     "coarse_dirt": 8
+    },
+    "전": {
+     "terracotta": 50,
+     "sand": 8,
+     "coarse_dirt": 8
+    }
+   }
+  },
+  "2746": {
+   "서둑": {
+    "지금": {
+     "grass_block": 51,
+     "dirt_path": 8,
+     "gravel": 6,
+     "mossy_cobblestone_slab": 2
+    },
+    "전": {
+     "grass_block": 51,
+     "dirt_path": 8,
+     "gravel": 6,
+     "mossy_cobblestone_slab": 2
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 31,
+     "coarse_dirt": 8
+    },
+    "전": {
+     "terracotta": 31,
+     "coarse_dirt": 8
+    }
+   }
+  },
+  "2747": {
+   "서둑": {
+    "지금": {
+     "grass_block": 43,
+     "dirt_path": 7,
+     "mossy_cobblestone_slab": 2,
+     "coarse_dirt": 1
+    },
+    "전": {
+     "grass_block": 43,
+     "dirt_path": 7,
+     "mossy_cobblestone_slab": 2,
+     "coarse_dirt": 1
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 15,
+     "coarse_dirt": 8
+    },
+    "전": {
+     "terracotta": 15,
+     "coarse_dirt": 8
+    }
+   }
+  },
+  "2748": {
+   "서둑": {
+    "지금": {
+     "grass_block": 24,
+     "dirt_path": 14,
+     "coarse_dirt": 7,
+     "mossy_cobblestone_slab": 5
+    },
+    "전": {
+     "grass_block": 24,
+     "dirt_path": 14,
+     "coarse_dirt": 7,
+     "mossy_cobblestone_slab": 5
+    }
+   },
+   "동둑": {
+    "지금": {
+     "coarse_dirt": 16,
+     "terracotta": 5,
+     "gravel": 2
+    },
+    "전": {
+     "coarse_dirt": 16,
+     "terracotta": 5,
+     "gravel": 2
+    }
+   }
+  },
+  "2749": {
+   "서둑": {
+    "지금": {
+     "dirt_path": 21,
+     "grass_block": 15,
+     "coarse_dirt": 6,
+     "mossy_cobblestone_slab": 5
+    },
+    "전": {
+     "dirt_path": 21,
+     "grass_block": 15,
+     "coarse_dirt": 6,
+     "mossy_cobblestone_slab": 5
+    }
+   },
+   "동둑": {
+    "지금": {
+     "coarse_dirt": 16,
+     "terracotta": 4,
+     "rooted_dirt": 1,
+     "gravel": 1
+    },
+    "전": {
+     "coarse_dirt": 16,
+     "terracotta": 4,
+     "rooted_dirt": 1,
+     "gravel": 1
+    }
+   }
+  },
+  "2750": {
+   "서둑": {
+    "지금": {
+     "dirt_path": 25,
+     "grass_block": 15,
+     "mossy_cobblestone_slab": 5,
+     "rooted_dirt": 4
+    },
+    "전": {
+     "dirt_path": 25,
+     "grass_block": 15,
+     "mossy_cobblestone_slab": 5,
+     "rooted_dirt": 4
+    }
+   },
+   "동둑": {
+    "지금": {
+     "coarse_dirt": 17,
+     "terracotta": 2,
+     "gravel": 2,
+     "sand": 2
+    },
+    "전": {
+     "coarse_dirt": 17,
+     "terracotta": 2,
+     "gravel": 2,
+     "sand": 2
+    }
+   }
+  },
+  "2751": {
+   "서둑": {
+    "지금": {
+     "grass_block": 20,
+     "dirt_path": 15,
+     "coarse_dirt": 9,
+     "mossy_cobblestone_slab": 5
+    },
+    "전": {
+     "grass_block": 20,
+     "dirt_path": 15,
+     "coarse_dirt": 9,
+     "mossy_cobblestone_slab": 5
+    }
+   },
+   "동둑": {
+    "지금": {
+     "coarse_dirt": 11,
+     "gravel": 7,
+     "sand": 2,
+     "terracotta": 1
+    },
+    "전": {
+     "coarse_dirt": 11,
+     "gravel": 7,
+     "sand": 2,
+     "terracotta": 1
+    }
+   }
+  },
+  "2752": {
+   "서둑": {
+    "지금": {
+     "grass_block": 27,
+     "dirt_path": 9,
+     "coarse_dirt": 6,
+     "dirt": 5
+    },
+    "전": {
+     "grass_block": 27,
+     "dirt_path": 9,
+     "coarse_dirt": 6,
+     "dirt": 5
+    }
+   },
+   "동둑": {
+    "지금": {
+     "gravel": 8,
+     "coarse_dirt": 8,
+     "sandstone_slab": 4,
+     "rooted_dirt": 2
+    },
+    "전": {
+     "gravel": 8,
+     "coarse_dirt": 8,
+     "sandstone_slab": 4,
+     "rooted_dirt": 2
+    }
+   }
+  },
+  "2753": {
+   "서둑": {
+    "지금": {
+     "grass_block": 47,
+     "dirt": 5,
+     "coarse_dirt": 1
+    },
+    "전": {
+     "grass_block": 48,
+     "dirt": 5
+    }
+   },
+   "동둑": {
+    "지금": {
+     "gravel": 20,
+     "sandstone_slab": 3
+    },
+    "전": {
+     "gravel": 20,
+     "sandstone_slab": 3
+    }
+   }
+  },
+  "2754": {
+   "서둑": {
+    "지금": {
+     "grass_block": 59,
+     "dirt": 5,
+     "coarse_dirt": 2,
+     "rooted_dirt": 1
+    },
+    "전": {
+     "grass_block": 60,
+     "dirt": 5,
+     "mossy_cobblestone_slab": 1,
+     "rooted_dirt": 1
+    }
+   },
+   "동둑": {
+    "지금": {
+     "gravel": 33,
+     "sandstone_slab": 5,
+     "rooted_dirt": 1
+    },
+    "전": {
+     "gravel": 32,
+     "sandstone_slab": 6,
+     "rooted_dirt": 1
+    }
+   }
+  },
+  "2755": {
+   "서둑": {
+    "지금": {
+     "grass_block": 72,
+     "dirt": 12,
+     "coarse_dirt": 1,
+     "gravel": 1
+    },
+    "전": {
+     "mossy_stone_bricks": 72,
+     "grass_block": 7,
+     "dirt": 5,
+     "stone_bricks": 2
+    }
+   },
+   "동둑": {
+    "지금": {
+     "gravel": 44,
+     "grass_block": 17,
+     "terracotta": 4,
+     "coarse_dirt": 1
+    },
+    "전": {
+     "mossy_stone_bricks": 47,
+     "gravel": 14,
+     "sandstone_slab": 3,
+     "stone_bricks": 2
+    }
+   }
+  },
+  "2756": {
+   "서둑": {
+    "지금": {
+     "grass_block": 70,
+     "coarse_dirt": 7,
+     "dirt": 6,
+     "gravel": 2
+    },
+    "전": {
+     "stone_bricks": 86
+    }
+   },
+   "동둑": {
+    "지금": {
+     "gravel": 34,
+     "grass_block": 17,
+     "coarse_dirt": 7,
+     "terracotta": 6
+    },
+    "전": {
+     "stone_bricks": 61,
+     "gravel": 3,
+     "terracotta": 1,
+     "rooted_dirt": 1
+    }
+   }
+  },
+  "2757": {
+   "서둑": {
+    "지금": {
+     "grass_block": 71,
+     "coarse_dirt": 7,
+     "dirt": 5,
+     "gravel": 2
+    },
+    "전": {
+     "stone_bricks": 86
+    }
+   },
+   "동둑": {
+    "지금": {
+     "gravel": 34,
+     "grass_block": 17,
+     "coarse_dirt": 7,
+     "terracotta": 6
+    },
+    "전": {
+     "stone_bricks": 61,
+     "gravel": 3,
+     "terracotta": 2
+    }
+   }
+  },
+  "2758": {
+   "서둑": {
+    "지금": {
+     "grass_block": 70,
+     "coarse_dirt": 7,
+     "dirt": 6,
+     "gravel": 2
+    },
+    "전": {
+     "stone_bricks": 86
+    }
+   },
+   "동둑": {
+    "지금": {
+     "gravel": 34,
+     "grass_block": 17,
+     "coarse_dirt": 7,
+     "terracotta": 6
+    },
+    "전": {
+     "stone_bricks": 61,
+     "gravel": 3,
+     "terracotta": 2
+    }
+   }
+  },
+  "2759": {
+   "서둑": {
+    "지금": {
+     "grass_block": 58,
+     "gravel": 20,
+     "coarse_dirt": 7,
+     "rooted_dirt": 1
+    },
+    "전": {
+     "stone_bricks": 86
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 51,
+     "coarse_dirt": 7,
+     "sand": 6,
+     "rooted_dirt": 2
+    },
+    "전": {
+     "stone_bricks": 61,
+     "gravel": 3,
+     "terracotta": 2
+    }
+   }
+  },
+  "2760": {
+   "서둑": {
+    "지금": {
+     "grass_block": 66,
+     "gravel": 20
+    },
+    "전": {
+     "stone_bricks": 86
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 60,
+     "sand": 6
+    },
+    "전": {
+     "stone_bricks": 61,
+     "sandstone_slab": 2,
+     "gravel": 1,
+     "rooted_dirt": 1
+    }
+   }
+  },
+  "2761": {
+   "서둑": {
+    "지금": {
+     "grass_block": 66,
+     "gravel": 20
+    },
+    "전": {
+     "stone_bricks": 86
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 60,
+     "sand": 6
+    },
+    "전": {
+     "stone_bricks": 61,
+     "gravel": 3,
+     "sandstone_slab": 1,
+     "coarse_dirt": 1
+    }
+   }
+  },
+  "2762": {
+   "서둑": {
+    "지금": {
+     "grass_block": 66,
+     "gravel": 20
+    },
+    "전": {
+     "stone_bricks": 86
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 60,
+     "sand": 6
+    },
+    "전": {
+     "stone_bricks": 61,
+     "gravel": 3,
+     "sandstone_slab": 1,
+     "coarse_dirt": 1
+    }
+   }
+  },
+  "2763": {
+   "서둑": {
+    "지금": {
+     "grass_block": 66,
+     "gravel": 20
+    },
+    "전": {
+     "stone_bricks": 86
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 60,
+     "sand": 6
+    },
+    "전": {
+     "stone_bricks": 61,
+     "gravel": 3,
+     "sandstone_slab": 1,
+     "terracotta": 1
+    }
+   }
+  },
+  "2764": {
+   "서둑": {
+    "지금": {
+     "grass_block": 66,
+     "gravel": 20
+    },
+    "전": {
+     "stone_bricks": 86
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 60,
+     "sand": 6
+    },
+    "전": {
+     "stone_bricks": 61,
+     "gravel": 3,
+     "sandstone_slab": 1,
+     "terracotta": 1
+    }
+   }
+  },
+  "2765": {
+   "서둑": {
+    "지금": {
+     "grass_block": 66,
+     "gravel": 20
+    },
+    "전": {
+     "mossy_stone_bricks": 72,
+     "grass_block": 12,
+     "stone_bricks": 2
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 42,
+     "spruce_leaves": 18,
+     "sand": 6
+    },
+    "전": {
+     "mossy_stone_bricks": 47,
+     "gravel": 15,
+     "stone_bricks": 2,
+     "terracotta": 2
+    }
+   }
+  },
+  "2766": {
+   "서둑": {
+    "지금": {
+     "grass_block": 66,
+     "gravel": 20
+    },
+    "전": {
+     "grass_block": 86
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 42,
+     "spruce_leaves": 18,
+     "sand": 6
+    },
+    "전": {
+     "gravel": 37,
+     "spruce_leaves": 18,
+     "grass_block": 8,
+     "terracotta": 3
+    }
+   }
+  },
+  "2767": {
+   "서둑": {
+    "지금": {
+     "grass_block": 66,
+     "gravel": 20
+    },
+    "전": {
+     "grass_block": 86
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 42,
+     "spruce_leaves": 18,
+     "sand": 6
+    },
+    "전": {
+     "gravel": 36,
+     "spruce_leaves": 18,
+     "grass_block": 8,
+     "terracotta": 4
+    }
+   }
+  },
+  "2768": {
+   "서둑": {
+    "지금": {
+     "grass_block": 66,
+     "gravel": 20
+    },
+    "전": {
+     "grass_block": 86
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 46,
+     "spruce_leaves": 14,
+     "sand": 6
+    },
+    "전": {
+     "gravel": 26,
+     "terracotta": 17,
+     "spruce_leaves": 14,
+     "grass_block": 9
+    }
+   }
+  },
+  "2769": {
+   "서둑": {
+    "지금": {
+     "grass_block": 66,
+     "gravel": 20
+    },
+    "전": {
+     "grass_block": 86
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 50,
+     "spruce_leaves": 10,
+     "sand": 6
+    },
+    "전": {
+     "terracotta": 50,
+     "spruce_leaves": 10,
+     "grass_block": 6
+    }
+   }
+  },
+  "2770": {
+   "서둑": {
+    "지금": {
+     "grass_block": 66,
+     "gravel": 20
+    },
+    "전": {
+     "grass_block": 66,
+     "gravel": 20
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 60,
+     "sand": 6
+    },
+    "전": {
+     "terracotta": 60,
+     "sand": 6
+    }
+   }
+  },
+  "2771": {
+   "서둑": {
+    "지금": {
+     "grass_block": 66,
+     "gravel": 20
+    },
+    "전": {
+     "grass_block": 66,
+     "gravel": 20
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 60,
+     "sand": 6
+    },
+    "전": {
+     "terracotta": 60,
+     "sand": 6
+    }
+   }
+  },
+  "2772": {
+   "서둑": {
+    "지금": {
+     "grass_block": 66,
+     "gravel": 20
+    },
+    "전": {
+     "grass_block": 66,
+     "gravel": 20
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 60,
+     "sand": 6
+    },
+    "전": {
+     "terracotta": 60,
+     "sand": 6
+    }
+   }
+  },
+  "2773": {
+   "서둑": {
+    "지금": {
+     "grass_block": 66,
+     "gravel": 20
+    },
+    "전": {
+     "grass_block": 66,
+     "gravel": 20
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 60,
+     "sand": 6
+    },
+    "전": {
+     "terracotta": 60,
+     "sand": 6
+    }
+   }
+  },
+  "2774": {
+   "서둑": {
+    "지금": {
+     "grass_block": 65,
+     "gravel": 21
+    },
+    "전": {
+     "grass_block": 65,
+     "gravel": 21
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 60,
+     "sand": 6
+    },
+    "전": {
+     "terracotta": 60,
+     "sand": 6
+    }
+   }
+  },
+  "2775": {
+   "서둑": {
+    "지금": {
+     "grass_block": 65,
+     "gravel": 21
+    },
+    "전": {
+     "grass_block": 65,
+     "gravel": 21
+    }
+   },
+   "동둑": {
+    "지금": {
+     "terracotta": 60,
+     "sand": 6
+    },
+    "전": {
+     "terracotta": 60,
+     "sand": 6
+    }
+   }
+  }
+ },
+ "뜬덩어리_바뀐곳": [],
+ "뜬덩어리수": 0,
+ "걸린모래자갈_새": 0,
+ "걸린모래자갈_새예": [],
+ "랜턴수": 34,
+ "랜턴뜸": [],
+ "랜턴걷는칸": [],
+ "랜턴자리": [
+  [
+   4081,
+   74,
+   2753
+  ],
+  [
+   3961,
+   74,
+   2753
+  ],
+  [
+   3973,
+   74,
+   2747
+  ],
+  [
+   4009,
+   74,
+   2753
+  ],
+  [
+   4057,
+   74,
+   2747
+  ],
+  [
+   4021,
+   74,
+   2747
+  ],
+  [
+   3999,
+   75,
+   2745
+  ],
+  [
+   4093,
+   72,
+   2747
+  ],
+  [
+   3985,
+   74,
+   2747
+  ],
+  [
+   4021,
+   74,
+   2753
+  ],
+  [
+   3933,
+   80,
+   2747
+  ],
+  [
+   4081,
+   74,
+   2747
+  ],
+  [
+   4105,
+   71,
+   2753
+  ],
+  [
+   3933,
+   80,
+   2753
+  ],
+  [
+   4069,
+   74,
+   2753
+  ],
+  [
+   4112,
+   71,
+   2747
+  ],
+  [
+   4037,
+   75,
+   2755
+  ],
+  [
+   4045,
+   74,
+   2753
+  ],
+  [
+   4112,
+   71,
+   2753
+  ],
+  [
+   4105,
+   71,
+   2747
+  ],
+  [
+   3949,
+   76,
+   2747
+  ],
+  [
+   3973,
+   74,
+   2753
+  ],
+  [
+   3937,
+   79,
+   2747
+  ],
+  [
+   4057,
+   74,
+   2753
+  ],
+  [
+   3949,
+   76,
+   2753
+  ],
+  [
+   4069,
+   74,
+   2747
+  ],
+  [
+   4037,
+   75,
+   2745
+  ],
+  [
+   3937,
+   79,
+   2753
+  ],
+  [
+   4093,
+   72,
+   2753
+  ],
+  [
+   3985,
+   74,
+   2753
+  ],
+  [
+   3999,
+   75,
+   2755
+  ],
+  [
+   3961,
+   74,
+   2747
+  ],
+  [
+   4045,
+   74,
+   2747
+  ],
+  [
+   4009,
+   74,
+   2747
+  ]
+ ],
+ "뜬풀": 0
+}

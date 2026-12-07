@@ -1,0 +1,61 @@
+4535 서는높이 98.0 brown_terracotta 길RH -
+4536 서는높이 100.0 light_gray_terracotta 길RH -  <<
+4537 서는높이 102.0 light_gray_terracotta 길RH -  <<
+4538 서는높이 106.0 terracotta 길RH -  <<
+4539 서는높이 106.0 terracotta 길RH -
+4540 서는높이 108.0 terracotta 길RH -  <<
+4541 서는높이 109.0 terracotta 길RH -
+4542 서는높이 110.0 terracotta 길RH -
+4543 서는높이 111.0 terracotta 길RH -
+4544 서는높이 111.0 terracotta 길RH -
+4545 서는높이 110.0 terracotta 길RH -
+4546 서는높이 110.0 terracotta 길RH -
+4547 서는높이 109.0 terracotta 길RH -
+4548 서는높이 109.0 terracotta 길RH -
+4549 서는높이 108.0 terracotta 길RH -
+4550 서는높이 107.0 terracotta 길RH -
+4551 서는높이 106.0 terracotta 길RH -
+4552 서는높이 106.0 terracotta 길RH -
+4553 서는높이 103.0 red_terracotta 길RH -  <<
+4554 서는높이 103.0 red_terracotta 길RH -
+4555 서는높이 103.0 red_terracotta 길RH -
+4556 서는높이 101.0 light_gray_terracotta 길RH -  <<
+4557 서는높이 100.0 light_gray_terracotta 길RH -
+4558 서는높이 99.0 red_terracotta 길RH -
+4559 서는높이 97.0 brown_terracotta 길RH -  <<
+4560 서는높이 96.0 terracotta 길RH -
+4561 서는높이 94.0 terracotta 길RH -  <<
+4562 서는높이 92.0 orange_terracotta 길RH -  <<
+4563 서는높이 91.0 brown_terracotta 길RH -
+4564 서는높이 88.0 terracotta 길RH -  <<
+4565 서는높이 85.0 orange_terracotta 길RH -  <<
+4566 서는높이 84.0 orange_terracotta 길RH -
+4567 서는높이 76.0 red_terracotta 길RH -  <<
+4568 서는높이 75.0 brown_terracotta 길RH -
+4569 서는높이 74.0 coarse_dirt 길RH 73
+4570 서는높이 73.5 sandstone_slab 길RH 72
+4571 서는높이 73.0 coarse_dirt 길RH 72
+4572 서는높이 72.5 sandstone_slab 길RH 71
+4573 서는높이 72.0 coarse_dirt 길RH 71
+4574 서는높이 72.0 coarse_dirt 길RH 71
+4575 서는높이 71.5 sandstone_slab 길RH 70
+4576 서는높이 69.0 sand 길RH -  <<
+4577 서는높이 68.0 sand 길RH -
+4578 서는높이 67.0 sand 길RH -
+4579 서는높이 67.0 sand 길RH -
+4580 서는높이 67.0 sand 길RH -
+4581 서는높이 67.0 sand 길RH -
+4582 서는높이 66.0 sand 길RH -
+4583 서는높이 66.0 sand 길RH -
+4584 서는높이 66.0 sand 길RH -
+4585 서는높이 66.0 sand 길RH -
+4586 서는높이 66.0 sand 길RH -
+4587 서는높이 66.0 sand 길RH -
+4588 서는높이 66.0 sand 길RH -
+4589 서는높이 66.0 sand 길RH -
+4590 서는높이 66.0 sand 길RH -
+4591 서는높이 66.0 sand 길RH -
+4592 서는높이 66.0 sand 길RH -
+4593 서는높이 66.0 sand 길RH -
+4594 서는높이 66.0 sand 길RH -
+4595 서는높이 66.0 sand 길RH -

@@ -1,0 +1,46 @@
+{
+ "이름": "R4",
+ "상자": [
+  1930,
+  1380,
+  2110,
+  1525
+ ],
+ "넓힘": 0,
+ "판": "after",
+ "노드": 1204,
+ "시작": [
+  1957,
+  82,
+  1508,
+  0.0
+ ],
+ "끝": [
+  2090,
+  89,
+  1399,
+  1.0
+ ],
+ "닿음": false,
+ "닿은노드": 1018,
+ "가장가까이": [
+  2088,
+  91.0,
+  1402
+ ],
+ "끝쪽덩어리에서_가장가까운곳": [
+  2089,
+  90.0,
+  1401
+ ],
+ "틈_거리": 1.4,
+ "틈둘레(높이·길·재질)": [
+  " 91.gras  90.gras  90.gras  90.gras  89Pdirt  89Pdirt  89Pdirt",
+  " 91.gras  90Pdirt  90Pdirt  90.gras  89Pcoar  89.gras  89Pdirt",
+  " 91Proot  91Psand  90Pcoar  90.gras  89Pdirt  89.gras  89Pdirt",
+  " 91Proot  91Psand  90Proot  90Proot  90.gras  90.gras  89.gras",
+  " 91Proot  91Psand  90Proot  90Proot  90Proot  90.gras  89.gras",
+  " 91Proot  91Psand  90Proot  90Proot  90Proot  90Proot  90.gras",
+  " 90.gras  91.gras  90.gras  90.gras  90.gras  90.gras  90.gras"
+ ]
+}

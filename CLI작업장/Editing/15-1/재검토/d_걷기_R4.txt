@@ -1,0 +1,161 @@
+x0=1920
+ 1376                                                                                                 .                                                                                               
+ 1377                                                                                                 .                                                                                               
+ 1378                                                                                                                                                                  .                              
+ 1379                                                                                                                                                         .        .                              
+ 1380                                                                                                  .                                                                                              
+ 1381                                                                                                . ..                                                                                             
+ 1382                                                                                                ...                                                                          .                   
+ 1383             .                                                                                   . .                                                                                             
+ 1384                                                                                                  .                                                                                              
+ 1385                                                                                                   .                                                                                             
+ 1386                                                                                                                                                            .                                    
+ 1387                                                                                                                                                                                                 
+ 1388                                                                                                                                                                                                 
+ 1389  .                                                                                                                                                                                              
+ 1390  .                                                                                                                                                                                              
+ 1391                                                                                                                                                                                                 
+ 1392                                                                                                                                                                                 .               
+ 1393                                                                                                                                                                                                 
+ 1394                                                                                                                                                       .                                         
+ 1395                                                                                                                                                                   .               .             
+ 1396                                                                                                                                                                                .                
+ 1397                                                                                                       ooooooooooooo  o  oooo                                                             .      
+ 1398                                                                                                     ooooooooooooooooooooooooo                                                                   
+ 1399                                                                                                   oooooooooooooooooooooooooooooooooooooooo     ooo                       .G.                    
+ 1400                                                                                                 oooooooooooooooooooooooooooooooooooooooooooooo  ooooooooooooooooooooo oo . .                    
+ 1401        .                                                                                      oooooooooo    oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo . ...                  
+ 1402                                                                                              oooooooo                                   ooooooo  oooooooooooooooooooooooo   ..                  
+ 1403                                                                                            oooooooo                                              o oooooooooo oooooooooooo   ...                
+ 1404                                                                                           ooooooooo                                               ooooooooooooooooooooooooo    .                
+ 1405                                                                                          oooooo                                                                                ..               
+ 1406                                                                                        ooooooo                                                                                  ..              
+ 1407                                                                                       oooooo                                                           .              .        ....             
+ 1408                                                                                     ooooooo                                                               ..        .            ....           
+ 1409                                                                                    ooooooo                                                               .                       .....          
+ 1410                                                                                   ooooooo                                                                                          ....         
+ 1411                                                                                   ooooooo                                                                                          .....        
+ 1412                                                                                  ooooooo                                                                                             . ..       
+ 1413                                                                                ooooooo                                                                                             . . ...      
+ 1414                                                                               ooooooo                                                                                                .....      
+ 1415                                                                              ooooooo                                                                          .                      . .....  . 
+ 1416                                                                             ooooooo                                                                          ..                   .    .....    
+ 1417                                                                            ooooooo                                                                                 .          .  .     .......  
+ 1418                                                                           ooooooo                                                                                               . .      .....  
+ 1419  .                                                                      oooooooo                                                                                                         .......
+ 1420                                                                        ooooooooo                                                                                                           .....
+ 1421                                                                       ooooooooo                                                                                                             . ..
+ 1422                                                                       oooooo o                                                                                                                 .
+ 1423                                                                       ooooooo                                                                                                                  .
+ 1424                                                                      oooooo                                                                                                                     
+ 1425                                                                     ooooooo                                                                                                                     
+ 1426                                                                     oooooo                                                                                                          .  .        
+ 1427                                                                    oooooo                                                                                                           ...         
+ 1428                                                                   ooooo                                                                                                                .        
+ 1429                                                                  oooooo                                                                                .                              .         
+ 1430                                                                 oooooo                                                                                                                          
+ 1431                                                                ooooo                                                                                                                            
+ 1432                                                                oooo                                                                                                                             
+ 1433                                                               ooooo                                                                                                                             
+ 1434                                                              ooooo                                                                                                                              
+ 1435                                                             ooooo                                                                                                   ..                          
+ 1436                                                             oooo                                                                                                                                
+ 1437                                                            ooooo                                                                                                                                
+ 1438                                                           ooooo                                                                                                                                 
+ 1439                                                          ooooo                                                                                                                                  
+ 1440                                                         ooooo                                                                                                                                   
+ 1441                                                         ooooo                                                                                                  .                                
+ 1442                                                       oooooo                                                                                                    .                               
+ 1443                                                       oooooo                                                                                                    ..                              
+ 1444                                                      ooooooo                                                                                                  .                      .          
+ 1445                                                     ooooooo                                                                                                                         ..          
+ 1446                                                     oooooo                                                                                                                                      
+ 1447                                                    ooooo o                                                                                                                                      
+ 1448                                                    oooo                                                                                                                                         
+ 1449                                                   ooooo                                                                                                                      .                  
+ 1450                                                   oooooo                                                                                                                                        
+ 1451                                                  oooooo                                                                                                                                         
+ 1452                                                  oooooo                                                                                                                                         
+ 1453                                                  oooooo                             .                                                                                                    ..     
+ 1454                                                 oooooo                                                                                                                                  ..      
+ 1455                                                 oooooo                                                                                                                                          
+ 1456                                                ooooooo                                                                                                                                          
+ 1457                                                ooooooo            ..                                                                                                                            
+ 1458                                                ooooooo           ..                             .                                                                                               
+ 1459                                                oooooo                                           .                                                                   .                           
+ 1460                                               ooooooo                                                                                                              ..                           
+ 1461                                               ooooooo                                                                                                                                           
+ 1462                                               oooooo                                                                                                                              .             
+ 1463                                               oooooo                                                                                                                               .         .  
+ 1464                                              oooooo        ..                                                                                                                                   
+ 1465                                              oooooo        ..                                                                                       .                                           
+ 1466                                              ooooo        ..                                                                                                                                    
+ 1467                                              ooooo       ..                                                                                                                           .         
+ 1468                                             oooooo      ..                                                                                                                               ..     
+ 1469                                             oooooo                                                                                                                       .              .       
+ 1470                                             ooooo                                                                                                                                               
+ 1471                                             ooooo                                                                                                                                               
+ 1472                                            oooooo                                                                                                                                               
+ 1473                                            oooooo   .                                                                                                                                           
+ 1474                                            ooooo   ..                                                                                                      .                                    
+ 1475                                           oooooo  ..                                                                                                                                            
+ 1476                                           ooooo  ..                                                                                                                                             
+ 1477                                          oooooo  .                                                                                                                                              
+ 1478                                          ooooo                                                                                                                                                  
+ 1479                                          ooooo                                                                                                                                                  
+ 1480                                         oooo  ..                                                                                                                   .                            
+ 1481                                         oooo  .                                                                                                                    ..                           
+ 1482                                         oooo                                                                                                                        .                           
+ 1483                                         oooo                                                                                                                                                    
+ 1484                                          oooo                                                                                                                                                   
+ 1485                                          oooo                                                                                                        ..                               .         
+ 1486                                          oooo                                                                                                                                                   
+ 1487                                         ooooo                                                                                                                                                   
+ 1488                                         ooooo                                                                                                                                                   
+ 1489                                         ooooo                                                                                                                                                   
+ 1490                                         ooooo                                                 .                                                                                                 
+ 1491                                         ooooo                                                 .                                                               ...      .                        
+ 1492                                         ooooo                                                                                                                  .                            .   
+ 1493                                         ooooo                                                                                                                 .                                 
+ 1494                                         ooooo                                                                                                                                                   
+ 1495                                         ooooo                                                                                                                                     .             
+ 1496                                         ooooo                                                                                                         .                                         
+ 1497                                        oooooo                                                                                                                                                   
+ 1498                                        oooooo                                                                                                           .                                       
+ 1499                                        oooooo                                                                                                                                                   
+ 1500                                        oooo                                                                                                                                                   . 
+ 1501                                     .. oooo                                                                                                                                                     
+ 1502                                       oooo .                                            .                                                                                                  . .  
+ 1503                                       oooo                                                                                                                                                   .. 
+ 1504                                      oooo                                                                                                                                                      .
+ 1505                                     ooooo                                                                                                                          .                            
+ 1506                                     ooooo                                                .                                                                                                      
+ 1507                                     oooo                                                                                                                  .                        .            
+ 1508                                    ooSoo                                                                                                                   .                    ..              
+ 1509                                 ooooo                                                                                                                     ..                                    
+ 1510                                 ooooo   .                                                                                                                                                       
+ 1511                                  ooo                                                                                                                                              .             
+ 1512                                 ooooo                                                                                                                                                           
+ 1513                                 ooooo                                                                                                                                                           
+ 1514                                ooooo                                                                                                                                                            
+ 1515                                oooooo                                                                                                                                                           
+ 1516                                ooooo                                                                                                                                                            
+ 1517                             o ooooo                                                                                                                                   .                         
+ 1518                            oooo oo                                                                                                                                    .                         
+ 1519                            ooo oo                                                                                                                                      .                        
+ 1520                           oooooo                                                                                                                                                                
+ 1521                          oooooo                                                                                                                                                                 
+ 1522                         oooooo                                                                                                                                                               .. 
+ 1523                        ooooo                                                                                                                      ...                                           
+ 1524                       ooooo                                                                                                                                                                     
+ 1525                      ooooo                                                                                                                            .                                        .
+ 1526                      oooo                                                                                                                                                                       
+ 1527                      ooo                                                                                                                                                                        
+ 1528                     ooo                     .                                                                                                                                                   
+ 1529                  .                                                      .                                 .                                       .                                             
+ 1530              .  ...                                                                                       .                                      ..                                             
+ 1531                 ..                                                                                                                                                                              
+ 1532               ....                                                                                   .    .                                                                                     
+ 1533               ....                                                                                   .                                                                                          
+ 1534            . ....                                                                                              .                                                                     . .        
+ 1535           ......                                                                                                                                    .  .                                        

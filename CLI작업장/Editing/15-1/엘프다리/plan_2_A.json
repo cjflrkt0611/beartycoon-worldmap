@@ -1,0 +1,373 @@
+[
+{
+"x": 1676,
+"y": 67,
+"z": 3359,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1684,
+"y": 67,
+"z": 3359,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1676,
+"y": 67,
+"z": 3369,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1685,
+"y": 67,
+"z": 3369,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1676,
+"y": 68,
+"z": 3359,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1684,
+"y": 68,
+"z": 3359,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1676,
+"y": 68,
+"z": 3369,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1685,
+"y": 68,
+"z": 3369,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1676,
+"y": 69,
+"z": 3359,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1684,
+"y": 69,
+"z": 3359,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1676,
+"y": 69,
+"z": 3369,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1685,
+"y": 69,
+"z": 3369,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1676,
+"y": 70,
+"z": 3359,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1684,
+"y": 70,
+"z": 3359,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1676,
+"y": 70,
+"z": 3369,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1685,
+"y": 70,
+"z": 3369,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1676,
+"y": 71,
+"z": 3359,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1684,
+"y": 71,
+"z": 3359,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1676,
+"y": 71,
+"z": 3369,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1685,
+"y": 71,
+"z": 3369,
+"전": "minecraft:dirt",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1676,
+"y": 72,
+"z": 3359,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1684,
+"y": 72,
+"z": 3359,
+"전": "minecraft:stone",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1676,
+"y": 72,
+"z": 3369,
+"전": "minecraft:dirt",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1677,
+"y": 72,
+"z": 3369,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1678,
+"y": 72,
+"z": 3369,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1679,
+"y": 72,
+"z": 3369,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1680,
+"y": 72,
+"z": 3369,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1681,
+"y": 72,
+"z": 3369,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1682,
+"y": 72,
+"z": 3369,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1683,
+"y": 72,
+"z": 3369,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1684,
+"y": 72,
+"z": 3369,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1685,
+"y": 72,
+"z": 3369,
+"전": "minecraft:dirt",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1676,
+"y": 73,
+"z": 3359,
+"전": "minecraft:dirt",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1684,
+"y": 73,
+"z": 3359,
+"전": "minecraft:dirt",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1676,
+"y": 74,
+"z": 3359,
+"전": "minecraft:dirt",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1677,
+"y": 74,
+"z": 3359,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1678,
+"y": 74,
+"z": 3359,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1679,
+"y": 74,
+"z": 3359,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1680,
+"y": 74,
+"z": 3359,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1681,
+"y": 74,
+"z": 3359,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1682,
+"y": 74,
+"z": 3359,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1683,
+"y": 74,
+"z": 3359,
+"전": "minecraft:air",
+"후": "minecraft:dark_oak_log[axis=x]"
+},
+{
+"x": 1684,
+"y": 74,
+"z": 3359,
+"전": "minecraft:dirt",
+"후": "minecraft:dark_oak_log[axis=y]"
+},
+{
+"x": 1677,
+"y": 77,
+"z": 3359,
+"전": "minecraft:short_grass",
+"후": "minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=false]"
+},
+{
+"x": 1678,
+"y": 77,
+"z": 3359,
+"전": "minecraft:short_grass",
+"후": "minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=true]"
+},
+{
+"x": 1679,
+"y": 77,
+"z": 3359,
+"전": "minecraft:short_grass",
+"후": "minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=true]"
+},
+{
+"x": 1680,
+"y": 77,
+"z": 3359,
+"전": "minecraft:air",
+"후": "minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=true]"
+},
+{
+"x": 1681,
+"y": 77,
+"z": 3359,
+"전": "minecraft:air",
+"후": "minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=true]"
+},
+{
+"x": 1682,
+"y": 77,
+"z": 3359,
+"전": "minecraft:air",
+"후": "minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=true]"
+},
+{
+"x": 1683,
+"y": 77,
+"z": 3359,
+"전": "minecraft:air",
+"후": "minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=true]"
+},
+{
+"x": 1684,
+"y": 77,
+"z": 3359,
+"전": "minecraft:air",
+"후": "minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=true]"
+},
+{
+"x": 1684,
+"y": 78,
+"z": 3359,
+"전": "minecraft:air",
+"후": "minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+},
+{
+"x": 1684,
+"y": 79,
+"z": 3359,
+"전": "minecraft:air",
+"후": "minecraft:lantern[hanging=false,waterlogged=false]"
+}
+]

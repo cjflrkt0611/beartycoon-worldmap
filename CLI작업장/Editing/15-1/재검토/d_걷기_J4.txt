@@ -1,0 +1,81 @@
+x0=4080
+ 2720              .....                                                   oooo      ooooooooooooooooooooooooooooooooo
+ 2721               ....                                                  ooooo      oooooooooooooooooooooooo.........
+ 2722                ...                                                  ooooo      oooooooooooooooo...........oooooo
+ 2723                 ...                                                 ooooo     ooooooooooooooooo...........oooooo
+ 2724                                                                     oooo      oooooooooooooooooooooooooooooooooo
+ 2725                                                                      ooo      oooooooooooooooooooooooooooooooooo
+ 2726                                                                      ooo      oooooooooooooooooooooooooooooooooo
+ 2727                                                                      ooo      oooooooooooooooooooooooooooooooooo
+ 2728                                                                      ooo      oooooooooooooooooooooooooooooooooo
+ 2729                                                                     oooo      oooooooooooooooooooooooooooooooooo
+ 2730                                                                  oooooooo     oooooooooooooooooooooooooooooooooo
+ 2731                                                                  oooooooo     oooooooooooooooooooooooooooooooooo
+ 2732                                                             .    oooooooo     oooooooooooooooooooooooooooooooooo
+ 2733                                                                  ooooooooo    oooooooooooooooooooooooooooooooooo
+ 2734                                                                  ooooooooo    oooooooooooooooooooooooooooooooooo
+ 2735                                                                  ooooooooo    oooooooooooooooooooooooooooooooooo
+ 2736                                                                  ooooooooooooooooooooooooooooooooooooooooooooooo
+ 2737                                                         o        ooooooooooooooooooooooooooooooooooooooooooooooo
+ 2738                                                         oooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ 2739                                                         oooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ 2740                                                     oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ 2741                                                     oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ 2742                                                     oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ 2743                                                     oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ 2744                                                 oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ 2745                                                 oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ 2746 .    ....    .....    ....    ...               oooooooooooooooooooooooooooooooooooo      oooooooooooooooooooooo
+ 2747                                                 oooooooooooooooooooooooooooooooooo   ooooooooooooooooooooooooooo
+ 2748 ooooooooooooooooooooooooooooooooo    o oooooooooooooooooooooooooooooooooooooooooo  ooooooooooooooooooooooooooooo
+ 2749 ooooooooooooooooooooooooooooooooo    oooooooooooooooooo       oooooooooooooooo    oo   oooooooooooo  ooooooooo  
+ 2750 ooooooooooooooooooooooooooooooooo  ooooooooooooooooooo     .. oooooooooooooooo   ooo   oooooooooooo oooooooo    
+ 2751 ooooooooooooooooooooooooooooooooo oooooooooooooooooooo        oooooooooooooooo   ooo   ooooooooooooooooooo      
+ 2752 ooooooooooooooooooooooooooooooooooooooo oooooooooooooooooooooooooooooooooooooo   oooooooooooooooooooooooo       
+ 2753                                  ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo    ..  
+ 2754 .........oooo.....ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo     ....
+ 2755        ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo oooooooooooooooooooooo     ....
+ 2756        oooooooooooooooooooooooooooooooo ooooooooooo  ooooooooooooooooooooooooooo  oooooooooooooooooooo      ....
+ 2757        oooooooooooooSoooooooooooooooooo ooooooooooo     ooooooooooooooooooooooooooooooooooooGoooooooo       ....
+ 2758        oooooooooooooooooooooooooooooooo ooooooooooo     ooooooooooooooooooooooooooooooooooooooooooooo       ....
+ 2759                                      oo o  oooooo       ooooooooooooooooooooooooooooooooooooooooooo o       ....
+ 2760                                                    oooooooooooooooooooooooooooooooooooooooooooooooo          ...
+ 2761                                                    ooooooooooooooooooooooooooooooooooooooooooooooooo           .
+ 2762                                                    oooooooooooooooooooooooooooooooooooooooooooooooo             
+ 2763                                                    oooooooooooooooooooooooooooooooooooooooooooooooo             
+ 2764                                                    oo   oooooooooooooooooooooooooooooooooooooooooo              
+ 2765   .   .         .........                               oooooooooooooooooooooooooooooooooooooooooo              
+ 2766      ..         .........                               ooooooooooooooooooooooooooooooooooooooooo               
+ 2767      ..         .........                               ooooooooooooooooooooooooooooooooooooooooo               
+ 2768      .           .......                                oooooooooooooooooooooooooooooooooooo                    
+ 2769                                                         oooooooooooooooooooooooooooooooooooo                    
+ 2770                                                         oooooooooooooooooooooooooooooooooooo                    
+ 2771                                                         oooooooooooooooooooooooooooooooooooo                    
+ 2772                                                         oooooooooooooooooooooooooooooooooooo                    
+ 2773                                                         oooooooooooooooo    ooooooooooooooooo        .          
+ 2774                                                         oooooooooooooooo     ooooooooooooooooo       ..         
+ 2775                                                         oooooooooooooooo      ooooooooooooooooo                 
+ 2776                                                         ooooooooooooooooo      oooooooooooooooo                 
+ 2777                                                          oooooooooooooooo      oooooooooooooooo                 
+ 2778                                                           ooooooooooooooo       ooooooooooooooo                 
+ 2779                                                           ooooooooooooooo       oooooooooo                      
+ 2780                                                  ...      ooooooooooooooo       oooooooooo                      
+ 2781                                                   .       ooooooooooooooo        oooooooo                       
+ 2782                                                           oooooo    ooo          oooooooo                       
+ 2783                                                           ooooo     oooo         ooooooooo                      
+ 2784                                                        ooooooo      ooooo         ooooooooo                     
+ 2785                                                       oo            oooooo        oo   ooooo                    
+ 2786                                                                     ooooooo        o  oooooo                    
+ 2787                                                                    oooooooo        ooooooooo                    
+ 2788                                                                  ooooooooooo       ooooooooo                    
+ 2789                                                                 oooooooooooo       ooooooooo                    
+ 2790                                                                 oooooooooooo       ooooooooo                    
+ 2791                                                                 oooooooooooo       ooooooooo                    
+ 2792                                                                    ooooooooo      oooooooooo                    
+ 2793                                                                         oooo     ooooooooo                      
+ 2794                                                                          ooo     oooooooo                       
+ 2795                                                                           oo    oooooooo                        
+ 2796                                                                           oo  oooo ooooo      ..                
+ 2797                                                                          oooo oooo  oooo                        
+ 2798                                                                         ooooo oooooooooooo                      
+ 2799                                                                      oooooooo  o  oooooooooo                    

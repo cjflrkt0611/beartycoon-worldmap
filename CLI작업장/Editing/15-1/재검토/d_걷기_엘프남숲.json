@@ -1,0 +1,46 @@
+{
+ "이름": "엘프남숲",
+ "상자": [
+  925,
+  3215,
+  1005,
+  3300
+ ],
+ "넓힘": 0,
+ "판": "after",
+ "노드": 1068,
+ "시작": [
+  936,
+  64,
+  3228,
+  0.0
+ ],
+ "끝": [
+  990,
+  66,
+  3283,
+  0.0
+ ],
+ "닿음": false,
+ "닿은노드": 319,
+ "가장가까이": [
+  961,
+  67.5,
+  3260
+ ],
+ "끝쪽덩어리에서_가장가까운곳": [
+  968,
+  68.5,
+  3263
+ ],
+ "틈_거리": 7.6,
+ "틈둘레(높이·길·재질)": [
+  " 65.gras  65Proot  66Pmoss  66Pgrav  69.gras  69Pmoss  64Pdirt",
+  " 65.gras  66Pmoss  66Pcoar  66Pdirt  69.gras  69Pmoss  64Pdirt",
+  " 65.gras  65.gras  66Pdirt  66Proot  69.gras  69Pmoss  64Pdirt",
+  " 65.gras  65.gras  65.gras  67Pmoss  69.gras  65Pdirt  64Pdirt",
+  " 65.gras  65.gras  65.gras  65.gras  67Pcoar  65Pdirt  64Pdirt",
+  " 66.gras  66.gras  66.gras  66.gras  69.gras  65Pdirt  64Pdirt",
+  " 66.gras  66.gras  66.gras  66.gras  69.gras  65Pdirt  66.gras"
+ ]
+}

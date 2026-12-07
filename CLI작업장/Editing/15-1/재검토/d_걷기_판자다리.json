@@ -1,0 +1,46 @@
+{
+ "이름": "판자다리",
+ "상자": [
+  1835,
+  2325,
+  1866,
+  2372
+ ],
+ "넓힘": 2,
+ "판": "after",
+ "노드": 724,
+ "시작": [
+  1850,
+  102,
+  2336,
+  0.0
+ ],
+ "끝": [
+  1850,
+  105,
+  2359,
+  1.0
+ ],
+ "닿음": false,
+ "닿은노드": 36,
+ "가장가까이": [
+  1858,
+  105.0,
+  2343
+ ],
+ "끝쪽덩어리에서_가장가까운곳": [
+  1860,
+  114.0,
+  2347
+ ],
+ "틈_거리": 4.5,
+ "틈둘레(높이·길·재질)": [
+  "104Pblac 103Pcoal 104.basa 102.coal 101.blac  82.gras  82.gras",
+  " 96Pspru 103Pblac 103Pblac 103.blac 100.blac 101.blac  82.gras",
+  " 96Pspru  97Pspru 103Pcoal 103Pblac 101.blac 101.basa  82.gras",
+  " 82Ppodz  97Pspru  97Pspru 103Pbasa 105Pblac 103.coal 105.blac",
+  " 82Pmoss  97Pspru  82Ppodz  98Pspru 108Pblac 107Pblac 106.blac",
+  " 82Ppodz  82Pmoss  98Pspru  98Pspru 109Pblac 109Pcoal 108.basa",
+  " 82Proot  82Ppodz  82Ppodz  98Pspru  98Pspru 111Pbasa 108Pbasa"
+ ]
+}

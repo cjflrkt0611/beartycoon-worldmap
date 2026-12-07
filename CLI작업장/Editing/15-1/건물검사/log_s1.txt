@@ -1,0 +1,322 @@
+L001 용사 동상 남 일치 1.0 건물칸 3613 문제 Counter({'밑빈칸': 1, '뜬블록': 1}) 제안 0 0.1 s
+L003 T자 대장간 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L005 탑 본채 일치 1.0 건물칸 4801 문제 Counter({'밑빈칸': 1}) 제안 1 0.2 s
+L007 진입로 풍차 일치 1.0 건물칸 12253 문제 Counter({'문': 1, '밑빈칸': 1, '뜬블록': 1}) 제안 1 0.3 s
+L009 ㄱ자 연금술 연구소 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L011 ㅗ자 큰 식당 일치 0.997 건물칸 5138 문제 Counter() 제안 0 0.2 s
+L013 여행자 야영지 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L015 진입로 망루 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L017 길가 우물 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L019 길가 우물 일치 0.984 건물칸 184 문제 Counter({'밑빈칸': 1, '뜬블록': 1, '물박힘': 1}) 제안 0 0.1 s
+L021 대장간 작은 일치 1.0 건물칸 73 문제 Counter() 제안 0 0.1 s
+L023 무역 작은 일치 1.0 건물칸 60 문제 Counter() 제안 0 0.1 s
+L025 상점 작은 일치 1.0 건물칸 71 문제 Counter({'뜬블록': 1}) 제안 0 0.1 s
+L027 발전소 일치 1.0 건물칸 12699 문제 Counter({'뜬블록': 1}) 제안 0 0.2 s
+L029 무선 전신탑 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L031 발전소 일치 1.0 건물칸 12699 문제 Counter({'뜬블록': 1}) 제안 0 0.1 s
+L033 전망 망루 1 일치 1.0 건물칸 2298 문제 Counter({'밑빈칸': 1}) 제안 4 0.1 s
+L035 그루터기 집 일치 0.973 건물칸 433 문제 Counter({'밑빈칸': 1, '뜬블록': 1}) 제안 1 0.1 s
+L037 큰 그루터기 집 일치 0.99 건물칸 1088 문제 Counter({'밑빈칸': 1, '뜬블록': 1}) 제안 0 0.1 s
+L039 이끼 언덕 집 일치 0.995 건물칸 611 문제 Counter({'밑빈칸': 1, '뜬블록': 1}) 제안 5 0.1 s
+L041 쌍둥이 나무집 일치 1.0 건물칸 782 문제 Counter({'사다리': 1, '밑빈칸': 1}) 제안 0 0.1 s
+L043 길가 기사 성상 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L045 돌무덤 케른 일치 0.876 건물칸 775 문제 Counter({'길박힘': 1}) 제안 0 0.1 s
+L047 순례자 제단 일치 1.0 건물칸 652 문제 Counter({'밑빈칸': 1}) 제안 0 0.1 s
+L049 통나무 집 일치 0.993 건물칸 665 문제 Counter({'밑빈칸': 1}) 제안 3 0.1 s
+L051 대장간 일치 1.0 건물칸 1909 문제 Counter() 제안 0 0.1 s
+L053 천 가게 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L055 마을 문 일치 1.0 건물칸 1950 문제 Counter() 제안 0 0.1 s
+L057 사당 일치 1.0 건물칸 1328 문제 Counter() 제안 0 0.1 s
+L059 바람탑 집 일치 1.0 건물칸 1408 문제 Counter() 제안 0 0.1 s
+L061 도적 약탈품 창고 일치 1.0 건물칸 831 문제 Counter({'문': 1}) 제안 0 0.1 s
+L063 도적 천막 숙소 일치 1.0 건물칸 604 문제 Counter() 제안 0 0.1 s
+L065 도적 망루 일치 1.0 건물칸 562 문제 Counter({'뜬블록': 1}) 제안 0 0.1 s
+L067 도적 목책 관문 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L069 도적 두목 천막 일치 1.0 건물칸 820 문제 Counter() 제안 0 0.1 s
+L071 도적 약탈품 창고 일치 1.0 건물칸 831 문제 Counter({'문': 1}) 제안 0 0.1 s
+L073 신전 일치 1.0 건물칸 5140 문제 Counter() 제안 0 0.1 s
+L075 수도교 잔해 일치 1.0 건물칸 1090 문제 Counter() 제안 0 0.1 s
+L077 재에 묻힌 집 일치 0.959 건물칸 2709 문제 Counter({'밑빈칸': 1, '뜬블록': 1}) 제안 0 0.1 s
+L079 음식 판매대 일치 1.0 건물칸 2530 문제 Counter() 제안 0 0.1 s
+L081 화산탄 자리 일치 0.986 건물칸 1044 문제 Counter({'밑빈칸': 1, '뜬블록': 1}) 제안 4 0.1 s
+L083 열주 잔해 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L085 길가 분수 일치 1.0 건물칸 250 문제 Counter() 제안 0 0.1 s
+L087 저택 일치 0.999 건물칸 4367 문제 Counter() 제안 0 0.1 s
+L089 연금술 연구소 일치 1.0 건물칸 4266 문제 Counter({'밑빈칸': 1, '뜬블록': 1}) 제안 0 0.1 s
+L091 큰 천막집 일치 1.0 건물칸 2603 문제 Counter() 제안 0 0.1 s
+L093 종 틀 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L095 모임 마당 일치 1.0 건물칸 334 문제 Counter({'밑빈칸': 1}) 제안 5 0.1 s
+L097 바람 보석 원판 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L099 바람 보석 원판 일치 1.0 건물칸 4605 문제 Counter({'광원': 1, '밑빈칸': 1}) 제안 1 0.1 s
+L101 큰 천막집 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L103 장터 일치 1.0 건물칸 893 문제 Counter({'밑빈칸': 1}) 제안 0 0.1 s
+L105 부엌 천막 일치 1.0 건물칸 927 문제 Counter({'밑빈칸': 1}) 제안 0 0.1 s
+L107 라마 울 일치 1.0 건물칸 208 문제 Counter() 제안 0 0.1 s
+L109 라마 울 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L111 마을 어귀 일치 1.0 건물칸 122 문제 Counter() 제안 0 0.1 s
+L113 곳간 일치 1.0 건물칸 985 문제 Counter() 제안 0 0.1 s
+L115 유목 야영지 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L117 대장 천막 일치 1.0 건물칸 882 문제 Counter() 제안 0 0.1 s
+L119 베 짜는 천막 일치 1.0 건물칸 988 문제 Counter() 제안 0 0.1 s
+L121 대장 천막 일치 1.0 건물칸 882 문제 Counter({'밑빈칸': 1}) 제안 0 0.1 s
+L123 모임 큰 천막 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L125 무선 전신탑 일치 1.0 건물칸 1155 문제 Counter({'뜬블록': 1}) 제안 0 0.1 s
+L127 무선 전신탑 일치 1.0 건물칸 1155 문제 Counter({'뜬블록': 1}) 제안 0 0.1 s
+L129 부두 창고 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L131 급수탑 일치 1.0 건물칸 983 문제 Counter({'밑빈칸': 1, '뜬블록': 1}) 제안 4 0.1 s
+L133 발전소 일치 1.0 건물칸 12699 문제 Counter({'뜬블록': 1}) 제안 0 0.1 s
+L135 시장 아케이드 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L137 찻집 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L139 무선 전신탑 일치 1.0 건물칸 1155 문제 Counter({'밑빈칸': 1, '뜬블록': 1}) 제안 1 0.1 s
+L141 부품 상점 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L143 기술자의 집 일치 1.0 건물칸 1721 문제 Counter({'문': 1}) 제안 0 0.1 s
+L145 시장 아케이드 일치 1.0 건물칸 8367 문제 Counter() 제안 0 0.1 s
+L147 연립주택 일치 1.0 건물칸 3452 문제 Counter({'밑빈칸': 1, '뜬블록': 1}) 제안 1 0.1 s
+L149 교역소 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L151 그물 창고 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L153 부유 기지 일치 1.0 건물칸 34913 문제 Counter({'사다리': 1, '광원': 1, '밑빈칸': 1, '뜬블록': 1}) 제안 84 0.7 s
+L155 ㄱ자 오두막 일치 1.0 건물칸 884 문제 Counter({'문': 1, '뜬블록': 1}) 제안 0 0.1 s
+L157 긴 오두막 일치 1.0 건물칸 953 문제 Counter({'밑빈칸': 1}) 제안 1 0.1 s
+L159 작은 오두막 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L161 도적 목책 관문 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L163 도적 망루 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L165 도적 천막 숙소 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L167 전망 망루 2 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L169 전망 망루 1 일치 1.0 건물칸 2298 문제 Counter() 제안 0 0.1 s
+L171 도로 사당 2 일치 1.0 건물칸 2605 문제 Counter() 제안 0 0.1 s
+L173 폐허 아치 문 일치 1.0 건물칸 945 문제 Counter() 제안 0 0.1 s
+L175 도로 사당 1 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+L177 수로 폐허 1 일치 1.0 건물칸 1774 문제 Counter() 제안 0 0.1 s
+L179 여행자 오두막 일치 1.0 건물칸 321 문제 Counter() 제안 0 0.1 s
+L181 여행자 야영지 일치 1.0 건물칸 57 문제 Counter({'뜬블록': 1}) 제안 0 0.1 s
+X도입1 도적 입구 망루 북 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+X도입3 도적 입구 천막 숙소 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+X도입5 도적 입구 두목 천막 오류 Traceback (most recent call last):
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 362, in <module>
+    o = run(b); i_ = o['정보']
+  File "C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Editing\15-1\건물검사\chk.py", line 100, in run
+    o = run(b2)
+        ^^^
+UnboundLocalError: cannot access local variable 'run' where it is not associated with a value
+
+끝 none 0 곳 []
+Xcen_giant_bones 가운데 들 cen_giant_bones 일치 None 건물칸 41890 문제 Counter() 제안 0 2.8 s
+Xcen_great_hole 가운데 들 cen_great_hole 일치 1.0 건물칸 13032 문제 Counter({'밑빈칸': 1, '뜬블록': 1}) 제안 0 0.7 s
+Xcen_catacomb 가운데 들 cen_catacomb 일치 1.0 건물칸 3801 문제 Counter({'뜬블록': 1}) 제안 0 0.2 s
+Xcen_flower_spring_maple 가운데 들 cen_flower_spring_maple 일치 1.0 건물칸 2519 문제 Counter({'뜬블록': 1}) 제안 7 0.1 s
+Xcen_flower_spring_blush 가운데 들 cen_flower_spring_blush 일치 1.0 건물칸 2589 문제 Counter({'뜬블록': 1}) 제안 8 0.1 s
+Xcen_machine_2 가운데 들 cen_machine_2 일치 1.0 건물칸 2410 문제 Counter({'뜬블록': 1}) 제안 0 0.1 s
+Xcen_machine_4 가운데 들 cen_machine_4 일치 1.0 건물칸 2410 문제 Counter({'뜬블록': 1}) 제안 0 0.1 s
+Xcen_machine_6 가운데 들 cen_machine_6 일치 1.0 건물칸 2410 문제 Counter({'뜬블록': 1}) 제안 0 0.1 s
+Xcen_machine_8 가운데 들 cen_machine_8 일치 0.998 건물칸 2406 문제 Counter({'뜬블록': 1}) 제안 1 0.1 s
+X기둥신전 바람 기둥 신전(14-1) 일치 None 건물칸 160391 문제 Counter() 제안 0 8.3 s
