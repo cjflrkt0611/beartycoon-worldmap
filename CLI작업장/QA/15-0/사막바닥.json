@@ -1,0 +1,31 @@
+{
+ "구역열": 455897,
+ "편집열": 392056,
+ "바꿀열": 156032,
+ "전": {
+  "terracotta": 57.8,
+  "grass_block": 8.0,
+  "red_sand": 6.0,
+  "coarse_dirt": 5.5,
+  "red_terracotta": 4.9,
+  "brown_terracotta": 4.1,
+  "gravel": 3.9,
+  "orange_terracotta": 3.8
+ },
+ "후": {
+  "terracotta": 75.3,
+  "red_sand": 9.8,
+  "red_terracotta": 4.2,
+  "brown_terracotta": 3.7,
+  "orange_terracotta": 3.4,
+  "light_gray_terracotta": 2.1,
+  "white_terracotta": 0.6,
+  "coarse_dirt": 0.5
+ },
+ "후_단색테라코타%": 75.3,
+ "후_층상비탈제외_단색%": 87.6,
+ "바뀐열": 156032,
+ "풀걷음": 9557,
+ "바뀐칸": 242494,
+ "쓴청크": 2021
+}
