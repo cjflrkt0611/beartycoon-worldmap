@@ -587,7 +587,7 @@ def apply_rules(b, title='', key=''):
         r['역할 표식'] = role_rule(b, title)
         r['계단·사다리'] = stair_rule(b)
     _drop_none(b)
-    if not layout:
+    if not layout and not key.startswith('cen_'):        # 15-0: 가운데 들 소재(뼈·석상·기계)는 건물이 아니라 창을 내지 않음
         r['창·톱니'] = window_rule(b, title, key)          # 09-1: 창을 걷고 규칙으로 다시 냄(스팀은 톱니바퀴 먼저)
     _drop_none(b)
     r['광원 추가'] = light_rule(b, key)
