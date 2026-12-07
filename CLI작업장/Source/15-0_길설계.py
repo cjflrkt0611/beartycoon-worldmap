@@ -3,6 +3,9 @@
 자료: 정본 판독 Editing/12-2/판독_전체_20261207_삼각후.npz, 기존 길 Editing/14-0/길_재현.npz·Editing/14-2/길칸.npz.
 방식: 14-2와 같다 — 지금까지 만든 길 전체에서 다음 목적지까지 다익스트라(4칸 격자), 있는 길은 싸게 → 합쳐짐, 경사 벌점·물 막힘·넓은 잡음으로 굽게.
  물은 정해진 다리 자리(새 석재 다리, 엘프 다리 5곳)에서만 건넌다. D1(12/07 사용자): 두 다리 다 걷고 남쪽 줄(z2760, 사막 광장 직결)에 석재 다리를 새로 놓음.
+3차(12/07 밤 사용자 "엘프 입구는 서쪽 끝과 폭포. 폭포는 탐험으로 발견, 길은 서쪽으로만"): 북동 고개 노선·마을 안 길 뺌, 서쪽 틈을 큰길로.
+ 가운데 들 소재 18곳에는 길을 잇지 않음(12/07 사용자 "가운데 들 구조물에는 길을 이을 필요없어").
+ 설치한 18곳 자리(설계도 바닥)는 막힘으로 넣음(판독 자료가 설치 전 것이라).
 출력: Editing/15-0/길/노선.npz, QA/15-0/길노선.json, Preview/15-0/길노선_전체.png
 실행: python -I CLI작업장/Source/15-0_길설계.py"""
 import sys, json, math, time
@@ -26,6 +29,9 @@ G = G0.reshape(SZ, K, SX, K).mean((1, 3))
 wet = (F0 > G0).reshape(SZ, K, SX, K).mean((1, 3)) > 0.4
 lava = D['lava'][Z0:Z1, X0:X1].reshape(SZ, K, SX, K).any((1, 3)) if 'lava' in D.files else np.zeros((SZ, SX), bool)
 art = A0.reshape(SZ, K, SX, K).mean((1, 3)) > 0.3
+zz_, xx_ = np.mgrid[0:SZ, 0:SX]
+art &= ~(np.hypot(X0 + xx_ * K + K // 2 - 3230, Z0 + zz_ * K + K // 2 - 2300) <= 130)   # 평야 옛 성터는 12/07 걷음(판독 자료는 걷기 전)
+OLDCASTLE = np.hypot(X0 + xx_ * K + K // 2 - 3230, Z0 + zz_ * K + K // 2 - 2300) <= 130; wet &= ~OLDCASTLE
 zz, xx = np.mgrid[0:SZ, 0:SX]; WX, WZ = X0 + xx * K + K // 2, Z0 + zz * K + K // 2
 def box(x0, z0, x1, z1): return (WX >= x0) & (WX <= x1) & (WZ >= z0) & (WZ <= z1)
 def disc(x, z, r): return np.hypot(WX - x, WZ - z) <= r
@@ -38,7 +44,19 @@ NORTH_BR = box(4020, 2530, 4112, 2550)                                     # 북
 # 지나가도 되는 인공물(관문 통로·다리 위)
 PASS = box(4490, 3000, 4504, 3040) | box(3960, 2752, 4140, 2768)
 BLOCK = (wet & ~BRIDGE_OK) | lava | (nd.binary_dilation(art, iterations=1) & ~PASS) | NORTH_BR
-BLOCK |= (G >= 200) & (WX >= 4500) & (WZ < 2700)                          # 바람 고원 위(유성의 폭포 동굴로만 오름)
+BLOCK |= (G >= 200) & (WX >= 4500) & (WZ < 2700)
+import importlib.util as _ilu
+_sp = _ilu.spec_from_file_location('inst', WS/'Source/15-0_가운데들설치.py'); _av = sys.argv; sys.argv = ['x', 'none', '__nothing__']
+_inst = _ilu.module_from_spec(_sp); _sp.loader.exec_module(_inst); sys.argv = _av
+SITES = json.load(open(WS/'QA/15-0/가운데들설치.json', encoding='utf8'))['자리']
+CENTRAL = np.zeros((SZ, SX), bool)
+for _r in SITES:
+    _k = _r['자리'].rsplit('_', 1)[0] if _r['자리'][-1].isdigit() else _r['자리']
+    for (_dx, _dy, _dz, _n, _v) in _inst.design(_k, _r['돌림']):
+        _i, _j = (_r['z'] + _dz - Z0) // K, (_r['x'] + _dx - X0) // K
+        if 0 <= _i < SZ and 0 <= _j < SX: CENTRAL[_i, _j] = True
+CENTRAL = nd.binary_dilation(CENTRAL, iterations=1)
+BLOCK |= CENTRAL                          # 바람 고원 위(유성의 폭포 동굴로만 오름)
 # 기존 길(14-0 로비, 14-2 황혼·툰드라)
 def load_road(p, key='ROAD'):
     d = np.load(WS/p); o = d['origin']; R = d[key]; out = np.zeros((SZ, SX), bool)
@@ -55,7 +73,7 @@ CURVE = 1 + 4.0 * np.clip((noise(14, 1500) + 0.8 * noise(6, 1501) + 0.5 * noise(
 # 목적지(이름, x, z, 종류, 노선) — 순서대로 이음. '이음:14-2'는 그 뒤에 14-2 길을 출발점에 더함
 DEST = [
     ('J1 엘프 호수 남쪽 갈림길', 1470, 3130, '큰길', 'R2'),
-    ('엘프 북동 고개 아래(마을 입구)', 1338, 2745, '큰길', 'R13'),
+    ('엘프 서쪽 틈 바깥(마을 입구)', 566, 2850, '큰길', 'R13'),
     ('황혼 진입로(14-2 길과 이음)', 2626, 1930, '큰길', 'R3·R5'),
     ('이음:14-2', 0, 0, '', ''),
     ('화산 아랫마을 남쪽(산길 아래)', 1085, 1700, '큰길', 'R4'),
@@ -64,15 +82,14 @@ DEST = [
     ('학원', 1790, 4400, '큰길', 'R8'),
     ('사막 다리 동쪽 광장(J4)', 4131, 2762, '큰길', 'R9'),
     ('유성의 폭포 동굴① 입구', 4314, 1977, '큰길', 'R10'),
-    ('엘프 서쪽 틈 바깥(둘째 입구)', 566, 2850, '가지', 'R13'),
     ('도적 협곡 관문 안쪽', 4497, 3050, '큰길', 'R11'),
     ('사막 마을 서쪽', 5070, 3080, '큰길', 'R11'),
 ]
 # 마을 안 길(랜턴 기둥) — 입구에서 마을 가운데까지
-TOWN = [('엘프 마을 안(북동 고개 → 가운데)', [(1338, 2745), (1300, 2690), (1214, 2666), (1130, 2690), (1075, 2760), (1085, 2905)]),
-        ('엘프 마을 안(서쪽 틈 → 가운데)', [(566, 2850), (771, 2850), (923, 2862), (1072, 2918)]),
+TOWN = [('엘프 마을 안(서쪽 틈 → 큰 나무 발치)', [(566, 2850), (771, 2850), (868, 2856)]),
         ('사막 마을 안(서쪽 → 우물 광장)', [(5070, 3080), (5190, 3120)]),
         ('화산 아랫마을 안(남쪽 → 가운데)', [(1085, 1700), (1050, 1540)])]
+TRUNK = nd.binary_dilation(D['trunk'][Z0:Z1, X0:X1].reshape(SZ, K, SX, K).any((1, 3)), iterations=1)   # 마을 안 길은 나무 줄기·뿌리(엘프 큰 나무) 피함
 free = ~BLOCK
 _, (fi, fj) = nd.distance_transform_edt(~free, return_indices=True)
 def cell(x, z):
@@ -134,7 +151,7 @@ for nm, x, z, kind, rt in DEST:
 # 마을 안 길: 입구에서 가운데까지(건물 사이) — 인공물 1칸 둘레만 막고 이음
 town_paths = []
 for nm, wps in TOWN:                                         # 거쳐 갈 점을 차례로 이음(엘프는 북동 고개를 넘음)
-    tb = (wet & ~BRIDGE_OK) | lava | art; allp = []
+    tb = (wet & ~BRIDGE_OK) | lava | art | TRUNK; allp = []
     for (xa, za), (xb, zb) in zip(wps[:-1], wps[1:]):
         ia, ja = cell(xa, za); m = np.zeros((SZ, SX), bool); m[ia, ja] = True
         pts = route(nm, xb, zb, '마을', '마을 안', src_mask=m, block=tb)
@@ -174,7 +191,7 @@ base_ = np.clip((G - 40) * 1.1, 0, 255).astype(np.float32)
 img = np.stack([base_ * 0.62, base_ * 0.70, base_ * 0.55], -1) * sh[..., None]
 img[wet] = (70, 120, 220); img[lava] = (110, 30, 25); img[art & ~wet] = (150, 120, 150)
 img[nd.binary_dilation(OLD, iterations=1)] = (120, 120, 120)
-img[NORTH_BR] = (255, 0, 255)
+img[NORTH_BR] = (255, 0, 255); img[CENTRAL] = (200, 60, 200)
 ROADW = nd.binary_dilation(CEN & (W == 3)) | nd.binary_dilation(CEN & (W == 4), iterations=1)
 img[ROADW & ~OLD] = (250, 235, 190)
 img[nd.binary_dilation(CEN & (W == 4), iterations=1) & ~OLD] = (245, 140, 50)
