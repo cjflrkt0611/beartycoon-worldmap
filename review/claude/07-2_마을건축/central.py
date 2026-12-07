@@ -174,7 +174,7 @@ def cen_machine(seed=1506):
                         if abs(y - (cy + 3)) <= 0 and d >= rad - 1: m = 'polished_blackstone_bricks'    # 허리 띠
                         b.set(x, y, z, m)
                     elif d <= rad - 4 and y >= 0: b.set(x, y, z, 'air')
-                    elif y < 0 and d <= rad - 4: b.set(x, y, z, CA)
+                    elif y < 0 and d <= rad - 4: b.set(x, y, z, 'polished_deepslate' if y == -1 else 'deepslate')   # 몸통 속 바닥(상자가 뜨지 않게)
     # 눈(앞 남쪽): 검은 테 + 꺼진 빛
     for (x, y) in ((0, cy + 4),):
         for dx in range(-3, 4):
@@ -246,7 +246,7 @@ def cen_great_hole(seed=1508, depth=58):
             r = math.hypot(x, z)
             if r <= RA - 3:
                 b.set(x, -depth - 1, z, 'mossy_cobblestone' if r > 9 else 'gravel')
-                if r <= 8: b.set(x, -depth, z, 'water'); b.set(x, -depth - 1, z, 'clay')
+                if r <= 8: b.set(x, -depth, z, 'air'); b.set(x, -depth - 1, z, 'water'); b.set(x, -depth - 2, z, 'clay')   # 못은 바닥보다 한 칸 낮게(옆으로 안 흐름)
     for _ in range(16):
         a = R.random() * 6.283; r = R.uniform(10, RA - 3)
         b.set(int(r * math.cos(a)), -depth, int(r * math.sin(a)), R.choice(['ochre_froglight', 'shroomlight', 'pointed_dripstone[thickness=tip,vertical_direction=up,waterlogged=false]', 'moss_block']))
@@ -466,7 +466,7 @@ def cen_catacomb(seed=1504):
         for z in range(-58, -55): b.set(x, FY + 1, z, 'polished_deepslate')
     b.set(0, FY + 2, -58, 'chest[facing=south,type=single,waterlogged=false]')
     for (x, z) in ((-2, -56), (2, -56), (0, -30), (-6, -46), (6, -46)): b.set(x, FY + 1, z, 'candle[candles=3,lit=true,waterlogged=false]')
-    for (x, z) in ((0, -20), (0, -40), (0, -50)): b.set(x, FY + 4 + (1 if z < -44 else 0), z, 'soul_lantern[hanging=true,waterlogged=false]')
+    for (x, z) in ((0, -20), (0, -40), (0, -50)): b.set(x, FY + 4 + (3 if z < -44 else 0), z, 'soul_lantern[hanging=true,waterlogged=false]')   # 큰 묘실은 천장(FY+8) 바로 밑
     for _ in range(30):
         x, z = R.randint(-6, 6), R.randint(-59, -27)
         if b.get(x, FY + 1, z) == CA: b.set(x, FY + 1, z, R.choice(['cobweb', 'bone_block[axis=x]', 'cobweb']))
