@@ -90,7 +90,12 @@ for S_ in SITES:
     if key == 'cen_machine':
         pad = nd.binary_dilation(surf, iterations=1)
     ph = int(np.median(G[pad])); dpad = nd.distance_transform_edt(~pad); w = np.clip(1 - dpad / 7.0, 0, 1)
-    T = np.round(G * (1 - w) + ph * w).astype(int); T[pad] = ph
+    P = np.full((SZ, SX), ph, float)
+    if key == 'cen_giant_bones':                                                               # 12/08 5차: 433칸 긴 몸이 골짜기에 누움 → 판 높이를 남북 줄마다 땅 따라 완만히(평평하게 깎지 않음)
+        rows = np.array([np.median(G[i][pad[i]]) if pad[i].any() else np.nan for i in range(SZ)]); ok = ~np.isnan(rows)
+        rows = np.interp(np.arange(SZ), np.nonzero(ok)[0], rows[ok]); rows = nd.gaussian_filter1d(rows, 18, mode='nearest')
+        P = np.repeat(np.round(rows)[:, None], SX, 1)
+    T = np.round(G * (1 - w) + P * w).astype(int); T[pad] = np.round(P[pad]).astype(int)
     # 기계 둔덕: 몸통 둘레 2–5칸 1–2칸 높임(다리·입구 골 뺌)
     door = None
     if key == 'cen_machine':
@@ -104,7 +109,7 @@ for S_ in SITES:
         T = np.where(berm, T + np.clip(add, 0, 2), T)
         tfloor = np.clip(ph - sink + ((along - 12) // 2).astype(int), ph - sink, ph)       # 골 바닥: 입구 발 높이-1에서 바깥으로 2칸마다 1칸
         T = np.where(trench, np.minimum(T, tfloor), T)
-    foot = ph + 1 - sink                                                                       # 설계도 y=0 이 놓이는 높이(배열 Y)
+    footrow = np.round(P[:, ox]).astype(int) + 1 - sink; foot = ph + 1 - sink                                                                       # 설계도 y=0 이 놓이는 높이(배열 Y)
     # 나무 걷기
     zone = nd.binary_dilation(pad | (T != G), iterations=4)
     tm = T_['tree'][V] & (np.arange(384)[:, None, None] > G[None] - 1)
@@ -155,7 +160,7 @@ for S_ in SITES:
         if n not in ('air', 'cave_air') and dy >= 0: colmax[(dx, dz)] = max(colmax.get((dx, dz), -999), dy)
     placed = carved = 0; carvemask = np.zeros(V.shape, bool); designmask = np.zeros(V.shape, bool)
     for (dx, dy, dz, n, v) in cells:
-        i, j, y = oz + dz, ox + dx, foot + dy
+        i, j = oz + dz, ox + dx; y = int(footrow[i]) + dy
         under = y <= T[i, j]                                                                   # 고른 땅 윗면 이하 = 땅 속
         if n in ('air', 'cave_air'):
             if under:
