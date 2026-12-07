@@ -81,7 +81,7 @@ def cen_giant_bones(seed=1511):
         if x >= 30: return 15.0
         return 4 + 11 * ((x + 35) / 65) ** 1.4
     for x in range(-35, 96):
-        if x > 88 and R.random() < 0.5: continue                             # 끊긴 목 끝
+        if x > 80: break                                                     # 5차: 목 짧게(끊김 x80)                             # 끊긴 목 끝
         y0 = H(x); r = 4 if x % 5 == 0 else 3
         if x > 70: r = 3 if x % 5 == 0 else 2
         for dy in range(-r, r + 1):
@@ -90,8 +90,8 @@ def cen_giant_bones(seed=1511):
         if x % 5 == 0 and x < 70 and R.random() < 0.85:                       # 가시 돌기(위로, 꼬리 쪽으로 누움)
             L_ = 6 + R.randint(0, 4)
             tube((x, y0 + 3, 0), (x - 3, y0 + 3 + L_, 0), lambda t: 1.6 - t, 'y')
-    for k in range(5):                                                         # 끊겨 앞에 흩어진 목뼈 마디
-        xx = 98 + k * 6 + R.randint(-1, 2); zz = R.randint(-6, 6); tube((xx, 0, zz), (xx + 2, 1, zz + 1), 2.2, 'x')
+    for k in range(3):                                                         # 끊겨 앞에 흩어진 목뼈 마디
+        xx = 86 + k * 6 + R.randint(-1, 2); zz = R.randint(-6, 6); tube((xx, 0, zz), (xx + 2, 1, zz + 1), 2.2, 'x')
     # 갈비뼈(x -5..60): 등뼈에서 양옆으로 벌어져 내려와 땅에 박힘
     for x in range(-5, 61, 7):
         hh = H(x); t = (x + 5) / 65; W = 20 + 8 * math.sin(math.pi * t)
@@ -123,13 +123,15 @@ def cen_giant_bones(seed=1511):
     for k in range(4):                                                          # 부러진 끝 조각
         tube((-53 - k * 3, 0, -21 - R.randint(0, 4)), (-55 - k * 3, 0, -24 - R.randint(0, 3)), 1.3)
     # 팔: 오른팔(+z) 앞으로 길게 뻗어 땅을 움켜쥠, 왼팔(-z) 팔꿈치 들고 손 짚음
-    sr = (50, 12, 14); er = (84, 11, 30); wr = (112, 1, 26)
-    tube(sr, er, lambda t: 3.2 - 0.4 * t); tube(er, wr, lambda t: 2.6 - 0.5 * t)
+    # 5차(사용자 "팔 비율도 인체에 맞게"): 어깨를 갈비 폭만큼 벌리고(빗장뼈), 위팔 48·아래팔 40·손 17(다리 116에 맞춤)
+    for sd in (-1, 1): tube((66, 15, sd * 3), (54, 13, sd * 24), 1.8)
+    sr = (54, 13, 24); er = (100, 10, 40); wr = (138, 1, 34)
+    tube(sr, er, lambda t: 3.5 - 0.5 * t); tube(er, wr, lambda t: 2.6 - 0.5 * t)
     for f in range(5):                                                          # 손가락: 앞으로 뻗어 땅에 박힘(갈고리)
         zt = wr[2] - 9 + 4.5 * f; mid = (wr[0] + 9, 4, int(zt)); tip = (wr[0] + 16 + (f % 2) * 2, -1, int(zt + (f - 2)))
         tube(wr, mid, 1.3); tube(mid, tip, 1.1)
-    sl = (50, 12, -14); el = (64, 22, -38); wl = (88, 1, -34)
-    tube(sl, el, lambda t: 3.2 - 0.4 * t); tube(el, wl, lambda t: 2.6 - 0.4 * t)
+    sl = (54, 13, -24); el = (84, 28, -60); wl = (112, 1, -48)
+    tube(sl, el, lambda t: 3.5 - 0.5 * t); tube(el, wl, lambda t: 2.6 - 0.4 * t)
     tube((el[0] - 1, el[1] - 1, el[2]), (el[0] + 1, el[1] + 2, el[2] - 2), 3.0)           # 팔꿈치 마디
     for f in range(5):
         zt = wl[2] - 8 + 4 * f; tip = (wl[0] + 10 + (f % 3), -1, int(zt - 3)); tube(wl, ((wl[0] + tip[0]) // 2, 3, (wl[2] + tip[2]) // 2), 1.2); tube(((wl[0] + tip[0]) // 2, 3, (wl[2] + tip[2]) // 2), tip, 1.0)
@@ -178,7 +180,7 @@ def cen_giant_bones(seed=1511):
     for x in range(-30, 92, 13):
         for side in (-1, 1):
             if R.random() < 0.7: lump(x + R.randint(-4, 4), side * (10 + R.randint(0, 8)), 4 + R.randint(0, 2), 2 + R.randint(0, 1))
-    lump(-40, 0, 7, 3); lump(126, 22, 6, 2); lump(92, -36, 5, 2)
+    lump(-40, 0, 7, 3); lump(152, 34, 6, 2); lump(116, -50, 5, 2)
     b.vines(140, max_len=6, y_min=5, y_max=34)
     return done(b, 0, 0)
 

@@ -39,7 +39,7 @@ def build(entry, scale=True):
         b.b = scale17.scale(b.b, SCALE[key])
         rr = dict(rr or {}, 배율=SCALE[key])
         if hasattr(b, 'floating'):                                    # 키우며 벽에서 떨어진 덩굴은 걷음
-            fl = [q for q in b.floating() if b.b.get(q, '').startswith('vine')]
+            fl = [q for q in b.floating() if b.b.get(q, '').startswith('vine') or key == 'cen_giant_bones']   # 뼈: 깎인 구멍으로 떨어진 조각도 걷음
             for q in fl: b.b.pop(q, None)
             rr['뜬덩굴걷음'] = len(fl)
     return b, rr
