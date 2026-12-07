@@ -25,6 +25,8 @@ SCALE = {k: 1.7 for k in ('maya_house_l', 'maya_house_m', 'maya_house_s', 'maya_
                           'maya_glider', 'maya_condor', 'maya_sunplaza', 'maya_belltower')}
 # 14-3(12/05): 바람 마을 23종은 유목 천막 양식(wind_tents)으로 바뀌어 키우지 않음(문·침대 사람 크기). 석상만 1.7배 그대로
 SCALE = {k: v for k, v in SCALE.items() if k == 'maya_condor'}
+# 15-0(12/08 사용자 "거인 뼈 크기도 더 크게"): 2차 거인 뼈는 1.3배
+SCALE['cen_giant_bones'] = 1.3
 
 
 def build(entry, scale=True):
@@ -36,6 +38,10 @@ def build(entry, scale=True):
         import scale17
         b.b = scale17.scale(b.b, SCALE[key])
         rr = dict(rr or {}, 배율=SCALE[key])
+        if hasattr(b, 'floating'):                                    # 키우며 벽에서 떨어진 덩굴은 걷음
+            fl = [q for q in b.floating() if b.b.get(q, '').startswith('vine')]
+            for q in fl: b.b.pop(q, None)
+            rr['뜬덩굴걷음'] = len(fl)
     return b, rr
 
 

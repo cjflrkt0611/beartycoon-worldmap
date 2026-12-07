@@ -1,7 +1,7 @@
 """15-0 가운데 들 소재(12/07 사용자 "가운데 들 소재는 다 좋아 보여 전부 채용, 꽃봉오리 샘은 황혼의 숲 곳곳 3곳").
 RPG(엘든링·젤다)에서 '성격'만 빌려 이 맵에 맞게 새로 설계한 원작 구조물. 특정 게임 건물을 옮기지 않는다.
 좌표: +X 동, +Z 남(앞), y=-1 땅 윗면, 원점 = 붙일 때 발 칸(가운데). 땅 밑으로 파는 칸은 'cave_air'(설치 때 땅을 팜), 'air'/빈칸은 땅을 건드리지 않음.
- 1 cen_giant_bones   쓰러진 거인의 뼈 들판(등을 대고 누운 거인, 갈비뼈 아치 밑을 걸음, 두개골 속 굴)
+ 1 cen_giant_bones   쓰러진 거인의 뼈 들판(2차 12/08: 옆으로 쓰러져 웅크린 거인, 1/3 묻힘, 갈비 아치 밑을 걸음, 두개골 속 굴, 이끼·얼룩·흙 둔덕, 1.3배)
  2 cen_old_stump     벼락 맞은 거목 그루터기(속 빈 그루터기, 안벽 나선 판자길, 활처럼 솟은 뿌리) — 12/07 섬 조각에서 바꿈
  3 cen_battlefield   옛 전장 터(2차: 무너진 성문 두 탑 + 문에 박힌 공성 망치 + 무덤 둔덕·쓰러진 공성탑)
  4 cen_catacomb      지하 묘지(2차: 팔각 영묘·구리 지붕·두건 석상 여섯 + 지하 방 셋)
@@ -38,79 +38,162 @@ def _mound(b, cx, cz, r, h, mat='coarse_dirt', top='grass_block[snowy=false]'):
 
 
 # ------------------------------------------------------------------ 1 쓰러진 거인의 뼈 들판
-def cen_giant_bones(seed=1501):
+# 2차(12/08 사용자 "대자로 뻗은 자세가 우스꽝스러움, 뼈 블록만이라 오래된 느낌 없음, 이끼·부식, 더 크게"):
+#  옆으로 쓰러져 몸을 웅크린 거인(등뼈가 활처럼 굽음), 몸의 1/3쯤 땅에 묻힘. 위쪽 갈비뼈가 높은 아치(밑으로 걸어 지남),
+#  무릎을 배 쪽으로 당긴 다리, 앞으로 뻗다 꺾인 팔과 반쯤 묻힌 손, 옆으로 누운 두개골(위로 난 눈구멍, 뒤통수 굴 → 속 방), 벌어진 턱.
+#  크기 약 1.3배(등뼈 180칸, 갈비 아치 최고 약 30칸). 재질: 뼈 블록 + 방해석·섬록암(바랜 뼈)·점적석 블록·응회암(얼룩),
+#  아래쪽일수록 이끼·흙 껍질, 윗면 이끼 덩어리와 풀·고사리, 옆면 덩굴, 깎여 나간 구멍, 몸 둘레·갈비 안 흙 둔덕.
+def cen_giant_bones(seed=1511):
     b = Build('쓰러진 거인의 뼈', seed); R = b.rng
+    import random
+    nz = random.Random(seed + 7); ph = [nz.random() * 6.283 for _ in range(9)]
+    def patch(x, y, z):                                                      # 넓은 얼룩(-1..1)
+        return 0.5 * math.sin(x / 9 + ph[0]) * math.cos(z / 11 + ph[1]) + 0.3 * math.sin((x + z) / 6 + ph[2]) + 0.2 * math.sin(y / 4 + x / 13 + ph[3])
     def bone(x, y, z, axis='y'):
-        if y < -1: return
-        b.set(x, y, z, f'bone_block[axis={axis}]' if R.random() < 0.85 else 'calcite')
-    def tube(p, q, r, axis):
-        n = int(max(abs(q[0] - p[0]), abs(q[1] - p[1]), abs(q[2] - p[2]))) + 1
+        if y < -1: return                                                    # 땅속(묻힘)
+        pt = patch(x, y, z); r = R.random()
+        if y <= 1 and r < 0.30: s_ = 'dripstone_block' if r < 0.12 else 'tuff'
+        elif pt > 0.45 and r < 0.55: s_ = 'calcite' if r < 0.3 else 'diorite'
+        elif pt < -0.5 and r < 0.35: s_ = 'dripstone_block'
+        elif r < 0.08: s_ = 'calcite'
+        else: s_ = f'bone_block[axis={axis}]'
+        b.set(x, y, z, s_)
+    def ax(d):
+        a = [abs(v) for v in d]; return 'xyz'[a.index(max(a))]
+    def tube(p, q, r, axis=None):
+        d = [q[k] - p[k] for k in range(3)]; axis = axis or ax(d)
+        n = int(max(abs(v) for v in d)) + 1
         for i in range(n + 1):
-            t = i / max(n, 1); cx, cy, cz = (p[k] + (q[k] - p[k]) * t for k in range(3))
-            for dx in range(-r, r + 1):
-                for dy in range(-r, r + 1):
-                    for dz in range(-r, r + 1):
-                        if dx * dx + dy * dy + dz * dz <= r * r + 0.5: bone(int(round(cx + dx)), int(round(cy + dy)), int(round(cz + dz)), axis)
-    # 등뼈(누운 채 반쯤 묻힘): x -52..54, 마디 4칸마다 굵은 원판 + 아래로 돌기
-    for x in range(-52, 55):
-        r = 2 if x % 4 else 3
+            t = i / max(n, 1); cx, cy, cz = (p[k] + d[k] * t for k in range(3))
+            rr = r if callable(r) is False else r(t)
+            ri = int(math.ceil(rr))
+            for dx in range(-ri, ri + 1):
+                for dy in range(-ri, ri + 1):
+                    for dz in range(-ri, ri + 1):
+                        if dx * dx + dy * dy + dz * dz <= rr * rr + 0.5: bone(int(round(cx + dx)), int(round(cy + dy)), int(round(cz + dz)), axis)
+    # 등뼈: 꼬리(x -90) → 목(x 92), 배 쪽(+z)으로 웅크려 활처럼 굽음. 마디 5칸마다 굵게, 등 쪽(-z)으로 가시 돌기
+    def spine(x): return -24 * (1 - (x / 92) ** 2)                          # z(가운데가 등 쪽으로 밀림)
+    for x in range(-90, 93):
+        z0 = spine(x); r = 4 if x % 5 == 0 else 3
         for dy in range(-r, r + 1):
             for dz in range(-r, r + 1):
-                if dy * dy + dz * dz <= r * r: bone(x, dy, dz, 'x')
-    # 갈비뼈: 누운 몸이라 등뼈(아래)에서 옆을 돌아 위로, 꼭대기(가슴뼈)는 없어짐. 가운데가 가장 큼
-    for k, x in enumerate(range(-30, 34, 7)):
-        t = (x + 30) / 64; a = 13 + 6 * math.sin(math.pi * t); hb = 14 + 7 * math.sin(math.pi * t)
-        for side in (-1, 1):
-            if R.random() < 0.12: continue                                  # 빠진 갈비뼈
-            stop = 0.80 + R.random() * 0.17 if R.random() < 0.7 else 0.45 + R.random() * 0.2   # 부러진 끝
-            for i in range(0, 120):
-                th = math.pi * (i / 119) * stop                                  # 0 = 등뼈(아래), π = 가슴(위)
-                z = side * a * math.sin(th); y = hb * (1 - math.cos(th)) - 2
-                xx = x + int(round(2 * math.sin(th)))                             # 살짝 뒤로 휨
-                for dx in (0, 1):
-                    for dd in (0, 1):
-                        bone(xx + dx, int(round(y)) + dd, int(round(z)), 'y')
-        if R.random() < 0.6:                                                     # 부러져 떨어진 조각
-            zz = int(R.choice((-1, 1)) * (a + 3 + R.random() * 4))
-            for dx in range(-2, 3): bone(x + dx, 0, zz, 'x')
-    # 골반(꼬리 쪽 x -58): 넓은 날개 둘
-    for side in (-1, 1):
-        for i in range(14):
-            for j in range(10):
-                if (i / 13) ** 2 + (j / 9) ** 2 <= 1.05: bone(-58 - j // 2, int(j * 0.9), side * (3 + i), 'y')
-    # 다리뼈: 넓적다리 → 무릎 → 정강이(옆으로 벌어져 누움)
-    for side in (-1, 1):
-        k1 = (-86, 1, side * 22); tube((-60, 1, side * 8), k1, 2, 'x'); tube(k1, (-112, 0, side * 14), 2, 'x')
-        for f in range(4): tube((-112, 0, side * 14), (-118 - f, 0, side * (10 + 3 * f)), 1, 'x')
-    # 팔뼈: 어깨(x 40)에서 옆으로, 팔꿈치에서 굽어 앞으로, 손가락
-    for side in (-1, 1):
-        e = (44, 1, side * 40); tube((40, 2, side * 14), e, 2, 'z'); tube(e, (66, 0, side * 46), 2, 'x')
-        for f in range(5): tube((66, 0, side * 46), (74 + f % 2, 0, side * (40 + 3 * f)), 1, 'x')
-    # 두개골(머리 쪽 x 66~92): 비스듬히 누운 둥근 머리뼈, 속은 굴, 눈구멍 둘(위·앞), 턱
-    cx, cy, cz, rx, ry, rz = 78, 8, 0, 14, 12, 13
+                if dy * dy + dz * dz <= r * r and R.random() > 0.04: bone(x, dy, int(round(z0 + dz)), 'x')
+        if x % 5 == 0 and R.random() < 0.8:                                   # 가시 돌기(등 쪽, 살짝 위로)
+            L_ = 7 + R.randint(0, 4)
+            tube((x, 2, z0 - 3), (x - 2, 5 + R.randint(0, 3), z0 - 3 - L_), lambda t: 1.6 - t, 'z')
+    # 갈비뼈(가슴 x -20..60): 위쪽 갈비는 등뼈에서 솟아 배 쪽으로 넘어가 땅에 닿는 높은 아치(밑을 걸음)
+    for x in range(-20, 61, 8):
+        t = (x + 20) / 80; H = 16 + 14 * math.sin(math.pi * min(1, t * 1.15)); W = 22 + 12 * math.sin(math.pi * t)
+        z0 = spine(x)
+        if R.random() < 0.05: continue                                        # 빠진 갈비
+        stop = 1.0 if R.random() < 0.7 else 0.6 + R.random() * 0.25           # 부러진 끝
+        for i in range(0, 140):
+            th = math.pi * (i / 139) * stop
+            y = H * math.sin(th) + 1; z = z0 + W * (1 - math.cos(th)) / 2 * 1.0 + 2
+            xx = x + int(round(3 * math.sin(th)))                              # 아치가 꼬리 쪽으로 살짝 누움
+            rr = 1.5 if th < 0.6 else 1.1
+            for dx in range(-1, 2):
+                for dy in range(-1, 2):
+                    if dx * dx + dy * dy <= rr * rr: bone(xx + dx, int(round(y)) + dy, int(round(z)), 'y')
+        if stop < 1.0 and R.random() < 0.8:                                    # 떨어진 끝 조각(땅에 누움)
+            zz = int(z0 + W * 0.9 + R.randint(2, 8))
+            tube((x - 3, 0, zz), (x + 4, 0, zz + R.randint(-3, 3)), 1.2, 'x')
+        # 아래쪽 갈비: 묻혀 등뼈 옆으로 짧게만 나옴
+        tube((x, 0, z0 + 2), (x + 1, -1, z0 + 9), 1.3, 'z')
+    for k in range(4):                                                         # 가슴뼈 조각(배 쪽 땅 위)
+        xx = 5 + k * 11; zz = int(spine(xx) + 30 + R.randint(0, 6)); tube((xx, 0, zz), (xx + 7, 0, zz + 1), 1.5, 'x')
+    # 골반(꼬리 x -90): 옆으로 누워 엉덩이뼈 날개가 세로로 섬(구멍 난 판)
+    pz = spine(-90)
+    for i in range(-14, 15):
+        for j in range(0, 20):
+            q = (i / 14) ** 2 + ((j - 6) / 14) ** 2
+            if q <= 1 and not ((i / 5) ** 2 + ((j - 9) / 4) ** 2 <= 1):
+                for th_ in (0, 1): bone(-92 - th_ - j // 4, j - 1, int(pz + 6 + i), 'y')
+    # 다리: 무릎을 배 쪽으로 당김. 위 다리(위에 얹힘)와 아래 다리(묻힘)
+    hip = (-86, 2, int(pz + 10))
+    k1 = (-38, 7, int(pz + 40)); a1 = (-78, 2, int(pz + 60))                 # 무릎은 가슴 밑으로 당기고, 정강이는 꼬리 쪽으로 접힘
+    tube(hip, k1, lambda t: 3.2 - 0.6 * t); tube(k1, a1, lambda t: 2.6 - 0.6 * t)
+    tube((k1[0] - 1, k1[1], k1[2]), (k1[0] + 2, k1[1] + 2, k1[2] + 3), 3.5)          # 무릎뼈
+    k2 = (-46, 0, int(pz + 34)); a2 = (-86, -1, int(pz + 50))
+    tube((-88, 0, int(pz + 8)), k2, 2.6); tube(k2, a2, 2.2)
+    for f in range(5):                                                         # 발뼈(흩어짐)
+        tube((a1[0], 1, a1[2]), (a1[0] - 8 - f, 0, a1[2] + 2 * f - 4), 0.9, 'x')
+    # 팔: 위 팔은 어깨(x 66)에서 배 쪽 앞으로 뻗다 팔꿈치에서 꺾여 머리 쪽으로, 손은 반쯤 묻혀 땅을 움켜쥠
+    sh = (66, 4, int(spine(66) + 6)); el = (46, 8, int(spine(66) + 40)); wr = (92, 2, int(spine(66) + 46))   # 팔꿈치는 가슴 앞, 손은 얼굴 밑
+    tube(sh, el, lambda t: 3.0 - 0.5 * t); tube(el, wr, lambda t: 2.3 - 0.4 * t)
+    for f in range(5):
+        tip = (wr[0] + 10 + R.randint(-2, 3), -1 + (f % 2), wr[2] - 8 + 4 * f)
+        mid = ((wr[0] + tip[0]) // 2, 3, (wr[2] + tip[2]) // 2)
+        tube(wr, mid, 1.2); tube(mid, tip, 1.0)
+    tube((72, 0, int(spine(72) + 4)), (82, -1, int(spine(72) + 24)), 2.2)    # 아래 팔(거의 묻힘)
+    for f in range(3): tube((82, 0, int(spine(72) + 24)), (90 + f, -1, int(spine(72) + 20 + 4 * f)), 0.9)
+    # 두개골(목 x 92 너머): 옆으로 누움(정수리가 +x, 얼굴이 +z쪽 아래), 속은 굴, 위로 난 눈구멍, 뒤통수 입구
+    cx, cy, cz, rx, ry, rz = 112, 10, int(spine(92) + 12), 21, 15, 18          # 머리는 가슴 쪽으로 숙임
     for x in range(cx - rx, cx + rx + 1):
         for y in range(-1, cy + ry + 1):
             for z in range(cz - rz, cz + rz + 1):
                 q = ((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2 + ((z - cz) / rz) ** 2
                 if q <= 1.0:
-                    if q >= 0.66: bone(x, y, z, 'y')
+                    if q >= 0.72:
+                        if R.random() > 0.03: bone(x, y, z, 'y')
                     else: b.set(x, y, z, CA if y < 0 else 'air')
-    for ez in (-6, 6):                                                           # 눈구멍(위로 열림)
-        for x in range(cx + 2, cx + 9):
-            for z in range(ez - 3, ez + 4):
-                for y in range(cy + 5, cy + ry + 1):
-                    if (x - cx - 5) ** 2 / 12 + (z - ez) ** 2 / 9 <= 1: b.set(x, y, z, None)
-    for z in range(-4, 5):                                                       # 정수리 쪽 입구(꼬리 쪽 아래)
-        for y in range(0, 6): b.set(cx - rx + 1, y, z, None); b.set(cx - rx + 2, y, z, None); b.set(cx - rx, y, z, None)
-    tube((cx + 6, 0, -10), (cx + 18, 0, -4), 2, 'x'); tube((cx + 18, 0, -4), (cx + 18, 0, 6), 2, 'z')   # 아래턱(빠져 누움)
-    for x in range(cx + 14, cx + 19, 2):                                         # 이빨
-        for z in (-8, -4, 0, 4, 8): b.set(x, 1, z, 'pointed_dripstone[thickness=tip,vertical_direction=up,waterlogged=false]') if b.get(x, 0, z) else None
-    b.set(cx - 4, 0, 0, 'chest[facing=west,type=single,waterlogged=false]')     # 두개골 속 상자(비움)
-    b.set(cx - 2, 0, 3, 'lantern[hanging=false,waterlogged=false]')
-    # 뼈 둘레 흙 둔덕(묻힌 느낌)·이끼
-    for x in range(-56, 60, 9):
-        _mound(b, x + R.randint(-3, 3), R.choice((-5, 5)), 4, 2)
-    b.vines(60, max_len=4, y_min=4, y_max=28); b.moss_carpets(0.25) if hasattr(b, 'moss_carpets') else None
+    ex, ez = cx + 4, cz + 9                                                    # 위쪽 눈구멍 하나(아래쪽은 땅에 묻힘)
+    for x in range(ex - 6, ex + 7):
+        for z in range(ez - 5, ez + 6):
+            for y in range(cy + 2, cy + ry + 1):
+                if ((x - ex) / 6) ** 2 + ((z - ez) / 5) ** 2 <= 1: b.set(x, y, z, None)
+    for z in range(cz - 6, cz + 7):                                            # 뒤통수(목 쪽) 입구, 걸어 들어감
+        for y in range(0, 8):
+            if (z - cz) ** 2 / 36 + (y - 2) ** 2 / 30 <= 1:
+                for x in range(cx - rx - 1, cx - rx + 4): b.set(x, y, z, None)
+    for x in range(cx - rx + 4, cx + rx - 3):                                  # 속 바닥 다짐
+        for z in range(cz - rz + 4, cz + rz - 3):
+            if ((x - cx) / (rx - 4)) ** 2 + ((z - cz) / (rz - 4)) ** 2 <= 1 and b.get(x, 0, z) in (None, 'air'): b.set(x, -1, z, 'coarse_dirt')
+    jaw0 = (cx + 8, 0, cz + rz - 2)                                            # 벌어진 아래턱(배 쪽 땅 위)
+    tube((cx - 8, 1, cz + rz - 4), jaw0, 2.4); tube(jaw0, (cx + 26, 0, cz + rz + 8), 2.2); tube((cx + 26, 0, cz + rz + 8), (cx + 20, 0, cz + rz + 20), 2.0)
+    for k in range(6):                                                         # 이빨(위턱 끝, 아래턱 위)
+        t_ = k / 5; x_ = int(cx + 10 + 14 * t_); z_ = int(cz + rz - 2 + 8 * t_)
+        if b.get(x_, 2, z_) is None: b.set(x_, 2, z_, 'pointed_dripstone[thickness=tip,vertical_direction=up,waterlogged=false]') if b.get(x_, 1, z_) else None
+    b.set(cx - 6, 0, cz, 'chest[facing=west,type=single,waterlogged=false]')
+    b.set(cx - 4, 0, cz + 4, 'lantern[hanging=false,waterlogged=false]')
+    # ---------------------------------------------------------------- 오래됨: 깎인 구멍, 이끼, 흙 껍질, 풀
+    cells = list(b.b.items())
+    def solid(x, y, z):
+        s_ = b.b.get((x, y, z)); return s_ is not None and s_ not in ('air', CA) and not s_.startswith(('chest', 'lantern', 'pointed'))
+    for (x, y, z), s_ in cells:                                                # 깎인 구멍(속이 꽉 찬 곳만)
+        if s_ in ('air', CA) or s_.startswith(('chest', 'lantern', 'pointed')): continue
+        n6 = sum(solid(x + a, y + c, z + d) for a, c, d in ((1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1)))
+        if n6 == 6 and patch(x, y, z) < -0.2 and R.random() < 0.10 and y > 2: b.set(x, y, z, None)
+    for (x, y, z), s_ in list(b.b.items()):                                    # 이끼(윗면) · 흙 껍질(아래)
+        if not solid(x, y, z): continue
+        up = b.b.get((x, y + 1, z))
+        if up is None or up == 'air':
+            pm = patch(x * 0.8, 0, z * 0.8) + (0.35 if y <= 4 else 0.0)
+            if pm > 0.15 and R.random() < 0.75:
+                b.set(x, y, z, 'moss_block')
+                rr_ = R.random()
+                if rr_ < 0.35: b.set(x, y + 1, z, 'moss_carpet')
+                elif rr_ < 0.50: b.set(x, y + 1, z, 'short_grass')
+                elif rr_ < 0.56: b.set(x, y + 1, z, 'fern')
+            elif y <= 1 and R.random() < 0.5: b.set(x, y, z, R.choice(['coarse_dirt', 'rooted_dirt', 'moss_block']))
+    # 몸 둘레·갈비 안 흙 둔덕(묻힌 느낌)
+    def lump(mx, mz, r, h):                                                    # 둥글지 않은 흙 더미(가장자리 들쭉날쭉, 뼈에 기댐)
+        ph_ = [R.random() * 6.283 for _ in range(3)]
+        for x in range(mx - 2 * r, mx + 2 * r + 1):
+            for z in range(mz - 2 * r, mz + 2 * r + 1):
+                a_ = math.atan2(z - mz, x - mx); rr_ = r * (1 + 0.35 * math.sin(2 * a_ + ph_[0]) + 0.25 * math.sin(3 * a_ + ph_[1]) + 0.15 * math.sin(5 * a_ + ph_[2]))
+                d_ = math.hypot(x - mx, z - mz) / max(rr_, 1)
+                if d_ > 1: continue
+                hh = int(round(h * (1 - d_ ** 1.5) + R.random() * 0.6))
+                for y in range(0, hh):
+                    if b.get(x, y, z) is None: b.set(x, y, z, 'coarse_dirt' if y < hh - 1 else R.choice(['grass_block[snowy=false]'] * 3 + ['moss_block', 'rooted_dirt']))
+                if hh > 0 and b.get(x, hh, z) is None and R.random() < 0.25: b.set(x, hh, z, R.choice(['short_grass', 'fern', 'moss_carpet']))
+    for x in range(-86, 90, 14):
+        z0 = spine(x)
+        lump(x + R.randint(-4, 4), int(z0 - 4), 4 + R.randint(0, 2), 3)                      # 등 쪽에 쌓인 흙
+        if R.random() < 0.6: lump(x + R.randint(-4, 4), int(z0 + 6 + R.randint(0, 8)), 4 + R.randint(0, 3), 2)
+    lump(cx - 6, cz + rz, 6, 3); lump(-60, int(pz + 30), 6, 3)
+    b.vines(140, max_len=6, y_min=5, y_max=34)
     return done(b, 0, 0)
 
 
