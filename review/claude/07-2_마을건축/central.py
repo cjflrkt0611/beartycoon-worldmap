@@ -71,6 +71,7 @@ def cen_giant_bones(seed=1511):
                 for dy in range(-ri, ri + 1):
                     for dz in range(-ri, ri + 1):
                         if dx * dx + dy * dy + dz * dz <= rr * rr + 0.5: bone(int(round(cx + dx)), int(round(cy + dy)), int(round(cz + dz)), axis)
+    # 4차(12/08 사용자 "허리가 너무 길고 다리가 너무 짧아"): 골반을 어깨 쪽으로 60칸 당겨 허리 145→85, 다리 60→116(넓적다리·정강이 굵게).
     # 3차(12/08 사용자 "머리뼈는 없애고, 다리 하나 없이 팔로 기어가던 거인, 머리뼈가 사라진 것"):
     #  엎드려 기어가는 자세. 등뼈는 어깨 쪽이 들려(팔로 몸을 끌어당김) 골반 쪽으로 내려감, 목뼈는 앞으로 내려가다 끊김(머리 없음).
     #  갈비뼈는 등뼈에서 양옆 아래로 내려와 땅에 박힌 아치(밑으로 걸어 지남). 오른팔은 앞으로 길게 뻗어 손가락으로 땅을 움켜쥠,
@@ -78,8 +79,8 @@ def cen_giant_bones(seed=1511):
     def H(x):                                                                # 등뼈 높이(어깨 쪽이 높음)
         if x >= 70: return max(1.0, 15 - (x - 70) * 0.55)                  # 목뼈: 앞으로 내려감
         if x >= 30: return 15.0
-        return 4 + 11 * ((x + 95) / 125) ** 1.4
-    for x in range(-95, 96):
+        return 4 + 11 * ((x + 35) / 65) ** 1.4
+    for x in range(-35, 96):
         if x > 88 and R.random() < 0.5: continue                             # 끊긴 목 끝
         y0 = H(x); r = 4 if x % 5 == 0 else 3
         if x > 70: r = 3 if x % 5 == 0 else 2
@@ -106,21 +107,21 @@ def cen_giant_bones(seed=1511):
                         if dx * dx + dy * dy <= 2: bone(xx + dx, int(round(y)) + dy, int(round(z)), 'y')
             if stop < 1.0 and R.random() < 0.8:                                # 떨어진 끝 조각
                 zz = side * int(W + R.randint(2, 7)); tube((x - 4, 0, zz), (x + 3, 0, zz + R.randint(-2, 2)), 1.2, 'x')
-    # 골반(x -95): 엎드려 엉덩이뼈 날개 둘이 위·옆으로 섬
+    # 골반(x -36): 엎드려 엉덩이뼈 날개 둘이 위·옆으로 섬
     for side in (-1, 1):
         for i in range(0, 15):
             for j in range(0, 16):
                 q = ((i - 7) / 8) ** 2 + (j / 15) ** 2
                 if q <= 1 and not (((i - 7) / 3) ** 2 + ((j - 7) / 3) ** 2 <= 1):
-                    for th_ in (0, 1): bone(-96 + i - 7, 2 + int(j * 0.55), side * (4 + j // 2 + th_), 'y')
+                    for th_ in (0, 1): bone(-36 + i - 7, 2 + int(j * 0.55), side * (4 + j // 2 + th_), 'y')
     # 다리: 오른다리(+z)만 뒤로 끌림(무릎 살짝 굽음), 왼다리는 부러진 밑동
-    hip = (-94, 4, 10); kn = (-120, 2, 24); an = (-146, 0, 16)
-    tube(hip, kn, lambda t: 3.3 - 0.5 * t); tube(kn, an, lambda t: 2.7 - 0.6 * t)
+    hip = (-34, 4, 10); kn = (-94, 3, 30); an = (-150, 0, 18)                    # 4차: 넓적다리 60·정강이 56(허리 85보다 긴 다리)
+    tube(hip, kn, lambda t: 3.8 - 0.6 * t); tube(kn, an, lambda t: 3.0 - 0.7 * t)
     tube((kn[0] + 1, kn[1], kn[2]), (kn[0] - 2, kn[1] + 1, kn[2] + 3), 3.4)
     for f in range(5): tube((an[0], 1, an[2]), (an[0] - 9 - (f % 2) * 2, 0, an[2] - 6 + 3 * f), 0.9, 'x')
-    tube((-94, 4, -10), (-104, 3, -17), 3.2)                                   # 왼다리 밑동(부러짐)
+    tube((-34, 4, -10), (-48, 3, -19), 3.6)                                   # 왼다리 밑동(부러짐)
     for k in range(4):                                                          # 부러진 끝 조각
-        tube((-108 - k * 3, 0, -19 - R.randint(0, 4)), (-110 - k * 3, 0, -22 - R.randint(0, 3)), 1.3)
+        tube((-53 - k * 3, 0, -21 - R.randint(0, 4)), (-55 - k * 3, 0, -24 - R.randint(0, 3)), 1.3)
     # 팔: 오른팔(+z) 앞으로 길게 뻗어 땅을 움켜쥠, 왼팔(-z) 팔꿈치 들고 손 짚음
     sr = (50, 12, 14); er = (84, 11, 30); wr = (112, 1, 26)
     tube(sr, er, lambda t: 3.2 - 0.4 * t); tube(er, wr, lambda t: 2.6 - 0.5 * t)
@@ -133,10 +134,10 @@ def cen_giant_bones(seed=1511):
     for f in range(5):
         zt = wl[2] - 8 + 4 * f; tip = (wl[0] + 10 + (f % 3), -1, int(zt - 3)); tube(wl, ((wl[0] + tip[0]) // 2, 3, (wl[2] + tip[2]) // 2), 1.2); tube(((wl[0] + tip[0]) // 2, 3, (wl[2] + tip[2]) // 2), tip, 1.0)
     # 기어 온 자국: 골반·다리 뒤로 땅이 긁힌 띠(땅 윗면, 점점 흐려짐)
-    for x in range(-165, -95):
-        f = (x + 165) / 70
-        for z in range(-14, 26):
-            zc = 6 + 10 * math.sin(x / 23); w = 6 + 6 * f
+    for x in range(-172, -36):
+        f = (x + 172) / 136
+        for z in range(-10, 40):
+            zc = 18 + 8 * math.sin(x / 23) - 8 * max(0, (x + 90) / 54); w = 5 + 6 * f
             if abs(z - zc) <= w and R.random() < 0.25 + 0.55 * f and b.get(x, -1, z) is None:
                 b.set(x, -1, z, R.choice(['coarse_dirt', 'coarse_dirt', 'rooted_dirt', 'dirt', 'gravel']))
     # 갈비 밑(가슴 안) 상자와 등(머리가 없어 상자는 갈비 우리 안)
@@ -174,10 +175,10 @@ def cen_giant_bones(seed=1511):
                 for y in range(0, hh):
                     if b.get(x, y, z) is None: b.set(x, y, z, 'coarse_dirt' if y < hh - 1 else R.choice(['grass_block[snowy=false]'] * 3 + ['moss_block', 'rooted_dirt']))
                 if hh > 0 and b.get(x, hh, z) is None and R.random() < 0.25: b.set(x, hh, z, R.choice(['short_grass', 'fern', 'moss_carpet']))
-    for x in range(-90, 92, 13):
+    for x in range(-30, 92, 13):
         for side in (-1, 1):
             if R.random() < 0.7: lump(x + R.randint(-4, 4), side * (10 + R.randint(0, 8)), 4 + R.randint(0, 2), 2 + R.randint(0, 1))
-    lump(-100, 0, 7, 3); lump(126, 22, 6, 2); lump(92, -36, 5, 2)
+    lump(-40, 0, 7, 3); lump(126, 22, 6, 2); lump(92, -36, 5, 2)
     b.vines(140, max_len=6, y_min=5, y_max=34)
     return done(b, 0, 0)
 
