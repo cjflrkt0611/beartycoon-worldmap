@@ -14,13 +14,14 @@ def groups():
     import volcano2, steampunk2, lobby6, waystone2, lobby10, lobby11, lobby_entry4, steam3
     import wind3, wind_ground, desert3, desert2, desert_camp3, desert_pyr4, hero_statue, island_houses, ruins8, emblem_set
     import elf
+    import way3
     import maya
     import wind_sky
     import wind_village
     import wind_village2
     import wind_nomad
     G = [
-        ('경유 구조물', [(k, t, f) for k, t, f in waymake.DESIGNS] + list(waystone2.DESIGNS)),
+        ('경유 구조물', [(k, t, f) for k, t, f in waymake.DESIGNS] + list(waystone2.DESIGNS) + list(way3.DESIGNS)),   # 15-0(12/07): 무너진 봉화탑
         ('화산', list(volcano2.DESIGNS)),
         ('스팀', list(steam3.DESIGNS) + [d for d in steampunk2.DESIGNS if d[0] == 'sp_p11_base']),
         ('로비', [d for d in lobby10.DESIGNS if d[0].startswith(('lob10_s', 'lob10_h', 'lob10_town'))] + list(lobby11.DESIGNS)

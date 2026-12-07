@@ -1,0 +1,173 @@
+{
+ "1": {
+  "분류": {
+   "안:spruce_stairs": 64,
+   "안:spruce_slab": 48,
+   "안:vine": 5
+  },
+  "밖_예": []
+ },
+ "2": {
+  "분류": {
+   "안:stone_brick_slab": 14
+  },
+  "밖_예": []
+ },
+ "3": {
+  "분류": {
+   "밖:grass_block": 113,
+   "안:spruce_stairs": 64,
+   "안:spruce_slab": 49,
+   "밖:moss_block": 23,
+   "밖:cave_vines": 9,
+   "안:vine": 7
+  },
+  "밖_예": [
+   [
+    977,
+    68,
+    2351,
+    "grass_block",
+    "grass_block"
+   ],
+   [
+    988,
+    68,
+    2351,
+    "grass_block",
+    "grass_block"
+   ],
+   [
+    976,
+    68,
+    2352,
+    "grass_block",
+    "grass_block"
+   ],
+   [
+    987,
+    68,
+    2352,
+    "grass_block",
+    "grass_block"
+   ]
+  ]
+ },
+ "4": {
+  "분류": {
+   "안:andesite": 5,
+   "안:stone": 3
+  },
+  "밖_예": []
+ },
+ "5": {
+  "분류": {
+   "안:spruce_stairs": 66,
+   "안:vine": 9,
+   "안:spruce_planks": 7,
+   "안:mossy_stone_bricks": 4,
+   "안:stone_brick_stairs": 1
+  },
+  "밖_예": []
+ },
+ "6": {
+  "분류": {
+   "안:andesite": 2,
+   "안:stone": 1
+  },
+  "밖_예": []
+ },
+ "7": {
+  "분류": {
+   "안:spruce_planks": 31,
+   "안:stone_bricks": 25,
+   "안:vine": 3,
+   "안:cobblestone": 1,
+   "안:cracked_stone_bricks": 1
+  },
+  "밖_예": []
+ },
+ "8": {
+  "분류": {
+   "안:vine": 11,
+   "안:stone_bricks": 9,
+   "안:cracked_stone_bricks": 8,
+   "안:cobblestone": 4,
+   "안:mossy_stone_bricks": 3,
+   "밖:snow": 1
+  },
+  "밖_예": [
+   [
+    3845,
+    110,
+    995,
+    "snow",
+    "snow"
+   ]
+  ]
+ },
+ "9": {
+  "분류": {
+   "안:andesite": 3,
+   "안:stone": 1
+  },
+  "밖_예": []
+ },
+ "10": {
+  "분류": {
+   "안:spruce_stairs": 59,
+   "안:vine": 8,
+   "안:spruce_planks": 7,
+   "안:mossy_stone_bricks": 1,
+   "안:mossy_stone_brick_slab": 1
+  },
+  "밖_예": []
+ },
+ "11": {
+  "분류": {
+   "안:vine": 5,
+   "안:mossy_stone_bricks": 4,
+   "안:stone_brick_stairs": 2,
+   "안:lever": 1
+  },
+  "밖_예": []
+ },
+ "12": {
+  "분류": {
+   "안:vine": 5,
+   "안:mossy_cobblestone": 3,
+   "안:stone_bricks": 3,
+   "안:cobblestone": 2,
+   "안:mossy_stone_brick_stairs": 2,
+   "안:lever": 1
+  },
+  "밖_예": []
+ },
+ "13": {
+  "분류": {
+   "안:spruce_stairs": 32,
+   "안:spruce_planks": 4
+  },
+  "밖_예": []
+ },
+ "14": {
+  "분류": {
+   "안:spruce_stairs": 76,
+   "안:spruce_slab": 9,
+   "안:spruce_trapdoor": 4
+  },
+  "밖_예": []
+ },
+ "15": {
+  "분류": {},
+  "밖_예": []
+ },
+ "17": {
+  "분류": {
+   "안:brown_wool": 6,
+   "안:white_wool": 6,
+   "안:spruce_fence": 1
+  },
+  "밖_예": []
+ }
+}
