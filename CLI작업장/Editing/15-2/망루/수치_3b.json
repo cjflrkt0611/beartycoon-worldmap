@@ -1,0 +1,56 @@
+{
+ "가운데": [
+  1962,
+  2172
+ ],
+ "무너진쪽_도": -70.0,
+ "꼭대기Y": 175,
+ "땅_탑자리": [
+  128,
+  136
+ ],
+ "놓는블록": 5346,
+ "바뀌는칸": 5347,
+ "이미같음": 4249,
+ "블록": {
+  "stone_bricks": 2043,
+  "dirt": 712,
+  "stone": 695,
+  "mossy_stone_bricks": 407,
+  "grass_block": 367,
+  "cobblestone": 248,
+  "cracked_stone_bricks": 173,
+  "spruce_planks": 119,
+  "stone_brick_stairs": 118,
+  "andesite": 111,
+  "tuff_bricks": 87,
+  "mossy_cobblestone": 66,
+  "dark_oak_log": 64,
+  "spruce_slab": 29,
+  "stone_brick_slab": 27,
+  "mossy_stone_brick_stairs": 23,
+  "dark_oak_planks": 19,
+  "ladder": 9,
+  "mossy_stone_brick_slab": 9,
+  "tuff_brick_stairs": 5,
+  "lantern": 4,
+  "dark_oak_slab": 3,
+  "cobblestone_slab": 3,
+  "mossy_cobblestone_stairs": 2,
+  "cobblestone_stairs": 2,
+  "chiseled_stone_bricks": 1
+ },
+ "벽_남은비율": 0.633,
+ "바깥잔해칸": 211,
+ "밑동비탈칸": 1088,
+ "겉벽낱칸정리": 24,
+ "흩어진돌": 26,
+ "벽덩어리칸": 36,
+ "틈칸": 34,
+ "상자": [
+  1912,
+  2122,
+  2012,
+  2222
+ ]
+}

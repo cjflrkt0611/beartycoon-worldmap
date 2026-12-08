@@ -1,0 +1,9 @@
+동쪽들 yaw 75 pitch -13.3 cy 90.6
+남동들 yaw 129 pitch -15.5 cy 79.6
+북서 yaw -49 pitch -10.5 cy 107.6
+남서 yaw -133 pitch -16.3 cy 81.6
+먼들_320 yaw 98 pitch -10.6 cy 92.6
+가까이_동비탈 yaw 63 pitch -23.4 cy 132.6
+문앞 yaw 180 pitch -23.9 cy 129.6
+속_무너진틈 yaw 72 pitch 9.8 cy 156
+층평면 저장
