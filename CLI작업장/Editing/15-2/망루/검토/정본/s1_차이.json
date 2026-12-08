@@ -1,0 +1,464 @@
+{
+ "백업크기": 4206592,
+ "정본크기": 4206592,
+ "청크수": {
+  "백업": 1024,
+  "정본": 1024
+ },
+ "청크_상태": [
+  {
+   "청크": [
+    121,
+    133
+   ],
+   "Status": "minecraft:full",
+   "isLightOn": 0,
+   "DataVersion_전": 4903,
+   "DataVersion_후": 4903,
+   "높이지도": [
+    "WORLD_SURFACE"
+   ]
+  },
+  {
+   "청크": [
+    122,
+    133
+   ],
+   "Status": "minecraft:full",
+   "isLightOn": 0,
+   "DataVersion_전": 4903,
+   "DataVersion_후": 4903,
+   "높이지도": [
+    "WORLD_SURFACE"
+   ]
+  },
+  {
+   "청크": [
+    123,
+    133
+   ],
+   "Status": "minecraft:full",
+   "isLightOn": 0,
+   "DataVersion_전": 4903,
+   "DataVersion_후": 4903,
+   "높이지도": [
+    "WORLD_SURFACE"
+   ]
+  },
+  {
+   "청크": [
+    124,
+    133
+   ],
+   "Status": "minecraft:full",
+   "isLightOn": 0,
+   "DataVersion_전": 4903,
+   "DataVersion_후": 4903,
+   "높이지도": [
+    "WORLD_SURFACE"
+   ]
+  },
+  {
+   "청크": [
+    121,
+    134
+   ],
+   "Status": "minecraft:full",
+   "isLightOn": 0,
+   "DataVersion_전": 4903,
+   "DataVersion_후": 4903,
+   "높이지도": [
+    "WORLD_SURFACE"
+   ]
+  },
+  {
+   "청크": [
+    122,
+    134
+   ],
+   "Status": "minecraft:full",
+   "isLightOn": 0,
+   "DataVersion_전": 4903,
+   "DataVersion_후": 4903,
+   "높이지도": [
+    "WORLD_SURFACE"
+   ]
+  },
+  {
+   "청크": [
+    123,
+    134
+   ],
+   "Status": "minecraft:full",
+   "isLightOn": 0,
+   "DataVersion_전": 4903,
+   "DataVersion_후": 4903,
+   "높이지도": [
+    "WORLD_SURFACE"
+   ]
+  },
+  {
+   "청크": [
+    124,
+    134
+   ],
+   "Status": "minecraft:full",
+   "isLightOn": 0,
+   "DataVersion_전": 4903,
+   "DataVersion_후": 4903,
+   "높이지도": [
+    "WORLD_SURFACE"
+   ]
+  },
+  {
+   "청크": [
+    121,
+    135
+   ],
+   "Status": "minecraft:full",
+   "isLightOn": 0,
+   "DataVersion_전": 4903,
+   "DataVersion_후": 4903,
+   "높이지도": [
+    "WORLD_SURFACE"
+   ]
+  },
+  {
+   "청크": [
+    122,
+    135
+   ],
+   "Status": "minecraft:full",
+   "isLightOn": 0,
+   "DataVersion_전": 4903,
+   "DataVersion_후": 4903,
+   "높이지도": [
+    "WORLD_SURFACE"
+   ]
+  },
+  {
+   "청크": [
+    123,
+    135
+   ],
+   "Status": "minecraft:full",
+   "isLightOn": 0,
+   "DataVersion_전": 4903,
+   "DataVersion_후": 4903,
+   "높이지도": [
+    "WORLD_SURFACE"
+   ]
+  },
+  {
+   "청크": [
+    124,
+    135
+   ],
+   "Status": "minecraft:full",
+   "isLightOn": 0,
+   "DataVersion_전": 4903,
+   "DataVersion_후": 4903,
+   "높이지도": [
+    "WORLD_SURFACE"
+   ]
+  },
+  {
+   "청크": [
+    122,
+    136
+   ],
+   "Status": "minecraft:full",
+   "isLightOn": 0,
+   "DataVersion_전": 4903,
+   "DataVersion_후": 4903,
+   "높이지도": [
+    "WORLD_SURFACE"
+   ]
+  },
+  {
+   "청크": [
+    123,
+    136
+   ],
+   "Status": "minecraft:full",
+   "isLightOn": 0,
+   "DataVersion_전": 4903,
+   "DataVersion_후": 4903,
+   "높이지도": [
+    "WORLD_SURFACE"
+   ]
+  }
+ ],
+ "바뀐청크": {
+  "수": 14,
+  "목록": [
+   [
+    121,
+    133
+   ],
+   [
+    122,
+    133
+   ],
+   [
+    123,
+    133
+   ],
+   [
+    124,
+    133
+   ],
+   [
+    121,
+    134
+   ],
+   [
+    122,
+    134
+   ],
+   [
+    123,
+    134
+   ],
+   [
+    124,
+    134
+   ],
+   [
+    121,
+    135
+   ],
+   [
+    122,
+    135
+   ],
+   [
+    123,
+    135
+   ],
+   [
+    124,
+    135
+   ],
+   [
+    122,
+    136
+   ],
+   [
+    123,
+    136
+   ]
+  ]
+ },
+ "해독오류": [],
+ "블록외_NBT_바뀐키(청크수)": {
+  "Heightmaps": 14
+ },
+ "블록엔티티": [
+  {
+   "청크": [
+    121,
+    133
+   ],
+   "엔티티_전": 0,
+   "엔티티_후": 0,
+   "없어짐": [],
+   "생김": []
+  },
+  {
+   "청크": [
+    122,
+    133
+   ],
+   "엔티티_전": 0,
+   "엔티티_후": 0,
+   "없어짐": [],
+   "생김": []
+  },
+  {
+   "청크": [
+    123,
+    133
+   ],
+   "엔티티_전": 0,
+   "엔티티_후": 0,
+   "없어짐": [],
+   "생김": []
+  },
+  {
+   "청크": [
+    124,
+    133
+   ],
+   "엔티티_전": 0,
+   "엔티티_후": 0,
+   "없어짐": [],
+   "생김": []
+  },
+  {
+   "청크": [
+    121,
+    134
+   ],
+   "엔티티_전": 0,
+   "엔티티_후": 0,
+   "없어짐": [],
+   "생김": []
+  },
+  {
+   "청크": [
+    122,
+    134
+   ],
+   "엔티티_전": 0,
+   "엔티티_후": 0,
+   "없어짐": [],
+   "생김": []
+  },
+  {
+   "청크": [
+    123,
+    134
+   ],
+   "엔티티_전": 0,
+   "엔티티_후": 0,
+   "없어짐": [],
+   "생김": []
+  },
+  {
+   "청크": [
+    124,
+    134
+   ],
+   "엔티티_전": 0,
+   "엔티티_후": 0,
+   "없어짐": [],
+   "생김": []
+  },
+  {
+   "청크": [
+    121,
+    135
+   ],
+   "엔티티_전": 0,
+   "엔티티_후": 0,
+   "없어짐": [],
+   "생김": []
+  },
+  {
+   "청크": [
+    122,
+    135
+   ],
+   "엔티티_전": 0,
+   "엔티티_후": 0,
+   "없어짐": [],
+   "생김": []
+  },
+  {
+   "청크": [
+    123,
+    135
+   ],
+   "엔티티_전": 0,
+   "엔티티_후": 0,
+   "없어짐": [],
+   "생김": []
+  },
+  {
+   "청크": [
+    124,
+    135
+   ],
+   "엔티티_전": 0,
+   "엔티티_후": 0,
+   "없어짐": [],
+   "생김": []
+  },
+  {
+   "청크": [
+    122,
+    136
+   ],
+   "엔티티_전": 0,
+   "엔티티_후": 0,
+   "없어짐": [],
+   "생김": []
+  },
+  {
+   "청크": [
+    123,
+    136
+   ],
+   "엔티티_전": 0,
+   "엔티티_후": 0,
+   "없어짐": [],
+   "생김": []
+  }
+ ],
+ "틱목록변화": [],
+ "칸": {
+  "바뀐칸": 5347,
+  "목록칸": 5347,
+  "목록밖변경": 0,
+  "목록밖예": [],
+  "후불일치": 0,
+  "후불일치예": [],
+  "전불일치": 0,
+  "전불일치예": [],
+  "목록인데안바뀜": 0,
+  "안바뀜예": []
+ },
+ "전_종류(백업)": {
+  "air": 4500,
+  "grass_block": 745,
+  "short_grass": 102
+ },
+ "전_물잠김": 0,
+ "후_종류(정본)": {
+  "stone_bricks": 2043,
+  "dirt": 712,
+  "stone": 695,
+  "mossy_stone_bricks": 407,
+  "grass_block": 367,
+  "cobblestone": 248,
+  "cracked_stone_bricks": 173,
+  "spruce_planks": 119,
+  "stone_brick_stairs": 118,
+  "andesite": 111,
+  "tuff_bricks": 87,
+  "mossy_cobblestone": 66,
+  "dark_oak_log": 64,
+  "spruce_slab": 29,
+  "stone_brick_slab": 27,
+  "mossy_stone_brick_stairs": 23,
+  "dark_oak_planks": 19,
+  "mossy_stone_brick_slab": 9,
+  "ladder": 9,
+  "tuff_brick_stairs": 5,
+  "lantern": 4,
+  "cobblestone_slab": 3,
+  "dark_oak_slab": 3,
+  "mossy_cobblestone_stairs": 2,
+  "cobblestone_stairs": 2,
+  "air": 1,
+  "chiseled_stone_bricks": 1
+ },
+ "후_엔티티필요블록": [],
+ "전_엔티티있던블록": [],
+ "바뀐칸_범위": {
+  "x": [
+   1939,
+   1999
+  ],
+  "y": [
+   119,
+   175
+  ],
+  "z": [
+   2131,
+   2181
+  ]
+ },
+ "후_최고Y_공기아님": 175
+}

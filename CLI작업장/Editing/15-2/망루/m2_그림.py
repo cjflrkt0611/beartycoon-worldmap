@@ -9,7 +9,9 @@ import h_read as H, b70_render as R
 OUT = Path(__file__).parent; PV = WS/'Preview/15-2'
 F = lambda s: ImageFont.truetype('C:/Windows/Fonts/malgun.ttf', s)
 VER = sys.argv[1] if len(sys.argv) > 1 else '1'
-D = np.load(OUT/f'설계_{VER}.npz') if (OUT/f'설계_{VER}.npz').exists() else np.load(OUT/'설계.npz'); POS, ST = D['pos'], D['st']
+REAL = VER == '정본'          # 정본 모드: 왼쪽 = 쓰기 전 백업(망루_전), 오른쪽 = 지금 정본 그대로(설계 얹지 않음)
+BK = WS/'백업/15-2/망루_전/region'
+D = np.load(OUT/'설계_4.npz') if REAL else (np.load(OUT/f'설계_{VER}.npz') if (OUT/f'설계_{VER}.npz').exists() else np.load(OUT/'설계.npz')); POS, ST = D['pos'], D['st']
 CX, CZ = 1962, 2172
 # 이름: (카메라 x, y(None=땅+1.6), z, 목표 x, y, z, 설명, 거리, 화각)
 VIEWS = {
@@ -35,12 +37,19 @@ for nm in names:
     far = (cx+ux*md, cz+uz*md)
     x0, x1 = int(min(cx, tx, far[0]))-70, int(max(cx, tx, far[0]))+70; z0, z1 = int(min(cz, tz, far[1]))-70, int(max(cz, tz, far[1]))+70
     y0, y1 = 60, 200
-    A0 = H.read_crop(x0, z0, x1, z1, y0, y1).astype(np.int32)
-    KEYS = list(H.keys()); idx = {k: i for i, k in enumerate(KEYS)}      # 세계를 읽은 뒤 표를 만든다(번호 섞임 방지)
-    SID = np.array([kid(s) for s in ST], np.int32)
-    A1 = A0.copy()
-    m = (POS[:, 0] >= x0) & (POS[:, 0] <= x1) & (POS[:, 2] >= z0) & (POS[:, 2] <= z1)
-    A1[POS[m, 1]-y0, POS[m, 2]-z0, POS[m, 0]-x0] = SID[m]
+    if REAL:
+        Anow = H.read_crop(x0, z0, x1, z1, y0, y1).astype(np.int32); A0 = Anow.copy(); A1 = Anow
+        ix0, iz0, ix1, iz1 = max(x0, 1536), max(z0, 2048), min(x1, 2047), min(z1, 2559)   # 백업은 r.3.4만 있으므로 그 겹침만 백업에서
+        if ix0 <= ix1 and iz0 <= iz1:
+            A0[:, iz0-z0:iz1-z0+1, ix0-x0:ix1-x0+1] = H.read_crop(ix0, iz0, ix1, iz1, y0, y1, base=BK)
+        KEYS = list(H.keys()); idx = {k: i for i, k in enumerate(KEYS)}
+    else:
+        A0 = H.read_crop(x0, z0, x1, z1, y0, y1).astype(np.int32)
+        KEYS = list(H.keys()); idx = {k: i for i, k in enumerate(KEYS)}      # 세계를 읽은 뒤 표를 만든다(번호 섞임 방지)
+        SID = np.array([kid(s) for s in ST], np.int32)
+        A1 = A0.copy()
+        m = (POS[:, 0] >= x0) & (POS[:, 0] <= x1) & (POS[:, 2] >= z0) & (POS[:, 2] <= z1)
+        A1[POS[m, 1]-y0, POS[m, 2]-z0, POS[m, 0]-x0] = SID[m]
     air = np.array([k.split('[')[0].endswith('air') for k in KEYS])
     if cy is None:
         col = A0[:, cz-z0, cx-x0]; solid = ~air[col] & ~plant_mask(KEYS)[col]
@@ -52,7 +61,9 @@ for nm in names:
         im, _ = R.raycast(B, KEYS, (cx+0.5, cy, cz+0.5), yaw, pitch, W=760, H=460, fov=fov, maxd=md, step=0.3, origin=(x0, y0, z0))
         dr = ImageDraw.Draw(im); dr.rectangle((0, 0, 70, 30), fill=(0, 0, 0)); dr.text((8, 2), tag, fill=(255, 255, 255), font=F(20)); ims.append(im)
     cv = Image.new('RGB', (760*2+8, 460+34), (255, 255, 255)); cv.paste(ims[0], (0, 34)); cv.paste(ims[1], (768, 34))
-    ImageDraw.Draw(cv).text((6, 6), f'망루 시안 {VER}판 · {desc}  카메라 /tp {cx} {cy:.0f} {cz} → 망루  왼쪽 지금(정본) / 오른쪽 시안(세계 쓰기 0)', fill=(0, 0, 0), font=F(16))
+    cap = (f'망루 4판 정본에 씀 · {desc}  카메라 /tp {cx} {cy:.0f} {cz} → 망루  왼쪽 쓰기 전(백업) / 오른쪽 지금 정본(다시 읽음)' if REAL else
+           f'망루 시안 {VER}판 · {desc}  카메라 /tp {cx} {cy:.0f} {cz} → 망루  왼쪽 지금(정본) / 오른쪽 시안(세계 쓰기 0)')
+    ImageDraw.Draw(cv).text((6, 6), cap, fill=(0, 0, 0), font=F(16))
     cv.save(PV/f'망루_{VER}_{nm}.png'); print(nm, 'yaw', round(yaw), 'pitch', round(pitch, 1), 'cy', round(cy, 1), flush=True)
 
 # ---------- 층 평면도(위에서 본 단면) ----------

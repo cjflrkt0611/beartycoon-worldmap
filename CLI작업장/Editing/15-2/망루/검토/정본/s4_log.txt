@@ -1,0 +1,6 @@
+북_황혼숲 yaw 9 pitch -18.5 cy 93.6 카메라칸 ['minecraft:air', 'minecraft:air']
+북_가까이 yaw 6 pitch -32.1 cy 104.6 카메라칸 ['minecraft:air', 'minecraft:air']
+남서 yaw -134 pitch -19.9 cy 83.6 카메라칸 ['minecraft:air', 'minecraft:air']
+서_가까이 yaw -110 pitch -27.3 cy 122.6 카메라칸 ['minecraft:air', 'minecraft:air']
+서_가까이 yaw -132 pitch -25.2 cy 122.6 카메라칸 ['minecraft:air', 'minecraft:air']
+남_문앞 yaw 173 pitch -21.3 cy 128.6 카메라칸 ['minecraft:air', 'minecraft:air']

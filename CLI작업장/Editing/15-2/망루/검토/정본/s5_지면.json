@@ -1,0 +1,67 @@
+{
+ "바뀐칸": 5347,
+ "바뀐칸_6이웃_길물나무(바뀌지 않은 칸 포함)": {},
+ "맨흙_노출(바뀐칸)": {
+  "칸": 0,
+  "예": []
+ },
+ "위막힌_잔디(바뀐칸)": {
+  "칸": 97,
+  "예": [
+   [
+    1966,
+    127,
+    2153
+   ],
+   [
+    1965,
+    127,
+    2154
+   ],
+   [
+    1966,
+    127,
+    2154
+   ],
+   [
+    1964,
+    128,
+    2155
+   ],
+   [
+    1965,
+    128,
+    2155
+   ],
+   [
+    1966,
+    128,
+    2155
+   ]
+  ]
+ },
+ "바뀐칸_겉면재질": {
+  "grass_block": 270,
+  "stone_bricks": 228,
+  "spruce_planks": 112,
+  "stone_brick_stairs": 83,
+  "mossy_stone_bricks": 60,
+  "dark_oak_log": 60,
+  "cracked_stone_bricks": 41,
+  "mossy_cobblestone": 36,
+  "cobblestone": 33,
+  "spruce_slab": 29,
+  "stone_brick_slab": 27,
+  "mossy_stone_brick_stairs": 23,
+  "dark_oak_planks": 17,
+  "mossy_stone_brick_slab": 9,
+  "andesite": 6,
+  "lantern": 4,
+  "cobblestone_slab": 3,
+  "dark_oak_slab": 3,
+  "mossy_cobblestone_stairs": 2,
+  "cobblestone_stairs": 2,
+  "tuff_bricks": 2,
+  "ladder": 1
+ }
+}
