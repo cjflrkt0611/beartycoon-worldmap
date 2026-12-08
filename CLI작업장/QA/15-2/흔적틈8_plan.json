@@ -1,0 +1,214 @@
+{
+ "항목": "흔적틈8",
+ "모드": "plan",
+ "칸": 24547,
+ "리전": [
+  "r.3.3.mca",
+  "r.3.4.mca",
+  "r.3.5.mca",
+  "r.4.3.mca",
+  "r.4.4.mca",
+  "r.4.5.mca",
+  "r.5.3.mca",
+  "r.5.4.mca",
+  "r.5.5.mca",
+  "r.6.4.mca",
+  "r.6.5.mca",
+  "r.7.4.mca"
+ ],
+ "다름": [
+  {
+   "x": 2001,
+   "y": 75,
+   "z": 2547,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:stone_bricks",
+   "왜": "흔적 7 무너진벽",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2001,
+   "y": 75,
+   "z": 2546,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:stone_bricks",
+   "왜": "흔적 7 무너진벽",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2002,
+   "y": 75,
+   "z": 2548,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:cracked_stone_bricks",
+   "왜": "흔적 7 무너진벽",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2000,
+   "y": 73,
+   "z": 2437,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:coarse_dirt",
+   "왜": "흔적 8 창무덤",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 1892,
+   "y": 81,
+   "z": 2434,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:air",
+   "왜": "틈1 빈 굴",
+   "지금": "minecraft:bush"
+  },
+  {
+   "x": 1749,
+   "y": 65,
+   "z": 2744,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:stone_bricks",
+   "왜": "흔적 1 무너진벽",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 1749,
+   "y": 65,
+   "z": 2745,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:mossy_stone_bricks",
+   "왜": "흔적 1 무너진벽",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 1810,
+   "y": 70,
+   "z": 2650,
+   "전": "minecraft:pale_moss_carpet[bottom=true,east=none,north=none,south=none,west=none]",
+   "후": "minecraft:andesite",
+   "왜": "흔적 3 모닥불자리",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 1813,
+   "y": 70,
+   "z": 2648,
+   "전": "minecraft:pale_moss_carpet[bottom=true,east=none,north=none,south=none,west=none]",
+   "후": "minecraft:mossy_cobblestone",
+   "왜": "흔적 3 모닥불자리",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2461,
+   "y": 78,
+   "z": 2014,
+   "전": "minecraft:tall_dry_grass",
+   "후": "minecraft:bone_block[axis=y]",
+   "왜": "흔적 19 뼈조각",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2228,
+   "y": 72,
+   "z": 2650,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:stripped_dark_oak_log[axis=z]",
+   "왜": "흔적 11 모닥불자리",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2224,
+   "y": 72,
+   "z": 2651,
+   "전": "minecraft:short_grass",
+   "후": "minecraft:cobblestone",
+   "왜": "흔적 11 모닥불자리",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2229,
+   "y": 72,
+   "z": 2649,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:mossy_cobblestone",
+   "왜": "흔적 11 모닥불자리",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2859,
+   "y": 83,
+   "z": 1998,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:bone_block[axis=y]",
+   "왜": "흔적 17 뼈조각",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2862,
+   "y": 82,
+   "z": 1999,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:bone_block[axis=z]",
+   "왜": "흔적 17 뼈조각",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2618,
+   "y": 70,
+   "z": 2085,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:mossy_cobblestone",
+   "왜": "흔적 14 돌무지",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2962,
+   "y": 81,
+   "z": 2135,
+   "전": "minecraft:tall_dry_grass",
+   "후": "minecraft:bone_block[axis=x]",
+   "왜": "흔적 16 뼈조각",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2833,
+   "y": 75,
+   "z": 2121,
+   "전": "minecraft:tall_dry_grass",
+   "후": "minecraft:stripped_dark_oak_log[axis=x]",
+   "왜": "흔적 18 모닥불자리",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2832,
+   "y": 75,
+   "z": 2119,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:cobblestone",
+   "왜": "흔적 18 모닥불자리",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2836,
+   "y": 75,
+   "z": 2121,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:andesite",
+   "왜": "흔적 18 모닥불자리",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2835,
+   "y": 75,
+   "z": 2119,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:air",
+   "왜": "흔적 18 위 식물 정리",
+   "지금": "minecraft:fern"
+  }
+ ],
+ "씀": 24357,
+ "같음이미": 169,
+ "청크": 90,
+ "다름_수": 21
+}

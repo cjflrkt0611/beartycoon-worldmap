@@ -1,0 +1,222 @@
+{
+ "항목": "흔적틈",
+ "모드": "plan",
+ "칸": 9629,
+ "리전": [
+  "r.3.3.mca",
+  "r.3.4.mca",
+  "r.3.5.mca",
+  "r.4.3.mca",
+  "r.4.4.mca",
+  "r.4.5.mca",
+  "r.5.3.mca",
+  "r.5.4.mca",
+  "r.6.4.mca",
+  "r.7.4.mca",
+  "r.7.5.mca"
+ ],
+ "다름": [
+  {
+   "x": 1906,
+   "y": 70,
+   "z": 2619,
+   "전": "minecraft:short_grass",
+   "후": "minecraft:dark_oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]",
+   "왜": "흔적 5 창무덤",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2296,
+   "y": 71,
+   "z": 2540,
+   "전": "minecraft:pale_moss_carpet[bottom=true,east=none,north=none,south=none,west=none]",
+   "후": "minecraft:mossy_stone_bricks",
+   "왜": "흔적 10 무너진벽",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2296,
+   "y": 71,
+   "z": 2539,
+   "전": "minecraft:pale_moss_carpet[bottom=true,east=none,north=none,south=none,west=none]",
+   "후": "minecraft:cracked_stone_bricks",
+   "왜": "흔적 10 무너진벽",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2295,
+   "y": 71,
+   "z": 2539,
+   "전": "minecraft:pale_moss_carpet[bottom=true,east=none,north=none,south=none,west=none]",
+   "후": "minecraft:mossy_cobblestone",
+   "왜": "흔적 10 무너진벽",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2065,
+   "y": 77,
+   "z": 2586,
+   "전": "minecraft:coarse_dirt",
+   "후": "minecraft:coarse_dirt",
+   "왜": "흔적 8 모닥불자리",
+   "지금": "minecraft:grass_block[snowy=false]"
+  },
+  {
+   "x": 2064,
+   "y": 77,
+   "z": 2586,
+   "전": "minecraft:coarse_dirt",
+   "후": "minecraft:coarse_dirt",
+   "왜": "흔적 8 모닥불자리",
+   "지금": "minecraft:grass_block[snowy=false]"
+  },
+  {
+   "x": 2209,
+   "y": 72,
+   "z": 2659,
+   "전": "minecraft:short_grass",
+   "후": "minecraft:stone_bricks",
+   "왜": "흔적 9 무너진벽",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2843,
+   "y": 82,
+   "z": 1996,
+   "전": "minecraft:tall_dry_grass",
+   "후": "minecraft:mossy_cobblestone",
+   "왜": "흔적 20 모닥불자리",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2829,
+   "y": 75,
+   "z": 2107,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:stone",
+   "왜": "흔적 16 돌무지",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2831,
+   "y": 75,
+   "z": 2108,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:mossy_cobblestone",
+   "왜": "흔적 16 돌무지",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2829,
+   "y": 75,
+   "z": 2108,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:cobblestone",
+   "왜": "흔적 16 돌무지",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2830,
+   "y": 75,
+   "z": 2105,
+   "전": "minecraft:tall_dry_grass",
+   "후": "minecraft:mossy_cobblestone",
+   "왜": "흔적 16 돌무지",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2833,
+   "y": 75,
+   "z": 2105,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:mossy_cobblestone",
+   "왜": "흔적 16 돌무지",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 3049,
+   "y": 88,
+   "z": 2138,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:chiseled_stone_bricks",
+   "왜": "흔적 17 쓰러진기둥",
+   "지금": "minecraft:fern"
+  },
+  {
+   "x": 3049,
+   "y": 88,
+   "z": 2137,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]",
+   "왜": "흔적 17 쓰러진기둥",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 3049,
+   "y": 88,
+   "z": 2139,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]",
+   "왜": "흔적 17 쓰러진기둥",
+   "지금": "minecraft:fern"
+  },
+  {
+   "x": 3050,
+   "y": 88,
+   "z": 2138,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]",
+   "왜": "흔적 17 쓰러진기둥",
+   "지금": "minecraft:fern"
+  },
+  {
+   "x": 3048,
+   "y": 88,
+   "z": 2138,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]",
+   "왜": "흔적 17 쓰러진기둥",
+   "지금": "minecraft:fern"
+  },
+  {
+   "x": 3049,
+   "y": 88,
+   "z": 2136,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:mossy_stone_bricks",
+   "왜": "흔적 17 쓰러진기둥",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 3049,
+   "y": 88,
+   "z": 2135,
+   "전": "minecraft:tall_dry_grass",
+   "후": "minecraft:mossy_stone_bricks",
+   "왜": "흔적 17 쓰러진기둥",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 3049,
+   "y": 88,
+   "z": 2134,
+   "전": "minecraft:tall_dry_grass",
+   "후": "minecraft:mossy_stone_bricks",
+   "왜": "흔적 17 쓰러진기둥",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 2613,
+   "y": 70,
+   "z": 2091,
+   "전": "minecraft:short_dry_grass",
+   "후": "minecraft:bone_block[axis=z]",
+   "왜": "흔적 19 뼈조각",
+   "지금": "minecraft:air"
+  }
+ ],
+ "씀": 9607,
+ "같음이미": 0,
+ "청크": 86,
+ "다름_수": 22
+}

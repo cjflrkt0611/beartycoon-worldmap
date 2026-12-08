@@ -1,0 +1,7 @@
+가_뼈 yaw -135 pitch 1.4 cy 98.6
+가_가까이 yaw -135 pitch -3.2 cy 74.6
+나_성문 yaw 57 pitch 2.2 cy 90.6
+나_가까이 yaw -135 pitch 0.8 cy 79.6
+다_가까이 yaw -135 pitch 0.8 cy 110.6
+다_꽃들 yaw 112 pitch 9.3 cy 112.6
+언덕에서_남서 yaw 12 pitch 8.1 cy 127.6

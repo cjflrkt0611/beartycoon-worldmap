@@ -1,0 +1,104 @@
+{
+ "통계": {
+  "열": 473056,
+  "칠범위안_다른칸남은_4x4": 1035,
+  "풀높이_안바뀐열": 316,
+  "윗면(잎)높이_안바뀐열": 157
+ },
+ "남은바이옴": [
+  [
+   "beartycoon:olive",
+   166
+  ],
+  [
+   "beartycoon:amber",
+   150
+  ]
+ ],
+ "예": [
+  [
+   2780,
+   1871,
+   78,
+   "maple",
+   "beartycoon:amber"
+  ],
+  [
+   2781,
+   1871,
+   78,
+   "maple",
+   "beartycoon:amber"
+  ],
+  [
+   2782,
+   1871,
+   78,
+   "maple",
+   "beartycoon:amber"
+  ],
+  [
+   2783,
+   1871,
+   78,
+   "maple",
+   "beartycoon:amber"
+  ],
+  [
+   2796,
+   1868,
+   78,
+   "maple",
+   "beartycoon:amber"
+  ],
+  [
+   2797,
+   1868,
+   78,
+   "maple",
+   "beartycoon:amber"
+  ],
+  [
+   2796,
+   1869,
+   78,
+   "maple",
+   "beartycoon:amber"
+  ],
+  [
+   2797,
+   1869,
+   78,
+   "maple",
+   "beartycoon:amber"
+  ],
+  [
+   2798,
+   1869,
+   78,
+   "maple",
+   "beartycoon:amber"
+  ],
+  [
+   2799,
+   1869,
+   78,
+   "maple",
+   "beartycoon:amber"
+  ],
+  [
+   2796,
+   1870,
+   78,
+   "maple",
+   "beartycoon:amber"
+  ],
+  [
+   2797,
+   1870,
+   78,
+   "maple",
+   "beartycoon:amber"
+  ]
+ ]
+}

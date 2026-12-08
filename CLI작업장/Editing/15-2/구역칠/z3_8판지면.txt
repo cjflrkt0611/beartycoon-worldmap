@@ -1,0 +1,115 @@
+zone_dec = np.full((H, W), '', object); RAMP = {}
+for z in TO:
+    inside_d = nd.distance_transform_edt(zone_px == z)
+    near = nd.distance_transform_edt(zone_px != z) < 2.5 + 3.5 * (nz(9, 51, 2) + 1.5).clip(0, 3)   # 칸 계단 바깥을 들쭉날쭉하게
+    zone_dec[near & (zone_dec == '')] = z
+    RAMP[z] = np.clip((inside_d + 4) / 28 + 0.15 * nz(18, 52, 2), 0, 1)        # 8판: 경계에서 점점(구역 바이옴 경계 기준, 흔든 경계를 따름)
+# ---------- 바꿀 수 있는 칸: 잔디 지면, 물·나무·인공 없음, 길에서 3칸 밖, 위가 공기·한 칸 풀
+upn = NM[up]; gn = NM[gid]; tpn = NM[D['top']]
+SINGLE = {'air', 'short_grass', 'fern', 'bush', 'leaf_litter', 'short_dry_grass'}
+road_d = nd.distance_transform_edt(~road)
+ok = (gn == 'grass_block') & ~wet & ~tree3 & ~art & (road_d > 3) & np.isin(upn, list(SINGLE))
+bone = (gn == 'bone_block') | (tpn == 'bone_block')
+bone_d = nd.distance_transform_edt(~bone)                                       # 검토 A③: 길 말고 뼈 거리
+EXIST = np.isin(gn, ['coarse_dirt', 'gravel', 'dirt', 'rooted_dirt'])
+ex_d = nd.distance_transform_edt(~EXIST)
+LM = {'성문': (2401, 2557), '영묘': (2134, 2722), '거상': (1421, 2633), '그루터기': (1848, 2348)}
+lm_d = np.min([np.hypot(XX - a, ZZ - b) for a, b in LM.values()], axis=0)
+lmw = np.clip(1 - lm_d / 150, 0, 1)                                            # 나: 랜드마크 150칸 안에 모음
+NG = np.full((H, W), '', object); NU = np.full((H, W), '', object); PRI = np.full((H, W), -9.0, np.float32)
+st = collections.Counter(); st['곧은 바이옴 경계 끊은 칸'] = BRK
+gy, gx = np.gradient(nd.uniform_filter(g.astype(np.float32), 3)); slope = np.hypot(gx, gy)
+for z in ('가', '나', '다'):
+    m = zone_dec == z
+    ramp = RAMP[z]
+    cand = m & ok
+    candd = cand & (ex_d > 4)                                                    # 검토 A①: 기존 흙·자갈 판 4칸 안에는 새 흙 없음
+    if z == '가':
+        # 거친 흙: 뼈 60칸 안에 모으고 바깥은 드물게, 비탈 조금 더
+        nc = nz(9, 21, 2) + 0.6 * nz(30, 22, 2)
+        bone_near = np.clip(1 - bone_d / 60, 0, 1)
+        thr = 1.55 - 0.75 * bone_near - 0.3 * np.clip(slope / 0.8, 0, 1) + (1 - ramp) * 1.5
+        cd = candd & (nc > thr)
+        NG[cd] = 'coarse_dirt'; PRI[cd] = (nc - thr)[cd]
+        # 풀 → 마른 풀(점점), 빈 잔디에 마른 풀 무리(8판: 한 단계 올림)
+        dry = nz(7, 23, 2)
+        conv = cand & np.isin(upn, ['short_grass', 'fern', 'bush']) & (rng.random((H, W)) < 0.85 * ramp)
+        NU[conv] = np.where(rng.random((H, W)) < 0.82, 'short_dry_grass', 'tall_dry_grass')[conv]
+        add = cand & (upn == 'air') & (dry > 0.55) & (rng.random((H, W)) < 0.6 * ramp)
+        NU[add] = np.where(rng.random((H, W)) < 0.85, 'short_dry_grass', 'tall_dry_grass')[add]
+        db = cd & (upn == 'air') & (rng.random((H, W)) < 0.04)
+        NU[db] = 'dead_bush'
+    elif z == '나':
+        # 밟힌 땅: 랜드마크 둘레에 거친 흙 조각·이끼 깔개, 자갈은 거친 흙 속 8칸↑ 굽은 무리로만
+        nc = nz(6, 31, 2) + 0.5 * nz(25, 32, 2)
+        thr = 1.7 - 0.55 * lmw + (1 - ramp) * 1.5
+        cd = candd & (nc > thr)
+        NG[cd] = 'coarse_dirt'; PRI[cd] = (nc - thr)[cd]
+        gv = cd & (nz(5, 33, 2) > 1.35)
+        lg, _ = nd.label(gv, structure=np.ones((3, 3))); gs = np.bincount(lg.ravel()); gv &= gs[lg] >= 8    # 검토 C: 1–7칸 자갈 점 없음
+        NG[gv] = 'gravel'
+        NU[gv & (upn != 'air')] = 'air'
+        pm = nz(8, 34, 2)
+        moss = cand & ~cd & (upn == 'air') & (pm > 1.45 - 0.5 * lmw) & (rng.random((H, W)) < 0.8 * ramp)
+        NU[moss] = 'pale_moss_carpet'
+        dryc = cand & ~gv & np.isin(upn, ['short_grass', 'bush']) & (rng.random((H, W)) < 0.35 * ramp)
+        NU[dryc] = 'short_dry_grass'
+        dra = cand & ~cd & ~moss & (upn == 'air') & (nz(7, 35, 2) > 0.7) & (rng.random((H, W)) < 0.5 * ramp)   # 8판: 덮개 한 단계
+        NU[dra] = np.where(rng.random((H, W)) < 0.6, 'short_dry_grass', 'short_grass')[dra]
+        db = cd & ~gv & (upn == 'air') & (rng.random((H, W)) < 0.03)
+        NU[db] = 'dead_bush'
+    else:
+        # 꽃 무리(8판: 꽃 두 배쯤, 덮개 한 단계)
+        fl = nz(10, 41, 2) + 0.4 * nz(40, 42, 2)
+        put = cand & (upn == 'air') & (fl > 0.55) & (rng.random((H, W)) < (0.28 + 0.35 * np.clip(fl - 0.55, 0, 1)) * ramp)
+        kind = nz(14, 43, 2) * 0.75 + rng.standard_normal((H, W)) * 0.45      # 종류 무리는 작게, 일부는 섞음
+        sel = np.select([kind < -0.9, kind < -0.2, kind < 0.4, kind < 1.0], ['orange_tulip', 'wildflowers', 'dandelion', 'poppy'], 'red_tulip')
+        acc = put & (rng.random((H, W)) < 0.06)
+        sel = np.where(acc, 'cornflower', sel)
+        NU[put] = sel[put]
+    st[f'{z} 칸(바이옴 구역 안)'] = int(m.sum()); st[f'{z} 바꿀 수 있는 잔디 칸'] = int(cand.sum())
+def revert(mk):
+    NG[mk] = ''; NU[mk & np.isin(NU, ['dead_bush', 'air'])] = ''; PRI[mk] = -9.0
+# 검토 A②·B: 기존 흙과 합친 덩어리가 400칸↑이면 그 덩어리의 새 칸을 점수 낮은 것(무리 가장자리)부터 걷음 — 무작위 되돌림(고리) 없음
+for it in range(30):
+    comb = (NG != '') | EXIST
+    lab, n = nd.label(comb, structure=np.ones((3, 3))); sz = np.bincount(lab.ravel()); sz[0] = 0
+    bigl = np.nonzero(sz >= 400)[0]
+    newin = (NG != '') & np.isin(lab, bigl)
+    if not newin.any(): break
+    st['400칸↑ 덩어리 걷기 회'] += 1
+    for i in bigl:
+        mk = newin & (lab == i)
+        if not mk.any(): continue
+        q = np.quantile(PRI[mk], 0.2); revert(mk & (PRI <= q))
+# 검토 D: 평지 64×64 창(32 걸음) 주재질 85% 유지(전에 85% 밑이면 전보다 1%p 넘게 안 떨어짐)
+land = ~wet
+G1 = lambda: np.where(NG != '', NG, gn)
+for it in range(3):
+    fixed = 0; gg = G1()
+    for a in range(0, H - 63, 32):
+        for b in range(0, W - 63, 32):
+            mm = land[a:a + 64, b:b + 64]; nmm = int(mm.sum())
+            if nmm < 2048 or slope[a:a + 64, b:b + 64][mm].mean() >= 0.3: continue
+            sub_new = (NG[a:a + 64, b:b + 64] != '') & mm
+            if not sub_new.any(): continue
+            c0 = collections.Counter(gn[a:a + 64, b:b + 64][mm].tolist()); dom, n0 = c0.most_common(1)[0]
+            if dom != 'grass_block': continue
+            n1 = int((gg[a:a + 64, b:b + 64][mm] == dom).sum())
+            target = 0.85 if n0 / nmm >= 0.85 else n0 / nmm - 0.01
+            need = int(np.ceil(target * nmm)) - n1
+            if need <= 0: continue
+            pr = np.where(sub_new, PRI[a:a + 64, b:b + 64], np.inf).ravel(); order = np.argsort(pr)[:need]
+            zz_, xx_ = np.unravel_index(order, (64, 64)); mk = np.zeros((H, W), bool); mk[zz_ + a, xx_ + b] = True; mk &= NG != ''
+            revert(mk); fixed += int(mk.sum()); gg = G1()
+    st[f'64창 85% 지키려 걷은 칸 {it}'] = fixed
+    if not fixed: break
+# 반점 금지(QUALITY_BAR 11행): 기존 흙과 합쳐 8칸 미만인 새 흙 조각은 잔디로 되돌림
+for _ in range(2):
+    comb = (NG != '') | EXIST; lab, n = nd.label(comb, structure=np.ones((3, 3))); sz = np.bincount(lab.ravel())
+    small = (NG != '') & (sz[lab] < 8)
+    st['흙 반점(8칸 미만) 되돌린 칸'] += int(small.sum())
+    revert(small)
+# 자갈이 걷기로 쪼개졌으면 8칸 미만 자갈은 거친 흙으로
+lg, _ = nd.label(NG == 'gravel', structure=np.ones((3, 3))); gs = np.bincount(lg.ravel()); gs[0] = 99
+NG[(NG == 'gravel') & (gs[lg] < 8)] = 'coarse_dirt'
