@@ -1,0 +1,97 @@
+{
+ "항목": "나무검토_황혼_5",
+ "모드": "write",
+ "칸": 505,
+ "리전": [
+  "r.4.1.mca",
+  "r.4.2.mca",
+  "r.4.3.mca",
+  "r.5.1.mca",
+  "r.5.2.mca",
+  "r.5.3.mca",
+  "r.6.1.mca",
+  "r.6.2.mca",
+  "r.6.3.mca"
+ ],
+ "다름": [
+  {
+   "x": 2635,
+   "y": 85,
+   "z": 1879,
+   "전": "minecraft:air",
+   "후": "minecraft:oak_wood[axis=y]",
+   "왜": "줄기 밑 빈칸 채우기",
+   "지금": "minecraft:stone"
+  },
+  {
+   "x": 2636,
+   "y": 85,
+   "z": 1879,
+   "전": "minecraft:air",
+   "후": "minecraft:oak_wood[axis=y]",
+   "왜": "줄기 밑 빈칸 채우기",
+   "지금": "minecraft:stone"
+  },
+  {
+   "x": 2637,
+   "y": 85,
+   "z": 1880,
+   "전": "minecraft:air",
+   "후": "minecraft:oak_wood[axis=y]",
+   "왜": "줄기 밑 빈칸 채우기",
+   "지금": "minecraft:stone"
+  },
+  {
+   "x": 2629,
+   "y": 85,
+   "z": 1883,
+   "전": "minecraft:air",
+   "후": "minecraft:jungle_wood[axis=y]",
+   "왜": "줄기 밑 빈칸 채우기",
+   "지금": "minecraft:stone"
+  },
+  {
+   "x": 2628,
+   "y": 85,
+   "z": 1884,
+   "전": "minecraft:air",
+   "후": "minecraft:jungle_wood[axis=y]",
+   "왜": "줄기 밑 빈칸 채우기",
+   "지금": "minecraft:stone"
+  },
+  {
+   "x": 2836,
+   "y": 91,
+   "z": 1893,
+   "전": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "후": "minecraft:air",
+   "왜": "뜬 나무 칸 걷기",
+   "지금": "minecraft:grass_block[snowy=false]"
+  },
+  {
+   "x": 2833,
+   "y": 84,
+   "z": 1896,
+   "전": "minecraft:air",
+   "후": "minecraft:jungle_wood[axis=y]",
+   "왜": "줄기 밑 빈칸 채우기",
+   "지금": "minecraft:stone"
+  },
+  {
+   "x": 2751,
+   "y": 84,
+   "z": 1862,
+   "전": "minecraft:air",
+   "후": "minecraft:oak_wood[axis=y]",
+   "왜": "줄기 밑 빈칸 채우기",
+   "지금": "minecraft:dirt"
+  }
+ ],
+ "씀": 191,
+ "같음이미": 306,
+ "청크": 137,
+ "백업": "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\백업\\15-2\\나무검토_황혼_5_전\\region",
+ "다시읽기_후일치": 497,
+ "다시읽기_불일치": 8,
+ "다름_수": 8
+}

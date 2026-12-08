@@ -1,0 +1,4 @@
+골_북쪽끝 yaw -140 pitch -16.7
+언덕_남동 yaw 129 pitch -7.2
+구멍_서남테 yaw 126 pitch 39.0
+개울_큰길 yaw -133 pitch 16.0
