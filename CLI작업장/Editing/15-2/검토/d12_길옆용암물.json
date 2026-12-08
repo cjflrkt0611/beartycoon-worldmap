@@ -1,0 +1,51 @@
+{
+ "통계": {
+  "lava": 7
+ },
+ "표본": {
+  "lava": [
+   [
+    1756,
+    67,
+    1640,
+    "minecraft:lava[level=0]"
+   ],
+   [
+    1754,
+    67,
+    1641,
+    "minecraft:lava[level=0]"
+   ],
+   [
+    1755,
+    67,
+    1641,
+    "minecraft:lava[level=0]"
+   ],
+   [
+    1754,
+    67,
+    1642,
+    "minecraft:lava[level=2]"
+   ],
+   [
+    1751,
+    67,
+    1643,
+    "minecraft:lava[level=2]"
+   ],
+   [
+    1753,
+    67,
+    1643,
+    "minecraft:lava[level=2]"
+   ],
+   [
+    1752,
+    67,
+    1644,
+    "minecraft:lava[level=2]"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+0 170 77
+20 170 5144
+40 170 12403
+60 170 17878
+80 170 25591
+100 170 33282
+120 170 42578
+140 170 49663
+160 170 57566
+61091
+[('흙길', 34875), ('흙길 위 풀·눈 걷기', 5418), ('툰드라 길 → 둘레 지면', 5204), ('턱 밑 흙', 5164), ('턱 → 진흙 벽돌 반블록', 5137), ('사막 길 → 모래', 4271), ('사막 턱 조각 걷기', 571), ('로비 중앙 고리 그대로', 476), ('툰드라 길 위 눈 덮개', 451), ('윗면 못 찾음', 88), ('위가 막혀 건너뜀', 42), ('길 재질 아님 stone_brick_stairs', 32), ('길 재질 아님 oak_wood', 27), ('길 재질 아님 stone_brick_wall', 26), ('길 재질 아님 dark_oak_wood', 10), ('길 재질 아님 mossy_stone_brick_wall', 9), ('길 재질 아님 oak_fence', 6), ('길 재질 아님 dark_oak_log', 3), ('길 재질 아님 lava', 2), ('길 재질 아님 dark_oak_fence', 2), ('길 재질 아님 oak_log', 2), ('길 재질 아님 blackstone', 1), ('길 재질 아님 chiseled_stone_bricks', 1), ('길 재질 아님 white_terracotta', 1)]
+[(('grass_block', 'dirt_path'), 16869), (('coarse_dirt', 'dirt_path'), 9864), (('mossy_cobblestone_slab', 'mud_brick_slab'), 4385), (('short_grass', 'air'), 4123), (('gravel', 'dirt_path'), 3059), (('dirt_path', 'dirt'), 2302), (('coarse_dirt', 'sand'), 2155), (('rooted_dirt', 'dirt_path'), 2100), (('dirt_path', 'snow_block'), 1476), (('stone_bricks', 'dirt_path'), 1426), (('gravel', 'snow_block'), 1362), (('leaf_litter', 'air'), 1261), (('gravel', 'sand'), 1172), (('coarse_dirt', 'snow_block'), 1146), (('coarse_dirt', 'dirt'), 931), (('grass_block', 'dirt'), 906), (('sandstone_slab', 'air'), 571), (('tuff_bricks', 'dirt_path'), 461), (('air', 'snow'), 451), (('packed_mud', 'dirt_path'), 387), (('sandstone', 'sand'), 369), (('gravel', 'dirt'), 364), (('stone_brick_stairs', 'mud_brick_slab'), 344), (('sandstone_slab', 'mud_brick_slab'), 316), (('stone_bricks', 'dirt'), 279), (('rooted_dirt', 'dirt'), 224), (('rooted_dirt', 'sand'), 207), (('rooted_dirt', 'snow_block'), 206), (('dirt_path', 'sand'), 179), (('gravel', 'grass_block'), 175), (('dirt_path', 'grass_block'), 171), (('mossy_cobblestone', 'dirt_path'), 163), (('cobblestone', 'dirt_path'), 154), (('mud', 'dirt_path'), 151), (('smooth_sandstone', 'sand'), 139), (('terracotta', 'dirt_path'), 126), (('grass_block', 'grass_block'), 116), (('grass_block', 'snow_block'), 115), (('coarse_dirt', 'grass_block'), 100), (('sand', 'dirt_path'), 89)]

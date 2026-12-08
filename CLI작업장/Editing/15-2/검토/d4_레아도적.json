@@ -1,0 +1,552 @@
+{
+ "레아상자_자작_후": {
+  "minecraft:birch_fence_gate[facing=south,in_wall=false,open=false,powered=false]": 6,
+  "minecraft:birch_fence_gate[facing=north,in_wall=false,open=false,powered=false]": 6,
+  "minecraft:birch_slab[type=double,waterlogged=false]": 3,
+  "minecraft:birch_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]": 2,
+  "minecraft:birch_stairs[facing=east,half=top,shape=straight,waterlogged=false]": 2,
+  "minecraft:birch_stairs[facing=west,half=top,shape=straight,waterlogged=false]": 2,
+  "minecraft:birch_fence_gate[facing=south,in_wall=false,open=true,powered=false]": 2,
+  "minecraft:birch_slab[type=bottom,waterlogged=false]": 2,
+  "minecraft:birch_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]": 1,
+  "minecraft:birch_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]": 1
+ },
+ "레아상자_자작_전": {
+  "birch_leaves": 3405,
+  "birch_log": 332,
+  "birch_fence_gate": 14,
+  "birch_stairs": 8,
+  "birch_slab": 5,
+  "stripped_birch_wood": 1
+ },
+ "레아상자_바뀐칸": 3738,
+ "레아_전후_속성같음": true,
+ "레아_전후쌍": {
+  "minecraft:birch_leaves[distance=2,persistent=false,waterlogged=false] → minecraft:oak_leaves[distance=2,persistent=false,waterlogged=false]": 1184,
+  "minecraft:birch_leaves[distance=1,persistent=false,waterlogged=false] → minecraft:oak_leaves[distance=1,persistent=false,waterlogged=false]": 757,
+  "minecraft:birch_leaves[distance=3,persistent=false,waterlogged=false] → minecraft:oak_leaves[distance=3,persistent=false,waterlogged=false]": 747,
+  "minecraft:birch_log[axis=y] → minecraft:oak_log[axis=y]": 332,
+  "minecraft:birch_leaves[distance=4,persistent=false,waterlogged=false] → minecraft:oak_leaves[distance=4,persistent=false,waterlogged=false]": 185,
+  "minecraft:birch_leaves[distance=2,persistent=false,waterlogged=true] → minecraft:oak_leaves[distance=2,persistent=false,waterlogged=true]": 146,
+  "minecraft:birch_leaves[distance=3,persistent=false,waterlogged=true] → minecraft:oak_leaves[distance=3,persistent=false,waterlogged=true]": 104,
+  "minecraft:birch_leaves[distance=1,persistent=false,waterlogged=true] → minecraft:oak_leaves[distance=1,persistent=false,waterlogged=true]": 89,
+  "minecraft:birch_leaves[distance=7,persistent=true,waterlogged=false] → minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]": 62,
+  "minecraft:birch_leaves[distance=6,persistent=false,waterlogged=false] → minecraft:oak_leaves[distance=6,persistent=false,waterlogged=false]": 38,
+  "minecraft:birch_leaves[distance=5,persistent=false,waterlogged=false] → minecraft:oak_leaves[distance=5,persistent=false,waterlogged=false]": 31,
+  "minecraft:birch_leaves[distance=4,persistent=false,waterlogged=true] → minecraft:oak_leaves[distance=4,persistent=false,waterlogged=true]": 30
+ },
+ "레아상자_참나무잎_속성": {
+  "distance=2,persistent=false]": 1395,
+  "distance=7,persistent=true]": 1090,
+  "distance=3,persistent=false]": 910,
+  "distance=1,persistent=false]": 883,
+  "distance=4,persistent=false]": 264,
+  "distance=5,persistent=false]": 72,
+  "distance=6,persistent=false]": 49,
+  "distance=1,persistent=true]": 31,
+  "distance=7,persistent=false]": 26,
+  "distance=2,persistent=true]": 21,
+  "distance=3,persistent=true]": 19,
+  "distance=4,persistent=true]": 15,
+  "distance=5,persistent=true]": 12,
+  "distance=6,persistent=true]": 6
+ },
+ "맵전체_자작이름_청크수": {
+  "birch_forest": 96,
+  "old_growth_birch_forest": 154,
+  "birch_log": 35,
+  "birch_leaves": 66,
+  "birch_slab": 1,
+  "birch_stairs": 1,
+  "birch_fence_gate": 1
+ },
+ "자작_청크_상자밖": {
+  "birch_leaves": {
+   "전체": 66,
+   "상자밖": 66,
+   "상자밖_표본": [
+    [
+     -32,
+     1024
+    ],
+    [
+     -32,
+     1040
+    ],
+    [
+     -48,
+     1056
+    ],
+    [
+     -32,
+     1056
+    ],
+    [
+     -16,
+     1056
+    ],
+    [
+     -48,
+     1072
+    ],
+    [
+     -32,
+     1072
+    ],
+    [
+     -16,
+     1072
+    ],
+    [
+     -48,
+     1088
+    ],
+    [
+     -32,
+     1088
+    ],
+    [
+     -16,
+     1088
+    ],
+    [
+     -48,
+     1104
+    ],
+    [
+     -32,
+     1104
+    ],
+    [
+     -16,
+     1104
+    ],
+    [
+     -32,
+     1120
+    ]
+   ]
+  },
+  "birch_log": {
+   "전체": 35,
+   "상자밖": 35,
+   "상자밖_표본": [
+    [
+     -16,
+     912
+    ],
+    [
+     -32,
+     1024
+    ],
+    [
+     -16,
+     1024
+    ],
+    [
+     -32,
+     1040
+    ],
+    [
+     -32,
+     1056
+    ],
+    [
+     -32,
+     1072
+    ],
+    [
+     -32,
+     1088
+    ],
+    [
+     -32,
+     1104
+    ],
+    [
+     -32,
+     1120
+    ],
+    [
+     -32,
+     1136
+    ],
+    [
+     -32,
+     1152
+    ],
+    [
+     -32,
+     1168
+    ],
+    [
+     -32,
+     1280
+    ],
+    [
+     -32,
+     1296
+    ],
+    [
+     -16,
+     1296
+    ]
+   ]
+  },
+  "birch_wood": {
+   "전체": 0,
+   "상자밖": 0,
+   "상자밖_표본": []
+  },
+  "stripped_birch_log": {
+   "전체": 0,
+   "상자밖": 0,
+   "상자밖_표본": []
+  }
+ },
+ "상자밖_표본청크_실제칸": {
+  "birch_leaves": 2289,
+  "birch_log": 484
+ },
+ "상자밖_실제칸_자리": [
+  [
+   "birch_leaves",
+   -30,
+   75,
+   1025,
+   318
+  ],
+  [
+   "birch_leaves",
+   -20,
+   75,
+   1050,
+   188
+  ],
+  [
+   "birch_leaves",
+   -33,
+   76,
+   1060,
+   13
+  ],
+  [
+   "birch_leaves",
+   -21,
+   76,
+   1056,
+   324
+  ],
+  [
+   "birch_leaves",
+   -16,
+   76,
+   1062,
+   38
+  ],
+  [
+   "birch_leaves",
+   -33,
+   79,
+   1072,
+   21
+  ],
+  [
+   "birch_leaves",
+   -19,
+   77,
+   1072,
+   353
+  ],
+  [
+   "birch_leaves",
+   -16,
+   77,
+   1072,
+   9
+  ],
+  [
+   "birch_leaves",
+   -33,
+   79,
+   1098,
+   9
+  ],
+  [
+   "birch_leaves",
+   -20,
+   76,
+   1097,
+   344
+  ],
+  [
+   "birch_leaves",
+   -16,
+   76,
+   1098,
+   9
+  ],
+  [
+   "birch_leaves",
+   -33,
+   79,
+   1104,
+   7
+  ],
+  [
+   "birch_leaves",
+   -22,
+   76,
+   1104,
+   361
+  ],
+  [
+   "birch_leaves",
+   -16,
+   77,
+   1115,
+   32
+  ],
+  [
+   "birch_leaves",
+   -25,
+   75,
+   1125,
+   263
+  ],
+  [
+   "birch_log",
+   -6,
+   75,
+   913,
+   4
+  ],
+  [
+   "birch_log",
+   -28,
+   72,
+   1027,
+   42
+  ],
+  [
+   "birch_log",
+   -5,
+   84,
+   1039,
+   1
+  ],
+  [
+   "birch_log",
+   -24,
+   72,
+   1043,
+   37
+  ],
+  [
+   "birch_log",
+   -22,
+   73,
+   1063,
+   45
+  ],
+  [
+   "birch_log",
+   -25,
+   75,
+   1072,
+   50
+  ],
+  [
+   "birch_log",
+   -18,
+   74,
+   1099,
+   44
+  ],
+  [
+   "birch_log",
+   -17,
+   73,
+   1117,
+   51
+  ],
+  [
+   "birch_log",
+   -17,
+   72,
+   1125,
+   48
+  ],
+  [
+   "birch_log",
+   -26,
+   72,
+   1138,
+   35
+  ],
+  [
+   "birch_log",
+   -18,
+   72,
+   1153,
+   46
+  ],
+  [
+   "birch_log",
+   -26,
+   72,
+   1170,
+   28
+  ],
+  [
+   "birch_log",
+   -29,
+   64,
+   1288,
+   7
+  ],
+  [
+   "birch_log",
+   -28,
+   67,
+   1297,
+   42
+  ],
+  [
+   "birch_log",
+   -11,
+   68,
+   1306,
+   4
+  ]
+ ],
+ "도적_칸": {
+  "5518,3444": {
+   "67": "minecraft:sand",
+   "68": "minecraft:sandstone",
+   "69": "minecraft:barrel[facing=up,open=true]",
+   "70": "minecraft:air",
+   "71": "minecraft:air"
+  },
+  "5519,3444": {
+   "67": "minecraft:sand",
+   "68": "minecraft:sandstone",
+   "69": "minecraft:barrel[facing=up,open=true]",
+   "70": "minecraft:air",
+   "71": "minecraft:air"
+  },
+  "5519,3445": {
+   "67": "minecraft:sand",
+   "68": "minecraft:sandstone",
+   "69": "minecraft:chest[facing=west,type=single,waterlogged=false]",
+   "70": "minecraft:air",
+   "71": "minecraft:air"
+  }
+ },
+ "도적_블록엔티티": [
+  [
+   5518,
+   70,
+   3448,
+   "minecraft:chest",
+   [
+    "Items",
+    "components",
+    "id",
+    "keepPacked",
+    "x",
+    "y",
+    "z"
+   ]
+  ],
+  [
+   5518,
+   70,
+   3449,
+   "minecraft:barrel",
+   [
+    "Items",
+    "components",
+    "id",
+    "keepPacked",
+    "x",
+    "y",
+    "z"
+   ]
+  ],
+  [
+   5519,
+   69,
+   3445,
+   "minecraft:chest",
+   [
+    "Items",
+    "components",
+    "id",
+    "keepPacked",
+    "x",
+    "y",
+    "z"
+   ]
+  ],
+  [
+   5517,
+   70,
+   3448,
+   "minecraft:chest",
+   [
+    "Items",
+    "components",
+    "id",
+    "keepPacked",
+    "x",
+    "y",
+    "z"
+   ]
+  ],
+  [
+   5518,
+   69,
+   3444,
+   "minecraft:barrel",
+   [
+    "Items",
+    "components",
+    "id",
+    "keepPacked",
+    "x",
+    "y",
+    "z"
+   ]
+  ],
+  [
+   5513,
+   70,
+   3450,
+   "minecraft:decorated_pot",
+   [
+    "components",
+    "id",
+    "keepPacked",
+    "x",
+    "y",
+    "z"
+   ]
+  ],
+  [
+   5519,
+   69,
+   3444,
+   "minecraft:barrel",
+   [
+    "Items",
+    "components",
+    "id",
+    "keepPacked",
+    "x",
+    "y",
+    "z"
+   ]
+  ]
+ ]
+}

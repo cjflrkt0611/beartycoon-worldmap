@@ -1,0 +1,46 @@
+{
+ "옮김": [
+  {
+   "x": 5518,
+   "z": 3444,
+   "블록": "minecraft:barrel[facing=up,open=true]",
+   "전y": 70,
+   "후y": 69
+  },
+  {
+   "x": 5519,
+   "z": 3444,
+   "블록": "minecraft:barrel[facing=up,open=true]",
+   "전y": 70,
+   "후y": 69
+  },
+  {
+   "x": 5519,
+   "z": 3445,
+   "블록": "minecraft:chest[facing=west,type=single,waterlogged=false]",
+   "전y": 70,
+   "후y": 69
+  }
+ ],
+ "블록엔티티": 3,
+ "다시읽기": {
+  "블록": true,
+  "블록엔티티": [
+   [
+    5519,
+    69,
+    3445
+   ],
+   [
+    5518,
+    69,
+    3444
+   ],
+   [
+    5519,
+    69,
+    3444
+   ]
+  ]
+ }
+}
