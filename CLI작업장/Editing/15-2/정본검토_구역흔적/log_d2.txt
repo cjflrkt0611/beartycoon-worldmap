@@ -1,0 +1,32 @@
+볼 칸 335574
+50000 {'파낸 칸 바로 위에 남은 블록(돌출·처마)': 47}
+100000 {'파낸 칸 바로 위에 남은 블록(돌출·처마)': 78, '두 칸 식물 윗반쪽만': 12}
+150000 {'파낸 칸 바로 위에 남은 블록(돌출·처마)': 78, '두 칸 식물 윗반쪽만': 12}
+200000 {'파낸 칸 바로 위에 남은 블록(돌출·처마)': 147, '두 칸 식물 윗반쪽만': 12}
+250000 {'파낸 칸 바로 위에 남은 블록(돌출·처마)': 147, '두 칸 식물 윗반쪽만': 12}
+300000 {'파낸 칸 바로 위에 남은 블록(돌출·처마)': 147, '두 칸 식물 윗반쪽만': 12, '식물 받침 없음/맞지 않음': 1}
+칸 검사 끝 {'파낸 칸 바로 위에 남은 블록(돌출·처마)': 147, '두 칸 식물 윗반쪽만': 12, '식물 받침 없음/맞지 않음': 1}
+{
+ "파낸 칸 바로 위에 남은 블록(돌출·처마)": 147,
+ "두 칸 식물 윗반쪽만": 12,
+ "식물 받침 없음/맞지 않음": 1,
+ "틈1 물·용암 파낸 칸 안": 0,
+ "틈1 물·용암 파낸 칸에 닿음": 0,
+ "틈1 물·용암 3칸 안": 0,
+ "틈1 물·용암 상자 안 전체": 0,
+ "틈1 파낸 칸": 7934,
+ "틈2 물·용암 파낸 칸 안": 0,
+ "틈2 물·용암 파낸 칸에 닿음": 0,
+ "틈2 물·용암 3칸 안": 0,
+ "틈2 물·용암 상자 안 전체": 0,
+ "틈2 파낸 칸": 9426,
+ "틈3 물·용암 파낸 칸 안": 0,
+ "틈3 물·용암 파낸 칸에 닿음": 0,
+ "틈3 물·용암 3칸 안": 0,
+ "틈3 물·용암 상자 안 전체": 0,
+ "틈3 파낸 칸": 6496
+}
+[]
+파낸 칸 바로 위에 남은 블록(돌출·처마) [{'x': 1725, 'y': 92, 'z': 2109, '블록': 'minecraft:stone', '밑': 'minecraft:air', '출처': '둘레', '이전부터_같음': False, '이전': 'minecraft:stone', '이전밑': 'minecraft:stone'}, {'x': 1725, 'y': 92, 'z': 2110, '블록': 'minecraft:stone', '밑': 'minecraft:air', '출처': '둘레', '이전부터_같음': False, '이전': 'minecraft:stone', '이전밑': 'minecraft:stone'}, {'x': 1727, 'y': 92, 'z': 2111, '블록': 'minecraft:stone', '밑': 'minecraft:air', '출처': '둘레', '이전부터_같음': False, '이전': 'minecraft:stone', '이전밑': 'minecraft:stone'}, {'x': 1724, 'y': 92, 'z': 2108, '블록': 'minecraft:stone', '밑': 'minecraft:air', '출처': '둘레', '이전부터_같음': False, '이전': 'minecraft:stone', '이전밑': 'minecraft:stone'}, {'x': 1724, 'y': 92, 'z': 2109, '블록': 'minecraft:stone', '밑': 'minecraft:air', '출처': '둘레', '이전부터_같음': False, '이전': 'minecraft:stone', '이전밑': 'minecraft:stone'}]
+두 칸 식물 윗반쪽만 [{'x': 1782, 'y': 101, 'z': 2109, '블록': 'minecraft:large_fern[half=upper]', '밑': 'minecraft:grass_block[snowy=false]', '출처': '둘레', '이전부터_같음': True, '이전': 'minecraft:large_fern[half=upper]', '이전밑': 'minecraft:grass_block[snowy=false]'}, {'x': 1785, 'y': 99, 'z': 2117, '블록': 'minecraft:large_fern[half=upper]', '밑': 'minecraft:grass_block[snowy=false]', '출처': '둘레', '이전부터_같음': True, '이전': 'minecraft:large_fern[half=upper]', '이전밑': 'minecraft:grass_block[snowy=false]'}, {'x': 1964, 'y': 79, 'z': 2341, '블록': 'minecraft:large_fern[half=upper]', '밑': 'minecraft:grass_block[snowy=false]', '출처': '둘레', '이전부터_같음': True, '이전': 'minecraft:large_fern[half=upper]', '이전밑': 'minecraft:grass_block[snowy=false]'}, {'x': 1965, 'y': 78, 'z': 2345, '블록': 'minecraft:large_fern[half=upper]', '밑': 'minecraft:grass_block[snowy=false]', '출처': '둘레', '이전부터_같음': True, '이전': 'minecraft:large_fern[half=upper]', '이전밑': 'minecraft:grass_block[snowy=false]'}, {'x': 1965, 'y': 79, 'z': 2342, '블록': 'minecraft:large_fern[half=upper]', '밑': 'minecraft:grass_block[snowy=false]', '출처': '둘레', '이전부터_같음': True, '이전': 'minecraft:large_fern[half=upper]', '이전밑': 'minecraft:grass_block[snowy=false]'}]
+식물 받침 없음/맞지 않음 [{'x': 2829, 'y': 95, 'z': 1787, '블록': 'minecraft:leaf_litter[facing=south,segment_amount=4]', '밑': 'minecraft:air', '출처': '둘레', '이전부터_같음': True, '이전': 'minecraft:leaf_litter[facing=south,segment_amount=4]', '이전밑': 'minecraft:air'}]

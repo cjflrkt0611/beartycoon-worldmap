@@ -1,0 +1,394 @@
+{
+ "통계": {
+  "파낸 칸 바로 위에 남은 블록(돌출·처마)": 147,
+  "두 칸 식물 윗반쪽만": 12,
+  "식물 받침 없음/맞지 않음": 1,
+  "틈1 물·용암 파낸 칸 안": 0,
+  "틈1 물·용암 파낸 칸에 닿음": 0,
+  "틈1 물·용암 3칸 안": 0,
+  "틈1 물·용암 상자 안 전체": 0,
+  "틈1 파낸 칸": 7934,
+  "틈2 물·용암 파낸 칸 안": 0,
+  "틈2 물·용암 파낸 칸에 닿음": 0,
+  "틈2 물·용암 3칸 안": 0,
+  "틈2 물·용암 상자 안 전체": 0,
+  "틈2 파낸 칸": 9426,
+  "틈3 물·용암 파낸 칸 안": 0,
+  "틈3 물·용암 파낸 칸에 닿음": 0,
+  "틈3 물·용암 3칸 안": 0,
+  "틈3 물·용암 상자 안 전체": 0,
+  "틈3 파낸 칸": 6496
+ },
+ "뜬덩어리": [],
+ "예": {
+  "파낸 칸 바로 위에 남은 블록(돌출·처마)": [
+   {
+    "x": 1725,
+    "y": 92,
+    "z": 2109,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1725,
+    "y": 92,
+    "z": 2110,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1727,
+    "y": 92,
+    "z": 2111,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1724,
+    "y": 92,
+    "z": 2108,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1724,
+    "y": 92,
+    "z": 2109,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1726,
+    "y": 92,
+    "z": 2109,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1725,
+    "y": 92,
+    "z": 2111,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1724,
+    "y": 92,
+    "z": 2110,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1724,
+    "y": 92,
+    "z": 2111,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1727,
+    "y": 92,
+    "z": 2109,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1727,
+    "y": 92,
+    "z": 2110,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1724,
+    "y": 92,
+    "z": 2107,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1726,
+    "y": 90,
+    "z": 2113,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1727,
+    "y": 92,
+    "z": 2112,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1727,
+    "y": 91,
+    "z": 2113,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1725,
+    "y": 92,
+    "z": 2112,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1733,
+    "y": 91,
+    "z": 2111,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1729,
+    "y": 92,
+    "z": 2110,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1732,
+    "y": 91,
+    "z": 2109,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   },
+   {
+    "x": 1728,
+    "y": 92,
+    "z": 2109,
+    "블록": "minecraft:stone",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": false,
+    "이전": "minecraft:stone",
+    "이전밑": "minecraft:stone"
+   }
+  ],
+  "두 칸 식물 윗반쪽만": [
+   {
+    "x": 1782,
+    "y": 101,
+    "z": 2109,
+    "블록": "minecraft:large_fern[half=upper]",
+    "밑": "minecraft:grass_block[snowy=false]",
+    "출처": "둘레",
+    "이전부터_같음": true,
+    "이전": "minecraft:large_fern[half=upper]",
+    "이전밑": "minecraft:grass_block[snowy=false]"
+   },
+   {
+    "x": 1785,
+    "y": 99,
+    "z": 2117,
+    "블록": "minecraft:large_fern[half=upper]",
+    "밑": "minecraft:grass_block[snowy=false]",
+    "출처": "둘레",
+    "이전부터_같음": true,
+    "이전": "minecraft:large_fern[half=upper]",
+    "이전밑": "minecraft:grass_block[snowy=false]"
+   },
+   {
+    "x": 1964,
+    "y": 79,
+    "z": 2341,
+    "블록": "minecraft:large_fern[half=upper]",
+    "밑": "minecraft:grass_block[snowy=false]",
+    "출처": "둘레",
+    "이전부터_같음": true,
+    "이전": "minecraft:large_fern[half=upper]",
+    "이전밑": "minecraft:grass_block[snowy=false]"
+   },
+   {
+    "x": 1965,
+    "y": 78,
+    "z": 2345,
+    "블록": "minecraft:large_fern[half=upper]",
+    "밑": "minecraft:grass_block[snowy=false]",
+    "출처": "둘레",
+    "이전부터_같음": true,
+    "이전": "minecraft:large_fern[half=upper]",
+    "이전밑": "minecraft:grass_block[snowy=false]"
+   },
+   {
+    "x": 1965,
+    "y": 79,
+    "z": 2342,
+    "블록": "minecraft:large_fern[half=upper]",
+    "밑": "minecraft:grass_block[snowy=false]",
+    "출처": "둘레",
+    "이전부터_같음": true,
+    "이전": "minecraft:large_fern[half=upper]",
+    "이전밑": "minecraft:grass_block[snowy=false]"
+   },
+   {
+    "x": 1978,
+    "y": 79,
+    "z": 2333,
+    "블록": "minecraft:large_fern[half=upper]",
+    "밑": "minecraft:grass_block[snowy=false]",
+    "출처": "둘레",
+    "이전부터_같음": true,
+    "이전": "minecraft:large_fern[half=upper]",
+    "이전밑": "minecraft:grass_block[snowy=false]"
+   },
+   {
+    "x": 1976,
+    "y": 79,
+    "z": 2335,
+    "블록": "minecraft:large_fern[half=upper]",
+    "밑": "minecraft:grass_block[snowy=false]",
+    "출처": "둘레",
+    "이전부터_같음": true,
+    "이전": "minecraft:large_fern[half=upper]",
+    "이전밑": "minecraft:grass_block[snowy=false]"
+   },
+   {
+    "x": 1979,
+    "y": 79,
+    "z": 2332,
+    "블록": "minecraft:large_fern[half=upper]",
+    "밑": "minecraft:grass_block[snowy=false]",
+    "출처": "둘레",
+    "이전부터_같음": true,
+    "이전": "minecraft:large_fern[half=upper]",
+    "이전밑": "minecraft:grass_block[snowy=false]"
+   },
+   {
+    "x": 1982,
+    "y": 78,
+    "z": 2335,
+    "블록": "minecraft:large_fern[half=upper]",
+    "밑": "minecraft:grass_block[snowy=false]",
+    "출처": "둘레",
+    "이전부터_같음": true,
+    "이전": "minecraft:large_fern[half=upper]",
+    "이전밑": "minecraft:grass_block[snowy=false]"
+   },
+   {
+    "x": 1970,
+    "y": 79,
+    "z": 2332,
+    "블록": "minecraft:large_fern[half=upper]",
+    "밑": "minecraft:grass_block[snowy=false]",
+    "출처": "둘레",
+    "이전부터_같음": true,
+    "이전": "minecraft:large_fern[half=upper]",
+    "이전밑": "minecraft:grass_block[snowy=false]"
+   },
+   {
+    "x": 1968,
+    "y": 78,
+    "z": 2345,
+    "블록": "minecraft:large_fern[half=upper]",
+    "밑": "minecraft:grass_block[snowy=false]",
+    "출처": "둘레",
+    "이전부터_같음": true,
+    "이전": "minecraft:large_fern[half=upper]",
+    "이전밑": "minecraft:grass_block[snowy=false]"
+   },
+   {
+    "x": 1981,
+    "y": 78,
+    "z": 2336,
+    "블록": "minecraft:large_fern[half=upper]",
+    "밑": "minecraft:grass_block[snowy=false]",
+    "출처": "둘레",
+    "이전부터_같음": true,
+    "이전": "minecraft:large_fern[half=upper]",
+    "이전밑": "minecraft:grass_block[snowy=false]"
+   }
+  ],
+  "식물 받침 없음/맞지 않음": [
+   {
+    "x": 2829,
+    "y": 95,
+    "z": 1787,
+    "블록": "minecraft:leaf_litter[facing=south,segment_amount=4]",
+    "밑": "minecraft:air",
+    "출처": "둘레",
+    "이전부터_같음": true,
+    "이전": "minecraft:leaf_litter[facing=south,segment_amount=4]",
+    "이전밑": "minecraft:air"
+   }
+  ]
+ }
+}
