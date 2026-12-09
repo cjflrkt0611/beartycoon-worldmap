@@ -1,0 +1,213 @@
+{
+ "A_구멍칸": 0,
+ "A_구멍난그루": 0,
+ "A_구멍왜": {},
+ "A_구멍설계": {},
+ "A_구멍블록": {},
+ "A_구멍큰그루": [],
+ "C_구멍칸": 124,
+ "C_구멍난그루": 46,
+ "C_구멍왜": {
+  "황혼 가문비 나무 지움": 123,
+  "가문비 지운 뒤 뜬 잎 걷": 1
+ },
+ "C_구멍설계": {
+  "t078": 15,
+  "t056": 29,
+  "t029": 1,
+  "t027": 1
+ },
+ "C_구멍블록": {
+  "minecraft:spruce_leaves": 120,
+  "minecraft:spruce_wood": 3,
+  "minecraft:oak_leaves": 1
+ },
+ "C_구멍큰그루": [
+  [
+   "t078",
+   2120,
+   896,
+   10
+  ],
+  [
+   "t078",
+   2195,
+   946,
+   10
+  ],
+  [
+   "t078",
+   2240,
+   914,
+   10
+  ],
+  [
+   "t078",
+   3321,
+   920,
+   10
+  ],
+  [
+   "t078",
+   3406,
+   1812,
+   10
+  ],
+  [
+   "t078",
+   3464,
+   1796,
+   10
+  ],
+  [
+   "t078",
+   3254,
+   901,
+   8
+  ],
+  [
+   "t078",
+   2666,
+   1082,
+   7
+  ],
+  [
+   "t056",
+   3077,
+   1897,
+   4
+  ],
+  [
+   "t029",
+   2557,
+   1883,
+   3
+  ]
+ ],
+ "원인": {
+  "C|12/08계획에 그 칸 없음": 123,
+  "C|12/08계획후=지금(→ 심은 칸인데 지움)": 1
+ },
+ "원인예": [
+  {
+   "칸": [
+    2118,
+    78,
+    895
+   ],
+   "나무": [
+    "t078",
+    2120,
+    896
+   ],
+   "지금": "minecraft:spruce_leaves[distance=2,persistent=true,waterlogged=false]",
+   "계획후": null,
+   "계획왜": null
+  },
+  {
+   "칸": [
+    2122,
+    79,
+    897
+   ],
+   "나무": [
+    "t078",
+    2120,
+    896
+   ],
+   "지금": "minecraft:spruce_leaves[distance=2,persistent=true,waterlogged=false]",
+   "계획후": null,
+   "계획왜": null
+  },
+  {
+   "칸": [
+    2122,
+    80,
+    896
+   ],
+   "나무": [
+    "t078",
+    2120,
+    896
+   ],
+   "지금": "minecraft:spruce_leaves[distance=2,persistent=true,waterlogged=false]",
+   "계획후": null,
+   "계획왜": null
+  },
+  {
+   "칸": [
+    2120,
+    80,
+    899
+   ],
+   "나무": [
+    "t078",
+    2120,
+    896
+   ],
+   "지금": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "계획후": null,
+   "계획왜": null
+  },
+  {
+   "칸": [
+    2117,
+    80,
+    895
+   ],
+   "나무": [
+    "t078",
+    2120,
+    896
+   ],
+   "지금": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "계획후": null,
+   "계획왜": null
+  },
+  {
+   "칸": [
+    2118,
+    81,
+    896
+   ],
+   "나무": [
+    "t078",
+    2120,
+    896
+   ],
+   "지금": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "계획후": null,
+   "계획왜": null
+  },
+  {
+   "칸": [
+    2121,
+    82,
+    896
+   ],
+   "나무": [
+    "t078",
+    2120,
+    896
+   ],
+   "지금": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "계획후": null,
+   "계획왜": null
+  },
+  {
+   "칸": [
+    2119,
+    82,
+    896
+   ],
+   "나무": [
+    "t078",
+    2120,
+    896
+   ],
+   "지금": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "계획후": null,
+   "계획왜": null
+  }
+ ]
+}

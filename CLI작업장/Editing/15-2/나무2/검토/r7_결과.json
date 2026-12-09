@@ -1,0 +1,49 @@
+{
+ "A_후_이름": {
+  "air": 310473,
+  "oak_leaves": 2675,
+  "leaf_litter": 2539,
+  "moss_carpet": 471,
+  "fern": 351,
+  "bush": 95,
+  "short_grass": 71,
+  "spruce_leaves": 60,
+  "dark_oak_leaves": 42,
+  "black_stained_glass": 28,
+  "dandelion": 4,
+  "blue_stained_glass": 3,
+  "jungle_leaves": 2,
+  "spruce_fence": 2
+ },
+ "B_후_이름": {
+  "oak_leaves": 126477,
+  "oak_wood": 37589,
+  "dark_oak_leaves": 4877,
+  "black_stained_glass": 4730,
+  "cyan_stained_glass": 2010,
+  "jungle_wood": 1383,
+  "lime_stained_glass": 980,
+  "spruce_leaves": 943,
+  "glowstone": 745,
+  "pink_stained_glass": 704,
+  "dark_oak_wood": 623,
+  "red_stained_glass": 619,
+  "green_stained_glass": 612,
+  "magenta_stained_glass": 560,
+  "blue_stained_glass": 432
+ },
+ "C_후_이름": {
+  "oak_leaves": 17487,
+  "air": 7913,
+  "oak_wood": 2546,
+  "grass_block": 224,
+  "jungle_wood": 189,
+  "dark_oak_leaves": 87,
+  "dark_oak_wood": 38,
+  "jungle_leaves": 24
+ },
+ "받침필요_후": {
+  "A_ok": 3531
+ },
+ "받침없음_예": []
+}
