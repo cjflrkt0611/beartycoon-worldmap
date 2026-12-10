@@ -1,0 +1,31 @@
+{
+ "바뀐열": 52035,
+ "바뀐열_세계높이=설계": 52035,
+ "바뀐열_설계와다름": 0,
+ "바뀐열_위_풀": {
+  "air": 45131,
+  "fern": 1812,
+  "short_grass": 1753,
+  "leaf_litter": 1297,
+  "bush": 685,
+  "short_dry_grass": 567,
+  "pale_moss_carpet": 441,
+  "large_fern": 349
+ },
+ "짧은풀_격자칸비율": 0.111,
+ "바뀐열_자갈거친흙": {
+  "칸": 35,
+  "무리": 21,
+  "최장": 4,
+  "무리30칸넘음": 0
+ },
+ "바뀐열_윗면재질": {
+  "grass_block": 51010,
+  "stone": 564,
+  "andesite": 285,
+  "cobblestone": 79,
+  "coarse_dirt": 35,
+  "mossy_cobblestone": 31,
+  "tuff": 31
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "모드": "테라코타",
+ "바꿀칸": 13467,
+ "후블록": {
+  "stone": 1090,
+  "grass_block": 154,
+  "andesite": 611,
+  "gravel": 732,
+  "tuff": 244,
+  "cobblestone": 246,
+  "red_terracotta": 3706,
+  "white_terracotta": 1941,
+  "orange_terracotta": 1295,
+  "terracotta": 2114,
+  "brown_terracotta": 1334
+ },
+ "전블록": {
+  "coarse_dirt": 3068,
+  "dirt": 10399
+ },
+ "옆면흙_전": 11948,
+ "섬_드러난흙옆면_전": 12824,
+ "섬_드러난흙옆면_후": 1019,
+ "옆면2칸이상열_후": 258,
+ "윗면흙잔디": 154,
+ "거친흙판쪼갬": 2895,
+ "리전": [
+  "r.5.10.mca",
+  "r.5.9.mca",
+  "r.6.10.mca",
+  "r.6.9.mca"
+ ]
+}

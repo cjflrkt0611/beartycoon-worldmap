@@ -1,0 +1,229 @@
+{
+ "구멍": {
+  "before": {
+   "조약돌담": 37,
+   "조약돌담_Y": [
+    84
+   ],
+   "인공_Y28_88": 937,
+   "인공_종류": {
+    "stone_bricks": 756,
+    "stone_brick_stairs": 143,
+    "cobblestone_wall": 37,
+    "lantern": 1
+   }
+  },
+  "after": {
+   "조약돌담": 37,
+   "조약돌담_Y": [
+    84
+   ],
+   "인공_Y28_88": 937,
+   "인공_종류": {
+    "stone_bricks": 756,
+    "stone_brick_stairs": 143,
+    "cobblestone_wall": 37,
+    "lantern": 1
+   }
+  },
+  "반지름45안_바뀐칸": 297,
+  "가장가까운_바뀐칸_중심거리": 33.8
+ },
+ "작은바위(2402,2301)": {
+  "바뀐칸_상자안": 0,
+  "바뀐칸_상자+10": 20,
+  "before": {
+   "cobblestone": 2,
+   "mossy_cobblestone": 2,
+   "mossy_cobblestone_slab": 1
+  },
+  "after": {
+   "cobblestone": 2,
+   "mossy_cobblestone": 2,
+   "mossy_cobblestone_slab": 1
+  },
+  "같음": true,
+  "열_위5칸": [
+   [
+    83,
+    "grass_block"
+   ],
+   [
+    84,
+    "stone"
+   ],
+   [
+    85,
+    "andesite"
+   ],
+   [
+    86,
+    "mossy_cobblestone"
+   ],
+   [
+    87,
+    "mossy_cobblestone_slab"
+   ]
+  ]
+ },
+ "옛석재바닥": {
+  "바뀐칸_상자안": 0,
+  "바뀐칸_상자+10": 0,
+  "before": {
+   "mossy_stone_bricks": 4765,
+   "mossy_cobblestone": 10,
+   "stone_bricks": 52
+  },
+  "after": {
+   "mossy_stone_bricks": 4765,
+   "mossy_cobblestone": 10,
+   "stone_bricks": 52
+  },
+  "같음": true
+ },
+ "거인뼈(2730,2120)": {
+  "바뀐칸_상자안": 0,
+  "바뀐칸_상자+10": 0,
+  "before": {
+   "bone_block": 18669,
+   "dripstone_block": 681,
+   "lantern": 4,
+   "chest": 1,
+   "iron_chain": 16
+  },
+  "after": {
+   "bone_block": 18669,
+   "dripstone_block": 681,
+   "lantern": 4,
+   "chest": 1,
+   "iron_chain": 16
+  },
+  "같음": true
+ },
+ "망루(1975,2175)": {
+  "바뀐칸_상자안": 0,
+  "바뀐칸_상자+10": 0,
+  "before": {
+   "mossy_cobblestone": 33,
+   "stone_bricks": 1947,
+   "stone_brick_stairs": 106,
+   "cobblestone": 236,
+   "cracked_stone_bricks": 160,
+   "stone_brick_slab": 21,
+   "mossy_stone_bricks": 385,
+   "mossy_stone_brick_stairs": 16,
+   "mossy_stone_brick_slab": 9,
+   "cobblestone_slab": 2,
+   "mossy_cobblestone_stairs": 2,
+   "cobblestone_stairs": 2,
+   "lantern": 4,
+   "chiseled_stone_bricks": 1,
+   "spruce_slab": 29,
+   "dark_oak_slab": 3,
+   "tuff_bricks": 87,
+   "ladder": 9,
+   "tuff_brick_stairs": 3
+  },
+  "after": {
+   "mossy_cobblestone": 33,
+   "stone_bricks": 1947,
+   "stone_brick_stairs": 106,
+   "cobblestone": 236,
+   "cracked_stone_bricks": 160,
+   "stone_brick_slab": 21,
+   "mossy_stone_bricks": 385,
+   "mossy_stone_brick_stairs": 16,
+   "mossy_stone_brick_slab": 9,
+   "cobblestone_slab": 2,
+   "mossy_cobblestone_stairs": 2,
+   "cobblestone_stairs": 2,
+   "lantern": 4,
+   "chiseled_stone_bricks": 1,
+   "spruce_slab": 29,
+   "dark_oak_slab": 3,
+   "tuff_bricks": 87,
+   "ladder": 9,
+   "tuff_brick_stairs": 3
+  },
+  "같음": true
+ },
+ "설치상자": [
+  {
+   "구역": "빈1",
+   "이름": "전망 망루 1",
+   "상자": [
+    3703,
+    2637,
+    3726,
+    2650,
+    93,
+    128
+   ],
+   "바뀐칸_상자4": 0,
+   "가장가까운바뀐칸": 207
+  },
+  {
+   "구역": "빈1",
+   "이름": "길가 기사 성상",
+   "상자": [
+    3042,
+    2022,
+    3067,
+    2041,
+    95,
+    117
+   ],
+   "바뀐칸_상자4": 0,
+   "가장가까운바뀐칸": 182
+  },
+  {
+   "구역": "빈1",
+   "이름": "거석 고리",
+   "상자": [
+    2931,
+    2389,
+    2980,
+    2431,
+    94,
+    111
+   ],
+   "바뀐칸_상자4": 0,
+   "가장가까운바뀐칸": 70
+  },
+  {
+   "구역": "빈2",
+   "이름": "순례자 제단",
+   "상자": [
+    2626,
+    2380,
+    2645,
+    2409,
+    87,
+    103
+   ],
+   "바뀐칸_상자4": 0,
+   "가장가까운바뀐칸": 113
+  },
+  {
+   "구역": "빈2",
+   "이름": "표석 1",
+   "상자": [
+    2416,
+    1971,
+    2423,
+    1978,
+    83,
+    95
+   ],
+   "바뀐칸_상자4": 0,
+   "가장가까운바뀐칸": 137
+  }
+ ],
+ "길": {
+  "바뀐열_길위": 0,
+  "가장가까운거리": 43.3,
+  "바뀐열_4칸안": 0,
+  "바뀐열_9칸안": 0
+ },
+ "command_storage": "2026-12-11 00:39:43"
+}
