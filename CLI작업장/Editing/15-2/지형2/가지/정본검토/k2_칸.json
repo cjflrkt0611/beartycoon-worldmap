@@ -1,0 +1,1294 @@
+{
+ "nolog": [
+  {
+   "x": 559,
+   "y": 90,
+   "z": 2510,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "무리": "512,2432#47"
+  },
+  {
+   "x": 586,
+   "y": 92,
+   "z": 2513,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "무리": "512,2432#55"
+  },
+  {
+   "x": 598,
+   "y": 109,
+   "z": 2558,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2432#71"
+  },
+  {
+   "x": 597,
+   "y": 109,
+   "z": 2559,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2432#71"
+  },
+  {
+   "x": 597,
+   "y": 110,
+   "z": 2559,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2432#71"
+  },
+  {
+   "x": 597,
+   "y": 111,
+   "z": 2559,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2432#71"
+  },
+  {
+   "x": 1191,
+   "y": 91,
+   "z": 2456,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#47"
+  },
+  {
+   "x": 1191,
+   "y": 91,
+   "z": 2457,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#47"
+  },
+  {
+   "x": 1205,
+   "y": 92,
+   "z": 2460,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1204,
+   "y": 93,
+   "z": 2461,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1206,
+   "y": 93,
+   "z": 2461,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1204,
+   "y": 94,
+   "z": 2460,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1204,
+   "y": 94,
+   "z": 2461,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1205,
+   "y": 94,
+   "z": 2461,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1206,
+   "y": 94,
+   "z": 2461,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1207,
+   "y": 94,
+   "z": 2464,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1205,
+   "y": 95,
+   "z": 2460,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1205,
+   "y": 95,
+   "z": 2461,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1206,
+   "y": 95,
+   "z": 2461,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1205,
+   "y": 95,
+   "z": 2463,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1206,
+   "y": 95,
+   "z": 2463,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1207,
+   "y": 95,
+   "z": 2465,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1204,
+   "y": 96,
+   "z": 2460,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1205,
+   "y": 96,
+   "z": 2460,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1205,
+   "y": 96,
+   "z": 2461,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1205,
+   "y": 96,
+   "z": 2462,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1206,
+   "y": 96,
+   "z": 2462,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1205,
+   "y": 96,
+   "z": 2463,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1206,
+   "y": 96,
+   "z": 2463,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1206,
+   "y": 96,
+   "z": 2464,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1204,
+   "y": 97,
+   "z": 2460,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1204,
+   "y": 97,
+   "z": 2461,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1205,
+   "y": 97,
+   "z": 2462,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1204,
+   "y": 98,
+   "z": 2461,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1205,
+   "y": 98,
+   "z": 2463,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#48"
+  },
+  {
+   "x": 1207,
+   "y": 97,
+   "z": 2466,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#57"
+  },
+  {
+   "x": 1208,
+   "y": 98,
+   "z": 2467,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#57"
+  },
+  {
+   "x": 1209,
+   "y": 98,
+   "z": 2468,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#57"
+  },
+  {
+   "x": 1209,
+   "y": 99,
+   "z": 2468,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#57"
+  },
+  {
+   "x": 1208,
+   "y": 100,
+   "z": 2468,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2432#57"
+  },
+  {
+   "x": 545,
+   "y": 80,
+   "z": 2636,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "무리": "512,2560#22"
+  },
+  {
+   "x": 545,
+   "y": 81,
+   "z": 2636,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "무리": "512,2560#22"
+  },
+  {
+   "x": 545,
+   "y": 82,
+   "z": 2636,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "무리": "512,2560#22"
+  },
+  {
+   "x": 545,
+   "y": 83,
+   "z": 2636,
+   "지금": "minecraft:oak_leaves[distance=6,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=6,persistent=true,waterlogged=false]",
+   "무리": "512,2560#22"
+  },
+  {
+   "x": 545,
+   "y": 84,
+   "z": 2636,
+   "지금": "minecraft:oak_leaves[distance=5,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=5,persistent=true,waterlogged=false]",
+   "무리": "512,2560#22"
+  },
+  {
+   "x": 545,
+   "y": 85,
+   "z": 2636,
+   "지금": "minecraft:oak_leaves[distance=4,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=4,persistent=true,waterlogged=false]",
+   "무리": "512,2560#22"
+  },
+  {
+   "x": 545,
+   "y": 86,
+   "z": 2636,
+   "지금": "minecraft:oak_leaves[distance=3,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=3,persistent=true,waterlogged=false]",
+   "무리": "512,2560#22"
+  },
+  {
+   "x": 545,
+   "y": 87,
+   "z": 2636,
+   "지금": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]",
+   "무리": "512,2560#22"
+  },
+  {
+   "x": 592,
+   "y": 90,
+   "z": 2685,
+   "지금": "minecraft:oak_leaves[distance=5,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=5,persistent=true,waterlogged=false]",
+   "무리": "512,2560#56"
+  },
+  {
+   "x": 587,
+   "y": 94,
+   "z": 2589,
+   "지금": "minecraft:spruce_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2560#66"
+  },
+  {
+   "x": 586,
+   "y": 95,
+   "z": 2588,
+   "지금": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2560#66"
+  },
+  {
+   "x": 587,
+   "y": 95,
+   "z": 2588,
+   "지금": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2560#66"
+  },
+  {
+   "x": 586,
+   "y": 96,
+   "z": 2588,
+   "지금": "minecraft:spruce_leaves[distance=3,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2560#66"
+  },
+  {
+   "x": 587,
+   "y": 96,
+   "z": 2589,
+   "지금": "minecraft:spruce_leaves[distance=3,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2560#66"
+  },
+  {
+   "x": 587,
+   "y": 97,
+   "z": 2590,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2560#66"
+  },
+  {
+   "x": 641,
+   "y": 143,
+   "z": 2673,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "640,2560#88"
+  },
+  {
+   "x": 641,
+   "y": 144,
+   "z": 2673,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "640,2560#88"
+  },
+  {
+   "x": 644,
+   "y": 151,
+   "z": 2670,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "640,2560#90"
+  },
+  {
+   "x": 646,
+   "y": 151,
+   "z": 2670,
+   "지금": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "640,2560#90"
+  },
+  {
+   "x": 647,
+   "y": 151,
+   "z": 2670,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "640,2560#90"
+  },
+  {
+   "x": 648,
+   "y": 151,
+   "z": 2670,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "640,2560#90"
+  },
+  {
+   "x": 645,
+   "y": 152,
+   "z": 2670,
+   "지금": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "640,2560#90"
+  },
+  {
+   "x": 646,
+   "y": 152,
+   "z": 2670,
+   "지금": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "640,2560#90"
+  },
+  {
+   "x": 646,
+   "y": 152,
+   "z": 2671,
+   "지금": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "640,2560#90"
+  },
+  {
+   "x": 1249,
+   "y": 80,
+   "z": 2607,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "무리": "1152,2560#27"
+  },
+  {
+   "x": 1249,
+   "y": 81,
+   "z": 2607,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "무리": "1152,2560#27"
+  },
+  {
+   "x": 1249,
+   "y": 82,
+   "z": 2607,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "무리": "1152,2560#27"
+  },
+  {
+   "x": 1249,
+   "y": 83,
+   "z": 2607,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=6,persistent=true,waterlogged=false]",
+   "무리": "1152,2560#27"
+  },
+  {
+   "x": 1249,
+   "y": 84,
+   "z": 2607,
+   "지금": "minecraft:oak_leaves[distance=6,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=5,persistent=true,waterlogged=false]",
+   "무리": "1152,2560#27"
+  },
+  {
+   "x": 1249,
+   "y": 85,
+   "z": 2607,
+   "지금": "minecraft:oak_leaves[distance=5,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2560#27"
+  },
+  {
+   "x": 1250,
+   "y": 85,
+   "z": 2607,
+   "지금": "minecraft:oak_leaves[distance=4,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=3,persistent=true,waterlogged=false]",
+   "무리": "1152,2560#27"
+  },
+  {
+   "x": 1250,
+   "y": 86,
+   "z": 2607,
+   "지금": "minecraft:oak_leaves[distance=3,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2560#27"
+  },
+  {
+   "x": 1204,
+   "y": 93,
+   "z": 2560,
+   "지금": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2560#51"
+  },
+  {
+   "x": 615,
+   "y": 83,
+   "z": 2715,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#32"
+  },
+  {
+   "x": 633,
+   "y": 137,
+   "z": 2702,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 633,
+   "y": 137,
+   "z": 2703,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 635,
+   "y": 137,
+   "z": 2703,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 635,
+   "y": 137,
+   "z": 2704,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 636,
+   "y": 137,
+   "z": 2704,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 633,
+   "y": 138,
+   "z": 2702,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 634,
+   "y": 138,
+   "z": 2703,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 635,
+   "y": 138,
+   "z": 2703,
+   "지금": "minecraft:oak_leaves[distance=6,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 636,
+   "y": 138,
+   "z": 2703,
+   "지금": "minecraft:oak_leaves[distance=5,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 636,
+   "y": 139,
+   "z": 2703,
+   "지금": "minecraft:oak_leaves[distance=6,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 633,
+   "y": 140,
+   "z": 2703,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 634,
+   "y": 140,
+   "z": 2703,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 635,
+   "y": 140,
+   "z": 2703,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 633,
+   "y": 141,
+   "z": 2703,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 633,
+   "y": 141,
+   "z": 2704,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "512,2688#76"
+  },
+  {
+   "x": 642,
+   "y": 98,
+   "z": 2726,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "640,2688#53"
+  },
+  {
+   "x": 1207,
+   "y": 72,
+   "z": 3307,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "무리": "1152,3200#15"
+  },
+  {
+   "x": 1275,
+   "y": 137,
+   "z": 3212,
+   "지금": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#87"
+  },
+  {
+   "x": 1275,
+   "y": 137,
+   "z": 3213,
+   "지금": "minecraft:oak_leaves[distance=3,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#87"
+  },
+  {
+   "x": 1275,
+   "y": 138,
+   "z": 3212,
+   "지금": "minecraft:oak_leaves[distance=3,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#87"
+  },
+  {
+   "x": 1223,
+   "y": 138,
+   "z": 3224,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#89"
+  },
+  {
+   "x": 1223,
+   "y": 139,
+   "z": 3224,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#89"
+  },
+  {
+   "x": 1223,
+   "y": 140,
+   "z": 3224,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#89"
+  },
+  {
+   "x": 1223,
+   "y": 141,
+   "z": 3224,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#89"
+  },
+  {
+   "x": 1223,
+   "y": 142,
+   "z": 3223,
+   "지금": "minecraft:oak_leaves[distance=5,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#89"
+  },
+  {
+   "x": 1223,
+   "y": 142,
+   "z": 3224,
+   "지금": "minecraft:oak_leaves[distance=6,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#89"
+  },
+  {
+   "x": 1223,
+   "y": 143,
+   "z": 3223,
+   "지금": "minecraft:oak_leaves[distance=4,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#89"
+  },
+  {
+   "x": 1222,
+   "y": 144,
+   "z": 3222,
+   "지금": "minecraft:oak_leaves[distance=3,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#89"
+  },
+  {
+   "x": 1223,
+   "y": 144,
+   "z": 3223,
+   "지금": "minecraft:oak_leaves[distance=3,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#89"
+  },
+  {
+   "x": 1256,
+   "y": 140,
+   "z": 3214,
+   "지금": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#91"
+  },
+  {
+   "x": 1219,
+   "y": 140,
+   "z": 3223,
+   "지금": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#92"
+  },
+  {
+   "x": 1228,
+   "y": 143,
+   "z": 3218,
+   "지금": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#94"
+  },
+  {
+   "x": 1200,
+   "y": 164,
+   "z": 3216,
+   "지금": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "전": "minecraft:air",
+   "무리": "1152,3200#100"
+  }
+ ],
+ "fland": [
+  {
+   "x": 1256,
+   "y": 74,
+   "z": 2585,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1257,
+   "y": 74,
+   "z": 2585,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1258,
+   "y": 74,
+   "z": 2585,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1253,
+   "y": 74,
+   "z": 2586,
+   "지금": "minecraft:moss_block",
+   "전": "minecraft:moss_block",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1254,
+   "y": 74,
+   "z": 2586,
+   "지금": "minecraft:moss_block",
+   "전": "minecraft:moss_block",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1255,
+   "y": 74,
+   "z": 2586,
+   "지금": "minecraft:moss_block",
+   "전": "minecraft:moss_block",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1256,
+   "y": 74,
+   "z": 2586,
+   "지금": "minecraft:moss_block",
+   "전": "minecraft:moss_block",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1257,
+   "y": 74,
+   "z": 2586,
+   "지금": "minecraft:moss_block",
+   "전": "minecraft:moss_block",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1256,
+   "y": 75,
+   "z": 2585,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1257,
+   "y": 75,
+   "z": 2585,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1258,
+   "y": 75,
+   "z": 2585,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1253,
+   "y": 75,
+   "z": 2586,
+   "지금": "minecraft:andesite",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1254,
+   "y": 75,
+   "z": 2586,
+   "지금": "minecraft:tuff",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1255,
+   "y": 75,
+   "z": 2586,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1256,
+   "y": 75,
+   "z": 2586,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1257,
+   "y": 75,
+   "z": 2586,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1259,
+   "y": 75,
+   "z": 2586,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1251,
+   "y": 75,
+   "z": 2587,
+   "지금": "minecraft:moss_block",
+   "전": "minecraft:moss_block",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1252,
+   "y": 75,
+   "z": 2587,
+   "지금": "minecraft:moss_block",
+   "전": "minecraft:moss_block",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1253,
+   "y": 75,
+   "z": 2587,
+   "지금": "minecraft:moss_block",
+   "전": "minecraft:moss_block",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1254,
+   "y": 75,
+   "z": 2587,
+   "지금": "minecraft:moss_block",
+   "전": "minecraft:moss_block",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1255,
+   "y": 75,
+   "z": 2587,
+   "지금": "minecraft:moss_block",
+   "전": "minecraft:moss_block",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1256,
+   "y": 75,
+   "z": 2587,
+   "지금": "minecraft:moss_block",
+   "전": "minecraft:moss_block",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1256,
+   "y": 76,
+   "z": 2585,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1257,
+   "y": 76,
+   "z": 2585,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1258,
+   "y": 76,
+   "z": 2585,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1253,
+   "y": 76,
+   "z": 2586,
+   "지금": "minecraft:andesite",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1254,
+   "y": 76,
+   "z": 2586,
+   "지금": "minecraft:tuff",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1255,
+   "y": 76,
+   "z": 2586,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1256,
+   "y": 76,
+   "z": 2586,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1257,
+   "y": 76,
+   "z": 2586,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1258,
+   "y": 76,
+   "z": 2586,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1259,
+   "y": 76,
+   "z": 2586,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1251,
+   "y": 76,
+   "z": 2587,
+   "지금": "minecraft:andesite",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1252,
+   "y": 76,
+   "z": 2587,
+   "지금": "minecraft:andesite",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1253,
+   "y": 76,
+   "z": 2587,
+   "지금": "minecraft:andesite",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1254,
+   "y": 76,
+   "z": 2587,
+   "지금": "minecraft:tuff",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1255,
+   "y": 76,
+   "z": 2587,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1256,
+   "y": 76,
+   "z": 2587,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1253,
+   "y": 77,
+   "z": 2586,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1254,
+   "y": 77,
+   "z": 2586,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1255,
+   "y": 77,
+   "z": 2586,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1256,
+   "y": 77,
+   "z": 2586,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1257,
+   "y": 77,
+   "z": 2586,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1258,
+   "y": 77,
+   "z": 2586,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1259,
+   "y": 77,
+   "z": 2586,
+   "지금": "minecraft:dirt",
+   "전": "minecraft:dirt",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1251,
+   "y": 77,
+   "z": 2587,
+   "지금": "minecraft:andesite",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1252,
+   "y": 77,
+   "z": 2587,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1253,
+   "y": 77,
+   "z": 2587,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1254,
+   "y": 77,
+   "z": 2587,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1255,
+   "y": 77,
+   "z": 2587,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1256,
+   "y": 77,
+   "z": 2587,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1259,
+   "y": 78,
+   "z": 2586,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:grass_block[snowy=false]",
+   "무리": "1152,2560#3"
+  },
+  {
+   "x": 1251,
+   "y": 78,
+   "z": 2587,
+   "지금": "minecraft:grass_block[snowy=false]",
+   "전": "minecraft:air",
+   "무리": "1152,2560#3"
+  }
+ ]
+}
