@@ -21,7 +21,7 @@ def kid(key):
     return io.REG.get(nm, **props)
 def game_on():
     return b'javaw.exe' in subprocess.run(['tasklist', '/FI', 'IMAGENAME eq javaw.exe', '/NH'], capture_output=True).stdout.lower()
-def main(VIL, npz=None, tag=None, lockcheck=False):
+def main(VIL, npz=None, tag=None, lockcheck=False, ok48=()):
     MODE = sys.argv[1] if len(sys.argv) > 1 else '보기'
     if MODE not in ('보기', '쓰기'): sys.exit('보기|쓰기')
     tag = tag or f'16-0_마을길_{VIL}'
@@ -33,7 +33,7 @@ def main(VIL, npz=None, tag=None, lockcheck=False):
             t = line.split()
             if len(t) >= 8: recs.append((int(t[0]), *[int(v) for v in t[-6:-2]]))
         inbox = [(int(x), int(z), r[0]) for x, y, z, b, a in A for r in recs if r[1] <= x <= r[3] and r[2] <= z <= r[4]
-                 and not (r[0] == 48 and KT[b].split('[')[0] in ('minecraft:sand', 'minecraft:red_sand', 'minecraft:short_grass', 'minecraft:dead_bush'))]
+                 and not (r[0] == 48 and KT[b].split('[')[0] in ('minecraft:sand', 'minecraft:red_sand', 'minecraft:short_grass', 'minecraft:dead_bush')+tuple(ok48))]
         if inbox: sys.exit(f'설치 건물 상자 안 칸 {len(inbox)} — 쓰지 않음 {inbox[:5]}')
         print('설치 건물 잠금 확인: 상자 안 칸 0(오아시스 호수 모래 칸 말고)', flush=True)
     ids = np.array([kid(k) for k in KT], np.int64)          # 새 블록 등록을 먼저 끝냄

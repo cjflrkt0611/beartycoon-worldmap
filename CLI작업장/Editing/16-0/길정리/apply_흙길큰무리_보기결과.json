@@ -1,14 +1,22 @@
 {
  "모드": "보기",
  "부분": [
-  "흙길큰무리"
+  "큰무리10",
+  "바람아래",
+  "사막북서"
  ],
  "부분별": {
-  "흙길큰무리": {
-   "쓸수있음": 6916
+  "큰무리10": {
+   "건너뜀(전 블록 다름)": 780
+  },
+  "바람아래": {
+   "건너뜀(전 블록 다름)": 734
+  },
+  "사막북서": {
+   "쓸수있음": 1604
   }
  },
- "바꿀블록": 6916,
+ "바꿀블록": 3118,
  "리전": [
   "r.1.5.mca",
   "r.3.7.mca",
@@ -22,5 +30,186 @@
   "r.8.4.mca",
   "r.8.5.mca"
  ],
- "건너뜀_보기": []
+ "건너뜀_보기": [
+  {
+   "부분": "큰무리10",
+   "x": 641,
+   "y": 65,
+   "z": 2963,
+   "전": "minecraft:dirt",
+   "지금": "minecraft:mossy_cobblestone",
+   "후": "minecraft:mossy_cobblestone"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 642,
+   "y": 65,
+   "z": 2963,
+   "전": "minecraft:dirt",
+   "지금": "minecraft:mossy_cobblestone",
+   "후": "minecraft:mossy_cobblestone"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 641,
+   "y": 65,
+   "z": 2964,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:gravel",
+   "후": "minecraft:gravel"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 642,
+   "y": 65,
+   "z": 2964,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:mossy_cobblestone",
+   "후": "minecraft:mossy_cobblestone"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 641,
+   "y": 65,
+   "z": 2965,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:mossy_cobblestone",
+   "후": "minecraft:mossy_cobblestone"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 642,
+   "y": 65,
+   "z": 2965,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:mossy_cobblestone",
+   "후": "minecraft:mossy_cobblestone"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 641,
+   "y": 65,
+   "z": 2966,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:mossy_cobblestone",
+   "후": "minecraft:mossy_cobblestone"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 641,
+   "y": 65,
+   "z": 2967,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:gravel",
+   "후": "minecraft:gravel"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 641,
+   "y": 65,
+   "z": 2968,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:gravel",
+   "후": "minecraft:gravel"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 642,
+   "y": 65,
+   "z": 2968,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:mossy_cobblestone",
+   "후": "minecraft:mossy_cobblestone"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 641,
+   "y": 65,
+   "z": 2969,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:gravel",
+   "후": "minecraft:gravel"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 642,
+   "y": 65,
+   "z": 2969,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:mossy_cobblestone",
+   "후": "minecraft:mossy_cobblestone"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 641,
+   "y": 65,
+   "z": 2970,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:gravel",
+   "후": "minecraft:gravel"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 642,
+   "y": 65,
+   "z": 2970,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:gravel",
+   "후": "minecraft:gravel"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 641,
+   "y": 65,
+   "z": 2971,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:mossy_cobblestone",
+   "후": "minecraft:mossy_cobblestone"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 642,
+   "y": 65,
+   "z": 2971,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:gravel",
+   "후": "minecraft:gravel"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 641,
+   "y": 65,
+   "z": 2972,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:mossy_cobblestone",
+   "후": "minecraft:mossy_cobblestone"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 642,
+   "y": 65,
+   "z": 2972,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:gravel",
+   "후": "minecraft:gravel"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 641,
+   "y": 65,
+   "z": 2973,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:mossy_cobblestone",
+   "후": "minecraft:mossy_cobblestone"
+  },
+  {
+   "부분": "큰무리10",
+   "x": 642,
+   "y": 65,
+   "z": 2973,
+   "전": "minecraft:dirt_path",
+   "지금": "minecraft:gravel",
+   "후": "minecraft:gravel"
+  }
+ ]
 }

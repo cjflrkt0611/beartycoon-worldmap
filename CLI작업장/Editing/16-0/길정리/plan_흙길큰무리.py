@@ -60,7 +60,7 @@ def fade(S, inside):
     return keep
 S3f = fade(S3, B3)
 d2 = nd.distance_transform_cdt(~S2, metric='chessboard').astype(np.float32)
-S2f = dp & ~S2 & ~NOGO & (G < 200) & (d2 <= 3) & (rng.random(G.shape) < np.clip(1-d2/4, 0, 1))   # ② 끝 3칸만 섞임
+S2f = dp & ~S2 & ~NOGO & (G < 200) & (d2 <= 2) & (rng.random(G.shape) < np.clip(1-d2/3, 0, 1))   # ② 끝 2칸만 섞임(잔디 위 칸은 최소로)
 GRP = np.zeros(G.shape, np.int8)   # 1 돌 지대, 2 바람, 3 사막
 GRP[S1] = 1; GRP[S2 | S2f] = 2; GRP[S3 | S3f] = 3
 # ① 무리 가운데 둘레가 모래 계열이면 사막 재질
@@ -78,6 +78,35 @@ for c in c1:
 PART = sys.argv[1] if len(sys.argv) > 1 else '큰무리10'
 KEEP = {'큰무리10': S1, '바람아래': S2 | S2f, '사막북서': S3 | S3f}[PART]
 GRP[~KEEP] = 0
+# ③ 사막 재질(12/12 정정): 마을길 m7_사막연하게 B안과 같은 규칙 — 엔드 돌 벽돌 바탕 + 매끄러운 사암·사암 굽은 무리
+# (가장 작은 무리 15칸↑, 64칸 창마다 주재질 85%↑), 반블록은 엔드 돌 벽돌 반블록, 보조 자리는 매끄러운 사암 반블록
+MAT3 = np.zeros(G.shape, np.int8)
+DESERT_MATS = ['end_stone_bricks', 'smooth_sandstone', 'sandstone']; DESERT_SLABS = ['end_stone_brick_slab', 'smooth_sandstone_slab', 'smooth_sandstone_slab']
+if PART == '사막북서':
+    zz_, xx_ = np.nonzero(KEEP); za, zb, xa, xb = zz_.min()-2, zz_.max()+3, xx_.min()-2, xx_.max()+3
+    COL = KEEP[za:zb, xa:xb]; SZ3, SX3 = COL.shape
+    def nse(sig, seed):
+        a_ = nd.gaussian_filter(np.random.default_rng(seed).standard_normal((SZ3, SX3)).astype(np.float32), sig); return a_/(a_.std()+1e-6)
+    DT = nd.distance_transform_edt(COL)
+    EDGEB = nd.gaussian_filter(0.7*np.exp(-(DT-1)/1.5)*(nse(6.0, 2333) > -0.3), 1.5)
+    def clus(seed, frac, base):
+        nz_ = nse(4.0, seed)+0.45*nse(1.3, seed+1); nz_ = (nz_-nz_[base].mean())/nz_[base].std()+EDGEB
+        q = np.quantile(nz_[base], 1-frac); m_ = base & (nz_ > q); lb, nn = nd.label(m_)
+        szs = np.array(nd.sum(m_, lb, range(1, nn+1))); ok = np.zeros(nn+1, bool); ok[1:] = szs >= 15
+        return ok[lb]
+    M3 = np.zeros(COL.shape, np.int8); A1 = clus(2301, 0.12, COL); M3[A1] = 1; A2 = clus(2311, 0.07, COL & ~A1) & ~A1; M3[A2] = 2
+    for a in range(-32, SZ3, 32):
+        for b in range(-32, SX3, 32):
+            a0, b0 = max(0, a), max(0, b); r_ = COL[a0:a+64, b0:b+64]
+            if r_.sum() < 30: continue
+            while ((M3[a0:a+64, b0:b+64] == 0) & r_).sum()/r_.sum() < 0.85:
+                lb, nn = nd.label((M3 > 0) & COL); ids = [i for i in np.unique(lb[a0:a+64, b0:b+64]) if i > 0]
+                if not ids: break
+                ids.sort(key=lambda i: (lb == i).sum()); M3[lb == ids[0]] = 0
+    MAT3[za:zb, xa:xb] = M3
+    lb, nn = nd.label((M3 > 0) & COL); szs = np.array(nd.sum((M3 > 0) & COL, lb, range(1, nn+1))) if nn else np.array([0])
+    DESERT_INFO = dict(주재질비율=round(float(((M3 == 0) & COL).sum()/COL.sum()), 3), 보조무리수=int(nn), 가장작은무리=int(szs.min()) if nn else 0)
+    print('사막 무리', DESERT_INFO)
 NOISE = nd.gaussian_filter(rng.standard_normal(G.shape).astype(np.float32), 1.2); NOISE = (NOISE-NOISE.mean())/NOISE.std()
 from scipy.stats import norm
 U = norm.cdf(NOISE)                                    # 0..1, 2–4칸 덩이
@@ -101,6 +130,7 @@ for (tx, tz) in tiles:
         up = names[V[h+1, z, x]]
         if up not in ('air', 'short_grass', 'snow'): stat['위가 막힘'] += 1; continue
         g = int(sub[z, x]); nmz, ps, _, _ = PAL[g]; mt = pick(nmz, ps, u[z, x])
+        if PART == '사막북서': mt = DESERT_MATS[MAT3[z+o[1]-OZ, x+o[0]-OX]]
         V[h, z, x] = C.ID(mt)
         if up != 'air': V[h+1, z, x] = C.io.AIR
         conv[z, x] = g; stat[f'바꿈_{g}'] += 1
@@ -110,9 +140,12 @@ for (tx, tz) in tiles:
         h = gy[z, x]; nmz = names[top[z, x]]
         if nmz not in SLABLIKE: continue
         g = int(near[z, x]); _, _, sn, sp = PAL[g]; nm_s = pick(sn, sp, u[z, x])
+        if PART == '사막북서':
+            zw, xw = z+o[1]-OZ, x+o[0]-OX; mm3 = MAT3[max(0, zw-1):zw+2, max(0, xw-1):xw+2]; kk = int(np.bincount(mm3.ravel(), minlength=3).argmax()) if KEEP[max(0, zw-1):zw+2, max(0, xw-1):xw+2].any() else 0
+            nm_s = DESERT_SLABS[kk]
         props = C.io.REG.props[top[z, x]]
         V[h, z, x] = C.ID(nm_s, type=props.get('type', 'bottom'), waterlogged=props.get('waterlogged', 'false'))
-        if names[V[h-1, z, x]] in ('dirt', 'dirt_path', 'grass_block', 'coarse_dirt'): V[h-1, z, x] = C.ID(pick(PAL[g][0], PAL[g][1], u[z, x]))
+        if names[V[h-1, z, x]] in ('dirt', 'dirt_path', 'grass_block', 'coarse_dirt'): V[h-1, z, x] = C.ID(DESERT_MATS[0] if PART == '사막북서' else pick(PAL[g][0], PAL[g][1], u[z, x]))
         slabs[nm_s] += 1
     D_ = V != V0
     if D_.any():
@@ -123,7 +156,7 @@ np.savez_compressed(HERE/f'바뀐칸_{PART}.npz', x=X, y=Y, z=Z, before=np.conca
                     after=np.concatenate([a[4] for a in allch]).astype(str), part=np.array(PART))
 res = dict(대상칸=dict(돌지대큰무리=int(S1.sum()), 바람아래=int(S2.sum()), 바람경계섞임=int(S2f.sum()), 사막북서=int(S3.sum()), 사막경계섞임=int(S3f.sum())),
            판정=dict(stat), 턱반블록=dict(slabs), 바뀐블록=len(X), 리전=sorted({f'r.{a >> 9}.{b >> 9}.mca' for a, b in zip(X.tolist(), Z.tolist())}),
-           큰무리10=c1, 전체무리수=int(n), 전체칸=int((bad & ~ZONES & ~NOGO).sum()))
+           사막무리=(DESERT_INFO if PART == '사막북서' else None), 큰무리10=c1, 전체무리수=int(n), 전체칸=int((bad & ~ZONES & ~NOGO).sum()))
 json.dump(res, open(HERE/f'plan_흙길큰무리_{PART}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 print(json.dumps({k_: v for k_, v in res.items() if k_ != '큰무리10'}, ensure_ascii=False))
 for c in c1: print(' ', c)

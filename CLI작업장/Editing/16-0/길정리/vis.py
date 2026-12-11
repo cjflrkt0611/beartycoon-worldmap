@@ -12,6 +12,7 @@ C = {'grass_block': (96, 150, 62), 'dirt_path': (182, 146, 82), 'dirt': (134, 96
      'terracotta': (152, 94, 67), 'mud_brick_slab': (137, 103, 79), 'mud_bricks': (137, 103, 79), 'water': (63, 118, 228), 'lava': (207, 92, 20),
      'mycelium': (111, 99, 105), 'farmland': (143, 102, 70), 'wheat': (166, 151, 73), 'bedrock': (85, 85, 85), 'obsidian': (15, 10, 24),
      'smooth_sandstone_slab': (223, 214, 170), 'sandstone_slab': (216, 203, 155), 'cobblestone_slab': (127, 127, 127), 'mossy_cobblestone_slab': (110, 118, 94),
+     'end_stone_bricks': (219, 223, 158), 'end_stone_brick_slab': (219, 223, 158), 'cut_sandstone': (217, 206, 159), 'cut_sandstone_slab': (217, 206, 159),
      'stone_slab': (160, 160, 160), 'andesite_slab': (136, 136, 137), 'sulfur': (200, 190, 60), 'potent_sulfur': (210, 200, 50)}
 TERRA = {'white': (209, 178, 161), 'orange': (161, 83, 37), 'yellow': (186, 133, 35), 'red': (143, 61, 46), 'brown': (77, 51, 35), 'light_gray': (135, 106, 97),
          'gray': (57, 42, 35), 'black': (37, 22, 16), 'pink': (161, 78, 78), 'lime': (103, 117, 52), 'cyan': (86, 91, 91), 'purple': (118, 70, 86),

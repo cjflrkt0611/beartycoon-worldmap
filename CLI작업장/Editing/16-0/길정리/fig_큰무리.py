@@ -3,7 +3,8 @@ import sys, numpy as np
 from pathlib import Path
 HERE = Path(__file__).resolve().parent; sys.path.insert(0, str(HERE))
 import plancore as C
-Q = np.load(HERE/'바뀐칸_흙길큰무리.npz'); QX, QY, QZ, QA, QB = Q['x'], Q['y'], Q['z'], Q['after'], Q['before']
+QS = [np.load(HERE/f'바뀐칸_{p}.npz') for p in ('큰무리10', '바람아래', '사막북서')]
+QX, QY, QZ, QA, QB = [np.concatenate([q[k] for q in QS]) for k in ('x', 'y', 'z', 'after', 'before')]
 def load(x0, z0, x1, z1):
     V, o = C.read(x0, z0, x1, z1); V0 = V.copy()
     m = (QX >= o[0]) & (QX < o[0]+V.shape[2]) & (QZ >= o[1]) & (QZ < o[1]+V.shape[1])
@@ -12,7 +13,7 @@ def load(x0, z0, x1, z1):
     return V0, V, o, int(m.sum())
 EX = int(sys.argv[1]) if len(sys.argv) > 1 else 4285
 V0, V, o, n = load(4140, 1800, 4400, 2570)
-a = C.top_pair(V0, V, o, 4140, 1800, 4400, 2570, 1.0, f'② 바람 고원 아래 흙길 → 자갈·안산암·조약돌 길 (바뀐 블록 {n})')
+a = C.top_pair(V0, V, o, 4140, 1800, 4400, 2570, 1.0, f'② 바람 고원 아래: 잔디 아닌 땅 위 흙길만 → 자갈·안산암·조약돌 길(잔디 위 흙길 그대로) (바뀐 블록 {n})')
 b = C.eye_pair(V0, V, o, EX, 2330, 270, f'② 눈높이 ({EX},2330) 길 위에서 북쪽', far=160, pitch=-0.06, eh=2.5)
 C.stack([a, b], C.PREV/'길정리_큰무리_바람아래.png')
 V0, V, o, n = load(4050, 2600, 4600, 3045)

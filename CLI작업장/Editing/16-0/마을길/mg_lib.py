@@ -29,7 +29,7 @@ def recs_in(D, pad=0):
     X0, Z0 = D['X0'], D['Z0']; SZ, SX = D['GN'].shape
     return [r for r in records() if r['x1'] >= X0-pad and r['x0'] < X0+SX+pad and r['z1'] >= Z0-pad and r['z0'] < Z0+SZ+pad]
 
-COL2 = {'dirt_path': (160, 128, 70), 'grass_block': (104, 150, 66), 'sand': (219, 207, 160), 'sandstone': (216, 203, 155), 'smooth_sandstone': (224, 214, 170),
+COL2 = {'dirt_path': (160, 128, 70), 'end_stone_bricks': (218, 224, 162), 'end_stone_brick_slab': (218, 224, 162), 'packed_mud': (142, 107, 80), 'mud_bricks': (137, 104, 79), 'white_terracotta': (210, 178, 161), 'grass_block': (104, 150, 66), 'sand': (219, 207, 160), 'sandstone': (216, 203, 155), 'smooth_sandstone': (224, 214, 170),
         'cut_sandstone': (218, 206, 160), 'red_sand': (190, 103, 33), 'water': (50, 90, 200),
         'cut_red_sandstone': (186, 98, 32), 'red_sandstone': (182, 96, 30), 'smooth_red_sandstone': (186, 98, 32), 'cobblestone': (126, 126, 126),
         'mossy_cobblestone': (104, 120, 92), 'gravel': (134, 128, 126), 'moss_block': (89, 109, 45), 'andesite': (136, 136, 137), 'polished_andesite': (132, 135, 134),
