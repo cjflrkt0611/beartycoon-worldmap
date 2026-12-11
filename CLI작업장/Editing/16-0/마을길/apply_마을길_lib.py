@@ -21,12 +21,21 @@ def kid(key):
     return io.REG.get(nm, **props)
 def game_on():
     return b'javaw.exe' in subprocess.run(['tasklist', '/FI', 'IMAGENAME eq javaw.exe', '/NH'], capture_output=True).stdout.lower()
-def main(VIL):
+def main(VIL, npz=None, tag=None, lockcheck=False):
     MODE = sys.argv[1] if len(sys.argv) > 1 else '보기'
     if MODE not in ('보기', '쓰기'): sys.exit('보기|쓰기')
-    tag = f'16-0_마을길_{VIL}'
+    tag = tag or f'16-0_마을길_{VIL}'
     if game_on(): sys.exit('게임(javaw.exe)이 켜져 있어 읽지도 쓰지도 않음')
-    d = np.load(HERE/f'바꿀칸_{VIL}.npz'); A = d['E'].astype(np.int64); KT = [str(k) for k in d['KT']]; WHY = [str(w) for w in d['WHY']]
+    d = np.load(HERE/(npz or f'바꿀칸_{VIL}.npz')); A = d['E'].astype(np.int64); KT = [str(k) for k in d['KT']]; WHY = [str(w) for w in d['WHY']]
+    if lockcheck:   # 설치 건물 잠금: 설치 기록 상자 안 칸은 오아시스 호수(48) 모래 말고 하나도 없어야 함
+        recs = []
+        for line in open(WS/'Editing/15-1/설치기록_목록.txt', encoding='utf8'):
+            t = line.split()
+            if len(t) >= 8: recs.append((int(t[0]), *[int(v) for v in t[-6:-2]]))
+        inbox = [(int(x), int(z), r[0]) for x, y, z, b, a in A for r in recs if r[1] <= x <= r[3] and r[2] <= z <= r[4]
+                 and not (r[0] == 48 and KT[b].split('[')[0] in ('minecraft:sand', 'minecraft:red_sand', 'minecraft:short_grass', 'minecraft:dead_bush'))]
+        if inbox: sys.exit(f'설치 건물 상자 안 칸 {len(inbox)} — 쓰지 않음 {inbox[:5]}')
+        print('설치 건물 잠금 확인: 상자 안 칸 0(오아시스 호수 모래 칸 말고)', flush=True)
     ids = np.array([kid(k) for k in KT], np.int64)          # 새 블록 등록을 먼저 끝냄
     regs = sorted({(int(x) >> 9, int(z) >> 9) for x, _, z, _, _ in A})
     T = 128
@@ -70,5 +79,5 @@ def main(VIL):
         (WS/'QA/16-0').mkdir(parents=True, exist_ok=True)
         json.dump(res, open(WS/'QA/16-0'/(tag+'_write.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     else:
-        json.dump(res, open(HERE/f'보기_{VIL}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+        json.dump(res, open(HERE/(f'보기_{VIL}.json' if not npz else f'보기_{tag}.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     print(json.dumps(res, ensure_ascii=False))
