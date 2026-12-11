@@ -1,0 +1,137 @@
+"""16-0 19-7 가운데 들 서쪽 빈3·빈4 칸 설계(세계 쓰기 0). 15-2 f1_가운데들설계.py(빈1·빈2 정본 쓴 것)를 본보기로 같은 방식·재질 규칙.
+빈3 "젖은 들"(x1300–2000 z1550–1930, 체크리스트 13번 ★): 서쪽 반 낮은 땅에 작은 못 무리(둑 높이 −1 물, 바닥 진흙+굽은 점토 무리) + 물가 진흙 무리·갈대(물높이 턱)·수련, 동쪽 반은 열린 들로 남김.
+빈4 "전쟁터를 내려다보는 단"(x1560–2000 z2450–2890, 14·16번 ★): 거상~영묘 사이 굽은 낮은 벼랑 단구 1줄(높이 6–14, 북서쪽이 윗단, 곧추선 곳 밑 무너진 비탈), 바위 무더기.
+python -I -X utf8 t1_빈설계.py plan|칸 빈3|빈4
+ plan: 설계.npz·설계_수치.json(이 폴더 <구역>/)   칸: 정본을 128칸 창으로 읽어 블록을 얹고 바뀐 칸만 → <구역>_칸.json (칸마다 x,y,z,전,후)
+판독은 t0_판독.py(판독_<구역>.npz, 12/11 14시)."""
+import sys, os, json, shutil, time, subprocess, collections, math
+from pathlib import Path
+import numpy as np
+from scipy import ndimage as nd
+ROOT = Path(r'C:\Users\처리\Desktop\베어타이쿤 월드맵'); WS = ROOT/'CLI작업장'; sys.path.insert(0, str(WS/'Source'))
+import b31_io as io, b94_lib as L
+HERE = Path(__file__).parent
+MODE = sys.argv[1]; REGN = sys.argv[2]; assert MODE in ('plan', '칸') and REGN in ('빈3', '빈4')
+OUT = HERE/REGN; OUT.mkdir(exist_ok=True)
+dz_ = np.load(HERE/f'판독_{REGN}.npz')
+BX0, BZ0 = [int(v) for v in dz_['origin']]
+G = dz_['G'].astype(int); ART = dz_['ART']; TREE = dz_['TREE']; WAT = dz_['WAT']; WTOP = dz_['WTOP'].astype(int); PATHW = dz_['PATH']
+SZ, SX = G.shape; BX1, BZ1 = BX0+SX, BZ0+SZ
+T = 128
+NAT = {'grass_block', 'dirt', 'coarse_dirt', 'rooted_dirt', 'podzol', 'stone', 'andesite', 'granite', 'tuff', 'gravel', 'sand', 'clay', 'moss_block', 'mud',
+       'deepslate', 'coal_ore', 'iron_ore', 'copper_ore', 'snow_block', 'pale_moss_block', 'dirt_path', 'red_sand', 'cobblestone', 'mossy_cobblestone', 'bedrock', 'diorite', 'calcite', 'sandstone',
+       'powder_snow', 'packed_ice', 'ice', 'terracotta', 'red_sandstone', 'smooth_basalt', 'basalt', 'blackstone'}
+SOFT = {'air', 'cave_air', 'short_grass', 'tall_grass', 'fern', 'large_fern', 'dead_bush', 'pink_petals', 'leaf_litter', 'firefly_bush', 'bush', 'short_dry_grass', 'tall_dry_grass',
+        'wildflowers', 'dandelion', 'poppy', 'cornflower', 'oxeye_daisy', 'azure_bluet', 'allium', 'blue_orchid', 'lily_of_the_valley', 'red_tulip', 'white_tulip', 'pink_tulip',
+        'orange_tulip', 'brown_mushroom', 'red_mushroom', 'moss_carpet', 'snow', 'sweet_berry_bush', 'pale_moss_carpet', 'pale_hanging_moss', 'closed_eyeblossom', 'open_eyeblossom',
+        'torchflower', 'peony', 'rose_bush', 'lilac', 'sunflower', 'lily_pad', 'sugar_cane'}
+WOODFENCE = {'oak_fence', 'dark_oak_fence', 'spruce_fence', 'jungle_fence', 'acacia_fence', 'mangrove_fence', 'cherry_fence', 'pale_oak_fence'}
+def luts():
+    nm = io.REG.names
+    soft = np.array([n in SOFT or n.endswith('_sapling') for n in nm])
+    leaf = np.array([n.endswith('_leaves') for n in nm]); log = np.array([(n.endswith(('_log', '_wood')) and 'stripped' not in n) or n == 'mushroom_stem' for n in nm])
+    tp = leaf | log | np.array([n in WOODFENCE or n in ('vine', 'cocoa', 'bee_nest', 'glowstone', 'red_mushroom_block', 'brown_mushroom_block', 'mushroom_stem') or n.endswith(('_stained_glass', '_planks')) for n in nm])
+    nat = np.array([n in NAT or n.endswith('_ore') or n.endswith('terracotta') for n in nm]); wat = np.array([n in ('water', 'seagrass', 'tall_seagrass', 'kelp', 'kelp_plant', 'bubble_column') for n in nm])
+    art = ~(soft | tp | nat | wat | np.array([n in ('lava', 'glow_lichen', 'hanging_roots', 'mud_brick_slab', 'cave_vines', 'cave_vines_plant') for n in nm]))
+    return nm, soft, leaf, log, tp, nat, wat, art
+def tiles(): return [(x, z) for z in range(BZ0, BZ1, T) for x in range(BX0, BX1, T)]
+def sstep(t): t = np.clip(t, 0, 1); return t*t*(3-2*t)
+ZZ, XX = np.mgrid[BZ0:BZ1, BX0:BX1]
+def fbm(seed, scales, amps):
+    g = np.random.default_rng(seed); o = np.zeros(G.shape)
+    for s_, a in zip(scales, amps):
+        n_ = nd.gaussian_filter(g.standard_normal(G.shape), s_); o += a*n_/(n_.std()+1e-9)
+    return o/sum(amps)
+def n1(seed, n, sig):
+    o = nd.gaussian_filter1d(np.random.default_rng(seed).standard_normal(n), sig, mode='nearest'); return o/(o.std()+1e-9)
+def at(M, x, z): return M[int(np.clip(round(z)-BZ0, 0, SZ-1)), int(np.clip(round(x)-BX0, 0, SX-1))]
+# ---------------------------------------------------------------- 지킬 곳
+ROAD = (np.load(WS/'Editing/15-2/길지도.npz')['SRC'][BZ0:BZ1, BX0:BX1] > 0) | PATHW
+import gzip
+_, root_ = io.parse(gzip.decompress((L.AW/'data/bt_place/command_storage.dat').read_bytes()))
+BOX = np.zeros(G.shape, bool); nbox = 0
+for e in root_['data'][1]['contents'][1]['s'][1]['log'][1][1]:
+    bx = e['box'][1]; b = [io.gint(bx, k) for k in ('x1', 'z1', 'x2', 'z2')]
+    x1, z1, x2, z2 = min(b[0], b[2]), min(b[1], b[3]), max(b[0], b[2]), max(b[1], b[3])
+    if x2 < BX0-6 or x1 > BX1+6 or z2 < BZ0-6 or z1 > BZ1+6: continue
+    BOX |= (XX >= x1-6) & (XX <= x2+6) & (ZZ >= z1-6) & (ZZ <= z2+6); nbox += 1
+SOJ = np.zeros(G.shape, bool); soj = []
+for e in json.load(open(WS/'Editing/15-0/가운데들_자리2.json', encoding='utf8')):      # 15-0 소재 18곳(설치 기록 상자에 없는 것도 있어 자리 파일로)
+    r_ = (e.get('반지름') or 24)+12
+    if np.hypot(np.clip(e['x'], BX0, BX1)-e['x'], np.clip(e['z'], BZ0, BZ1)-e['z']) > r_: continue
+    SOJ |= np.hypot(XX-e['x'], ZZ-e['z']) < r_; soj.append((e['key'], e['x'], e['z'], r_))
+FA = (1271, 2791, 1350, 2854)
+FALLS = (XX >= FA[0]-24) & (XX <= FA[2]+24) & (ZZ >= FA[1]-24) & (ZZ <= FA[3]+24)
+FEAT = np.zeros(G.shape, bool)
+if REGN == '빈3':          # 이미 있는 작은 둔덕·틈(곧추선 짧은 벽)은 그대로 둠
+    rel = nd.maximum_filter(G, 5)-nd.minimum_filter(G, 5); FEAT = nd.binary_dilation(rel >= 4, np.ones((11, 11), bool))
+PROT_SOFT = (nd.binary_dilation(WAT, np.ones((13, 13), bool)) | nd.binary_dilation(ART, np.ones((9, 9), bool)) | nd.binary_dilation(ROAD, np.ones((9, 9), bool))
+             | BOX | SOJ | FALLS | FEAT)
+HOLE = np.zeros(G.shape, bool)
+PROT = PROT_SOFT.copy()
+EF = sstep(np.minimum.reduce([XX-BX0, BX1-1-XX, ZZ-BZ0, BZ1-1-ZZ])/40)
+Gs = nd.median_filter(G, 5).astype(float)
+dP = nd.distance_transform_edt(~PROT_SOFT)
+KS = 0.75*(1+0.3*fbm(41, (18, 6), (1, .5)))
+BED = np.zeros(G.shape, bool); ROCKM = np.zeros(G.shape, bool); WLV = np.full(G.shape, -999, int); INFO = {}
+MUDB = np.zeros(G.shape, bool); SUG = np.zeros(G.shape, bool); SUGH = np.zeros(G.shape, int); LILY = np.zeros(G.shape, bool); SHELF = np.zeros(G.shape, bool)
+def path(ctrl, seed, amp, sig=30.0, step=2.0):
+    P = np.array(ctrl, float); seg = []
+    for a, b in zip(P[:-1], P[1:]):
+        k = max(int(np.hypot(*(b-a))/step), 1); seg.append(a+(b-a)*np.linspace(0, 1, k, endpoint=False)[:, None])
+    seg.append(P[-1:]); Q = np.vstack(seg); Q = nd.gaussian_filter1d(Q, 10, axis=0, mode='nearest')
+    dv = np.gradient(Q, axis=0); dv /= np.linalg.norm(dv, axis=1, keepdims=True)+1e-9; nrm = np.c_[-dv[:, 1], dv[:, 0]]
+    m = len(Q); g = np.random.default_rng(seed)
+    o = nd.gaussian_filter1d(g.standard_normal(m), sig/step, mode='nearest'); o = o/(o.std()+1e-9)*amp
+    o2 = nd.gaussian_filter1d(g.standard_normal(m), 4/step, mode='nearest'); o2 = o2/(o2.std()+1e-9)*amp*0.15
+    i_ = np.arange(m); tp_ = sstep(i_/12)*sstep((m-1-i_)/12)
+    return Q+nrm*((o+o2)*tp_)[:, None]
+def rocks(NEW, centers, seed):
+    """바위 무더기(f1 그대로): 큰 바위 3–6개(타원 덩이, 높이 2.5–6), 돌로 채움."""
+    g = np.random.default_rng(seed); out = []
+    for (cx, cz) in centers:
+        nb = int(g.integers(3, 7)); base = at(NEW, cx, cz)
+        for _ in range(nb):
+            bx, bz = cx+g.normal(0, 7), cz+g.normal(0, 7); a, b = g.uniform(2.5, 6.5), g.uniform(2, 4.5); hb = min(g.uniform(2.5, 6)*(a/6)**0.5, 0.8*b+0.6); an = g.uniform(0, np.pi)
+            x0r, z0r = int(bx-8)-BX0, int(bz-8)-BZ0
+            if x0r < 0 or z0r < 0 or x0r+17 > SX or z0r+17 > SZ: continue
+            sl = (slice(z0r, z0r+17), slice(x0r, x0r+17)); xx, zz = XX[sl]-bx, ZZ[sl]-bz
+            u = (xx*np.cos(an)+zz*np.sin(an))/a; v = (-xx*np.sin(an)+zz*np.cos(an))/b
+            h = hb*np.clip(1-u*u-v*v, 0, None)**0.5*(1+0.12*nd.gaussian_filter(g.standard_normal(u.shape), 1.2).clip(-2, 2))
+            top = np.where(h >= 0.6, np.maximum(NEW[sl], np.round(np.minimum.reduce([NEW[sl]+h, np.full(h.shape, base+hb)]))), NEW[sl])
+            ok = ~PROT[sl] & (WLV[sl] == -999)
+            prev = NEW[sl].copy(); NEW[sl] = np.where(ok, top, NEW[sl]); ROCKM[sl] |= ok & (top > prev)
+        out.append((int(cx), int(cz), nb))
+    return out
+PONDS = []
+def pond(NEW, cx, cz, a, b, ang, seed, depth=3, search=60, mask=None, gap=22):
+    """작은 못(f1 그대로, 못 사이 거리만 gap): 찾는 범위에서 가장 낮은 곳에 비틀린 타원. 물 높이 = 둘레 테 최저 - 1(새지 않음), 바닥 1→depth. 나무 밑·잎 아래는 피함(하늘 트임)."""
+    Hs = nd.gaussian_filter(NEW.astype(float), 10)
+    cand = (dP > a+16) & (EF > 0.99) & ~ROCKM & (WLV == -999) & ~nd.binary_dilation(TREE, np.ones((2*int(a)+9, 2*int(a)+9), bool))
+    if cx is not None: cand &= (np.abs(XX-cx) < search) & (np.abs(ZZ-cz) < search)
+    if mask is not None: cand &= mask
+    if (WLV > -999).any(): cand &= nd.distance_transform_edt(WLV == -999) > gap+a
+    if not cand.any(): return dict(칸=0, 건너뜀='자리 없음', 찾은곳=[cx, cz])
+    iz, ix = np.unravel_index(np.argmin(np.where(cand, Hs, 1e4)), Hs.shape); cx, cz = BX0+ix, BZ0+iz
+    w1, w2 = 0.3*fbm(seed, (8, 3), (1, .4)), 0.3*fbm(seed+1, (8, 3), (1, .4))
+    u = ((XX-cx)*np.cos(ang)+(ZZ-cz)*np.sin(ang))/a+w1; v = (-(XX-cx)*np.sin(ang)+(ZZ-cz)*np.cos(ang))/b+w2
+    rr = np.sqrt(u*u+v*v); PM = nd.binary_opening(rr < 1, np.ones((3, 3), bool)); PM &= ~PROT
+    lb_, nl_ = nd.label(PM); PM = lb_ == (np.argmax(nd.sum(PM, lb_, range(1, nl_+1)))+1) if nl_ else PM
+    rim = nd.binary_dilation(PM, np.ones((3, 3), bool)) & ~PM
+    lvl = int(NEW[rim].min())-1
+    bot = np.round(lvl-(1+(depth-1)*sstep(1-rr))).astype(int)
+    NEW[PM] = np.minimum(NEW[PM], np.minimum(bot[PM], lvl-1)); WLV[PM] = lvl
+    E = int((PM[1:] != PM[:-1]).sum()+(PM[:, 1:] != PM[:, :-1]).sum()); A_ = int(PM.sum())
+    PONDS.append(PM)
+    return dict(x=int(cx), z=int(cz), 칸=A_, 물높이=lvl, 깊이최대=int(lvl-NEW[PM].min()), 원형도=round(4*math.pi*A_/((E*math.pi/4)**2+1e-9), 3))
+def flood(H, seeds):
+    S_ = seeds.copy(); S_[0, :] = S_[-1, :] = S_[:, 0] = S_[:, -1] = True
+    mk = np.where(S_, H, 1e4)
+    for _ in range(8000):
+        m2 = np.where(S_, H, np.maximum(H, nd.minimum_filter(mk, 3)))
+        if np.array_equal(m2, mk): break
+        mk = m2
+    return mk
+SEED = WAT | HOLE
+H2 = Gs.copy()
+NEW = None

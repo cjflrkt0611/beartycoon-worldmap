@@ -1,0 +1,32 @@
+def chg_tiles():
+    out = []
+    for (x0, z0) in tiles():
+        sx, sz = min(x0+T, BX1)-x0, min(z0+T, BZ1)-z0
+        if CHG[z0-BZ0:z0-BZ0+sz, x0-BX0:x0-BX0+sx].any(): out.append((x0, z0, sx, sz))
+    return out
+if MODE == 'plan': sys.exit(0)
+# ---------------------------------------------------------------- 칸: 창마다 정본 읽기 → 앞 창 칸 얹기 → build → 바뀐 칸(전 = 정본 지금)
+if b'javaw.exe' in subprocess.run(['tasklist', '/FI', 'IMAGENAME eq javaw.exe', '/NH'], capture_output=True).stdout.lower(): sys.exit('게임이 켜져 있어 읽지 않음')
+CELLS = {}; tot = collections.Counter(); NT = G.copy(); t0 = time.time()
+for (x0, z0, sx, sz) in chg_tiles():
+    V0, (X0, Z0) = L.read_box(x0-24, z0-24, x0+sx+23, z0+sz+23); HY, HZ, HX = V0.shape
+    V = V0.copy()
+    for (x, y, z), (a, b) in CELLS.items():
+        if X0 <= x < X0+HX and Z0 <= z < Z0+HZ: V[y+64, z-Z0, x-X0] = b
+    Vp = V.copy()
+    tot += build(V, X0, Z0, x0, z0, sx, sz)
+    nm, soft, leaf, log, tp, nat, wat, art = luts()
+    v = V[:, z0-Z0:z0-Z0+sz, x0-X0:x0-X0+sx]; NT[z0-BZ0:z0-BZ0+sz, x0-BX0:x0-BX0+sx] = 383-np.argmax(nat[v][::-1], 0)-64
+    for yy, zz, xx in zip(*np.nonzero(V != Vp)):
+        key = (int(xx+X0), int(yy-64), int(zz+Z0))
+        if key in CELLS: CELLS[key][1] = int(V[yy, zz, xx])
+        else: CELLS[key] = [int(V0[yy, zz, xx]), int(V[yy, zz, xx])]
+    print('얹기', x0, z0, len(CELLS), f'{time.time()-t0:.0f}s', flush=True)
+cells = [dict(x=x, y=y, z=z, 전=io.REG.keys[a], 후=io.REG.keys[b]) for (x, y, z), (a, b) in sorted(CELLS.items(), key=lambda kv: (kv[0][2], kv[0][0], kv[0][1])) if a != b]
+json.dump(dict(칸=cells), open(HERE/f'{REGN}_칸.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+st['얹기'] = dict(tot); st['얹은뒤_설계높이와다른열'] = int((NT != NEW).sum()); st['칸'] = len(cells)
+st['칸_후블록'] = collections.Counter(c['후'].split('[')[0] for c in cells).most_common(14)
+st['칸_자작'] = sum('birch' in c['후'] for c in cells)
+np.save(OUT/'얹은뒤_땅높이.npy', NT)
+json.dump(st, open(OUT/'설계_수치.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1, default=str)
+print(json.dumps({k: st[k] for k in ('얹기', '얹은뒤_설계높이와다른열', '칸', '칸_후블록', '칸_자작')}, ensure_ascii=False))

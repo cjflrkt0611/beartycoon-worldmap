@@ -1,0 +1,823 @@
+{
+ "항목": "16-0_고원밑숲",
+ "모드": "보기",
+ "칸": 302040,
+ "리전": [
+  "r.10.2.mca",
+  "r.10.3.mca",
+  "r.10.4.mca",
+  "r.11.2.mca",
+  "r.11.3.mca",
+  "r.11.4.mca",
+  "r.8.4.mca",
+  "r.9.2.mca",
+  "r.9.3.mca",
+  "r.9.4.mca"
+ ],
+ "건너뜀": [
+  {
+   "x": 5742,
+   "y": 69,
+   "z": 1351,
+   "전": "minecraft:leaf_litter[facing=south,segment_amount=4]",
+   "후": "minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5742,
+   "y": 68,
+   "z": 1357,
+   "전": "minecraft:bush",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5741,
+   "y": 68,
+   "z": 1358,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5742,
+   "y": 68,
+   "z": 1358,
+   "전": "minecraft:large_fern[half=lower]",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5742,
+   "y": 69,
+   "z": 1358,
+   "전": "minecraft:large_fern[half=upper]",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5750,
+   "y": 68,
+   "z": 1356,
+   "전": "minecraft:fern",
+   "후": "minecraft:dark_oak_log[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5714,
+   "y": 72,
+   "z": 1364,
+   "전": "minecraft:fern",
+   "후": "minecraft:dark_oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5721,
+   "y": 71,
+   "z": 1368,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5722,
+   "y": 71,
+   "z": 1368,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5721,
+   "y": 71,
+   "z": 1369,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5722,
+   "y": 71,
+   "z": 1371,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5725,
+   "y": 71,
+   "z": 1373,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5726,
+   "y": 71,
+   "z": 1373,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5736,
+   "y": 69,
+   "z": 1360,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_leaves[distance=2,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5743,
+   "y": 69,
+   "z": 1363,
+   "전": "minecraft:leaf_litter[facing=south,segment_amount=1]",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5739,
+   "y": 70,
+   "z": 1370,
+   "전": "minecraft:leaf_litter[facing=south,segment_amount=1]",
+   "후": "minecraft:oak_log[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5739,
+   "y": 70,
+   "z": 1373,
+   "전": "minecraft:leaf_litter[facing=south,segment_amount=1]",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5740,
+   "y": 70,
+   "z": 1373,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5728,
+   "y": 71,
+   "z": 1374,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5739,
+   "y": 70,
+   "z": 1374,
+   "전": "minecraft:leaf_litter[facing=east,segment_amount=2]",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5741,
+   "y": 69,
+   "z": 1374,
+   "전": "minecraft:large_fern[half=lower]",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5741,
+   "y": 70,
+   "z": 1374,
+   "전": "minecraft:large_fern[half=upper]",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5728,
+   "y": 71,
+   "z": 1375,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5739,
+   "y": 70,
+   "z": 1375,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5744,
+   "y": 69,
+   "z": 1361,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5744,
+   "y": 69,
+   "z": 1363,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5744,
+   "y": 69,
+   "z": 1364,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5745,
+   "y": 69,
+   "z": 1364,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5746,
+   "y": 69,
+   "z": 1365,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5747,
+   "y": 69,
+   "z": 1367,
+   "전": "minecraft:bush",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5725,
+   "y": 71,
+   "z": 1377,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5724,
+   "y": 72,
+   "z": 1378,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5724,
+   "y": 72,
+   "z": 1379,
+   "전": "minecraft:leaf_litter[facing=north,segment_amount=1]",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5726,
+   "y": 71,
+   "z": 1380,
+   "전": "minecraft:leaf_litter[facing=north,segment_amount=2]",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5728,
+   "y": 71,
+   "z": 1376,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5729,
+   "y": 71,
+   "z": 1376,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5729,
+   "y": 71,
+   "z": 1377,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5728,
+   "y": 71,
+   "z": 1378,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5751,
+   "y": 69,
+   "z": 1378,
+   "전": "minecraft:leaf_litter[facing=west,segment_amount=3]",
+   "후": "minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5753,
+   "y": 69,
+   "z": 1379,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_log[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5738,
+   "y": 70,
+   "z": 1392,
+   "전": "minecraft:bush",
+   "후": "minecraft:oak_log[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5739,
+   "y": 70,
+   "z": 1392,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_log[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5732,
+   "y": 71,
+   "z": 1396,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5734,
+   "y": 71,
+   "z": 1397,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5742,
+   "y": 70,
+   "z": 1407,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5745,
+   "y": 69,
+   "z": 1398,
+   "전": "minecraft:leaf_litter[facing=east,segment_amount=1]",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5746,
+   "y": 69,
+   "z": 1398,
+   "전": "minecraft:leaf_litter[facing=north,segment_amount=1]",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5746,
+   "y": 69,
+   "z": 1399,
+   "전": "minecraft:leaf_litter[facing=west,segment_amount=1]",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5748,
+   "y": 69,
+   "z": 1399,
+   "전": "minecraft:leaf_litter[facing=east,segment_amount=1]",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5746,
+   "y": 69,
+   "z": 1400,
+   "전": "minecraft:leaf_litter[facing=south,segment_amount=1]",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5747,
+   "y": 69,
+   "z": 1400,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5714,
+   "y": 72,
+   "z": 1396,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5715,
+   "y": 72,
+   "z": 1396,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5714,
+   "y": 72,
+   "z": 1397,
+   "전": "minecraft:bush",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5727,
+   "y": 72,
+   "z": 1402,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_log[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5731,
+   "y": 71,
+   "z": 1408,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5728,
+   "y": 72,
+   "z": 1419,
+   "전": "minecraft:bush",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5700,
+   "y": 74,
+   "z": 1420,
+   "전": "minecraft:leaf_litter[facing=north,segment_amount=1]",
+   "후": "minecraft:oak_log[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5719,
+   "y": 73,
+   "z": 1431,
+   "전": "minecraft:leaf_litter[facing=north,segment_amount=3]",
+   "후": "minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5722,
+   "y": 73,
+   "z": 1431,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=true]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5737,
+   "y": 71,
+   "z": 1424,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_log[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5715,
+   "y": 77,
+   "z": 1957,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_log[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5711,
+   "y": 77,
+   "z": 1976,
+   "전": "minecraft:large_fern[half=upper]",
+   "후": "minecraft:spruce_leaves[distance=3,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5713,
+   "y": 76,
+   "z": 1990,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5714,
+   "y": 76,
+   "z": 1990,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5766,
+   "y": 72,
+   "z": 1992,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5754,
+   "y": 74,
+   "z": 2015,
+   "전": "minecraft:large_fern[half=upper]",
+   "후": "minecraft:spruce_leaves[distance=2,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5721,
+   "y": 78,
+   "z": 2021,
+   "전": "minecraft:large_fern[half=lower]",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5721,
+   "y": 79,
+   "z": 2021,
+   "전": "minecraft:large_fern[half=upper]",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5720,
+   "y": 78,
+   "z": 2022,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5721,
+   "y": 78,
+   "z": 2022,
+   "전": "minecraft:bush",
+   "후": "minecraft:oak_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5727,
+   "y": 76,
+   "z": 2029,
+   "전": "minecraft:large_fern[half=upper]",
+   "후": "minecraft:spruce_leaves[distance=7,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5756,
+   "y": 73,
+   "z": 2020,
+   "전": "minecraft:large_fern[half=lower]",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5756,
+   "y": 74,
+   "z": 2020,
+   "전": "minecraft:large_fern[half=upper]",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5757,
+   "y": 74,
+   "z": 2020,
+   "전": "minecraft:large_fern[half=upper]",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5756,
+   "y": 73,
+   "z": 2021,
+   "전": "minecraft:large_fern[half=lower]",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5756,
+   "y": 74,
+   "z": 2021,
+   "전": "minecraft:large_fern[half=upper]",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5736,
+   "y": 75,
+   "z": 2026,
+   "전": "minecraft:bush",
+   "후": "minecraft:spruce_leaves[distance=7,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5738,
+   "y": 75,
+   "z": 2026,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_leaves[distance=4,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5737,
+   "y": 75,
+   "z": 2027,
+   "전": "minecraft:large_fern[half=lower]",
+   "후": "minecraft:spruce_leaves[distance=4,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5737,
+   "y": 76,
+   "z": 2027,
+   "전": "minecraft:large_fern[half=upper]",
+   "후": "minecraft:spruce_leaves[distance=5,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5739,
+   "y": 75,
+   "z": 2027,
+   "전": "minecraft:large_fern[half=lower]",
+   "후": "minecraft:spruce_leaves[distance=2,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5739,
+   "y": 76,
+   "z": 2027,
+   "전": "minecraft:large_fern[half=upper]",
+   "후": "minecraft:spruce_leaves[distance=2,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5740,
+   "y": 75,
+   "z": 2027,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5741,
+   "y": 75,
+   "z": 2027,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_leaves[distance=2,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5738,
+   "y": 75,
+   "z": 2028,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_leaves[distance=2,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5740,
+   "y": 75,
+   "z": 2028,
+   "전": "minecraft:large_fern[half=lower]",
+   "후": "minecraft:spruce_log[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5740,
+   "y": 76,
+   "z": 2028,
+   "전": "minecraft:large_fern[half=upper]",
+   "후": "minecraft:spruce_log[axis=y]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5738,
+   "y": 75,
+   "z": 2029,
+   "전": "minecraft:bush",
+   "후": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5740,
+   "y": 75,
+   "z": 2029,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5741,
+   "y": 75,
+   "z": 2029,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_leaves[distance=2,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5736,
+   "y": 75,
+   "z": 2030,
+   "전": "minecraft:bush",
+   "후": "minecraft:spruce_leaves[distance=7,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5739,
+   "y": 75,
+   "z": 2030,
+   "전": "minecraft:bush",
+   "후": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5741,
+   "y": 75,
+   "z": 2030,
+   "전": "minecraft:bush",
+   "후": "minecraft:spruce_leaves[distance=1,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5737,
+   "y": 75,
+   "z": 2031,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_leaves[distance=4,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5738,
+   "y": 75,
+   "z": 2031,
+   "전": "minecraft:bush",
+   "후": "minecraft:spruce_leaves[distance=3,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5741,
+   "y": 75,
+   "z": 2031,
+   "전": "minecraft:bush",
+   "후": "minecraft:spruce_leaves[distance=2,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5788,
+   "y": 70,
+   "z": 2031,
+   "전": "minecraft:fern",
+   "후": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5721,
+   "y": 75,
+   "z": 2037,
+   "전": "minecraft:bush",
+   "후": "minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=true]",
+   "지금": "minecraft:air"
+  },
+  {
+   "x": 5756,
+   "y": 71,
+   "z": 2096,
+   "전": "minecraft:fern",
+   "후": "minecraft:spruce_wood[axis=y]",
+   "지금": "minecraft:air"
+  }
+ ],
+ "씀": 301936,
+ "같음이미": 4,
+ "청크": 1080,
+ "건너뜀_수": 100
+}

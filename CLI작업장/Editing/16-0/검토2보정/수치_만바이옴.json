@@ -1,0 +1,56 @@
+{
+ "만A": {
+  "물가Y64_67덧붙임칸": 0,
+  "덧붙임뒤_Y64_67얼음눈": 0,
+  "바다바이옴": "minecraft:cold_ocean",
+  "바다바이옴표본": {
+   "minecraft:cold_ocean": 396,
+   "minecraft:ocean": 357
+  },
+  "대상열": 9089,
+  "대상바이옴칸": 2464,
+  "대상칸_지금바이옴": {
+   "minecraft:snowy_taiga": 1101,
+   "minecraft:cold_ocean": 386,
+   "minecraft:forest": 379,
+   "minecraft:ocean": 362,
+   "minecraft:plains": 236
+  },
+  "바꿀칸": 1101,
+  "검사자리": 9089,
+  "얼음눈바이옴_전": 1258,
+  "얼음눈바이옴_후_Y63이하": 0,
+  "얼음눈바이옴_후_Y64이상": 0,
+  "Y64이상": {}
+ },
+ "만B": {
+  "물가Y64_67덧붙임칸": 12,
+  "덧붙임뒤_Y64_67얼음눈": 0,
+  "바다바이옴": "minecraft:ocean",
+  "바다바이옴표본": {
+   "minecraft:ocean": 1112
+  },
+  "대상열": 17875,
+  "대상바이옴칸": 4752,
+  "대상칸_지금바이옴": {
+   "minecraft:ocean": 1736,
+   "minecraft:plains": 1668,
+   "minecraft:snowy_taiga": 1023,
+   "minecraft:forest": 325
+  },
+  "바꿀칸": 1023,
+  "검사자리": 17875,
+  "얼음눈바이옴_전": 2032,
+  "얼음눈바이옴_후_Y63이하": 0,
+  "얼음눈바이옴_후_Y64이상": 114,
+  "Y64이상": {
+   "minecraft:snowy_taiga": 114
+  }
+ },
+ "바꿀칸_합": 2136,
+ "리전": [
+  "r.11.2.mca",
+  "r.11.3.mca",
+  "r.11.4.mca"
+ ]
+}
