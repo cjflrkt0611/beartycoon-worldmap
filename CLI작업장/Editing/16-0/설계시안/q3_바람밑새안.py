@@ -169,7 +169,9 @@ def idea_D():
             for t in np.linspace(0, 1, int(dist*1.6)):
                 if rng.random() < 0.25: continue
                 yy = int(round(g0+h-1+(wy-g0-h+1)*t-2.5*math.sin(math.pi*t)))
-                V_.setdefault((int(round(x+(wx-x)*t)), yy, int(round(z+(wz-z)*t))), (232, 232, 236))
+                px_, pz_ = int(round(x+(wx-x)*t)), int(round(z+(wz-z)*t))
+                if HG[pz_-Z0, px_-X0] >= yy or HG[pz_-Z0, px_-X0] >= 175: break     # 벼랑 면에 닿으면 멈춤(돌 속·고원 윗면 칸에 넣지 않음)
+                V_.setdefault((px_, yy, pz_), (232, 232, 236))
     # 알주머니(흰 덩이)와 막다른 굴 입구(북쪽 끝 벽 밑)
     for _ in range(9):
         x, z = floor[rng.integers(len(floor))]; g0 = g(x, z)
