@@ -10,7 +10,14 @@ sys.path.insert(0, str(HERE))
 import points16 as PT
 J0 = json.load(open(HERE/'points16_판독.json', encoding='utf-8'))
 P = J0['자리']
-for k, r in enumerate(P): r['id'] = f'p{k + 1:02d}'
+# 점수판 이름(id)은 번호에 묶어 둠: 이미 설치한 판의 결과가 새 판에서도 같은 곳을 가리키게(앞 판 tour16_points.json 을 이어 씀)
+_old = {}
+if (HERE/'tour16_points.json').exists():
+    _old = {r[1]: r[0] for r in json.load(open(HERE/'tour16_points.json', encoding='utf-8'))}
+_used = set(_old.values()); _nx = max([int(v[1:]) for v in _used] + [0])
+for r in P:
+    if r['번호'] in _old: r['id'] = _old[r['번호']]
+    else: _nx += 1; r['id'] = f'p{_nx:02d}'
 D = HERE/'bt_tour16'
 NS = 'bt_tour16'
 T, I, M, C, V, N = 'bt16_t', 'bt16_i', 'bt16_m', 'bt16_c', 'bt16_v', 'bt16_n'   # bt_place(bt_p·bt_pt·bt_id·bt_use·bt_left)와 겹치지 않는 이름
@@ -139,7 +146,8 @@ MD = Path(r'C:\Users\처리\Desktop\베어타이쿤 월드맵\review\claude\16-0
 fixed = [p for p in P if p['판독'] != '그대로']
 L_ = [f'# 16-0 게임 확인 투어 ({len(P)}곳, ★ {len(STAR)}곳)', '',
       '아직 게임에서 안 본 곳을 /tp 목록 하나로 묶었습니다. 정본 `BearTycoon_W07_건축배치`를 읽어 모든 자리를 판독했습니다.',
-      '- 12/11 오후 추가: 쌍둥이정리(동봉 동사면·화산 15번 균열)·동쪽정리(계단 줄·동해안 만 A·B·C, 곶 A·B)·숲과빈들(고원 밑 숲·빈3·빈4) 묶음. 늪 장대 마을은 아직 안 써서 뺌. 전체를 오후 쓰기 뒤 정본으로 다시 판독함.',
+      '- 12/11 오후 추가: 쌍둥이정리(동봉 동사면·화산 15번 균열·흙길 조각)·동쪽정리(계단 줄·북쪽 가지 계단·동해안 만 A·B·C, 곶 A·B)·숲과빈들(고원 밑 숲·빈3·빈4)·늪 장대 마을(16:06 씀) 묶음. 전체를 늪 마을 쓰기 뒤 정본으로 다시 판독함.',
+      '- 점수판 이름(p01…)은 곳 번호에 묶여 있어, 이미 설치한 판에서 누른 ✔/✘가 새 판에서도 같은 곳에 남는다(새 곳은 p105부터). 단 보던 순서(이어서)는 묶음에 곳이 끼어 한두 칸 밀릴 수 있다.',
       '- 판독 기준: 발밑 고체(물·용암·거미줄·울타리 위 아님), 발·머리 두 칸이 비었거나 몸이 지나가는 풀·꽃잎 따위, 물·용암·물 잠김 아님.',
       f'- 판독 결과: {len(P)}곳 중 **{len(P) - len(fixed)}곳 그대로, {len(fixed)}곳 가까운 설 자리로 고침**, 못 찾음 {sum(1 for p in P if p["판독"].startswith("설 자리 못"))}.',
       '- 방향은 마인크래프트 기준(F3 yaw: 0=남, 90=서, 180=북, −90=동; pitch 양수=아래).', '',
@@ -150,7 +158,7 @@ L_ = [f'# 16-0 게임 확인 투어 ({len(P)}곳, ★ {len(STAR)}곳)', '',
       f'4. 버튼이 안 보이면 `/trigger bt16_t set 11`(★만) · `10`(전체) · `5`(이어서) · `6`(결과).',
       '5. 끝나면 게임을 닫고 `python -I -X utf8 "C:\\Users\\처리\\Desktop\\베어타이쿤 월드맵\\CLI작업장\\Editing\\16-0\\투어\\readtour16.py"`로 결과·채팅·보물 상자 상태를 읽는다.', '',
       '**보물 상자**: 고원 밑 A 여왕 상자(5398 78 2561)와 D 고치 방 상자(4751 122 1925)는 그 근처 곳(밑A1·밑A2·밑D2·밑D3)에 도착하면 데이터팩이 2초 뒤 한 번만 던전 보물 목록을 붙인다(칸이 읽혀 있고 상자가 있을 때만, 이미 붙였으면 안 함). 손으로 돌릴 것 없음. 수동: `/function bt_tour16:loot_all`.',
-      '**밤 곳**: 나1·나2(고목 조명)는 도착하면 밤(`time set minecraft:midnight`)으로 바뀌고, 앞뒤 곳에서 낮(`minecraft:day`)으로 돌아온다. 곳마다 [밤으로]/[낮으로] 버튼도 있다.', '']
+      '**밤 곳**: 나1·나2(고목 조명)·늪7(집 6 안)은 도착하면 밤(`time set minecraft:midnight`)으로 바뀌고, 앞뒤 곳에서 낮(`minecraft:day`)으로 돌아온다. 곳마다 [밤으로]/[낮으로] 버튼도 있다.', '']
 for name, start, cnt in GROUPS:
     L_ += [f'## {name} ({cnt}곳)', '', '| 번호 | ★ | 이름(볼 곳) | /tp | 볼 것 | 판독 |', '|---|---|---|---|---|---|']
     for p in P[start:start + cnt]:
