@@ -26,8 +26,10 @@ GROUPS = []
 for i, p in enumerate(P):
     if not GROUPS or GROUPS[-1][0] != p['묶음']: GROUPS.append([p['묶음'], i, 0])
     GROUPS[-1][2] += 1
+_keep = {f.name: f.read_bytes() for f in (D/'data'/NS/'function').glob('fix_*.mcfunction')} if D.exists() else {}   # 붙임 함수는 지킴
 if D.exists(): shutil.rmtree(D)   # 이 스크립트가 만든 폴더만 다시 만듦
 fn = D/'data'/NS/'function'; (fn/'p').mkdir(parents=True); (D/'data'/'minecraft'/'tags'/'function').mkdir(parents=True)
+for _n, _b in _keep.items(): (fn/_n).write_bytes(_b)
 def w(path, lines):
     p = fn/path; p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')

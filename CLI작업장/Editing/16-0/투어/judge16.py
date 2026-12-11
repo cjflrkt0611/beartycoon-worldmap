@@ -64,7 +64,7 @@ for (num, grp, x, y, z, yaw, pitch, title, detail, star, flags, src) in PT.P:
     look = next((f[5:] for f in flags.split(';') if f.startswith('look=')), None) if flags else None
     if yaw is None and look:
         lx, lz = map(int, look.split(',')); yaw = yaw_to(x, z, lx, lz)
-    V, o = L.read_box(x-R, z-R, x+R, z+R)
+    V, o = L.read_box(x-R-1, z-R-1, x+R+1, z+R+1)   # 용암 살핌(±1)이 창 밖으로 나가지 않게
     fly = 'fly' in fl
     if ok_at(V, o, x, y, z, fly):
         res = dict(x=x, y=y, z=z, 판독='그대로')
