@@ -1,0 +1,92 @@
+[
+{
+"x": 789,
+"y": 83,
+"z": 2788,
+"이름": "spruce_door",
+"facing": "west",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 789,
+"y": 83,
+"z": 2806,
+"이름": "spruce_door",
+"facing": "west",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 896,
+"y": 70,
+"z": 2771,
+"이름": "spruce_door",
+"facing": "east",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 971,
+"y": 77,
+"z": 2776,
+"이름": "spruce_door",
+"facing": "east",
+"hinge": "left",
+"open": "true"
+},
+{
+"x": 1065,
+"y": 76,
+"z": 2758,
+"이름": "spruce_door",
+"facing": "east",
+"hinge": "left",
+"open": "true"
+},
+{
+"x": 944,
+"y": 74,
+"z": 2911,
+"이름": "spruce_door",
+"facing": "south",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 985,
+"y": 80,
+"z": 2980,
+"이름": "spruce_door",
+"facing": "east",
+"hinge": "left",
+"open": "true"
+},
+{
+"x": 1121,
+"y": 71,
+"z": 2963,
+"이름": "spruce_door",
+"facing": "east",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 1086,
+"y": 72,
+"z": 2928,
+"이름": "spruce_door",
+"facing": "south",
+"hinge": "left",
+"open": "true"
+},
+{
+"x": 1219,
+"y": 80,
+"z": 2899,
+"이름": "spruce_door",
+"facing": "west",
+"hinge": "left",
+"open": "false"
+}
+]

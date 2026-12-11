@@ -1,0 +1,649 @@
+{
+"안": "C",
+"재질": "반들 안산암 + 돌 벽돌",
+"칸": 17667,
+"용암곁_뺀칸": 12,
+"굽잇길_뺀칸": 115,
+"남은_2단차이": 6,
+"건너뛴자리": [
+[
+"인공물",
+1195,
+470
+],
+[
+"인공물",
+1195,
+469
+],
+[
+"인공물",
+1190,
+473
+],
+[
+"인공물",
+1089,
+623
+],
+[
+"인공물",
+1093,
+622
+],
+[
+"인공물",
+1123,
+537
+],
+[
+"인공물",
+1052,
+644
+],
+[
+"인공물",
+1053,
+644
+],
+[
+"인공물",
+1145,
+1245
+],
+[
+"인공물",
+1145,
+1246
+],
+[
+"인공물",
+1145,
+1247
+],
+[
+"인공물",
+1145,
+1241
+],
+[
+"인공물",
+1146,
+1241
+],
+[
+"인공물",
+1145,
+1242
+],
+[
+"인공물",
+1146,
+1242
+],
+[
+"인공물",
+1145,
+1244
+],
+[
+"인공물",
+1145,
+1259
+],
+[
+"인공물",
+1145,
+1243
+],
+[
+"인공물",
+1145,
+1252
+],
+[
+"인공물",
+1145,
+1256
+],
+[
+"인공물",
+1145,
+1257
+],
+[
+"인공물",
+1145,
+1253
+],
+[
+"인공물",
+1145,
+1254
+],
+[
+"인공물",
+1145,
+1255
+],
+[
+"인공물",
+1145,
+1248
+],
+[
+"인공물",
+1145,
+1249
+],
+[
+"인공물",
+1145,
+1258
+],
+[
+"인공물",
+1145,
+1251
+],
+[
+"인공물",
+1145,
+1250
+],
+[
+"인공물",
+1145,
+1237
+],
+[
+"인공물",
+1146,
+1237
+],
+[
+"인공물",
+1147,
+1237
+],
+[
+"인공물",
+1146,
+1238
+],
+[
+"인공물",
+1146,
+1240
+],
+[
+"인공물",
+1145,
+1240
+],
+[
+"인공물",
+1146,
+1239
+],
+[
+"인공물",
+1145,
+1239
+],
+[
+"인공물",
+1198,
+1271
+],
+[
+"인공물",
+1190,
+1288
+],
+[
+"인공물",
+1191,
+1288
+],
+[
+"인공물",
+1172,
+1292
+],
+[
+"인공물",
+1171,
+1292
+],
+[
+"인공물",
+1192,
+1288
+],
+[
+"인공물",
+1170,
+1292
+],
+[
+"인공물",
+1168,
+1292
+],
+[
+"인공물",
+1172,
+1290
+],
+[
+"인공물",
+1191,
+1289
+],
+[
+"인공물",
+1190,
+1289
+],
+[
+"인공물",
+1167,
+1292
+],
+[
+"인공물",
+1169,
+1292
+],
+[
+"인공물",
+1172,
+1291
+],
+[
+"인공물",
+1171,
+1291
+],
+[
+"인공물",
+1170,
+1291
+],
+[
+"인공물",
+1190,
+1290
+],
+[
+"인공물",
+1000,
+1506
+],
+[
+"인공물",
+1001,
+1506
+],
+[
+"인공물",
+1002,
+1506
+],
+[
+"인공물",
+1106,
+1574
+],
+[
+"인공물",
+1104,
+1575
+],
+[
+"인공물",
+1105,
+1576
+],
+[
+"인공물",
+1104,
+1576
+],
+[
+"인공물",
+1103,
+1576
+],
+[
+"인공물",
+1102,
+1576
+],
+[
+"인공물",
+1106,
+1575
+],
+[
+"인공물",
+1105,
+1575
+],
+[
+"인공물",
+1106,
+1576
+]
+],
+"통계": {
+"길 칸": 11997,
+"반블록": 986,
+"깎은 칸": 1427,
+"계단": 561,
+"쌓은 칸": 1272,
+"둑 깎음": 706,
+"둑 쌓음": 177,
+"성문 앞 흙 띠": 50,
+"흙길 바꿈": 1384
+},
+"건너뜀": {
+"인공물 열": 66,
+"깎기·쌓기 4 넘음": 5
+},
+"최대깎기": 4,
+"최대쌓기": 4,
+"흙길_바꿈열": 1388,
+"흙길_남김열_잔디위": 2566,
+"노선": [
+{
+"이름": "중턱 성문 동쪽 문 앞(신전)",
+"종류": "큰길",
+"길이": 879,
+"높이": [
+64,
+195
+],
+"오르내림합": 133,
+"평균경사": "1:6.6",
+"경사_1대3넘는_길이": 65,
+"경사_1대1_7넘는_길이_계단": 29,
+"최대경사_6칸": 1.16,
+"시작높이고정": false
+},
+{
+"이름": "화산 정상(남쪽 테두리)",
+"종류": "가지",
+"길이": 518,
+"높이": [
+194,
+299
+],
+"오르내림합": 114,
+"평균경사": "1:4.5",
+"경사_1대3넘는_길이": 113,
+"경사_1대1_7넘는_길이_계단": 34,
+"최대경사_6칸": 0.84,
+"시작높이고정": true
+},
+{
+"이름": "온천3 동쪽 물가(목욕탕 위)",
+"종류": "가지",
+"길이": 148,
+"높이": [
+64,
+74
+],
+"오르내림합": 14,
+"평균경사": "1:10.6",
+"경사_1대3넘는_길이": 1,
+"경사_1대1_7넘는_길이_계단": 0,
+"최대경사_6칸": 0.34,
+"시작높이고정": false
+},
+{
+"이름": "온천2 서쪽 물가",
+"종류": "가지",
+"길이": 5,
+"높이": [
+82,
+83
+],
+"오르내림합": 2,
+"평균경사": "1:2.4",
+"경사_1대3넘는_길이": 1,
+"경사_1대1_7넘는_길이_계단": 0,
+"최대경사_6칸": 0.35,
+"시작높이고정": false
+},
+{
+"이름": "동쪽 둑길 북쪽 끝(순환 턱길)",
+"종류": "가지",
+"길이": 357,
+"높이": [
+167,
+195
+],
+"오르내림합": 54,
+"평균경사": "1:6.6",
+"경사_1대3넘는_길이": 25,
+"경사_1대1_7넘는_길이_계단": 7,
+"최대경사_6칸": 0.69,
+"시작높이고정": true
+},
+{
+"이름": "미니화산 북동 둘",
+"종류": "가지",
+"길이": 1254,
+"높이": [
+62,
+177
+],
+"오르내림합": 150,
+"평균경사": "1:8.4",
+"경사_1대3넘는_길이": 33,
+"경사_1대1_7넘는_길이_계단": 0,
+"최대경사_6칸": 0.51,
+"시작높이고정": true
+},
+{
+"이름": "온천1 동쪽 물가",
+"종류": "가지",
+"길이": 87,
+"높이": [
+88,
+93
+],
+"오르내림합": 9,
+"평균경사": "1:9.7",
+"경사_1대3넘는_길이": 0,
+"경사_1대1_7넘는_길이_계단": 0,
+"최대경사_6칸": 0.34,
+"시작높이고정": true
+},
+{
+"이름": "미니화산 북",
+"종류": "가지",
+"길이": 592,
+"높이": [
+66,
+103
+],
+"오르내림합": 90,
+"평균경사": "1:6.6",
+"경사_1대3넘는_길이": 28,
+"경사_1대1_7넘는_길이_계단": 0,
+"최대경사_6칸": 0.5,
+"시작높이고정": true
+}
+],
+"바뀜": [
+[
+"stone→polished_andesite",
+2636
+],
+[
+"stone→air",
+2072
+],
+[
+"grass_block→polished_andesite",
+1858
+],
+[
+"stone→stone_bricks",
+786
+],
+[
+"dirt_path→polished_andesite",
+696
+],
+[
+"grass_block→stone_bricks",
+575
+],
+[
+"stone→andesite",
+531
+],
+[
+"air→stone",
+427
+],
+[
+"stone→polished_andesite_slab",
+425
+],
+[
+"grass_block→andesite",
+421
+],
+[
+"stone→gravel",
+376
+],
+[
+"air→polished_andesite",
+361
+],
+[
+"grass_block→air",
+334
+],
+[
+"fern→air",
+333
+],
+[
+"dirt_path→stone_bricks",
+295
+],
+[
+"air→polished_andesite_slab",
+277
+],
+[
+"smooth_basalt→polished_andesite",
+276
+],
+[
+"short_dry_grass→air",
+246
+],
+[
+"grass_block→gravel",
+234
+],
+[
+"stone→polished_andesite_stairs",
+231
+],
+[
+"dirt_path→andesite",
+208
+],
+[
+"dirt→polished_andesite",
+207
+],
+[
+"basalt→polished_andesite",
+203
+],
+[
+"dirt_path→cracked_stone_bricks",
+186
+],
+[
+"stone→cracked_stone_bricks",
+185
+],
+[
+"stone→cobblestone",
+180
+],
+[
+"air→polished_andesite_stairs",
+176
+],
+[
+"blackstone→air",
+174
+],
+[
+"blackstone→polished_andesite",
+168
+],
+[
+"bush→air",
+153
+]
+],
+"열쇠": [
+"minecraft:air",
+"minecraft:andesite",
+"minecraft:basalt[axis=y]",
+"minecraft:blackstone",
+"minecraft:bush",
+"minecraft:coarse_dirt",
+"minecraft:cobblestone",
+"minecraft:cracked_stone_bricks",
+"minecraft:dandelion",
+"minecraft:dead_bush",
+"minecraft:dirt",
+"minecraft:dirt_path",
+"minecraft:fern",
+"minecraft:grass_block[snowy=false]",
+"minecraft:grass_block[snowy=true]",
+"minecraft:gravel",
+"minecraft:leaf_litter[facing=east,segment_amount=1]",
+"minecraft:leaf_litter[facing=east,segment_amount=2]",
+"minecraft:leaf_litter[facing=east,segment_amount=3]",
+"minecraft:leaf_litter[facing=north,segment_amount=1]",
+"minecraft:leaf_litter[facing=north,segment_amount=2]",
+"minecraft:leaf_litter[facing=north,segment_amount=3]",
+"minecraft:leaf_litter[facing=south,segment_amount=1]",
+"minecraft:leaf_litter[facing=south,segment_amount=2]",
+"minecraft:leaf_litter[facing=south,segment_amount=3]",
+"minecraft:leaf_litter[facing=south,segment_amount=4]",
+"minecraft:leaf_litter[facing=west,segment_amount=1]",
+"minecraft:leaf_litter[facing=west,segment_amount=2]",
+"minecraft:leaf_litter[facing=west,segment_amount=3]",
+"minecraft:oxeye_daisy",
+"minecraft:podzol[snowy=false]",
+"minecraft:polished_andesite",
+"minecraft:polished_andesite_slab[type=bottom,waterlogged=false]",
+"minecraft:polished_andesite_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]",
+"minecraft:polished_andesite_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]",
+"minecraft:polished_andesite_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+"minecraft:polished_andesite_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+"minecraft:short_dry_grass",
+"minecraft:smooth_basalt",
+"minecraft:snow[layers=1]",
+"minecraft:stone",
+"minecraft:stone_bricks",
+"minecraft:tall_dry_grass",
+"minecraft:tuff"
+]
+}

@@ -1,0 +1,62 @@
+{
+ "곧은구간": [
+  [
+   "대장 천막",
+   45,
+   [
+    4687,
+    1381
+   ]
+  ],
+  [
+   "유목 야영지",
+   45,
+   [
+    5463,
+    1564
+   ]
+  ],
+  [
+   "하늘 제단",
+   39,
+   [
+    4445,
+    1857
+   ]
+  ],
+  [
+   "모임 마당",
+   33,
+   [
+    4679,
+    1570
+   ]
+  ]
+ ],
+ "한칸넘는턱": [],
+ "엘프폭포안": 0,
+ "소재자리근처": [],
+ "자작": 0,
+ "후블록": {
+  "minecraft:dirt": 18,
+  "minecraft:gravel": 6192,
+  "minecraft:cobblestone_slab[type=bottom,waterlogged=false]": 358,
+  "minecraft:air": 52,
+  "minecraft:andesite": 25,
+  "minecraft:cobblestone": 62
+ },
+ "전블록상위": {
+  "minecraft:grass_block[snowy=false]": 6111,
+  "minecraft:air": 373,
+  "minecraft:coarse_dirt": 133,
+  "minecraft:cobblestone": 31,
+  "minecraft:leaf_litter[facing=east,segment_amount=2]": 11,
+  "minecraft:leaf_litter[facing=south,segment_amount=2]": 7,
+  "minecraft:leaf_litter[facing=west,segment_amount=2]": 5,
+  "minecraft:leaf_litter[facing=south,segment_amount=3]": 5,
+  "minecraft:leaf_litter[facing=north,segment_amount=2]": 4,
+  "minecraft:leaf_litter[facing=east,segment_amount=4]": 4,
+  "minecraft:leaf_litter[facing=north,segment_amount=3]": 4,
+  "minecraft:leaf_litter[facing=east,segment_amount=3]": 3
+ }
+}

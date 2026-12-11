@@ -1,0 +1,217 @@
+{
+ "열쇠": [
+  "minecraft:basalt[axis=y]",
+  "minecraft:polished_basalt[axis=y]",
+  "minecraft:polished_blackstone",
+  "minecraft:polished_blackstone_slab[type=bottom,waterlogged=false]",
+  "minecraft:polished_blackstone_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]",
+  "minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "minecraft:polished_blackstone_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+  "minecraft:polished_blackstone_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+  "minecraft:smooth_basalt",
+  "minecraft:stone",
+  "minecraft:tuff"
+ ],
+ "칸": 18,
+ "칸목록": [
+  {
+   "자리": [
+    1119,
+    187,
+    1295
+   ],
+   "전": "minecraft:polished_basalt[axis=y]",
+   "후": "minecraft:polished_blackstone_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "중턱 성문 동쪽 문 앞(신전)",
+   "규칙": "①"
+  },
+  {
+   "자리": [
+    1116,
+    183,
+    1292
+   ],
+   "전": "minecraft:polished_basalt[axis=y]",
+   "후": "minecraft:polished_blackstone_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "중턱 성문 동쪽 문 앞(신전)",
+   "규칙": "①"
+  },
+  {
+   "자리": [
+    1115,
+    182,
+    1292
+   ],
+   "전": "minecraft:polished_basalt[axis=y]",
+   "후": "minecraft:polished_blackstone_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "중턱 성문 동쪽 문 앞(신전)",
+   "규칙": "①"
+  },
+  {
+   "자리": [
+    1109,
+    176,
+    1291
+   ],
+   "전": "minecraft:stone",
+   "후": "minecraft:polished_blackstone_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "중턱 성문 동쪽 문 앞(신전)",
+   "규칙": "①"
+  },
+  {
+   "자리": [
+    1105,
+    171,
+    1290
+   ],
+   "전": "minecraft:polished_blackstone_slab[type=bottom,waterlogged=false]",
+   "후": "minecraft:polished_blackstone_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "중턱 성문 동쪽 문 앞(신전)",
+   "규칙": "②"
+  },
+  {
+   "자리": [
+    1243,
+    246,
+    1182
+   ],
+   "전": "minecraft:polished_blackstone_slab[type=bottom,waterlogged=false]",
+   "후": "minecraft:polished_blackstone_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "화산 정상(남쪽 테두리)",
+   "규칙": "②"
+  },
+  {
+   "자리": [
+    1248,
+    242,
+    1183
+   ],
+   "전": "minecraft:polished_blackstone_slab[type=bottom,waterlogged=false]",
+   "후": "minecraft:polished_blackstone_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "화산 정상(남쪽 테두리)",
+   "규칙": "②"
+  },
+  {
+   "자리": [
+    1337,
+    180,
+    1079
+   ],
+   "전": "minecraft:tuff",
+   "후": "minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "동쪽 둑길 북쪽 끝(순환 턱길)",
+   "규칙": "①"
+  },
+  {
+   "자리": [
+    1691,
+    65,
+    574
+   ],
+   "전": "minecraft:smooth_basalt",
+   "후": "minecraft:polished_blackstone_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "미니화산 북동 둘",
+   "규칙": "①"
+  },
+  {
+   "자리": [
+    1687,
+    66,
+    577
+   ],
+   "전": "minecraft:polished_basalt[axis=y]",
+   "후": "minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "미니화산 북동 둘",
+   "규칙": "①"
+  },
+  {
+   "자리": [
+    1676,
+    66,
+    579
+   ],
+   "전": "minecraft:polished_basalt[axis=y]",
+   "후": "minecraft:polished_blackstone_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "미니화산 북동 둘",
+   "규칙": "①"
+  },
+  {
+   "자리": [
+    1284,
+    176,
+    953
+   ],
+   "전": "minecraft:polished_basalt[axis=y]",
+   "후": "minecraft:polished_blackstone_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "미니화산 북동 둘",
+   "규칙": "①"
+  },
+  {
+   "자리": [
+    1152,
+    93,
+    722
+   ],
+   "전": "minecraft:basalt[axis=y]",
+   "후": "minecraft:polished_blackstone_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "온천1 동쪽 물가",
+   "규칙": "①"
+  },
+  {
+   "자리": [
+    1123,
+    68,
+    431
+   ],
+   "전": "minecraft:polished_basalt[axis=y]",
+   "후": "minecraft:polished_blackstone_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "미니화산 북",
+   "규칙": "①"
+  },
+  {
+   "자리": [
+    1048,
+    80,
+    650
+   ],
+   "전": "minecraft:basalt[axis=y]",
+   "후": "minecraft:polished_blackstone_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "미니화산 북",
+   "규칙": "①"
+  },
+  {
+   "자리": [
+    1118,
+    186,
+    1295
+   ],
+   "전": "minecraft:stone",
+   "후": "minecraft:polished_blackstone_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "손 보정",
+   "규칙": "③"
+  },
+  {
+   "자리": [
+    1098,
+    163,
+    832
+   ],
+   "전": "minecraft:polished_blackstone",
+   "후": "minecraft:polished_blackstone_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "손 보정",
+   "규칙": "③"
+  },
+  {
+   "자리": [
+    1100,
+    82,
+    686
+   ],
+   "전": "minecraft:polished_basalt[axis=y]",
+   "후": "minecraft:polished_blackstone_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+   "노선": "손 보정",
+   "규칙": "③"
+  }
+ ],
+ "남김": []
+}

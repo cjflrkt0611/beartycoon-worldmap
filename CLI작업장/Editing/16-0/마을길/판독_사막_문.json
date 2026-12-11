@@ -1,0 +1,20 @@
+[
+{
+"x": 4970,
+"y": 67,
+"z": 3940,
+"이름": "iron_door",
+"facing": "east",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 4976,
+"y": 67,
+"z": 3940,
+"이름": "iron_door",
+"facing": "east",
+"hinge": "left",
+"open": "false"
+}
+]

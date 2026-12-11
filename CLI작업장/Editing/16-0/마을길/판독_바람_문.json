@@ -1,0 +1,335 @@
+[
+{
+"x": 4687,
+"y": 235,
+"z": 1379,
+"이름": "acacia_door",
+"facing": "south",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5334,
+"y": 235,
+"z": 1419,
+"이름": "acacia_door",
+"facing": "east",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5353,
+"y": 236,
+"z": 1402,
+"이름": "acacia_door",
+"facing": "south",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5369,
+"y": 236,
+"z": 1402,
+"이름": "acacia_door",
+"facing": "south",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 4649,
+"y": 240,
+"z": 1429,
+"이름": "acacia_door",
+"facing": "east",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 4651,
+"y": 240,
+"z": 1442,
+"이름": "acacia_door",
+"facing": "east",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 4694,
+"y": 242,
+"z": 1448,
+"이름": "acacia_door",
+"facing": "north",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 4695,
+"y": 242,
+"z": 1448,
+"이름": "acacia_door",
+"facing": "north",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 4696,
+"y": 242,
+"z": 1448,
+"이름": "acacia_door",
+"facing": "north",
+"hinge": "right",
+"open": "false"
+},
+{
+"x": 4687,
+"y": 242,
+"z": 1507,
+"이름": "acacia_door",
+"facing": "south",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 4783,
+"y": 243,
+"z": 1506,
+"이름": "acacia_door",
+"facing": "south",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5449,
+"y": 231,
+"z": 1544,
+"이름": "acacia_door",
+"facing": "north",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5334,
+"y": 235,
+"z": 1435,
+"이름": "acacia_door",
+"facing": "east",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5419,
+"y": 236,
+"z": 1506,
+"이름": "acacia_door",
+"facing": "south",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5482,
+"y": 228,
+"z": 1449,
+"이름": "acacia_door",
+"facing": "west",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5502,
+"y": 228,
+"z": 1467,
+"이름": "acacia_door",
+"facing": "west",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5480,
+"y": 228,
+"z": 1481,
+"이름": "acacia_door",
+"facing": "west",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5481,
+"y": 231,
+"z": 1546,
+"이름": "acacia_door",
+"facing": "north",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 4746,
+"y": 238,
+"z": 1559,
+"이름": "acacia_door",
+"facing": "east",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5463,
+"y": 231,
+"z": 1566,
+"이름": "acacia_door",
+"facing": "north",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 4502,
+"y": 221,
+"z": 1929,
+"이름": "acacia_door",
+"facing": "west",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 4445,
+"y": 225,
+"z": 1855,
+"이름": "acacia_door",
+"facing": "south",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 4427,
+"y": 217,
+"z": 2000,
+"이름": "acacia_door",
+"facing": "north",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 4440,
+"y": 217,
+"z": 1998,
+"이름": "acacia_door",
+"facing": "north",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 4500,
+"y": 221,
+"z": 1946,
+"이름": "acacia_door",
+"facing": "west",
+"hinge": "left",
+"open": "true"
+},
+{
+"x": 4502,
+"y": 221,
+"z": 1963,
+"이름": "acacia_door",
+"facing": "west",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5436,
+"y": 228,
+"z": 2041,
+"이름": "acacia_door",
+"facing": "south",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5418,
+"y": 228,
+"z": 2061,
+"이름": "acacia_door",
+"facing": "south",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5450,
+"y": 228,
+"z": 2063,
+"이름": "acacia_door",
+"facing": "south",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5494,
+"y": 228,
+"z": 2026,
+"이름": "acacia_door",
+"facing": "south",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 4958,
+"y": 211,
+"z": 2273,
+"이름": "acacia_door",
+"facing": "north",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5067,
+"y": 217,
+"z": 2210,
+"이름": "acacia_door",
+"facing": "north",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5050,
+"y": 217,
+"z": 2212,
+"이름": "acacia_door",
+"facing": "north",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5160,
+"y": 216,
+"z": 2237,
+"이름": "acacia_door",
+"facing": "west",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5084,
+"y": 217,
+"z": 2212,
+"이름": "acacia_door",
+"facing": "north",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5372,
+"y": 81,
+"z": 2239,
+"이름": "iron_door",
+"facing": "east",
+"hinge": "left",
+"open": "false"
+},
+{
+"x": 5430,
+"y": 228,
+"z": 2224,
+"이름": "acacia_door",
+"facing": "north",
+"hinge": "left",
+"open": "false"
+}
+]

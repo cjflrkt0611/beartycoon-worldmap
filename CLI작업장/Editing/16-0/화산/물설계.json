@@ -1,0 +1,438 @@
+{
+ "열쇠": [
+  "minecraft:air",
+  "minecraft:basalt[axis=y]",
+  "minecraft:blackstone",
+  "minecraft:bush",
+  "minecraft:coarse_dirt",
+  "minecraft:cornflower",
+  "minecraft:dandelion",
+  "minecraft:dead_bush",
+  "minecraft:dirt",
+  "minecraft:fern",
+  "minecraft:grass_block[snowy=false]",
+  "minecraft:gravel",
+  "minecraft:lava[level=0]",
+  "minecraft:leaf_litter[facing=east,segment_amount=1]",
+  "minecraft:leaf_litter[facing=east,segment_amount=2]",
+  "minecraft:leaf_litter[facing=east,segment_amount=3]",
+  "minecraft:leaf_litter[facing=east,segment_amount=4]",
+  "minecraft:leaf_litter[facing=north,segment_amount=1]",
+  "minecraft:leaf_litter[facing=north,segment_amount=2]",
+  "minecraft:leaf_litter[facing=north,segment_amount=3]",
+  "minecraft:leaf_litter[facing=north,segment_amount=4]",
+  "minecraft:leaf_litter[facing=south,segment_amount=1]",
+  "minecraft:leaf_litter[facing=south,segment_amount=2]",
+  "minecraft:leaf_litter[facing=south,segment_amount=3]",
+  "minecraft:leaf_litter[facing=south,segment_amount=4]",
+  "minecraft:leaf_litter[facing=west,segment_amount=1]",
+  "minecraft:leaf_litter[facing=west,segment_amount=2]",
+  "minecraft:leaf_litter[facing=west,segment_amount=3]",
+  "minecraft:leaf_litter[facing=west,segment_amount=4]",
+  "minecraft:magma_block",
+  "minecraft:oxeye_daisy",
+  "minecraft:short_dry_grass",
+  "minecraft:smooth_basalt",
+  "minecraft:stone",
+  "minecraft:tall_dry_grass",
+  "minecraft:tuff",
+  "minecraft:water[level=0]"
+ ],
+ "자리": [
+  {
+   "id": 3,
+   "방식": "균열",
+   "왜": "곧은 네모·줄 모양 물 홈(인공 티). 메우고 가운데에 굽은 마른 균열(설정집 화산 소형 요소 \"균열·식은 용암\")을 남김",
+   "자리": [
+    897,
+    283
+   ],
+   "물칸": 474,
+   "물열": 474,
+   "새높이": [
+    58,
+    63
+   ],
+   "둘레높이": [
+    61,
+    63
+   ],
+   "균열칸": 129,
+   "풀덮개": 60,
+   "둘레덮개율": 0.22
+  },
+  {
+   "id": 4,
+   "방식": "균열",
+   "왜": "곧은 네모·줄 모양 물 홈(인공 티). 메우고 가운데에 굽은 마른 균열(설정집 화산 소형 요소 \"균열·식은 용암\")을 남김",
+   "자리": [
+    1538,
+    401
+   ],
+   "물칸": 781,
+   "물열": 266,
+   "새높이": [
+    58,
+    64
+   ],
+   "둘레높이": [
+    57,
+    65
+   ],
+   "균열칸": 106,
+   "풀덮개": 2,
+   "둘레덮개율": 0.1
+  },
+  {
+   "id": 5,
+   "방식": "균열",
+   "왜": "곧은 네모·줄 모양 물 홈(인공 티). 메우고 가운데에 굽은 마른 균열(설정집 화산 소형 요소 \"균열·식은 용암\")을 남김",
+   "자리": [
+    532,
+    478
+   ],
+   "물칸": 649,
+   "물열": 649,
+   "새높이": [
+    57,
+    63
+   ],
+   "둘레높이": [
+    61,
+    62
+   ],
+   "균열칸": 76,
+   "풀덮개": 124,
+   "둘레덮개율": 0.22
+  },
+  {
+   "id": 9,
+   "방식": "균열",
+   "왜": "곧은 네모·줄 모양 물 홈(인공 티). 메우고 가운데에 굽은 마른 균열(설정집 화산 소형 요소 \"균열·식은 용암\")을 남김",
+   "자리": [
+    421,
+    628
+   ],
+   "물칸": 545,
+   "물열": 260,
+   "새높이": [
+    58,
+    65
+   ],
+   "둘레높이": [
+    59,
+    65
+   ],
+   "균열칸": 140,
+   "풀덮개": 45,
+   "둘레덮개율": 0.23
+  },
+  {
+   "id": 15,
+   "방식": "균열",
+   "왜": "곧은 네모·줄 모양 물 홈(인공 티). 메우고 가운데에 굽은 마른 균열(설정집 화산 소형 요소 \"균열·식은 용암\")을 남김",
+   "자리": [
+    280,
+    1149
+   ],
+   "물칸": 751,
+   "물열": 751,
+   "새높이": [
+    56,
+    63
+   ],
+   "둘레높이": [
+    61,
+    63
+   ],
+   "균열칸": 231,
+   "풀덮개": 69,
+   "둘레덮개율": 0.18
+  },
+  {
+   "id": 26,
+   "방식": "균열",
+   "왜": "곧은 네모·줄 모양 물 홈(인공 티). 메우고 가운데에 굽은 마른 균열(설정집 화산 소형 요소 \"균열·식은 용암\")을 남김",
+   "자리": [
+    334,
+    1596
+   ],
+   "물칸": 160,
+   "물열": 160,
+   "새높이": [
+    57,
+    62
+   ],
+   "둘레높이": [
+    61,
+    63
+   ],
+   "균열칸": 51,
+   "풀덮개": 28,
+   "둘레덮개율": 0.06
+  },
+  {
+   "id": 6,
+   "방식": "메움",
+   "왜": "초지 한가운데 바닷물 바이옴 호수. 화산 초지에 맞게 둘레 높이로 고르게 메우고 둘레 지면·풀을 이어 씀",
+   "자리": [
+    1738,
+    546
+   ],
+   "물칸": 5817,
+   "물열": 3187,
+   "새높이": [
+    59,
+    63
+   ],
+   "둘레높이": [
+    59,
+    63
+   ],
+   "균열칸": 0,
+   "풀덮개": 604,
+   "둘레덮개율": 0.17
+  },
+  {
+   "id": 7,
+   "방식": "메움",
+   "왜": "초지 한가운데 바닷물 바이옴 호수. 화산 초지에 맞게 둘레 높이로 고르게 메우고 둘레 지면·풀을 이어 씀",
+   "자리": [
+    1867,
+    621
+   ],
+   "물칸": 6883,
+   "물열": 4439,
+   "새높이": [
+    61,
+    64
+   ],
+   "둘레높이": [
+    59,
+    63
+   ],
+   "균열칸": 0,
+   "풀덮개": 628,
+   "둘레덮개율": 0.12
+  },
+  {
+   "id": 13,
+   "방식": "화구",
+   "왜": "본체 북서 비탈의 둥근 못. 물을 빼면 5칸 구덩이 → 바닥을 2칸 남기고 재(응회암·자갈) 바닥의 마른 화구로",
+   "자리": [
+    909,
+    874
+   ],
+   "물칸": 1472,
+   "물열": 490,
+   "새높이": [
+    129,
+    132
+   ],
+   "둘레높이": [
+    132,
+    137
+   ],
+   "균열칸": 0,
+   "풀덮개": 0,
+   "둘레덮개율": 0.0
+  },
+  {
+   "id": 16,
+   "방식": "분출구",
+   "왜": "본체 서쪽 비탈 못(나선 턱길 바로 옆). 현무암·흑암 바닥에 마그마를 드문드문 둔 식은 분출구로",
+   "자리": [
+    786,
+    1185
+   ],
+   "물칸": 1192,
+   "물열": 405,
+   "새높이": [
+    104,
+    106
+   ],
+   "둘레높이": [
+    107,
+    167
+   ],
+   "균열칸": 0,
+   "풀덮개": 0,
+   "둘레덮개율": 0.0
+  },
+  {
+   "id": 14,
+   "방식": "용암",
+   "왜": "용암 수로에서 11칸, 돌 비탈 속 못. 데스마운틴처럼 같은 높이 용암 고임으로(둘레가 돌이라 불 번질 것 없음)",
+   "자리": [
+    1292,
+    1039
+   ],
+   "용암칸": 1408,
+   "불번질풀_걷음": 0,
+   "샘자리": 0
+  }
+ ],
+ "칸수": 27251,
+ "바뀜": [
+  [
+   "water→air",
+   4971
+  ],
+  [
+   "water→grass_block",
+   4919
+  ],
+  [
+   "water→dirt",
+   4260
+  ],
+  [
+   "water→basalt",
+   2171
+  ],
+  [
+   "air→grass_block",
+   1471
+  ],
+  [
+   "water→lava",
+   1408
+  ],
+  [
+   "basalt→grass_block",
+   1280
+  ],
+  [
+   "basalt→air",
+   1157
+  ],
+  [
+   "water→tuff",
+   676
+  ],
+  [
+   "water→stone",
+   351
+  ],
+  [
+   "air→fern",
+   311
+  ],
+  [
+   "water→coarse_dirt",
+   280
+  ],
+  [
+   "water→fern",
+   219
+  ],
+  [
+   "air→bush",
+   192
+  ],
+  [
+   "air→coarse_dirt",
+   190
+  ],
+  [
+   "water→gravel",
+   187
+  ],
+  [
+   "gravel→grass_block",
+   186
+  ],
+  [
+   "air→leaf_litter",
+   184
+  ],
+  [
+   "stone→air",
+   180
+  ],
+  [
+   "air→basalt",
+   178
+  ],
+  [
+   "gravel→air",
+   173
+  ],
+  [
+   "air→gravel",
+   169
+  ],
+  [
+   "air→short_dry_grass",
+   166
+  ],
+  [
+   "water→smooth_basalt",
+   155
+  ],
+  [
+   "water→bush",
+   139
+  ],
+  [
+   "water→leaf_litter",
+   131
+  ],
+  [
+   "stone→basalt",
+   128
+  ],
+  [
+   "basalt→smooth_basalt",
+   117
+  ],
+  [
+   "water→short_dry_grass",
+   107
+  ],
+  [
+   "basalt→blackstone",
+   103
+  ],
+  [
+   "water→blackstone",
+   101
+  ],
+  [
+   "stone→smooth_basalt",
+   101
+  ],
+  [
+   "air→dirt",
+   100
+  ],
+  [
+   "basalt→magma_block",
+   99
+  ],
+  [
+   "air→stone",
+   88
+  ],
+  [
+   "stone→blackstone",
+   83
+  ],
+  [
+   "stone→dirt",
+   68
+  ],
+  [
+   "gravel→blackstone",
+   44
+  ],
+  [
+   "gravel→smooth_basalt",
+   42
+  ],
+  [
+   "gravel→basalt",
+   38
+  ]
+ ]
+}

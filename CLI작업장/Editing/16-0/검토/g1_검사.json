@@ -1,0 +1,52 @@
+{
+"진입로_서_now": {
+"floating": [],
+"unsup_plant": [],
+"unsup_grav": []
+},
+"진입로_서_pre": {
+"floating": [],
+"unsup_plant": [],
+"unsup_grav": []
+},
+"진입로_북동_now": {
+"floating": [],
+"unsup_plant": [],
+"unsup_grav": []
+},
+"진입로_북동_pre": {
+"floating": [],
+"unsup_plant": [],
+"unsup_grav": []
+},
+"황혼_now": {
+"floating": [],
+"unsup_plant": [],
+"unsup_grav": []
+},
+"황혼_pre": {
+"floating": [],
+"unsup_plant": [],
+"unsup_grav": []
+},
+"늪북_now": {
+"floating": [],
+"unsup_plant": [],
+"unsup_grav": []
+},
+"늪북_pre": {
+"floating": [],
+"unsup_plant": [],
+"unsup_grav": []
+},
+"동북_now": {
+"floating": [],
+"unsup_plant": [],
+"unsup_grav": []
+},
+"동북_pre": {
+"floating": [],
+"unsup_plant": [],
+"unsup_grav": []
+}
+}

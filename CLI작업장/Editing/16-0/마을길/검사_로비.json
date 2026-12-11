@@ -1,0 +1,104 @@
+{
+ "곧은구간": [],
+ "한칸넘는턱": [
+  [
+   3179,
+   3017,
+   1.5,
+   "옛 길"
+  ],
+  [
+   3114,
+   3089,
+   2.0,
+   "옛 길"
+  ],
+  [
+   3113,
+   3090,
+   2.0,
+   "옛 길"
+  ],
+  [
+   3060,
+   3155,
+   1.5,
+   "옛 길"
+  ],
+  [
+   3068,
+   3162,
+   1.5,
+   "옛 길"
+  ],
+  [
+   3065,
+   3165,
+   1.5,
+   "옛 길"
+  ],
+  [
+   3171,
+   3258,
+   2.0,
+   "옛 길"
+  ],
+  [
+   3107,
+   3269,
+   1.5,
+   "옛 길"
+  ],
+  [
+   3148,
+   3273,
+   1.5,
+   "옛 길"
+  ],
+  [
+   3178,
+   3017,
+   2.0,
+   "옛 길"
+  ],
+  [
+   3103,
+   3112,
+   1.5,
+   "옛 길"
+  ],
+  [
+   3195,
+   3244,
+   2.0,
+   "옛 길"
+  ]
+ ],
+ "엘프폭포안": 0,
+ "소재자리근처": [],
+ "자작": 0,
+ "후블록": {
+  "minecraft:cobblestone": 4388,
+  "minecraft:grass_block[snowy=false]": 59,
+  "minecraft:cobblestone_slab[type=bottom,waterlogged=false]": 358,
+  "minecraft:mossy_cobblestone": 76,
+  "minecraft:short_grass": 11,
+  "minecraft:mossy_cobblestone_slab[type=bottom,waterlogged=false]": 14,
+  "minecraft:air": 104,
+  "minecraft:gravel": 29
+ },
+ "전블록상위": {
+  "minecraft:dirt_path": 3910,
+  "minecraft:mud_brick_slab[type=bottom,waterlogged=false]": 355,
+  "minecraft:dirt": 342,
+  "minecraft:grass_block[snowy=false]": 298,
+  "minecraft:short_grass": 70,
+  "minecraft:air": 32,
+  "minecraft:poppy": 7,
+  "minecraft:fern": 6,
+  "minecraft:tall_grass[half=lower]": 5,
+  "minecraft:tall_grass[half=upper]": 5,
+  "minecraft:oxeye_daisy": 3,
+  "minecraft:dandelion": 3
+ }
+}

@@ -1,0 +1,107 @@
+{
+"칸": 1190,
+"자리": [
+{
+"id": 3,
+"바닥": 0,
+"처리": "작아서 둠"
+},
+{
+"id": 4,
+"자리": [
+1538,
+401
+],
+"바닥": 769,
+"주재질": "gravel",
+"풀로": 271,
+"풀덮개": 24,
+"돌로": 0,
+"덮개율": 0.08
+},
+{
+"id": 5,
+"자리": [
+532,
+478
+],
+"바닥": 971,
+"주재질": "gravel",
+"풀로": 517,
+"풀덮개": 48,
+"돌로": 6,
+"덮개율": 0.1
+},
+{
+"id": 9,
+"자리": [
+421,
+628
+],
+"바닥": 548,
+"주재질": "gravel",
+"풀로": 287,
+"풀덮개": 28,
+"돌로": 6,
+"덮개율": 0.1
+},
+{
+"id": 15,
+"바닥": 0,
+"처리": "작아서 둠"
+},
+{
+"id": 26,
+"바닥": 0,
+"처리": "작아서 둠"
+}
+],
+"바뀜": [
+[
+"gravel→grass_block",
+739
+],
+[
+"stone→grass_block",
+334
+],
+[
+"air→fern",
+61
+],
+[
+"air→short_dry_grass",
+20
+],
+[
+"air→bush",
+19
+],
+[
+"grass_block→gravel",
+12
+],
+[
+"coarse_dirt→grass_block",
+2
+],
+[
+"fern→air",
+2
+],
+[
+"bush→air",
+1
+]
+],
+"열쇠": [
+"minecraft:air",
+"minecraft:bush",
+"minecraft:coarse_dirt",
+"minecraft:fern",
+"minecraft:grass_block[snowy=false]",
+"minecraft:gravel",
+"minecraft:short_dry_grass",
+"minecraft:stone"
+]
+}
