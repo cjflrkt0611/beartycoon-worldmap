@@ -18,6 +18,10 @@ WHY = {'균열': '곧은 네모·줄 모양 물 홈(인공 티). 메우고 가�
        '분출구': '본체 서쪽 비탈 못(나선 턱길 바로 옆). 현무암·흑암 바닥에 마그마를 드문드문 둔 식은 분출구로',
        '용암': '용암 수로에서 11칸, 돌 비탈 속 못. 데스마운틴처럼 같은 높이 용암 고임으로(둘레가 돌이라 불 번질 것 없음)'}
 SEED = 16010
+OUT = '물설계'
+if len(sys.argv) > 1 and sys.argv[1] == '22':          # 사용자 답(12/11): 경계 띠 물 22번도 걷음 → 따로 설계(물설계22)
+    METHOD = {22: '메움'}; OUT = '물설계22'
+    WHY['메움'] = '화산 동쪽 경계 띠(타이가 끝)의 작은 바닷물 바이옴 웅덩이(78칸). 사용자 답대로 걷고, 둘레 높이로 메워 둘레의 거친 흙·자갈·풀 바닥을 이어 씀'
 def K(name, **p):
     return io.REG.keys[io.REG.get(name, **p)]
 def noise(shape, sig, seed):
@@ -197,11 +201,11 @@ items = sorted(plan.items())
 kl = sorted({k for _, (b, a) in items for k in (b, a)}); ki = {k: i for i, k in enumerate(kl)}
 X = np.array([p[0] for p, _ in items], np.int32); Y = np.array([p[1] for p, _ in items], np.int32); Z = np.array([p[2] for p, _ in items], np.int32)
 B = np.array([ki[b] for _, (b, a) in items], np.int32); A = np.array([ki[a] for _, (b, a) in items], np.int32)
-np.savez_compressed(hc.HERE/'물설계.npz', X=X, Y=Y, Z=Z, B=B, A=A)
+np.savez_compressed(hc.HERE/f'{OUT}.npz', X=X, Y=Y, Z=Z, B=B, A=A)
 json.dump(dict(열쇠=kl, 자리=stats, 칸수=len(items),
                바뀜=collections.Counter(f"{b.split('[')[0][10:]}→{a.split('[')[0][10:]}" for _, (b, a) in items).most_common(40)),
-          open(hc.HERE/'물설계.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1, default=str)
-np.savez_compressed(hc.HERE/'물설계_높이.npz', **{f'{k}_{n}': np.asarray(v) for k, d in heights.items() for n, v in d.items() if n != 'kind'},
+          open(hc.HERE/f'{OUT}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1, default=str)
+np.savez_compressed(hc.HERE/f'{OUT}_높이.npz', **{f'{k}_{n}': np.asarray(v) for k, d in heights.items() for n, v in d.items() if n != 'kind'},
                     kinds=np.array([f'{k}:{d["kind"]}' for k, d in heights.items()]))
 print('바꿀 칸', len(items))
 print(collections.Counter(f"{b.split('[')[0][10:]}→{a.split('[')[0][10:]}" for _, (b, a) in items).most_common(25))
