@@ -42,6 +42,8 @@ V0 = V.copy(); K = s3.luts(); N = io.REG.names
 gy = NY-1-np.argmax(K['G'][V][::-1], 0); same = gy+Y0 == G
 MODI = np.array([n in ('grass_block', 'podzol', 'coarse_dirt', 'dirt', 'moss_block', 'mud', 'rooted_dirt') for n in N])   # 설계가 바꾸는 열은 흙 윗면뿐
 rng = np.random.default_rng(31); skip = np.zeros((SZ, SX), bool); chgcol = (H != G) | (TB != 0); done = 0
+ROCKN = ('stone', 'andesite', 'tuff', 'granite', 'diorite'); undert = 0
+EDGE = nd.distance_transform_edt(chgcol); PG = 0.12+0.23*np.clip(EDGE/18, 0, 1)      # 12/12 검토: 풀은 테두리에서 옅게
 for z, x in zip(*np.nonzero(chgcol)):
     g = int(gy[z, x]); col = V[:, z, x]; t0 = int(col[g])
     if not same[z, x] or not (MODI[t0] or K['NATL'][t0]): skip[z, x] = True; continue
@@ -61,9 +63,13 @@ for z, x in zip(*np.nonzero(chgcol)):
         col[ny] = MAT[5]; col[ny+1:wl-Y0+1] = WATER; col[wl-Y0+1:max(g+2, wl-Y0+2)] = AIR
     else:
         col[ny] = topm
+        if ny < g and N[topm] == 'grass_block':          # 12/12 검토: 깎은 자리 잔디 밑 2–3칸은 흙
+            for q in range(1, 3+int((z*7+x*13) % 5 < 2)):
+                if N[int(col[ny-q])] not in ROCKN: break
+                col[ny-q] = DIRT; undert += 1
         if ny != g:
             if soft: col[ny+1] = up
-            elif col[ny+1] == AIR and N[topm] == 'grass_block' and rng.random() < 0.35: col[ny+1] = SG
+            elif col[ny+1] == AIR and N[topm] == 'grass_block' and rng.random() < PG[z, x]: col[ny+1] = SG
     done += 1
 for z, x in zip(*np.nonzero(FL > 0)):
     if skip[z, x] or not same[z, x]: continue
@@ -118,7 +124,7 @@ wat = V == WATER; nb = np.zeros(V.shape, bool)
 for ax, sh in ((1, 1), (1, -1), (2, 1), (2, -1)): nb |= np.roll(wat & D, sh, ax)
 leak = int((nb & (K['A'][V] | K['SOFT'][V])).sum()+((wat & D)[1:] & K['A'][V[:-1]]).sum())
 ST = dict(덩어리=BL_, 읽은곳=SRC, 칸=int(D.sum()), 바꾼열=done, 건너뛴열=int(skip.sum()), 나무=dict(설계=len(trees), 놓음=placed, 막힘=blocked, 자리달라뺌=gone), 뜬나무조각_걷음=floatfix, 뜬나무덩어리_남음=left, 밑이빈땅칸=int((landcell & K['A'][under]).sum()),
-          밑이빈덤불칸=int((BUSH[ys, zs, xs] & K['A'][under]).sum()), 물샘칸=leak, 반쪽식물_걷음=int(orph.sum()), 자작=int(np.char.find(names[b], 'birch').clip(-1, 0).__add__(1).sum()), 지킬곳바뀐칸=int(PROT[zs, xs].sum()), 높이범위=[int(ys.min()+Y0), int(ys.max()+Y0)],
+          잔디밑흙으로=undert, 밑이빈덤불칸=int((BUSH[ys, zs, xs] & K['A'][under]).sum()), 물샘칸=leak, 반쪽식물_걷음=int(orph.sum()), 자작=int(np.char.find(names[b], 'birch').clip(-1, 0).__add__(1).sum()), 지킬곳바뀐칸=int(PROT[zs, xs].sum()), 높이범위=[int(ys.min()+Y0), int(ys.max()+Y0)],
           종류별=dict(땅=int((~TREE & ~BUSH & D).sum()), 나무칸=int((TREE & D).sum()), 덤불칸=int((BUSH & D).sum())), 리전={f'r.{k[0]}.{k[1]}.mca': dict(칸=v, 청크=len(ch[k])) for k, v in sorted(reg.items())},
           후블록=dict(collections.Counter(names[b].tolist()).most_common(14)))
 used = np.unique(np.concatenate([a, b])); mp = np.zeros(len(N), np.int32); mp[used] = np.arange(len(used))
