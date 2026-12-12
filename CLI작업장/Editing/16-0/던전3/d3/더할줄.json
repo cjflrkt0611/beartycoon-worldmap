@@ -1,0 +1,16 @@
+{
+ "load": [
+  "scoreboard objectives add bt_shard3 dummy",
+  "scoreboard players add #d3_dirty bt_dg 0",
+  "scoreboard players add #d3_idle bt_dg 0",
+  "scoreboard players add #d3_count bt_dg 0",
+  "scoreboard players add #d3_trap bt_dg 0"
+ ],
+ "off": [
+  "schedule clear bt_dungeon:d3/wire"
+ ],
+ "loop": [
+  "# 3호는 칸을 정본에 쓴 뒤 /scoreboard players set #d3_built bt_dg 1 로 켬",
+  "execute if score #d3_built bt_dg matches 1 run function bt_dungeon:d3/check"
+ ]
+}
