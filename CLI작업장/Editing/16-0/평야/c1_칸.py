@@ -10,8 +10,8 @@ import numpy as np
 HERE = Path(__file__).resolve().parent; WS = HERE.parents[2]; sys.path.insert(0, str(WS/'Source'))
 import b31_io as io, b94_lib as L
 if b'javaw.exe' in subprocess.run(['tasklist', '/FI', 'IMAGENAME eq javaw.exe', '/NH'], capture_output=True).stdout.lower(): sys.exit('게임이 켜져 있어 읽지 않음')
-AN = sys.argv[1]; assert AN in ('A', 'B', 'C')
-s = np.load(HERE/'시안.npz'); BX0, BZ0 = [int(v) for v in s['origin']]; G0 = s['G']; SZ, SX = G0.shape
+AN = sys.argv[1]; assert AN in ('A', 'B', 'C', '합친')
+s = np.load(HERE/('시안_합친.npz' if AN == '합친' else '시안.npz')); BX0, BZ0 = [int(v) for v in s['origin']]; G0 = s['G']; SZ, SX = G0.shape
 spec = importlib.util.spec_from_file_location('s3', WS/'Editing/15-2/나무/s3_배정.py'); s3 = importlib.util.module_from_spec(spec); spec.loader.exec_module(s3)
 V0, (X0, Z0) = L.read_box(BX0, BZ0, BX0+SX-1, BZ0+SZ-1)
 oz, ox = BZ0-Z0, BX0-X0
@@ -58,14 +58,16 @@ if AN == 'A':
     for z, x in zip(*np.nonzero(H != G0)):
         if not same[z, x]: skip_cols += 1; continue
         setcol(z, x, int(H[z, x]), GRASS)
-if AN == 'B':
-    H = s['HB']; TB = s['TB']; WL = s['WLB']; RK = s['ROCK']
+if AN in ('B', '합친'):
+    H = s['HB'] if AN == 'B' else s['H']; TB = s['TB']; WL = s['WLB'] if AN == 'B' else s['WL']; RK = s['ROCK']
     for z, x in zip(*np.nonzero((H != G0) | (TB != 0))):
         if not same[z, x]: skip_cols += 1; continue
         t = int(TB[z, x]); topm = MAT.get(t, GRASS) if t else GRASS
         setcol(z, x, int(H[z, x]), topm, int(WL[z, x]), int(RK[z, x]))
-if AN == 'C':
-    s3.load_lib(); LIB = s3.LIB; trees = json.load(open(HERE/'나무_C.json', encoding='utf8')); placed = 0; blocked = 0
+if AN in ('C', '합친'):
+    if AN == '합친':                                        # 땅을 먼저 얹은 V 에서 땅높이를 다시 잼(나무는 새 땅 위)
+        K = s3.luts(); sub = V[:, oz:oz+SZ, ox:ox+SX]; gy = 383-np.argmax(K['G'][sub][::-1], 0)
+    s3.load_lib(); LIB = s3.LIB; trees = json.load(open(HERE/('나무_합친.json' if AN == '합친' else '나무_C.json'), encoding='utf8')); placed = 0; blocked = 0
     def leafp(b):
         n = io.REG.names[int(b)]
         if not n.endswith('_leaves'): return int(b)
@@ -89,7 +91,7 @@ if AN == 'C':
         for k in range(1, int(BU[z, x])+1):
             if K['A'][V[g+k, z+oz, x+ox]] or K['SOFT'][V[g+k, z+oz, x+ox]]: V[g+k, z+oz, x+ox] = LF
         if K['DBL'][V[g+k+1, z+oz, x+ox]]: V[g+k+1, z+oz, x+ox] = AIR
-    print('나무 놓음', placed, '막혀 뺌', blocked)
+    print('나무 놓음', placed, '막혀 뺌', blocked); TREES_PLACED = (placed, blocked)
 K = s3.luts()
 # 두 칸 식물 반쪽 정리: 바뀐 칸 위아래로 반쪽만 남은 것
 D = V != V0
@@ -101,7 +103,7 @@ for y, z, x in zip(ys, zs, xs):
 N = io.REG.names
 floating = sum(1 for c in cells if not c['후'].endswith('air') and not any(k in c['후'] for k in ('leaves', '_log', '_wood', '_fence', 'water', 'vine'))
                and K['A'][V[c['y']+64-1, c['z']-Z0, c['x']-X0]])
-st = dict(안=AN, 칸=len(cells), 바꾼열=done_cols, 판독과달라건너뛴열=skip_cols, 리전=sorted({f"r.{c['x']>>9}.{c['z']>>9}.mca" for c in cells}),
+st = dict(나무놓음_막혀뺌=list(globals().get('TREES_PLACED', (0, 0))), 안=AN, 칸=len(cells), 바꾼열=done_cols, 판독과달라건너뛴열=skip_cols, 리전=sorted({f"r.{c['x']>>9}.{c['z']>>9}.mca" for c in cells}),
           밑이빈새땅칸=floating, 후블록=dict(collections.Counter(c['후'].split('[')[0].replace('minecraft:', '') for c in cells).most_common(12)),
           자작=sum('birch' in c['후'] for c in cells), 높이범위=[min(c['y'] for c in cells), max(c['y'] for c in cells)] if cells else None)
 json.dump(dict(설명=f'16-0 평야 시안 {AN}안 칸(정본 읽어 만듦)', 수치=st, 칸=cells), open(HERE/f'평야시안_{AN}_칸.json', 'w', encoding='utf8'), ensure_ascii=False)
