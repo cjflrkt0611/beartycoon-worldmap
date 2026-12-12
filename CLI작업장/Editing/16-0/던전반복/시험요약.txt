@@ -1,0 +1,519 @@
+    [Server thread/INFO]: Incorrect argument for command
+    [Server thread/INFO]: gamerule do_daylight_cycle false<--[HERE]
+    [Server thread/INFO]: 553, 48, 2766 has the following block data: []
+    [Server thread/INFO]: 531, 48, 2766 has the following block data: []
+    [Server thread/INFO]: Unknown function bt_tour16:fix_dungeon6
+    [Server thread/INFO]: No entity was found
+OBS before fix           door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+LOG afterfix s=0         door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+LOG afterfix s=1         door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+LOG afterfix s=2         door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+== TEST drop4: 4 items dropped at plate center 0.5s apart (줄 154)
+LOG drop4 s=0            door=0 pw=3 n=4 nB=4 nall=4 tA=1 tO=0 rB=0
+LOG drop4 s=1            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=2            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=3            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=4            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=5            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=6            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=7            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=8            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=9            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=10           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=11           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=12           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=13           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=14           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=15           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=16           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=17           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=18           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=19           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=20           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=21           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=22           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=23           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=24           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=25           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=26           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=27           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=28           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=29           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4_clean s=0      door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+LOG drop4_clean s=1      door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+== TEST plain05: 4 ordinary flint (stack 64) dropped 0.5s apart (줄 544)
+LOG plain05 s=0          door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG plain05 s=1          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain05 s=2          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain05 s=3          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain05 s=4          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain05 s=5          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain05 s=6          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain05 s=7          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain05 s=8          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain05 s=9          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain05 s=10         door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain05 s=11         door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+== TEST plain01: 4 ordinary flint (stack 64) dropped 0.1s apart (줄 694)
+LOG plain01 s=0          door=0 pw=1 n=4 nB=4 nall=4 tA=1 tO=0 rB=0
+LOG plain01 s=1          door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG plain01 s=2          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=3          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=4          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=5          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=6          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=7          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=8          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=9          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=10         door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=11         door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+== TEST stack4: one entity of 4 flint (줄 844)
+LOG stack4 s=0           door=0 pw=0 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG stack4 s=1           door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG stack4 s=2           door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG stack4 s=3           door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG stack4 s=4           door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+== TEST drop3: 3 items dropped at plate center 0.5s apart (줄 907)
+LOG drop3 s=0            door=0 pw=2 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=1            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=2            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=3            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=4            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=5            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=6            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=7            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=8            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=9            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=10           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=11           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=12           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=13           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=14           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=15           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=16           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=17           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=18           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=19           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=20           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=21           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=22           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=23           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=24           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=25           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=26           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=27           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=28           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=29           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3_clean s=0      door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+LOG drop3_clean s=1      door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+== TEST drop5: 5 items dropped at plate center 0.5s apart (줄 1296)
+LOG drop5 s=0            door=1 pw=4 n=5 nB=5 nall=5 tA=0 tO=1 rB=0
+LOG drop5 s=1            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=2            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=3            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=4            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=5            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=6            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=7            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=8            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=9            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=10           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=11           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=12           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=13           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=14           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=15           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=16           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=17           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=18           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=19           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=20           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=21           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=22           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=23           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=24           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=25           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=26           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=27           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=28           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=29           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5_clean s=0      door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+    [Server thread/ERROR]: Failed to load function bt_tour16:fix_dungeon6
+    oncurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 17: Expected literal " at position 390: ..."뿌리 서고"}},<--[HERE]
+    java.lang.IllegalArgumentException: Whilst parsing command on line 17: Expected literal " at position 390: ..."뿌리 서고"}},<--[HERE]
+LOG drop5_clean s=1      door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+    [Server thread/INFO]: 553, 48, 2766 has the following block data: {components: {"minecraft:item_name": "돌 추", "minecraft:max_stack_size": 1}, count: 1, Slot: 0b, id: "minecraft:flint"}
+    [Server thread/INFO]: 531, 48, 2766 has the following block data: "minecraft:echo_shard"
+    [Server thread/INFO]: No entity was found
+STEP fix6                door=? pw=? n=? nB=? nall=? tA=? tO=? rB=?
+LOG fix6 s=0             door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+LOG fix6 s=1             door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+== TEST drop4: 4 items dropped at plate center 0.5s apart (줄 1738)
+LOG drop4 s=0            door=0 pw=3 n=4 nB=4 nall=4 tA=1 tO=0 rB=0
+LOG drop4 s=1            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=2            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=3            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=4            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=5            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=6            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=7            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=8            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=9            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=10           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=11           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=12           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=13           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=14           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=15           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=16           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=17           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=18           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=19           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=20           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=21           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=22           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=23           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=24           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=25           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=26           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=27           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=28           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4 s=29           door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG drop4_clean s=0      door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+LOG drop4_clean s=1      door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+== TEST drop3: 3 items dropped at plate center 0.5s apart (줄 2128)
+LOG drop3 s=0            door=0 pw=2 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=1            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=2            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=3            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=4            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=5            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=6            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=7            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=8            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=9            door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=10           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=11           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=12           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=13           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=14           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=15           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=16           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=17           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=18           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=19           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=20           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=21           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=22           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=23           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=24           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=25           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=26           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=27           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=28           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3 s=29           door=0 pw=3 n=3 nB=3 nall=3 tA=1 tO=0 rB=0
+LOG drop3_clean s=0      door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+LOG drop3_clean s=1      door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+== TEST drop5: 5 items dropped at plate center 0.5s apart (줄 2517)
+LOG drop5 s=0            door=1 pw=4 n=5 nB=5 nall=5 tA=0 tO=1 rB=0
+LOG drop5 s=1            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=2            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=3            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=4            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=5            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=6            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=7            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=8            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=9            door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=10           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=11           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=12           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=13           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=14           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=15           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=16           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=17           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=18           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=19           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=20           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=21           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=22           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=23           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=24           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=25           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=26           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=27           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=28           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5 s=29           door=0 pw=5 n=5 nB=5 nall=5 tA=0 tO=0 rB=1
+LOG drop5_clean s=0      door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+LOG drop5_clean s=1      door=0 pw=0 n=0 nB=0 nall=0 tA=1 tO=0 rB=0
+== TEST plain01: 4 ordinary flint (stack 64) dropped 0.1s apart (줄 2908)
+LOG plain01 s=0          door=0 pw=1 n=4 nB=4 nall=4 tA=1 tO=0 rB=0
+LOG plain01 s=1          door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG plain01 s=2          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=3          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=4          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=5          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=6          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=7          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=8          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=9          door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=10         door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+LOG plain01 s=11         door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+== TEST edge: items on floor around plate (줄 3058)
+LOG edge s=0             door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+LOG edge s=1             door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+LOG edge s=2             door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+LOG edge s=3             door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+LOG edge s=4             door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+LOG edge s=5             door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+LOG edge s=6             door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+LOG edge s=7             door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+LOG edge s=8             door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+LOG edge s=9             door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+LOG edge s=10            door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+LOG edge s=11            door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+LOG edge s=12            door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+LOG edge s=13            door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+    [Server thread/INFO]: weight has the following entity data: [546.7d, 48.0d, 2762.5d]
+    [Server thread/INFO]: weight has the following entity data: [548.3d, 48.0d, 2762.5d]
+    [Server thread/INFO]: weight has the following entity data: [547.5d, 48.0d, 2761.7d]
+    [Server thread/INFO]: weight has the following entity data: [547.5d, 48.0d, 2763.3d]
+LOG edge s=14            door=0 pw=0 n=0 nB=0 nall=4 tA=1 tO=0 rB=0
+== TEST high: 4 items from Y52 above plate (줄 3248)
+LOG high s=0             door=0 pw=2 n=3 nB=3 nall=4 tA=1 tO=0 rB=0
+LOG high s=1             door=0 pw=4 n=4 nB=4 nall=4 tA=0 tO=0 rB=0
+LOG high s=2             door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=3             door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=4             door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=5             door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=6             door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=7             door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=8             door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=9             door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=10            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=11            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=12            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=13            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=14            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=15            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=16            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=17            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=18            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+LOG high s=19            door=1 pw=4 n=4 nB=4 nall=4 tA=0 tO=1 rB=0
+== TEST throw: player-like throws from east neighbor cell, various pitch (줄 3494)
+    [Server thread/INFO]: weight has the following entity data: [547.125d, 47.0d, 2762.5d]
+THROW px=548.5 pitch=50  door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+    [Server thread/INFO]: weight has the following entity data: [547.8652080844628d, 47.0d, 2762.5d]
+THROW px=548.5 pitch=70  door=0 pw=1 n=1 nB=1 nall=1 tA=1 tO=0 rB=0
+    [Server thread/INFO]: weight has the following entity data: [548.0169031717113d, 48.0d, 2762.5d]
+THROW px=549.5 pitch=45  door=0 pw=0 n=0 nB=0 nall=1 tA=1 tO=0 rB=0
+    [Server thread/INFO]: weight has the following entity data: [548.5825210818914d, 48.0d, 2762.5d]
+THROW px=549.5 pitch=60  door=0 pw=0 n=0 nB=0 nall=1 tA=1 tO=0 rB=0
+    [Server thread/INFO]: weight has the following entity data: [548.3413599693718d, 48.0d, 2762.5d]
+THROW px=548.5 pitch=85  door=0 pw=0 n=0 nB=0 nall=1 tA=1 tO=0 rB=0
+    [Server thread/INFO]: weight has the following entity data: [549.0231199643738d, 48.0d, 2762.5d]
+    [main/ERROR]: Failed to load function bt_tour16:fix_dungeon6
+    oncurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 17: Expected literal " at position 390: ..."뿌리 서고"}},<--[HERE]
+    java.lang.IllegalArgumentException: Whilst parsing command on line 17: Expected literal " at position 390: ..."뿌리 서고"}},<--[HERE]
+    [Server thread/INFO]: No entity was found
+    [Server thread/INFO]: No entity was found
+THROW px=549.5 pitch=75  door=0 pw=0 n=0 nB=0 nall=1 tA=1 tO=0 rB=0
+R 6 start                          bt_pt=0 chl=3 chw=8 cmp=0 cnt=0 d1=0 d3=0 dirty=0 idle=0 it=0 lev=1 loot=1 pw=0 trap=1
+R 2 start                          bt_pt=0 chl=3 chw=6 cmp=0 cnt=0 d1=0 d2=0 d3=0 dirty=0 idle=0 it=0 juke=0 lat=0 lev=1 loot=1 pist=12 pit=0 pot=1 pw=0 sand=42 sus=1 trap=0
+R 6 solved                         bt_pt=0 chl=0 chw=0 cmp=0 cnt=0 d1=0 d2=0 d3=1 dirty=0 idle=0 it=6 juke=0 lat=0 lev=0 loot=0 pist=12 pit=0 pot=1 pw=4 sand=42 sus=1 trap=1
+R 6 waiting                        bt_pt=0 chl=0 chw=0 cmp=0 cnt=0 d1=0 d2=0 d3=1 dirty=1 idle=6 it=6 juke=0 lat=0 lev=0 loot=0 pist=12 pit=0 pot=1 pw=4 sand=42 sus=1 trap=1
+R 6 after reset                    bt_pt=0 chl=2 chw=8 cmp=3 cnt=1 d1=0 d2=0 d3=0 dirty=0 idle=0 it=0 juke=0 lat=0 lev=1 loot=1 pist=12 pit=0 pot=1 pw=0 sand=42 sus=1 trap=0
+    [Server thread/INFO]: 553, 48, 2766 has the following block data: {components: {"minecraft:item_name": "돌 추", "minecraft:lore": ["접시(오목한 금색 판)에 Q로 떨어뜨린다", "촛불 수만큼"], "minecraft:max_stack_size": 1}, count: 1, S
+    [Server thread/INFO]: 531, 48, 2766 has the following block data: [{count: 16, Slot: 0b, id: "minecraft:glow_berries"}, {count: 3, Slot: 1b, id: "minecraft:book"}]
+    [Server thread/INFO]: 547, 50, 2757 has the following block data: {has_glowing_text: 0b, color: "black", messages: ["촛불 수만큼", "돌 추를 금색 접시에", "Q로 떨어뜨려라", "틀리면 접시서 줍기"]}
+R 6 after reset +3s                bt_pt=0 chl=2 chw=8 cmp=3 cnt=1 d1=0 d2=0 d3=0 dirty=0 idle=0 it=0 juke=0 lat=0 lev=1 loot=1 pist=12 pit=0 pot=1 pw=0 sand=42 sus=1 trap=0
+R 6 second round: solve again (state must be playable again) 
+R 6 solved again                   bt_pt=0 chl=2 chw=8 cmp=0 cnt=1 d1=1 d2=0 d3=0 dirty=0 idle=0 it=0 juke=0 lat=0 lev=1 loot=1 pist=12 pit=0 pot=1 pw=0 sand=42 sus=1 trap=0
+R 6 now6                           bt_pt=0 chl=2 chw=8 cmp=3 cnt=2 d1=0 d2=0 d3=0 dirty=0 idle=0 it=0 juke=0 lat=0 lev=1 loot=1 pist=12 pit=0 pot=1 pw=0 sand=42 sus=1 trap=0
+R shard on fake entity             
+R 2 solved                         bt_pt=0 chl=0 chw=6 cmp=3 cnt=0 d1=1 d2=1 d3=0 dirty=0 idle=0 it=1 juke=1 lat=1 lev=0 loot=1 pist=0 pit=42 pot=2 pw=0 sand=0 sus=0 trap=1
+R 2 after reset                    bt_pt=0 chl=2 chw=6 cmp=3 cnt=1 d1=0 d2=0 d3=0 dirty=0 idle=0 it=0 juke=0 lat=0 lev=1 loot=1 pist=12 pit=0 pot=1 pw=0 sand=42 sus=1 trap=0
+R 2 after reset +3s                bt_pt=0 chl=2 chw=6 cmp=3 cnt=1 d1=0 d2=0 d3=0 dirty=0 idle=0 it=0 juke=0 lat=0 lev=1 loot=1 pist=12 pit=0 pot=1 pw=0 sand=42 sus=1 trap=0
+R 2 second round                   
+R 2 solved again                   bt_pt=0 chl=0 chw=6 cmp=3 cnt=1 d1=1 d2=1 d3=0 dirty=0 idle=0 it=0 juke=1 lat=1 lev=0 loot=1 pist=0 pit=42 pot=2 pw=0 sand=0 sus=0 trap=1
+R 2 now2                           bt_pt=0 chl=2 chw=6 cmp=3 cnt=2 d1=0 d2=0 d3=0 dirty=0 idle=0 it=0 juke=0 lat=0 lev=1 loot=1 pist=12 pit=0 pot=1 pw=0 sand=42 sus=1 trap=0
+R defer test: unload d6, mark dirty 
+    [Server thread/INFO]: Unknown function bt_t:pots
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+R pots test                        
+    [Server thread/INFO]: Unknown function bt_t:potkick
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+R pots kick comparators            
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+R pots after now2                  
+    [Server thread/INFO]: Unknown function bt_t:pots
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+R pots test                        
+    [Server thread/INFO]: Unknown function bt_t:potkick
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+R pots kick comparators            
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+    [Server thread/ERROR]: Failed to load function bt_tour16:fix_dungeon6
+    oncurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 17: Expected literal " at position 390: ..."뿌리 서고"}},<--[HERE]
+    java.lang.IllegalArgumentException: Whilst parsing command on line 17: Expected literal " at position 390: ..."뿌리 서고"}},<--[HERE]
+R pots after now2                  
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+R pots test                        
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+R pots kick comparators            
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+    [Server thread/ERROR]: Failed to load function bt_tour16:fix_dungeon6
+    oncurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 17: Expected literal " at position 390: ..."뿌리 서고"}},<--[HERE]
+    java.lang.IllegalArgumentException: Whilst parsing command on line 17: Expected literal " at position 390: ..."뿌리 서고"}},<--[HERE]
+R pots after now2                  
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+R pots test                        
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+R pots kick comparators            
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+    [Server thread/ERROR]: Failed to load function bt_tour16:fix_dungeon6
+    oncurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 17: Expected literal " at position 390: ..."뿌리 서고"}},<--[HERE]
+    java.lang.IllegalArgumentException: Whilst parsing command on line 17: Expected literal " at position 390: ..."뿌리 서고"}},<--[HERE]
+R pots after now2                  
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+R pots test                        
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+R pots kick comparators            
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+    [Server thread/ERROR]: Failed to load function bt_tour16:fix_dungeon6
+    oncurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 17: Expected literal " at position 390: ..."뿌리 서고"}},<--[HERE]
+    java.lang.IllegalArgumentException: Whilst parsing command on line 17: Expected literal " at position 390: ..."뿌리 서고"}},<--[HERE]
+R pots after now2                  
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 15
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 15
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 15
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 15
+R pots test                        
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 15
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 15
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 15
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 2
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 15
+R pots kick comparators            
+    [Server thread/INFO]: 4733, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4733, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4736, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4736, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4739, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4739, 53, 3087 has the following block data: 0
+    [Server thread/INFO]: 4742, 53, 3088 has the following block data: 1
+    [Server thread/INFO]: 4742, 53, 3087 has the following block data: 0
+R pots after now2                  

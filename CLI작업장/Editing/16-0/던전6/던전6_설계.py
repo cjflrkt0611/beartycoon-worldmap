@@ -448,7 +448,7 @@ json.dump(chk, open(os.path.join(HERE, '던전6_검사.json'), 'w', encoding='ut
 
 # =============================== 붙임 함수 ===============================
 SHARD = ('{id:"minecraft:echo_shard",count:1,components:{"minecraft:item_name":"뿌리 서고의 조각","minecraft:lore":["여섯째 조각 · 엘프 서쪽 숲","일곱 조각을 영묘 밑 제단에"],'
-         '"minecraft:rarity":"epic","minecraft:enchantment_glint_override":true,"minecraft:max_stack_size":1,"minecraft:custom_data":{bt_shard:6b,bt_dungeon:"뿌리 서고"}}')
+         '"minecraft:rarity":"epic","minecraft:enchantment_glint_override":true,"minecraft:max_stack_size":1,"minecraft:custom_data":{bt_shard:6b,bt_dungeon:"뿌리 서고"}}}')
 
 
 def item(i, iid, n, name):
