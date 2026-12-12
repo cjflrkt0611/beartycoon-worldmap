@@ -1,0 +1,30 @@
+{
+ "안": "C",
+ "칸": 23048,
+ "바꾼열": 0,
+ "판독과달라건너뛴열": 0,
+ "리전": [
+  "r.3.5.mca",
+  "r.3.6.mca"
+ ],
+ "밑이빈새땅칸": 0,
+ "후블록": {
+  "oak_leaves": 15982,
+  "oak_wood": 2782,
+  "dark_oak_leaves": 2362,
+  "jungle_wood": 631,
+  "spruce_leaves": 398,
+  "oak_log": 354,
+  "dark_oak_wood": 155,
+  "spruce_wood": 119,
+  "dirt": 103,
+  "spruce_fence": 84,
+  "jungle_log": 30,
+  "air": 19
+ },
+ "자작": 0,
+ "높이범위": [
+  63,
+  90
+ ]
+}
