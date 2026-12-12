@@ -32,8 +32,9 @@ W('load', [
     'scoreboard players add #d6_idle bt_dg 0', 'scoreboard players add #d2_idle bt_dg 0',
     'scoreboard players add #d6_count bt_dg 0', 'scoreboard players add #d2_count bt_dg 0',
     'scoreboard players add #d1_dirty bt_dg 0', 'scoreboard players add #d1_idle bt_dg 0', 'scoreboard players add #d1_count bt_dg 0',
+    'scoreboard players set #d2_built bt_dg 1', 'scoreboard players add #d2_init bt_dg 0',
     'schedule function bt_dungeon:loop 20t replace'])
-W('loop', ['# 20틱마다: 세 던전 검사', 'schedule function bt_dungeon:loop 20t replace', 'function bt_dungeon:d1/check', 'function bt_dungeon:d6/check', '# 2호는 칸을 정본에 쓴 뒤 /scoreboard players set #d2_built bt_dg 1 로 켬', 'execute if score #d2_built bt_dg matches 1 run function bt_dungeon:d2/check'])
+W('loop', ['# 20틱마다: 세 던전 검사', 'schedule function bt_dungeon:loop 20t replace', 'function bt_dungeon:d1/check', 'function bt_dungeon:d6/check', '# 2호: 12/12 밤 정본에 씀(load 가 #d2_built 1 로 켬)', 'execute if score #d2_built bt_dg matches 1 run function bt_dungeon:d2/check'])
 W('off', ['# 되풀이 멈춤(데이터팩을 빼기 전에)', 'schedule clear bt_dungeon:loop', 'schedule clear bt_dungeon:d2/sand', 'schedule clear bt_dungeon:d2/latch_end'])
 W('time', ['# 관리자: 되돌림까지 기다리는 초를 바꿈. 예: /function bt_dungeon:time {s:300}', '$scoreboard players set #reset_sec bt_dg $(s)'])
 W('now6', ['# 관리자: 6호를 바로 되돌림(청크가 불러와져 있어야 함, 안에 사람이 있어도 함)', 'function bt_dungeon:d6/reset'])
@@ -95,6 +96,8 @@ B2 = 'x=4716,y=40,z=3083,dx=45,dy=26,dz=63'        # 칸 범위 x4717–4761, Y4
 LAST2 = 'x=4727,y=45,z=3101,dx=6,dy=5,dz=8'         # 보물 묘실 x4727–4733, z3101–3109
 W('d2/check', [
     '# 2호: 6호와 같은 규칙',
+    '# 처음 한 번: 블록 엔티티(상자·항아리·표지·모래 무더기)를 채움. 청크가 불러와지면 저절로',
+    f'execute if score #d2_init bt_dg matches 0 {loaded(4716, 3083, 4761, 3146)} run function bt_dungeon:d2/first',
     f'execute store success score #d2_in bt_dg if entity @a[{B2},gamemode=!spectator]',
     'execute if score #d2_in bt_dg matches 1 run scoreboard players set #d2_dirty bt_dg 1',
     'execute if score #d2_in bt_dg matches 1 run scoreboard players set #d2_idle bt_dg 0',
@@ -146,6 +149,7 @@ reset2 += [f'kill @e[type=item,{B2}]', 'scoreboard players set #d2_dirty bt_dg 0
            'scoreboard players set #d2_fresh bt_dg 1', 'scoreboard players add #d2_count bt_dg 1',
            'tellraw @a[tag=bt_dg_log] {"text":"[bt_dungeon] 2호 기계 무덤을 처음 상태로 되돌림","color":"gray"}']
 W('d2/reset', reset2)
+W('d2/first', ['# 2호 첫 채우기(한 번만)', 'scoreboard players set #d2_init bt_dg 1', 'function bt_dungeon:d2/reset'])
 W('d2/lever_on', ['# ④ 레버를 켜고 레버 옆 줄을 다시 놓아 힘을 퍼뜨림(→ 중계기 → 피스톤 뻗음)',
                   'setblock 4754 53 3091 minecraft:lever[face=wall,facing=north,powered=true]',
                   'setblock 4754 53 3093 minecraft:air', f'setblock 4754 53 3093 minecraft:{WIRE_LEV}'])
