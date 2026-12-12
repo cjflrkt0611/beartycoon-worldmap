@@ -1,0 +1,29 @@
+{
+ "load": [
+  "scoreboard objectives add bt_shard7 dummy",
+  "scoreboard objectives add bt_d7t dummy",
+  "scoreboard players add #d7_new bt_dg 0",
+  "scoreboard players add #d7_here bt_dg 0",
+  "scoreboard players add #d7_in bt_dg 0",
+  "scoreboard players add #d7_dirty bt_dg 0",
+  "scoreboard players add #d7_idle bt_dg 0",
+  "scoreboard players add #d7_fresh bt_dg 0",
+  "scoreboard players add #d7_count bt_dg 0",
+  "scoreboard players add #d7_cart bt_dg 0",
+  "scoreboard players add #d7_p1 bt_dg 0",
+  "scoreboard players add #d7_p2 bt_dg 0",
+  "scoreboard players add #d7_p3 bt_dg 0",
+  "scoreboard players add #d7_bt bt_dg 0",
+  "scoreboard players add #d7_trap bt_dg 0",
+  "scoreboard players add #d7_un bt_dg 0",
+  "scoreboard players add #d7_st bt_dg 0",
+  "scoreboard players add #d7_go bt_dg 0",
+  "scoreboard players add #d7_lk bt_dg 0"
+ ],
+ "off": [
+  "schedule clear bt_dungeon:d7/fast"
+ ],
+ "loop": [
+  "function bt_dungeon:d7/check"
+ ]
+}

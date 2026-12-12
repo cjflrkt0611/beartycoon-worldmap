@@ -1,0 +1,364 @@
+{
+ "승강장": [
+  2940,
+  62,
+  4400
+ ],
+ "종점": [
+  2974,
+  62,
+  4411
+ ],
+ "갈림": [
+  {
+   "n": "붉은",
+   "c": "red",
+   "p": [
+    2946,
+    62,
+    4400
+   ],
+   "곧게": "east_west",
+   "꺾어": "north_west",
+   "L": [
+    2946,
+    65,
+    4403
+   ]
+  },
+  {
+   "n": "노란",
+   "c": "yellow",
+   "p": [
+    2954,
+    62,
+    4395
+   ],
+   "곧게": "east_west",
+   "꺾어": "south_west",
+   "L": [
+    2954,
+    65,
+    4403
+   ]
+  },
+  {
+   "n": "푸른",
+   "c": "blue",
+   "p": [
+    2962,
+    62,
+    4398
+   ],
+   "곧게": "east_west",
+   "꺾어": "south_west",
+   "L": [
+    2962,
+    65,
+    4403
+   ]
+  }
+ ],
+ "문": {
+  "1": {
+   "p": [
+    2972,
+    62,
+    4414
+   ],
+   "닫힘": [
+    "iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]",
+    "iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]"
+   ],
+   "열림": [
+    "iron_door[facing=south,half=lower,hinge=left,open=true,powered=false]",
+    "iron_door[facing=south,half=upper,hinge=left,open=true,powered=false]"
+   ]
+  },
+  "2": {
+   "p": [
+    2963,
+    62,
+    4425
+   ],
+   "닫힘": [
+    "iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]",
+    "iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]"
+   ],
+   "열림": [
+    "iron_door[facing=west,half=lower,hinge=left,open=true,powered=false]",
+    "iron_door[facing=west,half=upper,hinge=left,open=true,powered=false]"
+   ]
+  },
+  "3": {
+   "p": [
+    2952,
+    43,
+    4406
+   ],
+   "닫힘": [
+    "iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]",
+    "iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]"
+   ],
+   "열림": [
+    "iron_door[facing=north,half=lower,hinge=left,open=true,powered=false]",
+    "iron_door[facing=north,half=upper,hinge=left,open=true,powered=false]"
+   ]
+  }
+ },
+ "통": [
+  {
+   "n": "붉은",
+   "p": [
+    2967,
+    62,
+    4428
+   ],
+   "등": [
+    2967,
+    64,
+    4428
+   ],
+   "수": {
+    "g": 3,
+    "l": 2,
+    "s": 0
+   }
+  },
+  {
+   "n": "노란",
+   "p": [
+    2970,
+    62,
+    4428
+   ],
+   "등": [
+    2970,
+    64,
+    4428
+   ],
+   "수": {
+    "g": 1,
+    "l": 0,
+    "s": 4
+   }
+  },
+  {
+   "n": "푸른",
+   "p": [
+    2973,
+    62,
+    4428
+   ],
+   "등": [
+    2973,
+    64,
+    4428
+   ],
+   "수": {
+    "g": 2,
+    "l": 3,
+    "s": 2
+   }
+  }
+ ],
+ "화물": {
+  "g": [
+   "minecraft:gunpowder",
+   "화약 자루",
+   6,
+   "\"minecraft:item_name\":\"화약 자루\",\"minecraft:lore\":[\"밀수굴 화물 · 창고의 통에 넣는다\",\"굴을 나가면 사라진다\"],\"minecraft:custom_data\":{bt_d7:1b,bt_c7:\"g\"}"
+  ],
+  "l": [
+   "minecraft:leather",
+   "가죽 두루마리",
+   5,
+   "\"minecraft:item_name\":\"가죽 두루마리\",\"minecraft:lore\":[\"밀수굴 화물 · 창고의 통에 넣는다\",\"굴을 나가면 사라진다\"],\"minecraft:custom_data\":{bt_d7:1b,bt_c7:\"l\"}"
+  ],
+  "s": [
+   "minecraft:sugar",
+   "설탕 자루",
+   6,
+   "\"minecraft:item_name\":\"설탕 자루\",\"minecraft:lore\":[\"밀수굴 화물 · 창고의 통에 넣는다\",\"굴을 나가면 사라진다\"],\"minecraft:custom_data\":{bt_d7:1b,bt_c7:\"s\"}"
+  ]
+ },
+ "다락문": [
+  [
+   [
+    2939,
+    54,
+    4420,
+    "iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+    "iron_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+   ],
+   [
+    2939,
+    54,
+    4421,
+    "iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+    "iron_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+   ],
+   [
+    2940,
+    54,
+    4420,
+    "iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+    "iron_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]"
+   ],
+   [
+    2940,
+    54,
+    4421,
+    "iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+    "iron_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]"
+   ]
+  ],
+  [
+   [
+    2939,
+    51,
+    4420,
+    "iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+    "iron_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+   ],
+   [
+    2939,
+    51,
+    4421,
+    "iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+    "iron_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+   ],
+   [
+    2940,
+    51,
+    4420,
+    "iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+    "iron_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]"
+   ],
+   [
+    2940,
+    51,
+    4421,
+    "iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+    "iron_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]"
+   ]
+  ],
+  [
+   [
+    2939,
+    48,
+    4420,
+    "iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+    "iron_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+   ],
+   [
+    2939,
+    48,
+    4421,
+    "iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+    "iron_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+   ],
+   [
+    2940,
+    48,
+    4420,
+    "iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+    "iron_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]"
+   ],
+   [
+    2940,
+    48,
+    4421,
+    "iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+    "iron_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]"
+   ]
+  ]
+ ],
+ "박자등": [
+  [
+   [
+    2939,
+    61,
+    4419
+   ],
+   [
+    2940,
+    61,
+    4419
+   ]
+  ],
+  [
+   [
+    2939,
+    60,
+    4419
+   ],
+   [
+    2940,
+    60,
+    4419
+   ]
+  ],
+  [
+   [
+    2939,
+    59,
+    4419
+   ],
+   [
+    2940,
+    59,
+    4419
+   ]
+  ]
+ ],
+ "지름길": [
+  [
+   2950,
+   62,
+   4416
+  ],
+  [
+   2951,
+   63,
+   4416
+  ]
+ ],
+ "처음": {
+  "2972,62,4414": "iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]",
+  "2972,63,4414": "iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]",
+  "2963,62,4425": "iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]",
+  "2963,63,4425": "iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]",
+  "2952,43,4406": "iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]",
+  "2952,44,4406": "iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]",
+  "2951,63,4416": "iron_trapdoor[facing=west,half=top,open=false,powered=false,waterlogged=false]",
+  "2950,62,4416": "lever[face=ceiling,facing=west,powered=false]",
+  "2939,54,4420": "iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+  "2939,54,4421": "iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+  "2940,54,4420": "iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+  "2940,54,4421": "iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+  "2939,51,4420": "iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+  "2939,51,4421": "iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+  "2940,51,4420": "iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+  "2940,51,4421": "iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+  "2939,48,4420": "iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+  "2939,48,4421": "iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+  "2940,48,4420": "iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+  "2940,48,4421": "iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+  "2967,64,4428": "waxed_copper_bulb[lit=false,powered=false]",
+  "2970,64,4428": "waxed_copper_bulb[lit=false,powered=false]",
+  "2973,64,4428": "waxed_copper_bulb[lit=false,powered=false]",
+  "2939,61,4419": "waxed_copper_bulb[lit=false,powered=false]",
+  "2940,61,4419": "waxed_copper_bulb[lit=false,powered=false]",
+  "2939,60,4419": "waxed_copper_bulb[lit=false,powered=false]",
+  "2940,60,4419": "waxed_copper_bulb[lit=false,powered=false]",
+  "2939,59,4419": "waxed_copper_bulb[lit=false,powered=false]",
+  "2940,59,4419": "waxed_copper_bulb[lit=false,powered=false]",
+  "2946,62,4400": "rail[shape=east_west,waterlogged=false]",
+  "2946,65,4403": "lever[face=floor,facing=north,powered=false]",
+  "2954,62,4395": "rail[shape=east_west,waterlogged=false]",
+  "2954,65,4403": "lever[face=floor,facing=north,powered=false]",
+  "2962,62,4398": "rail[shape=east_west,waterlogged=false]",
+  "2962,65,4403": "lever[face=floor,facing=north,powered=false]"
+ }
+}
