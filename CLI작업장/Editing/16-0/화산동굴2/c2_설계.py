@@ -71,6 +71,7 @@ def tl(k): return {a: CL[f'{k}_{a}'] for a in ('x', 'z', 'y', 'L', 'nx', 'nz', '
 N2 = sm2(2.2, 5); N5 = sm2(5.0, 6)     # 벽 거칠기(잔·큰)
 NC = sm2(3.0, 9); NC7 = sm2(7.0, 10)   # 천장 높낮이
 TUNINFO = {}
+FB = {'북': 1.13, '남': 1.46}; HB = {'북': 0.35, '남': 0.5}
 def tunnel_profile(k, t, nroom, seed):
     L = t['L']; n = len(L); Lt = L[-1]
     x, z = t['x'], t['z']
@@ -93,21 +94,21 @@ def tunnel_profile(k, t, nroom, seed):
         if any(abs(L[c]-L[j]) < 22 for j in rooms) or any(abs(L[c]-L[j]) < 12 for j in necks): continue
         if all(abs(L[c]-L[j]) > 26 for j, _, _, _ in alc): alc.append((c, int(r_.choice([-1, 1])), 3.0+1.6*r_.random(), 2.6+1.2*r_.random()))
         if len(alc) >= (4 if k == '북' else 5): break
-    f = 1.7+0.3*sm1(n, 30, seed+1)
+    f = FB[k]+0.2*sm1(n, 30, seed+1)        # 체크 28-1: 폭 약 1.8배로 덜 넓게
     for j in necks:
-        g = np.exp(-0.5*((L-L[j])/6)**2); f = f*(1-g)+1.3*g
+        g = np.exp(-0.5*((L-L[j])/6)**2); f = f*(1-g)+1.05*g
     e = np.clip((L-12)/20, 0, 1)                         # 들머리 20칸은 옛 크기에서 서서히
     Wl = t['w_old']*f; Wr = t['w_old']*f
-    H = t['h_old']*(1.0+0.8*(1+0.25*sm1(n, 25, seed+2)))
+    H = t['h_old']*(1.0+HB[k]*(1+0.25*sm1(n, 25, seed+2)))
     for j in necks:
         g = np.exp(-0.5*((L-L[j])/6)**2); H = H*(1-0.25*g)
     roominfo = []
     for j in rooms:
         g = np.exp(-0.5*((L-L[j])/9.5)**2); inner = np.sign(kap[j]) or 1.0   # +n 쪽이 안쪽(굽는 쪽)
-        addin, addout = 6.0, 3.0
+        addin, addout = 4.5, 2.0
         if inner > 0: Wl = Wl+addin*g; Wr = Wr+addout*g
         else: Wr = Wr+addin*g; Wl = Wl+addout*g
-        H = H+5.5*g
+        H = H+4.0*g
         roominfo.append(dict(L=round(float(L[j])), x=int(round(x[j])), y=int(t['y'][j])+1, z=int(round(z[j])), 굽는쪽='왼' if inner > 0 else '오른'))
     for c, s, amp, sg in alc:
         g = np.exp(-0.5*((L-L[c])/sg)**2)
@@ -547,6 +548,23 @@ F[yi(flC[(ca, cb)]+1), ca, cb] = gid(CHESTS[-1]['상태'])
 ST['다'] = dict(열=len(flC), 방열=len(roomcells), 바닥Y=[int(min(flC.values())), int(max(flC.values()))], 팜=nC['팜'], 안팜=nC['안팜'], 벽=dict(namb), 송이=ncl,
                들머리=[int(round(xs)), fsC+1, int(round(zs))])
 log('다', ST['다'])
+# 체크 28-4(12/12 사용자): 상자 없이 볼거리만 → 상자 칸(나는 위 틈 칸까지)을 옆 벽 재질로 채움
+NOCHEST = True
+CHFILL = []
+if NOCHEST:
+    for c in CHESTS:
+        a, b, y_ = c['z']-Z0, c['x']-X0, yi(c['y'])
+        cells_ = [y_] + ([y_+1] if c['곳'].startswith('나') and F[y_+1, a, b] == AIR else [])
+        for yy in cells_:
+            nb = collections.Counter()
+            for da, db in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                v = int(F[yy, a+da, b+db])
+                nm = K[v].split('[')[0].split(':')[-1] if v >= 0 else 'iron_bars'
+                if nm not in ('air', 'cave_air', 'lava', 'chest', 'amethyst_cluster', 'iron_bars', 'polished_blackstone_brick_wall'): nb[v] += 1
+            fillv = nb.most_common(1)[0][0] if nb else BLK
+            F[yy, a, b] = fillv; CHFILL.append([int(c['x']), int(yy+Y0), int(c['z']), K[fillv]])
+    ST['상자'] = '없음(체크 28-4), 자리 채움: ' + json.dumps(CHFILL, ensure_ascii=False)
+    log('상자 자리 채움', CHFILL)
 # =====================================================================================================
 # 쇠창살 이어짐 상태
 # =====================================================================================================

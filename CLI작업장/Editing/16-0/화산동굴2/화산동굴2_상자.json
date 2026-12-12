@@ -1,38 +1,41 @@
-[
- {
-  "곳": "가 높은 전망 굴(옛 관측 발판)",
-  "x": 1036,
-  "y": 177,
-  "z": 1085,
-  "상태": "chest[facing=north,type=single,waterlogged=false]",
-  "내용": [
-   "minecraft:spyglass ×1",
-   "minecraft:gold_nugget ×7",
-   "minecraft:cooked_porkchop ×3"
-  ]
- },
- {
-  "곳": "나 가운데 바위섬(무더기 밑)",
-  "x": 1082,
-  "y": 133,
-  "z": 1109,
-  "상태": "chest[facing=west,type=single,waterlogged=false]",
-  "내용": [
-   "minecraft:fire_charge ×3",
-   "minecraft:magma_cream ×2",
-   "minecraft:gold_ingot ×2"
-  ]
- },
- {
-  "곳": "다 숨은 결정 굴(안쪽 벽)",
-  "x": 1103,
-  "y": 141,
-  "z": 1155,
-  "상태": "chest[facing=north,type=single,waterlogged=false]",
-  "내용": [
-   "minecraft:amethyst_shard ×6",
-   "minecraft:copper_ingot ×4",
-   "minecraft:glow_berries ×4"
-  ]
- }
-]
+{
+ "쓰지않음": "12/12 사용자 체크 28-4: 상자 없이 볼거리만. 아래 상자는 놓지 않음(칸 목록에서 빠짐, 자리는 옆 벽 재질로 채움).",
+ "옛상자": [
+  {
+   "곳": "가 높은 전망 굴(옛 관측 발판)",
+   "x": 1036,
+   "y": 177,
+   "z": 1085,
+   "상태": "chest[facing=north,type=single,waterlogged=false]",
+   "내용": [
+    "minecraft:spyglass ×1",
+    "minecraft:gold_nugget ×7",
+    "minecraft:cooked_porkchop ×3"
+   ]
+  },
+  {
+   "곳": "나 가운데 바위섬(무더기 밑)",
+   "x": 1082,
+   "y": 133,
+   "z": 1109,
+   "상태": "chest[facing=west,type=single,waterlogged=false]",
+   "내용": [
+    "minecraft:fire_charge ×3",
+    "minecraft:magma_cream ×2",
+    "minecraft:gold_ingot ×2"
+   ]
+  },
+  {
+   "곳": "다 숨은 결정 굴(안쪽 벽)",
+   "x": 1103,
+   "y": 141,
+   "z": 1155,
+   "상태": "chest[facing=north,type=single,waterlogged=false]",
+   "내용": [
+    "minecraft:amethyst_shard ×6",
+    "minecraft:copper_ingot ×4",
+    "minecraft:glow_berries ×4"
+   ]
+  }
+ ]
+}
