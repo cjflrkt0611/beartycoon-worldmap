@@ -1,0 +1,37 @@
+{
+ "칸": 59812,
+ "리전": {
+  "r.1.2.mca": 8552,
+  "r.2.2.mca": 26184,
+  "r.2.1.mca": 25076
+ },
+ "후": {
+  "stone": 651,
+  "lava": 248,
+  "air": 54028,
+  "basalt": 1091,
+  "magma_block": 286,
+  "tuff": 1258,
+  "smooth_basalt": 719,
+  "blackstone": 831,
+  "obsidian": 434,
+  "chest": 3,
+  "calcite": 54,
+  "amethyst_block": 93,
+  "amethyst_cluster": 27,
+  "polished_basalt": 56,
+  "polished_blackstone_bricks": 11,
+  "cracked_polished_blackstone_bricks": 6,
+  "polished_blackstone_brick_wall": 2,
+  "iron_bars": 14
+ },
+ "전": {
+  "lava": 438,
+  "stone": 47178,
+  "basalt": 4855,
+  "blackstone": 2788,
+  "air": 1287,
+  "smooth_basalt": 3263,
+  "tuff": 3
+ }
+}
