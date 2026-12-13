@@ -24,7 +24,7 @@ t = rd('d3/shard').replace('일곱 조각을 영묘 밑 제단에', '일곱 조�
 lod = re.search(r'((?: if loaded \d+ 0 \d+)+)', rd('d3/check'))[1]
 wr('d3/first', '# 3호 첫 채우기(한 번만)\nscoreboard players set #d3_new bt_dg 1\nscoreboard players set #d3_built bt_dg 1\nfunction bt_dungeon:d3/reset')
 add('load', ['scoreboard players add #d3_new bt_dg 0']); add('loop', [f'execute if score #d3_new bt_dg matches 0{lod} run function bt_dungeon:d3/first'])
-DONE = {4, 7}  # 정본에 칸을 쓴 호만
+DONE = {4, 5, 7}  # 정본에 칸을 쓴 호만
 for no, b in ((4, "던전4"), (5, "던전5"), (7, "던전7호")):
     if no in DONE: merge(no, b)
 m = json.load(open(P/'pack.mcmeta', encoding='utf8')); m['pack']['description'] = 'BearTycoon 던전 일곱 곳: 비면 5분 뒤 처음 상태, 조각은 한 사람에 한 번, 일곱 조각은 지하 왕묘 제단'; (P/'pack.mcmeta').write_text(json.dumps(m, ensure_ascii=False), encoding='utf8')

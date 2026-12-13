@@ -1,0 +1,26 @@
+{
+ "load": [
+  "scoreboard objectives add bt_shard5 dummy",
+  "# 5호: 칸을 정본에 쓴 뒤 이 데이터팩을 넣는다(칸이 없으면 d5/first 가 기다림)",
+  "scoreboard players set #d5_built bt_dg 1",
+  "scoreboard players add #d5_new bt_dg 0",
+  "scoreboard players add #d5_dirty bt_dg 0",
+  "scoreboard players add #d5_idle bt_dg 0",
+  "scoreboard players add #d5_count bt_dg 0",
+  "scoreboard players add #d5_trap bt_dg 0",
+  "scoreboard players add #d5_s1 bt_dg 0",
+  "scoreboard players add #d5_s2 bt_dg 0",
+  "scoreboard players add #d5_s3 bt_dg 0",
+  "scoreboard players add #d5_s4 bt_dg 0",
+  "scoreboard players add #d5_m bt_dg 0",
+  "scoreboard players add #d5_e1 bt_dg 0",
+  "scoreboard players add #d5_e2 bt_dg 0"
+ ],
+ "off": [
+  "schedule clear bt_dungeon:d5/fast"
+ ],
+ "loop": [
+  "# 5호 별똥 굴",
+  "execute if score #d5_built bt_dg matches 1 run function bt_dungeon:d5/check"
+ ]
+}
