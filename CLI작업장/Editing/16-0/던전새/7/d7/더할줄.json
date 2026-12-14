@@ -1,0 +1,49 @@
+{
+ "load": [
+  "scoreboard objectives add bt_shard7 dummy",
+  "scoreboard objectives add bt_d7t dummy",
+  "# 옛 7호 판에서 넘어오면 새 칸을 한 번 채우게",
+  "execute unless score #d7_ver bt_dg matches 2 run scoreboard players set #d7_new bt_dg 0",
+  "scoreboard players set #d7_ver bt_dg 2",
+  "scoreboard players add #d7_hDS bt_dg 0",
+  "scoreboard players add #d7_hDL bt_dg 0",
+  "scoreboard players add #d7_hD1 bt_dg 0",
+  "scoreboard players add #d7_hD2 bt_dg 0",
+  "scoreboard players add #d7_hD3 bt_dg 0",
+  "scoreboard players add #d7_new bt_dg 0",
+  "scoreboard players add #d7_here bt_dg 0",
+  "scoreboard players add #d7_in bt_dg 0",
+  "scoreboard players add #d7_dirty bt_dg 0",
+  "scoreboard players add #d7_idle bt_dg 0",
+  "scoreboard players add #d7_fresh bt_dg 0",
+  "scoreboard players add #d7_count bt_dg 0",
+  "scoreboard players add #d7_cart bt_dg 0",
+  "scoreboard players add #d7_bt bt_dg 0",
+  "scoreboard players add #d7_un bt_dg 0",
+  "scoreboard players add #d7_st bt_dg 0",
+  "scoreboard players add #d7_go bt_dg 0",
+  "scoreboard players add #d7_lk bt_dg 0",
+  "scoreboard players add #d7_fl bt_dg 0",
+  "scoreboard players add #d7_c1 bt_dg 0",
+  "scoreboard players add #d7_c2 bt_dg 0",
+  "scoreboard players add #d7_c3 bt_dg 0",
+  "scoreboard players add #d7_k1 bt_dg 0",
+  "scoreboard players add #d7_k2 bt_dg 0",
+  "scoreboard players add #d7_k3 bt_dg 0",
+  "scoreboard players add #d7_pDS bt_dg 0",
+  "scoreboard players add #d7_pDL bt_dg 0",
+  "scoreboard players add #d7_pD1 bt_dg 0",
+  "scoreboard players add #d7_pD2 bt_dg 0",
+  "scoreboard players add #d7_pD3 bt_dg 0",
+  "scoreboard players add #d7_pS1 bt_dg 0",
+  "scoreboard players add #d7_pBAR bt_dg 0",
+  "scoreboard players add #d7_pTRAP bt_dg 0",
+  "scoreboard players add #d7_pROPE bt_dg 0"
+ ],
+ "off": [
+  "schedule clear bt_dungeon:d7/fast"
+ ],
+ "loop": [
+  "function bt_dungeon:d7/check"
+ ]
+}

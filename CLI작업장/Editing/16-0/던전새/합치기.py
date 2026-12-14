@@ -11,6 +11,8 @@ for no in map(int, sys.argv[1:]):
     shutil.copytree(d/'function', F, dirs_exist_ok=True)
     for k in ('load', 'off', 'loop'): add(k, [f'# {no}호']+a.get(k, []))
     done.append(no)
+# 12/14 새 개념 첫 넣기 때 한 번만: 옛 조각 점수를 지워 모두가 새 증표를 받을 수 있게
+add('load', ['# 새 증표로 바꾼 뒤 한 번만 옛 조각 점수 지움(#token_v2)'] + [f'execute unless score #token_v2 bt_dg matches 1 run scoreboard players reset * bt_shard{n}' for n in range(1, 8)] + ['scoreboard players set #token_v2 bt_dg 1'])
 al = '\n'.join(f.read_text(encoding='utf8') for f in F.rglob('*.mcfunction'))
 ref = set(re.findall(r'function bt_dungeon:([\w/]+)', al)); have = {str(f.relative_to(F))[:-11].replace('\\', '/') for f in F.rglob('*.mcfunction')}
 bad = [w for w in ('조각을 지하 왕묘', '영묘 밑 제단') if w in al]
