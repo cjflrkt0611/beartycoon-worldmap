@@ -1,0 +1,26 @@
+{
+ "load": [
+  "scoreboard objectives add bt_shard4 dummy",
+  "scoreboard players add #d4_new bt_dg 0",
+  "scoreboard players add #d4_dirty bt_dg 0",
+  "scoreboard players add #d4_idle bt_dg 0",
+  "scoreboard players add #d4_count bt_dg 0",
+  "scoreboard players add #d4_trap bt_dg 0",
+  "scoreboard players add #d4_frog bt_dg 0",
+  "scoreboard players add #d4_pipe bt_dg 0",
+  "scoreboard players add #d4_ph bt_dg 0",
+  "scoreboard players add #d4_wt bt_dg 0",
+  "scoreboard players add #d4_key bt_dg 0",
+  "scoreboard players add #d4_vh bt_dg 0",
+  "scoreboard players add #d4_lvl bt_dg 0",
+  "execute unless score #d4_y bt_dg matches -64.. run scoreboard players set #d4_y bt_dg 60",
+  "execute unless score #d4_t bt_dg matches -64.. run scoreboard players set #d4_t bt_dg 60"
+ ],
+ "off": [
+  "schedule clear bt_dungeon:d4/fast"
+ ],
+ "loop": [
+  "# 4호: 칸을 쓴 뒤 청크가 불러와지면 저절로 첫 채우기(칸이 없으면 아무것도 안 함)",
+  "function bt_dungeon:d4/check"
+ ]
+}

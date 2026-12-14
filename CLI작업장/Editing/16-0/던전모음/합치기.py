@@ -26,10 +26,10 @@ if OLD3:
     lod = re.search(r'((?: if loaded \d+ 0 \d+)+)', rd('d3/check'))[1]
     wr('d3/first', '# 3호 첫 채우기(한 번만)\nscoreboard players set #d3_new bt_dg 1\nscoreboard players set #d3_built bt_dg 1\nfunction bt_dungeon:d3/reset')
     add('load', ['scoreboard players add #d3_new bt_dg 0']); add('loop', [f'execute if score #d3_new bt_dg matches 0{lod} run function bt_dungeon:d3/first'])
-DONE = {4, 7}  # 정본에 칸을 쓴 호만
+DONE = {7}  # 정본에 칸을 쓴 호만
 for no, b in ((4, "던전4"), (5, "던전5"), (7, "던전7호")):
     if no in DONE: merge(no, b)
-REMOVE = {1, 6}  # 새 던전 칸을 정본에 쓴 옛 호(옛 장치를 뺌). 3·5호는 위에서 이미 안 넣음
+REMOVE = {1, 4, 6}  # 새 던전 칸을 정본에 쓴 옛 호(옛 장치를 뺌). 3·5호는 위에서 이미 안 넣음
 for n in REMOVE:
     shutil.rmtree(F/f'd{n}', ignore_errors=True); (F/f'now{n}.mcfunction').unlink(missing_ok=True)
     for k in ('load', 'loop', 'off'):

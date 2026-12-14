@@ -1,0 +1,1399 @@
+{
+ "레버": {
+  "빨강": [
+   1803,
+   62,
+   4378
+  ],
+  "노랑": [
+   1806,
+   62,
+   4378
+  ],
+  "하늘": [
+   1809,
+   62,
+   4378
+  ],
+  "분홍": [
+   1812,
+   62,
+   4378
+  ],
+  "초록": [
+   1815,
+   62,
+   4378
+  ]
+ },
+ "색판": {
+  "빨강": "red_concrete",
+  "노랑": "yellow_concrete",
+  "하늘": "light_blue_concrete",
+  "분홍": "pink_concrete",
+  "초록": "lime_concrete"
+ },
+ "레버상태": "lever[face=wall,facing=south,powered=false]",
+ "개구리불": {
+  "노랑": [
+   4379,
+   4380
+  ],
+  "초록": [
+   4382,
+   4383
+  ],
+  "분홍": [
+   4385,
+   4386
+  ]
+ },
+ "개구리불블록": {
+  "노랑": "ochre_froglight[axis=y]",
+  "초록": "verdant_froglight[axis=y]",
+  "분홍": "pearlescent_froglight[axis=y]"
+ },
+ "꺼짐": "gray_concrete",
+ "차례": [
+  "초록",
+  "분홍",
+  "노랑"
+ ],
+ "개구리불x": 1819,
+ "개구리불y": [
+  62,
+  63
+ ],
+ "관": [
+  [
+   1849,
+   65
+  ],
+  [
+   1849,
+   62
+  ],
+  [
+   1852,
+   62
+  ],
+  [
+   1852,
+   65
+  ],
+  [
+   1855,
+   65
+  ],
+  [
+   1855,
+   62
+  ]
+ ],
+ "관z": 4399,
+ "관정답": [
+  2,
+  0,
+  3,
+  1,
+  2,
+  0
+ ],
+ "관처음": [
+  0,
+  1,
+  2,
+  3,
+  1,
+  2
+ ],
+ "관배경": "polished_deepslate",
+ "관블록": "waxed_copper_block",
+ "젖음": "light_blue_concrete",
+ "물통": [
+  1847,
+  65,
+  4399
+ ],
+ "배수구": [
+  1857,
+  62,
+  4399
+ ],
+ "단추": "stone_button[face=wall,facing=south,powered=false]",
+ "우물": [
+  1826,
+  1841,
+  4382,
+  4397
+ ],
+ "물높이": {
+  "높음": 70,
+  "보통": 60,
+  "빠짐": 48
+ },
+ "우물사다리x": 1834,
+ "계단물": [
+  [
+   1784,
+   49,
+   4409
+  ],
+  [
+   1784,
+   49,
+   4410
+  ],
+  [
+   1784,
+   49,
+   4411
+  ],
+  [
+   1784,
+   50,
+   4409
+  ],
+  [
+   1784,
+   50,
+   4410
+  ],
+  [
+   1784,
+   50,
+   4411
+  ],
+  [
+   1784,
+   51,
+   4409
+  ],
+  [
+   1784,
+   51,
+   4410
+  ],
+  [
+   1784,
+   51,
+   4411
+  ],
+  [
+   1785,
+   50,
+   4409
+  ],
+  [
+   1785,
+   50,
+   4410
+  ],
+  [
+   1785,
+   50,
+   4411
+  ],
+  [
+   1785,
+   51,
+   4409
+  ],
+  [
+   1785,
+   51,
+   4410
+  ],
+  [
+   1785,
+   51,
+   4411
+  ],
+  [
+   1785,
+   52,
+   4409
+  ],
+  [
+   1785,
+   52,
+   4410
+  ],
+  [
+   1785,
+   52,
+   4411
+  ],
+  [
+   1786,
+   51,
+   4409
+  ],
+  [
+   1786,
+   51,
+   4410
+  ],
+  [
+   1786,
+   51,
+   4411
+  ],
+  [
+   1786,
+   52,
+   4409
+  ],
+  [
+   1786,
+   52,
+   4410
+  ],
+  [
+   1786,
+   52,
+   4411
+  ],
+  [
+   1786,
+   53,
+   4409
+  ],
+  [
+   1786,
+   53,
+   4410
+  ],
+  [
+   1786,
+   53,
+   4411
+  ],
+  [
+   1787,
+   52,
+   4409
+  ],
+  [
+   1787,
+   52,
+   4410
+  ],
+  [
+   1787,
+   52,
+   4411
+  ],
+  [
+   1787,
+   53,
+   4409
+  ],
+  [
+   1787,
+   53,
+   4410
+  ],
+  [
+   1787,
+   53,
+   4411
+  ],
+  [
+   1787,
+   54,
+   4409
+  ],
+  [
+   1787,
+   54,
+   4410
+  ],
+  [
+   1787,
+   54,
+   4411
+  ],
+  [
+   1788,
+   53,
+   4409
+  ],
+  [
+   1788,
+   53,
+   4410
+  ],
+  [
+   1788,
+   53,
+   4411
+  ],
+  [
+   1788,
+   54,
+   4409
+  ],
+  [
+   1788,
+   54,
+   4410
+  ],
+  [
+   1788,
+   54,
+   4411
+  ],
+  [
+   1788,
+   55,
+   4409
+  ],
+  [
+   1788,
+   55,
+   4410
+  ],
+  [
+   1788,
+   55,
+   4411
+  ],
+  [
+   1789,
+   54,
+   4409
+  ],
+  [
+   1789,
+   54,
+   4410
+  ],
+  [
+   1789,
+   54,
+   4411
+  ],
+  [
+   1789,
+   55,
+   4409
+  ],
+  [
+   1789,
+   55,
+   4410
+  ],
+  [
+   1789,
+   55,
+   4411
+  ],
+  [
+   1789,
+   56,
+   4409
+  ],
+  [
+   1789,
+   56,
+   4410
+  ],
+  [
+   1789,
+   56,
+   4411
+  ],
+  [
+   1790,
+   55,
+   4409
+  ],
+  [
+   1790,
+   55,
+   4410
+  ],
+  [
+   1790,
+   55,
+   4411
+  ],
+  [
+   1790,
+   56,
+   4409
+  ],
+  [
+   1790,
+   56,
+   4410
+  ],
+  [
+   1790,
+   56,
+   4411
+  ],
+  [
+   1790,
+   57,
+   4409
+  ],
+  [
+   1790,
+   57,
+   4410
+  ],
+  [
+   1790,
+   57,
+   4411
+  ],
+  [
+   1791,
+   56,
+   4409
+  ],
+  [
+   1791,
+   56,
+   4410
+  ],
+  [
+   1791,
+   56,
+   4411
+  ],
+  [
+   1791,
+   57,
+   4409
+  ],
+  [
+   1791,
+   57,
+   4410
+  ],
+  [
+   1791,
+   57,
+   4411
+  ],
+  [
+   1791,
+   58,
+   4409
+  ],
+  [
+   1791,
+   58,
+   4410
+  ],
+  [
+   1791,
+   58,
+   4411
+  ],
+  [
+   1792,
+   57,
+   4409
+  ],
+  [
+   1792,
+   57,
+   4410
+  ],
+  [
+   1792,
+   57,
+   4411
+  ],
+  [
+   1792,
+   58,
+   4409
+  ],
+  [
+   1792,
+   58,
+   4410
+  ],
+  [
+   1792,
+   58,
+   4411
+  ],
+  [
+   1792,
+   59,
+   4409
+  ],
+  [
+   1792,
+   59,
+   4410
+  ],
+  [
+   1792,
+   59,
+   4411
+  ],
+  [
+   1793,
+   58,
+   4409
+  ],
+  [
+   1793,
+   58,
+   4410
+  ],
+  [
+   1793,
+   58,
+   4411
+  ],
+  [
+   1793,
+   59,
+   4409
+  ],
+  [
+   1793,
+   59,
+   4410
+  ],
+  [
+   1793,
+   59,
+   4411
+  ],
+  [
+   1793,
+   60,
+   4409
+  ],
+  [
+   1793,
+   60,
+   4410
+  ],
+  [
+   1793,
+   60,
+   4411
+  ],
+  [
+   1794,
+   59,
+   4409
+  ],
+  [
+   1794,
+   59,
+   4410
+  ],
+  [
+   1794,
+   59,
+   4411
+  ],
+  [
+   1794,
+   60,
+   4409
+  ],
+  [
+   1794,
+   60,
+   4410
+  ],
+  [
+   1794,
+   60,
+   4411
+  ],
+  [
+   1795,
+   60,
+   4409
+  ],
+  [
+   1795,
+   60,
+   4410
+  ],
+  [
+   1795,
+   60,
+   4411
+  ]
+ ],
+ "문": {
+  "다락": [
+   [
+    [
+     1833,
+     71,
+     4381
+    ],
+    [
+     1834,
+     71,
+     4381
+    ]
+   ],
+   "south"
+  ],
+  "홀": [
+   [
+    1833,
+    61,
+    4398
+   ],
+   "south"
+  ],
+  "배수": [
+   [
+    1842,
+    49,
+    4392
+   ],
+   "west"
+  ],
+  "열쇠": [
+   [
+    1853,
+    49,
+    4372
+   ],
+   "south"
+  ],
+  "계단밑": [
+   [
+    1784,
+    49,
+    4408
+   ],
+   "north"
+  ],
+  "수문지기": [
+   [
+    1825,
+    49,
+    4384
+   ],
+   "east"
+  ]
+ },
+ "문상태": {
+  "다락": [
+   "iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]",
+   "iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]",
+   "iron_door[facing=south,half=lower,hinge=right,open=false,powered=false]",
+   "iron_door[facing=south,half=upper,hinge=right,open=false,powered=false]"
+  ],
+  "홀": [
+   "iron_door[facing=south,half=lower,hinge=left,open=true,powered=false]",
+   "iron_door[facing=south,half=upper,hinge=left,open=true,powered=false]"
+  ],
+  "배수": [
+   "iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]",
+   "iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]"
+  ],
+  "열쇠": [
+   "iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]",
+   "iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]"
+  ],
+  "계단밑": [
+   "iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]",
+   "iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]"
+  ],
+  "수문지기": [
+   "iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]",
+   "iron_door[facing=east,half=upper,hinge=left,open=false,powered=false]"
+  ]
+ },
+ "개구리문": [
+  [
+   1814,
+   61,
+   4393
+  ],
+  [
+   1819,
+   61,
+   4388
+  ]
+ ],
+ "개구리문상태": [
+  [
+   "iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]",
+   "iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]"
+  ],
+  [
+   "iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]",
+   "iron_door[facing=east,half=upper,hinge=left,open=false,powered=false]"
+  ]
+ ],
+ "올림": [
+  1809,
+  72,
+  4388
+ ],
+ "내림": [
+  1809,
+  72,
+  4392
+ ],
+ "높이등": {
+  "2": [
+   1808,
+   74,
+   4389
+  ],
+  "1": [
+   1808,
+   73,
+   4390
+  ],
+  "0": [
+   1808,
+   72,
+   4391
+  ]
+ },
+ "등켬": "ochre_froglight[axis=y]",
+ "등끔": "black_concrete",
+ "홀다락문": [
+  1845,
+  70,
+  4406
+ ],
+ "홀레버": [
+  1844,
+  69,
+  4406
+ ],
+ "홀다락상태": "iron_trapdoor[facing=west,half=top,open=false,powered=false,waterlogged=false]",
+ "홀레버상태": "lever[face=ceiling,facing=west,powered=false]",
+ "물기둥다락": [
+  1845,
+  71,
+  4384
+ ],
+ "물기둥다락상태": "iron_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]",
+ "심장레버": [
+  1847,
+  50,
+  4386
+ ],
+ "심장레버상태": "lever[face=wall,facing=east,powered=false]",
+ "흘림잎": [
+  [
+   1811,
+   4408
+  ],
+  [
+   1810,
+   4405
+  ],
+  [
+   1807,
+   4404
+  ],
+  [
+   1805,
+   4406
+  ],
+  [
+   1801,
+   4402
+  ]
+ ],
+ "흘림잎상태": "big_dripleaf[facing=west,tilt=none,waterlogged=false]",
+ "층": [
+  70,
+  60,
+  48
+ ],
+ "상자": [
+  {
+   "곳": "다락 창고 상자(곁가지 보물)",
+   "키": "loft",
+   "x": 1838,
+   "y": 71,
+   "z": 4376,
+   "상태": "chest[facing=west,type=single,waterlogged=false]",
+   "표": "minecraft:chests/simple_dungeon",
+   "Items": []
+  },
+  {
+   "곳": "기계 심장 보물 상자",
+   "키": "treasure",
+   "x": 1857,
+   "y": 49,
+   "z": 4390,
+   "상태": "chest[facing=west,type=single,waterlogged=false]",
+   "Items": [
+    [
+     11,
+     "minecraft:gold_ingot",
+     6,
+     null
+    ],
+    [
+     15,
+     "minecraft:cooked_cod",
+     6,
+     null
+    ]
+   ]
+  },
+  {
+   "곳": "기계 심장 둘째 상자(보물표)",
+   "키": "loot",
+   "x": 1857,
+   "y": 49,
+   "z": 4393,
+   "상태": "chest[facing=west,type=single,waterlogged=false]",
+   "표": "minecraft:chests/simple_dungeon",
+   "Items": []
+  },
+  {
+   "곳": "수문지기 열쇠 상자",
+   "키": "key",
+   "x": 1805,
+   "y": 49,
+   "z": 4356,
+   "상태": "chest[facing=south,type=single,waterlogged=false]",
+   "Items": [
+    [
+     13,
+     "minecraft:tripwire_hook",
+     1,
+     "KEY"
+    ]
+   ]
+  }
+ ],
+ "표지": [
+  {
+   "x": 1840,
+   "y": 83,
+   "z": 4425,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "잠긴 기계 저장고",
+    "↓ 내려가는 길",
+    "",
+    ""
+   ]
+  },
+  {
+   "x": 1836,
+   "y": 83,
+   "z": 4425,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "잠긴 기계 저장고",
+    "↓ 내려가는 길",
+    "",
+    ""
+   ]
+  },
+  {
+   "x": 1809,
+   "y": 71,
+   "z": 4388,
+   "상태": "mangrove_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "▲ 물 올림",
+    "보통 → 높음은",
+    "개구리불 셋이",
+    "켜져야 된다"
+   ]
+  },
+  {
+   "x": 1809,
+   "y": 71,
+   "z": 4392,
+   "상태": "mangrove_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "▼ 물 내림",
+    "보통 → 빠짐은",
+    "개구리불과 관이",
+    "다 이어져야"
+   ]
+  },
+  {
+   "x": 1809,
+   "y": 71,
+   "z": 4390,
+   "상태": "mangrove_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "물 높이",
+    "위 등 = 높음",
+    "가운데 = 보통",
+    "아래 = 빠짐"
+   ]
+  },
+  {
+   "x": 1809,
+   "y": 73,
+   "z": 4386,
+   "상태": "mangrove_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "물이 높으면",
+    "헤엄쳐 북쪽 다락",
+    "빠지면 바닥 문이",
+    "열린다"
+   ]
+  },
+  {
+   "x": 1821,
+   "y": 71,
+   "z": 4388,
+   "상태": "mangrove_wall_sign[facing=west,waterlogged=false]",
+   "글": [
+    "↓ 뒷문 사다리",
+    "개구리불 방 철문",
+    "은 그 방에서만",
+    "열린다"
+   ]
+  },
+  {
+   "x": 1835,
+   "y": 72,
+   "z": 4380,
+   "상태": "mangrove_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "다락 창고",
+    "물이 높을 때만",
+    "닿는다",
+    "나가는 문은 서쪽"
+   ]
+  },
+  {
+   "x": 1829,
+   "y": 71,
+   "z": 4373,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "단추 → 뒷문",
+    "조종실로 가는 길",
+    "밖에서는",
+    "안 열린다"
+   ]
+  },
+  {
+   "x": 1816,
+   "y": 72,
+   "z": 4400,
+   "상태": "mangrove_wall_sign[facing=west,waterlogged=false]",
+   "글": [
+    "흘림잎은 밟으면",
+    "곧 기울어진다",
+    "서 있지 말고",
+    "바로 건너뛰어라"
+   ]
+  },
+  {
+   "x": 1816,
+   "y": 72,
+   "z": 4410,
+   "상태": "mangrove_wall_sign[facing=west,waterlogged=false]",
+   "글": [
+    "떨어지면 아래층",
+    "저장칸 물로 간다",
+    "홀 사다리 다락문",
+    "으로 올라온다"
+   ]
+  },
+  {
+   "x": 1798,
+   "y": 72,
+   "z": 4398,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "↓ 개구리불 방",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "x": 1818,
+   "y": 62,
+   "z": 4410,
+   "상태": "mangrove_wall_sign[facing=west,waterlogged=false]",
+   "글": [
+    "→ 기계 홀",
+    "홀 동쪽 사다리로",
+    "부두에 오른다",
+    ""
+   ]
+  },
+  {
+   "x": 1797,
+   "y": 62,
+   "z": 4408,
+   "상태": "mangrove_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "물에 잠긴 계단",
+    "물이 다 빠지면",
+    "밑 수문이 열린다",
+    "→ 진흙 굴"
+   ]
+  },
+  {
+   "x": 1803,
+   "y": 61,
+   "z": 4378,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "빨강",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "x": 1806,
+   "y": 61,
+   "z": 4378,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "노랑",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "x": 1809,
+   "y": 61,
+   "z": 4378,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "하늘",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "x": 1812,
+   "y": 61,
+   "z": 4378,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "분홍",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "x": 1815,
+   "y": 61,
+   "z": 4378,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "초록",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "x": 1810,
+   "y": 62,
+   "z": 4392,
+   "상태": "mangrove_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "동쪽 벽 등 셋이",
+    "차례로 켜진다",
+    "같은 색 레버를",
+    "그 차례로 내려라"
+   ]
+  },
+  {
+   "x": 1806,
+   "y": 62,
+   "z": 4392,
+   "상태": "mangrove_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "레버는 셋만 쓴다",
+    "틀리면 모두",
+    "다시 올라간다",
+    "처음부터 다시"
+   ]
+  },
+  {
+   "x": 1817,
+   "y": 62,
+   "z": 4392,
+   "상태": "mangrove_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "맞으면 남쪽 철문",
+    "(→ 저장칸)과",
+    "동쪽 뒷문(→조종",
+    "실)이 열린다"
+   ]
+  },
+  {
+   "x": 1813,
+   "y": 62,
+   "z": 4396,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "↑ 개구리불 방",
+    "철문은 그 방",
+    "레버를 풀어야",
+    "열린다"
+   ]
+  },
+  {
+   "x": 1834,
+   "y": 62,
+   "z": 4399,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "수문 너머 우물",
+    "물이 높으면 닫히고",
+    "보통·빠짐이면",
+    "열린다"
+   ]
+  },
+  {
+   "x": 1836,
+   "y": 62,
+   "z": 4410,
+   "상태": "mangrove_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "← 저장칸·개구리불",
+    "→ 관 판 방",
+    "↑ 북동 물기둥 방",
+    "사다리 → 부두"
+   ]
+  },
+  {
+   "x": 1845,
+   "y": 62,
+   "z": 4405,
+   "상태": "mangrove_wall_sign[facing=west,waterlogged=false]",
+   "글": [
+    "↑ 부두로 나가는",
+    "사다리",
+    "꼭대기 레버로",
+    "다락문을 연다"
+   ]
+  },
+  {
+   "x": 1847,
+   "y": 64,
+   "z": 4400,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "물통",
+    "물이 오는 곳",
+    "→ 오른쪽으로",
+    ""
+   ]
+  },
+  {
+   "x": 1857,
+   "y": 63,
+   "z": 4400,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "배수구",
+    "물이 나갈 곳",
+    "↓ 여기까지",
+    ""
+   ]
+  },
+  {
+   "x": 1847,
+   "y": 62,
+   "z": 4404,
+   "상태": "mangrove_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "단추를 누르면",
+    "관이 돌아간다",
+    "물통에서 배수구",
+    "까지 이어라"
+   ]
+  },
+  {
+   "x": 1857,
+   "y": 62,
+   "z": 4404,
+   "상태": "mangrove_wall_sign[facing=west,waterlogged=false]",
+   "글": [
+    "다 이어지면",
+    "우물 물을 다",
+    "뺄 수 있다",
+    "(조종실 ▼ 내림)"
+   ]
+  },
+  {
+   "x": 1843,
+   "y": 50,
+   "z": 4393,
+   "상태": "mangrove_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "우물 바닥 수문",
+    "물이 다 빠져야",
+    "열린다",
+    ""
+   ]
+  },
+  {
+   "x": 1857,
+   "y": 62,
+   "z": 4410,
+   "상태": "mangrove_wall_sign[facing=west,waterlogged=false]",
+   "글": [
+    "↓ 배수 계단",
+    "우물 바닥으로",
+    "(물이 빠진 뒤)",
+    ""
+   ]
+  },
+  {
+   "x": 1856,
+   "y": 62,
+   "z": 4369,
+   "상태": "mangrove_wall_sign[facing=west,waterlogged=false]",
+   "글": [
+    "발밑 유리 너머가",
+    "보물로 가는 앞방",
+    "그 방에 내려온",
+    "관의 색을 보라"
+   ]
+  },
+  {
+   "x": 1856,
+   "y": 62,
+   "z": 4372,
+   "상태": "mangrove_wall_sign[facing=west,waterlogged=false]",
+   "글": [
+    "색 테 셋 가운데",
+    "본 색의 테 안으로",
+    "뛰어들어라",
+    "틀리면 돌아온다"
+   ]
+  },
+  {
+   "x": 1844,
+   "y": 62,
+   "z": 4384,
+   "상태": "mangrove_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "물기둥 방",
+    "불·물 속에서도",
+    "다치지 않는다",
+    "(이 방 안에서만)"
+   ]
+  },
+  {
+   "x": 1845,
+   "y": 62,
+   "z": 4365,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "유리관 물기둥은",
+    "저장고에서 부두로",
+    "나가는 길",
+    "(여기서는 못 탐)"
+   ]
+  },
+  {
+   "x": 1856,
+   "y": 50,
+   "z": 4371,
+   "상태": "mangrove_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "수문지기 열쇠를",
+    "가진 사람이",
+    "이 철문 앞에 서면",
+    "열린다"
+   ]
+  },
+  {
+   "x": 1849,
+   "y": 50,
+   "z": 4363,
+   "상태": "mangrove_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "↑ 유리관 오름",
+    "기둥으로 물기둥",
+    "방에 돌아간다",
+    ""
+   ]
+  },
+  {
+   "x": 1847,
+   "y": 50,
+   "z": 4385,
+   "상태": "mangrove_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "나가는 길",
+    "레버로 부두 다락문",
+    "을 열고 서쪽",
+    "문의 물기둥을 타라"
+   ]
+  },
+  {
+   "x": 1848,
+   "y": 51,
+   "z": 4384,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "잠긴 기계 저장고",
+    "기계 심장",
+    "넷째 증표를",
+    "얻는 곳"
+   ]
+  },
+  {
+   "x": 1784,
+   "y": 50,
+   "z": 4406,
+   "상태": "mangrove_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "진흙 굴",
+    "북쪽 끝에",
+    "수문지기 방",
+    ""
+   ]
+  },
+  {
+   "x": 1802,
+   "y": 50,
+   "z": 4356,
+   "상태": "mangrove_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "수문지기 방",
+    "열쇠는 기계 심장",
+    "철문을 연다",
+    "(물기둥 방 아래)"
+   ]
+  },
+  {
+   "x": 1810,
+   "y": 50,
+   "z": 4367,
+   "상태": "mangrove_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "→ 우물 바닥",
+    "수문은 물이",
+    "다 빠져야",
+    "열린다"
+   ]
+  }
+ ]
+}
