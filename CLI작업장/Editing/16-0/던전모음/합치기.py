@@ -19,11 +19,13 @@ def merge(no, base):
     shutil.copytree(d/'function', F, dirs_exist_ok=True); a = json.load(open(d/'더할줄.json', encoding='utf8'))
     for k in ('load', 'off', 'loop'): add(k, a.get(k, []))
     names[no] = len(list((F/f'd{no}').glob('*.mcfunction')))
-merge(3, '던전3')
-t = rd('d3/shard').replace('일곱 조각을 영묘 밑 제단에', '일곱 조각을 지하 왕묘의 제단에'); wr('d3/shard', t)
-lod = re.search(r'((?: if loaded \d+ 0 \d+)+)', rd('d3/check'))[1]
-wr('d3/first', '# 3호 첫 채우기(한 번만)\nscoreboard players set #d3_new bt_dg 1\nscoreboard players set #d3_built bt_dg 1\nfunction bt_dungeon:d3/reset')
-add('load', ['scoreboard players add #d3_new bt_dg 0']); add('loop', [f'execute if score #d3_new bt_dg matches 0{lod} run function bt_dungeon:d3/first'])
+OLD3 = False  # 12/14 새 3호를 정본에 쓴 뒤 옛 3호 장치는 뺌
+if OLD3:
+    merge(3, '던전3')
+    t = rd('d3/shard').replace('일곱 조각을 영묘 밑 제단에', '일곱 조각을 지하 왕묘의 제단에'); wr('d3/shard', t)
+    lod = re.search(r'((?: if loaded \d+ 0 \d+)+)', rd('d3/check'))[1]
+    wr('d3/first', '# 3호 첫 채우기(한 번만)\nscoreboard players set #d3_new bt_dg 1\nscoreboard players set #d3_built bt_dg 1\nfunction bt_dungeon:d3/reset')
+    add('load', ['scoreboard players add #d3_new bt_dg 0']); add('loop', [f'execute if score #d3_new bt_dg matches 0{lod} run function bt_dungeon:d3/first'])
 DONE = {4, 7}  # 정본에 칸을 쓴 호만
 for no, b in ((4, "던전4"), (5, "던전5"), (7, "던전7호")):
     if no in DONE: merge(no, b)

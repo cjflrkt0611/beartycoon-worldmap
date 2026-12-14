@@ -1,0 +1,23 @@
+{
+ "load": [
+  "scoreboard objectives add bt_shard3 dummy",
+  "scoreboard players add #d3_new bt_dg 0",
+  "scoreboard players add #d3_in bt_dg 0",
+  "scoreboard players add #d3_dirty bt_dg 0",
+  "scoreboard players add #d3_idle bt_dg 0",
+  "scoreboard players add #d3_fresh bt_dg 0",
+  "scoreboard players add #d3_count bt_dg 0",
+  "scoreboard players add #d3_t1 bt_dg 0",
+  "scoreboard players add #d3_t2 bt_dg 0",
+  "scoreboard players add #d3_t3 bt_dg 0",
+  "scoreboard players add #d3_loot bt_dg 0",
+  "scoreboard players add #d3_ice bt_dg 0",
+  "scoreboard players add #d3_c bt_dg 0"
+ ],
+ "off": [
+  "schedule clear bt_dungeon:d3/fast"
+ ],
+ "loop": [
+  "function bt_dungeon:d3/check"
+ ]
+}
