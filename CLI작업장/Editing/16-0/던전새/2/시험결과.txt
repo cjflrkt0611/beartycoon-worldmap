@@ -1,0 +1,270 @@
+✓ 시작 로그 bt_dungeon 오류 0 []
+✓ 첫 채우기 자동(#d2_new=1) new=1 count=2
+✓ 처음: 문 넷 닫힘 
+✗ 처음: 다리 남북(북 팔 있음, 동 팔 없음) 
+✓ 처음: 저울 바닥 막힘·모래시계 막힘 
+✗ 처음: 항아리 1개씩·상자 채움 
+✓ 기준 뜬 뒤 대조 0 
+== 2차 Mon Dec 14 14:29:02     2026
+✓ 시작 로그 bt_dungeon 오류 0 []
+✓ 첫 채우기 자동(#d2_new=1) new=1 count=2
+✓ 처음: 문 넷 닫힘 
+✗ 처음: 다리 남북(북 팔 있음, 동 팔 없음) ['The target block is not a block entity']['Test failed']
+✓ 처음: 저울 바닥 막힘·모래시계 막힘 
+✗ 처음: 항아리 1개씩·상자 채움 
+✓ 기준 뜬 뒤 대조 0 
+✓ 사람 들어오면 손댐 1 
+✓ 다리: 서쪽 턱 단추 → 동서 br=1
+✓ 다리: 가운데 기둥 단추 → 다시 남북 
+✓ 걷기: 남북 다리로 서쪽 턱 → 북 문 (4438.5, 48.0, 3646.5)
+✗ 저울: 틀린 물건은 안 들어감 
+✓ 저울: 셋만 차면 닫힘 
+✗ 저울: 넷 다 차면 바닥 열림 
+✗ 모래시계: 솔질로 무더기 털림(모험 모드) (실패면 미확인: 봇이 쓰기를 이어 보내지 않음)
+✗ 모래시계: 원반 → 소리통 → 바닥 열림 
+✓ 판 길: 단추 → 끝 문 열림 
+✓ 판 길: 틀린 판 → 문 닫힘 
+✗ 판 길: 붉은 길로 끝 문 지나 앞방까지 (4465.5, 48.0, 3627.5)
+✓ 열쇠 없으면 서쪽 문 닫힘 
+✓ 열쇠 지니면 서쪽 문 열림 
+✗ 관 계단 걸어 내려가 끝 방 (4444.5, 36.0, 3628.5)
+✗ 증표 받음(점수 1) 
+✗ 두 번째 들어서도 증표 안 줌 
+✓ 끝 방 사다리 → 1층 굴 (4446.5, 58.0, 3677.5)
+✓ 지름길 문 열림 → 들머리 → 계단으로 밖(탑문) (4438.5, 71.0, 3703.5)
+✓ 승강기 레버 → 다락문 열림 
+✓ 사다리로 도르래 방까지 올라감 (4465.5, 48.0, 3675.5)
+✓ 도르래 방 단추 → 북 문 → 톱니 홀 동쪽 문 (4450.5, 48.0, 3660.5)
+✗ 비고 10초 뒤 저절로 되돌림 count 2→2
+✗ 되돌린 뒤 기준과 같음(블록·블록엔티티) [(4472, 37, 3686), (4441, 47, 3659), (4442, 47, 3659), (4443, 47, 3659), (4444, 47, 3659), (4445, 47, 3659), (4446, 47, 3659), (4447, 47, 3659), (4441, 47, 3660), (4442, 47, 3660), (4443, 47, 3660), (4444, 47, 3660), (4445, 47, 3660), (4446, 47, 3660), (4447, 47, 3660), (4441, 47, 3661), (4442, 47, 3661), (4443, 47, 3661), (4444, 47, 3661), (4445, 47, 3661)]
+== 3차 Mon Dec 14 14:35:13     2026
+✓ 시작 로그 bt_dungeon 오류 0 []
+✓ 첫 채우기 자동(#d2_new 1→2) new=2 count=3
+✓ 처음: 문 넷 닫힘 
+✓ 처음: 다리 남북(북 팔 있음, 동 팔 없음) 
+✓ 처음: 저울 바닥 막힘·모래시계 막힘 
+✓ 처음: 항아리 1개씩·상자 채움 
+✓ 기준 뜬 뒤 대조 0 
+✓ 사람 들어오면 손댐 1 
+✓ 다리: 서쪽 턱 단추 → 동서 br=1
+✓ 다리: 가운데 기둥 단추 → 다시 남북 
+✓ 걷기: 남북 다리로 서쪽 턱 → 북 문 (4438.5, 48.0, 3646.5)
+✓ 저울: 틀린 물건은 안 들어감 
+✓ 저울: 셋만 차면 닫힘 
+✗ 저울: 넷 다 차면 바닥 열림 
+✗ 모래시계: 솔질로 무더기 털림(모험 모드) ['4410, 48, 3684 has the following block data: {item: {components: {"minecraft:item_name": "기계 무덤의 노래"}, count: 1, id: "minecraft:music_disc_relic"}, components: {}, x: 4410, y: 48, z: 3684, id: "minecraft:brushable_block"}']
+✓ 소리통 안 ['4402, 48, 3680 has the following block data: {ticks_since_song_started: 27L, components: {}, x: 4402, y: 48, z: 3680, id: "minecraft:jukebox", RecordItem: {components: {"minecraft:item_name": "기계 무덤의 노래"}, count: 1, id: "minecraft:music_disc_relic"}}']['Found no elements matching SelectedItem']
+✓ 모래시계: 원반 → 소리통 → 바닥 열림 
+✓ 판 길: 단추 → 끝 문 열림 
+✓ 판 길: 틀린 판 → 문 닫힘 
+✓ 판 길: 붉은 길로 끝 문 지나 앞방까지 (4465.5, 48.0, 3627.5)
+✓ 열쇠 없으면 서쪽 문 닫힘 
+✓ 열쇠 지니면 서쪽 문 열림 
+✓ 관 계단 걸어 내려가 끝 방 (4436.5, 36.0, 3636.5)
+✓ 증표 받음(점수 1) 
+✓ 두 번째 들어서도 증표 안 줌 
+✓ 끝 방 사다리 → 1층 굴 (4446.5, 58.0, 3677.5)
+✓ 지름길 문 열림 → 들머리 → 계단으로 밖(탑문) (4438.5, 71.0, 3703.5)
+✓ 승강기 레버 → 다락문 열림 
+✓ 사다리로 도르래 방까지 올라감 (4465.5, 48.0, 3675.5)
+✓ 도르래 방 단추 → 북 문 → 톱니 홀 동쪽 문 (4450.5, 48.0, 3660.5)
+✓ 비고 10초 뒤 저절로 되돌림 count 3→4
+✓ 되돌린 뒤 기준과 같음(블록·블록엔티티) []
+✓ 두 번째: 다리 동서 
+✓ 두 번째: 판 길 문 열림 
+✓ now2 뒤 기준과 같음 []
+✓ 서버 끔 167초
+== 4차 Mon Dec 14 14:39:41     2026
+✓ 시작 로그 bt_dungeon 오류 0 []
+✓ 첫 채우기 자동(#d2_new 1→2) new=2 count=3
+✓ 처음: 문 넷 닫힘 
+✓ 처음: 다리 동서(동 팔 있음, 북 팔 없음) 
+✓ 처음: 저울 바닥 막힘·모래시계 막힘 
+✓ 처음: 항아리 1개씩·상자 채움 
+✓ 기준 뜬 뒤 대조 0 
+✓ 사람 들어오면 손댐 1 
+✓ 다리: 서쪽 턱 단추 → 남북 br=0
+✓ 걷기: 남북 다리로 서쪽 턱 → 북 문 (4438.5, 48.0, 3646.5)
+✓ 다리: 가운데 기둥 단추 → 다시 동서 
+✓ 걷기: 동서 다리로 가운데 → 동 문 (4452.499999999998, 48.0, 3660.5)
+✓ 저울: 틀린 물건은 안 들어감 
+✓ 저울: 셋만 차면 닫힘 
+✗ 저울: 넷 다 차면 바닥 열림 ['4464, 58, 3676 has the following block data: {components: {"minecraft:item_name": "마른 물고기", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,  | ['4466, 58, 3676 has the following block data: {components: {"minecraft:item_name": "녹슨 화살촉", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,  | ['4470, 58, 3676 has the following block data: {components: {"minecraft:item_name": "흐린 보석", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2, " | ['4472, 58, 3676 has the following block data: {components: {"minecraft:item_name": "마른 밀 다발", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,
+✓ 솔 들었나 ['Tester has the following entity data: [{components: {"minecraft:item_name": "발굴 솔", "minecraft:can_place_on": {blocks: "minecraft:suspicious_sand"}}, count: 1, Slot: 0b, id: "minecraft:brush"}]']
+✗ 모래시계: 솔질로 무더기 털림(모험 모드) ['4410, 48, 3684 has the following block data: {item: {components: {"minecraft:item_name": "기계 무덤의 노래"}, count: 1, id: "minecraft:music_disc_relic"}, components: {}, x: 4410, y: 48, z: 3684, id: "minecraft:brushable_block"}']
+✗ (비교) 생존 모드 보통 솔로 다른 무더기 ['4404, 48, 3676 has the following block data: {item: {components: {"minecraft:item_name": "녹슨 톱니"}, count: 1, id: "minecraft:copper_ingot"}, components: {}, x: 4404, y: 48, z: 3676, id: "minecraft:br
+✓ 소리통 안 ['4402, 48, 3680 has the following block data: {ticks_since_song_started: 27L, components: {}, x: 4402, y: 48, z: 3680, id: "minecraft:jukebox", RecordItem: {components: {"minecraft:item_name": "기계 무덤의 노래"}, count: 1, id: "minecraft:music_disc_relic"}}']['Found no elements matching SelectedItem']
+✓ 모래시계: 원반 → 소리통 → 바닥 열림 
+✓ 판 길: 단추 → 끝 문 열림 
+✓ 판 길: 틀린 판 → 문 닫힘 
+✓ 판 길: 붉은 길로 끝 문 지나 앞방까지 (4465.5, 48.0, 3627.5)
+✓ 열쇠 없으면 서쪽 문 닫힘 
+✓ 열쇠 지니면 서쪽 문 열림 
+✓ 관 계단 걸어 내려가 끝 방 (4436.5, 36.0, 3636.5)
+✓ 증표 받음(점수 1) 
+✓ 두 번째 들어서도 증표 안 줌 
+✓ 끝 방 사다리 → 1층 굴 (4446.5, 58.0, 3677.5)
+✓ 지름길 문 열림 → 들머리 → 계단으로 밖(탑문) (4438.5, 71.0, 3703.5)
+✓ 승강기 레버 → 다락문 열림 
+✓ 사다리로 도르래 방까지 올라감 (4465.5, 48.0, 3675.5)
+✓ 도르래 방 단추 → 북 문 → 톱니 홀 동쪽 문 (4450.5, 48.0, 3660.5)
+✓ 비고 10초 뒤 저절로 되돌림 count 3→4
+✓ 되돌린 뒤 기준과 같음(블록·블록엔티티) []
+== 5차 Mon Dec 14 14:46:55     2026
+✓ 시작 로그 bt_dungeon 오류 0 []
+✓ 첫 채우기 자동(#d2_new 1→2) new=2 count=3
+✓ 처음: 문 넷 닫힘 
+✓ 처음: 다리 동서(동 팔 있음, 북 팔 없음) 
+✓ 처음: 저울 바닥 막힘·모래시계 막힘 
+✓ 처음: 항아리 1개씩·상자 채움 
+✓ 기준 뜬 뒤 대조 0 
+✓ 사람 들어오면 손댐 1 
+✓ 다리: 서쪽 턱 단추 → 남북 br=0
+✓ 걷기: 남북 다리로 서쪽 턱 → 북 문 (4438.5, 48.0, 3646.5)
+✓ 다리: 가운데 기둥 단추 → 다시 동서 
+✓ 걷기: 동서 다리로 가운데 → 동 문 (4452.499999999998, 48.0, 3660.5)
+✓ 저울: 틀린 물건은 안 들어감 
+✓ 저울: 셋만 차면 닫힘 
+✓ 저울: 넷 다 차면 바닥 열림 ['4464, 58, 3676 has the following block data: {components: {"minecraft:item_name": "마른 물고기", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,  | ['4466, 58, 3676 has the following block data: {components: {"minecraft:item_name": "녹슨 화살촉", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,  | ['4470, 58, 3676 has the following block data: {components: {"minecraft:item_name": "흐린 보석", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2, " | ['4472, 58, 3676 has the following block data: {components: {"minecraft:item_name": "마른 밀 다발", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,
+✓ 솔 들었나 ['Tester has the following entity data: [{components: {"minecraft:item_name": "발굴 솔", "minecraft:can_place_on": {blocks: "minecraft:suspicious_sand"}}, count: 1, Slot: 0b, id: "minecraft:brush"}]']
+✗ 모래시계: 솔질로 무더기 털림(모험 모드) ['4410, 48, 3684 has the following block data: {item: {components: {"minecraft:item_name": "기계 무덤의 노래"}, count: 1, id: "minecraft:music_disc_relic"}, components: {}, x: 4410, y: 48, z: 3684, id: "minecraft:brushable_block"}']
+✗ (비교) 생존 모드 보통 솔로 다른 무더기 ['4404, 48, 3676 has the following block data: {item: {components: {"minecraft:item_name": "녹슨 톱니"}, count: 1, id: "minecraft:copper_ingot"}, components: {}, x: 4404, y: 48, z: 3676, id: "minecraft:br
+✓ 소리통 안 ['4402, 48, 3680 has the following block data: {ticks_since_song_started: 27L, components: {}, x: 4402, y: 48, z: 3680, id: "minecraft:jukebox", RecordItem: {components: {"minecraft:item_name": "기계 무덤의 노래"}, count: 1, id: "minecraft:music_disc_relic"}}']['Found no elements matching SelectedItem']
+✓ 모래시계: 원반 → 소리통 → 바닥 열림 
+✓ 판 길: 단추 → 끝 문 열림 
+✓ 판 길: 틀린 판 → 문 닫힘 
+✓ 판 길: 붉은 길로 끝 문 지나 앞방까지 (4465.5, 48.0, 3627.5)
+✓ 열쇠 없으면 서쪽 문 닫힘 
+✓ 열쇠 지니면 서쪽 문 열림 
+✓ 관 계단 걸어 내려가 끝 방 (4436.5, 36.0, 3636.5)
+✓ 증표 받음(점수 1) 
+✓ 두 번째 들어서도 증표 안 줌 
+✓ 끝 방 사다리 → 1층 굴 (4446.5, 58.0, 3677.5)
+✓ 지름길 문 열림 → 들머리 → 계단으로 밖(탑문) (4438.5, 71.0, 3703.5)
+✓ 승강기 레버 → 다락문 열림 
+✓ 사다리로 도르래 방까지 올라감 (4465.5, 48.0, 3675.5)
+✓ 도르래 방 단추 → 북 문 → 톱니 홀 동쪽 문 (4450.5, 48.0, 3660.5)
+✓ 비고 10초 뒤 저절로 되돌림 count 3→4
+✓ 되돌린 뒤 기준과 같음(블록·블록엔티티) []
+== 6차 Mon Dec 14 14:52:22     2026
+✓ 시작 로그 bt_dungeon 오류 0 []
+✓ 첫 채우기 자동(#d2_new 1→2) new=2 count=3
+✓ 처음: 문 넷 닫힘 
+✓ 처음: 다리 동서(동 팔 있음, 북 팔 없음) 
+✓ 처음: 저울 바닥 막힘·모래시계 막힘 
+✓ 처음: 항아리 1개씩·상자 채움 
+✓ 기준 뜬 뒤 대조 0 
+✓ 사람 들어오면 손댐 1 
+✓ 다리: 서쪽 턱 단추 → 남북 br=0
+✓ 걷기: 남북 다리로 서쪽 턱 → 북 문 (4438.5, 48.0, 3646.5)
+✓ 다리: 가운데 기둥 단추 → 다시 동서 
+✓ 걷기: 동서 다리로 가운데 → 동 문 (4452.499999999998, 48.0, 3660.5)
+✓ 저울: 틀린 물건은 안 들어감 
+✓ 저울: 셋만 차면 닫힘 
+✓ 저울: 넷 다 차면 바닥 열림 ['4464, 58, 3676 has the following block data: {components: {"minecraft:item_name": "마른 물고기", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,  | ['4466, 58, 3676 has the following block data: {components: {"minecraft:item_name": "녹슨 화살촉", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,  | ['4470, 58, 3676 has the following block data: {components: {"minecraft:item_name": "흐린 보석", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2, " | ['4472, 58, 3676 has the following block data: {components: {"minecraft:item_name": "마른 밀 다발", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,
+✓ 솔 들었나 ['Tester has the following entity data: [{components: {"minecraft:item_name": "발굴 솔", "minecraft:can_place_on": {blocks: "minecraft:suspicious_sand"}}, count: 1, Slot: 0b, id: "minecraft:brush"}]']
+✗ 모래시계: 솔질로 무더기 털림(모험 모드) ['4410, 48, 3684 has the following block data: {item: {components: {"minecraft:item_name": "기계 무덤의 노래"}, count: 1, id: "minecraft:music_disc_relic"}, components: {}, x: 4410, y: 48, z: 3684, id: "minecraft:brushable_block"}']
+✗ (비교) 생존 모드 보통 솔로 다른 무더기 ['4404, 48, 3676 has the following block data: {item: {components: {"minecraft:item_name": "녹슨 톱니"}, count: 1, id: "minecraft:copper_ingot"}, components: {}, x: 4404, y: 48, z: 3676, id: "minecraft:br
+✓ 소리통 안 ['4402, 48, 3680 has the following block data: {ticks_since_song_started: 27L, components: {}, x: 4402, y: 48, z: 3680, id: "minecraft:jukebox", RecordItem: {components: {"minecraft:item_name": "기계 무덤의 노래"}, count: 1, id: "minecraft:music_disc_relic"}}']['Found no elements matching SelectedItem']
+✓ 모래시계: 원반 → 소리통 → 바닥 열림 
+✓ 판 길: 단추 → 끝 문 열림 
+✓ 판 길: 틀린 판 → 문 닫힘 
+✓ 판 길: 붉은 길로 끝 문 지나 앞방까지 (4465.5, 48.0, 3627.5)
+✓ 열쇠 없으면 서쪽 문 닫힘 
+✓ 열쇠 지니면 서쪽 문 열림 
+✓ 관 계단 걸어 내려가 끝 방 (4436.5, 36.0, 3636.5)
+✓ 증표 받음(점수 1) 
+✓ 두 번째 들어서도 증표 안 줌 
+✓ 끝 방 사다리 → 1층 굴 (4446.5, 58.0, 3677.5)
+✓ 지름길 문 열림 → 들머리 → 계단으로 밖(탑문) (4438.5, 71.0, 3703.5)
+✓ 승강기 레버 → 다락문 열림 
+✓ 사다리로 도르래 방까지 올라감 (4465.5, 48.0, 3675.5)
+✓ 도르래 방 단추 → 북 문 → 톱니 홀 동쪽 문 (4450.5, 48.0, 3660.5)
+✓ 비고 10초 뒤 저절로 되돌림 count 3→4
+✓ 되돌린 뒤 기준과 같음(블록·블록엔티티) []
+✗ 두 번째: 다리 남북 
+✗ 두 번째: 판 길 문 열림 
+✓ now2 뒤 기준과 같음 []
+✓ 서버 끔 185초
+== 7차 Mon Dec 14 14:56:04     2026
+✓ 시작 로그 bt_dungeon 오류 0 []
+✓ 첫 채우기 자동(#d2_new 1→2) new=2 count=3
+✓ 처음: 문 넷 닫힘 
+✓ 처음: 다리 동서(동 팔 있음, 북 팔 없음) 
+✓ 처음: 저울 바닥 막힘·모래시계 막힘 
+✓ 처음: 항아리 1개씩·상자 채움 
+✓ 기준 뜬 뒤 대조 0 
+✓ 사람 들어오면 손댐 1 
+✓ 다리: 서쪽 턱 단추 → 남북 br=0
+✓ 걷기: 남북 다리로 서쪽 턱 → 북 문 (4438.5, 48.0, 3646.5)
+✓ 다리: 가운데 기둥 단추 → 다시 동서 
+✓ 걷기: 동서 다리로 가운데 → 동 문 (4452.499999999998, 48.0, 3660.5)
+✓ 저울: 틀린 물건은 안 들어감 
+✓ 저울: 셋만 차면 닫힘 
+✓ 저울: 넷 다 차면 바닥 열림 ['4464, 58, 3676 has the following block data: {components: {"minecraft:item_name": "마른 물고기", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,  | ['4466, 58, 3676 has the following block data: {components: {"minecraft:item_name": "녹슨 화살촉", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,  | ['4470, 58, 3676 has the following block data: {components: {"minecraft:item_name": "흐린 보석", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2, " | ['4472, 58, 3676 has the following block data: {components: {"minecraft:item_name": "마른 밀 다발", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,
+✓ 솔 들었나 ['Tester has the following entity data: [{components: {"minecraft:item_name": "발굴 솔", "minecraft:can_place_on": {blocks: "minecraft:suspicious_sand"}}, count: 1, Slot: 0b, id: "minecraft:brush"}]']
+✗ 모래시계: 솔질로 무더기 털림(모험 모드) ['4410, 48, 3684 has the following block data: {item: {components: {"minecraft:item_name": "기계 무덤의 노래"}, count: 1, id: "minecraft:music_disc_relic"}, components: {}, x: 4410, y: 48, z: 3684, id: "minecraft:brushable_block"}']
+✗ (비교) 생존 모드 보통 솔로 다른 무더기 ['4404, 48, 3676 has the following block data: {item: {components: {"minecraft:item_name": "녹슨 톱니"}, count: 1, id: "minecraft:copper_ingot"}, components: {}, x: 4404, y: 48, z: 3676, id: "minecraft:br
+✓ 소리통 안 ['4402, 48, 3680 has the following block data: {ticks_since_song_started: 27L, components: {}, x: 4402, y: 48, z: 3680, id: "minecraft:jukebox", RecordItem: {components: {"minecraft:item_name": "기계 무덤의 노래"}, count: 1, id: "minecraft:music_disc_relic"}}']['Found no elements matching SelectedItem']
+✓ 모래시계: 원반 → 소리통 → 바닥 열림 
+✓ 판 길: 단추 → 끝 문 열림 
+✓ 판 길: 틀린 판 → 문 닫힘 
+✓ 판 길: 붉은 길로 끝 문 지나 앞방까지 (4465.5, 48.0, 3627.5)
+✓ 열쇠 없으면 서쪽 문 닫힘 
+✓ 열쇠 지니면 서쪽 문 열림 
+✓ 관 계단 걸어 내려가 끝 방 (4436.5, 36.0, 3636.5)
+✓ 증표 받음(점수 1) 
+✓ 두 번째 들어서도 증표 안 줌 
+✓ 끝 방 사다리 → 1층 굴 (4446.5, 58.0, 3677.5)
+✓ 지름길 문 열림 → 들머리 → 계단으로 밖(탑문) (4438.5, 71.0, 3703.5)
+✓ 승강기 레버 → 다락문 열림 
+✓ 사다리로 도르래 방까지 올라감 (4465.5, 48.0, 3675.5)
+✓ 도르래 방 단추 → 북 문 → 톱니 홀 동쪽 문 (4450.5, 48.0, 3660.5)
+✓ 비고 10초 뒤 저절로 되돌림 count 3→4
+✓ 되돌린 뒤 기준과 같음(블록·블록엔티티) []
+✓ 두 번째: 다리 남북 
+✓ 두 번째: 판 길 문 열림 
+✓ now2 뒤 기준과 같음 []
+✓ 서버 끔 185초
+== 8차(솔질 뺌·원반 상자) Mon Dec 14 15:02:02     2026
+✓ 시작 로그 bt_dungeon 오류 0 []
+✓ 첫 채우기 자동(#d2_new 1→2) new=2 count=3
+✓ 처음: 문 넷 닫힘 
+✓ 처음: 다리 동서(동 팔 있음, 북 팔 없음) 
+✓ 처음: 저울 바닥 막힘·모래시계 막힘 
+✓ 처음: 항아리 1개씩·상자 채움 
+✓ 기준 뜬 뒤 대조 0 
+✓ 사람 들어오면 손댐 1 
+✓ 다리: 서쪽 턱 단추 → 남북 br=0
+✓ 걷기: 남북 다리로 서쪽 턱 → 북 문 (4438.5, 48.0, 3646.5)
+✓ 다리: 가운데 기둥 단추 → 다시 동서 
+✓ 걷기: 동서 다리로 가운데 → 동 문 (4452.499999999998, 48.0, 3660.5)
+✓ 저울: 틀린 물건은 안 들어감 
+✓ 저울: 셋만 차면 닫힘 
+✓ 저울: 넷 다 차면 바닥 열림 ['4464, 58, 3676 has the following block data: {components: {"minecraft:item_name": "마른 물고기", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,  | ['4466, 58, 3676 has the following block data: {components: {"minecraft:item_name": "녹슨 화살촉", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,  | ['4470, 58, 3676 has the following block data: {components: {"minecraft:item_name": "흐린 보석", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2, " | ['4472, 58, 3676 has the following block data: {components: {"minecraft:item_name": "마른 밀 다발", "minecraft:lore": ["저울 항아리에 넣는다"], "minecraft:max_stack_size": 2,
+✓ 처음: 원반 상자에 원반 
+✓ 원반 상자 열림 1
+✓ 원반 꺼냄(모험 모드, 상자 → 손 칸) ['Tester has the following entity data: [{components: {"minecraft:item_name": "기계 무덤의 노래", "minecraft:lore": ["서쪽 소리통에 넣는다"]}, count: 1, Slot: 8b, id: "minecraft:music_disc_relic"}]']
+✓ 소리통 안 ['4402, 48, 3680 has the following block data: {ticks_since_song_started: 27L, components: {}, x: 4402, y: 48, z: 3680, id: "minecraft:jukebox", RecordItem: {components: {"minecraft:item_name": "기계 무덤의 노래", "minecraft:lore": ["서쪽 소리통에 넣는다"]}, count: 1, id: "minecraft:music_disc_relic"}}']['Found no elements matching SelectedItem']
+✓ 모래시계: 원반 → 소리통 → 바닥 열림 
+✓ 판 길: 단추 → 끝 문 열림 
+✓ 판 길: 틀린 판 → 문 닫힘 
+✓ 판 길: 붉은 길로 끝 문 지나 앞방까지 (4465.5, 48.0, 3627.5)
+✓ 열쇠 없으면 서쪽 문 닫힘 
+✓ 열쇠 지니면 서쪽 문 열림 
+✓ 관 계단 걸어 내려가 끝 방 (4436.5, 36.0, 3636.5)
+✓ 증표 받음(점수 1) 
+✓ 두 번째 들어서도 증표 안 줌 
+✓ 끝 방 사다리 → 1층 굴 (4446.5, 58.0, 3677.5)
+✓ 지름길 문 열림 → 들머리 → 계단으로 밖(탑문) (4438.5, 71.0, 3703.5)
+✓ 승강기 레버 → 다락문 열림 
+✓ 사다리로 도르래 방까지 올라감 (4465.5, 48.0, 3675.5)
+✓ 도르래 방 단추 → 북 문 → 톱니 홀 동쪽 문 (4450.5, 48.0, 3660.5)
+✓ 비고 10초 뒤 저절로 되돌림 count 3→4
+✓ 되돌린 뒤 기준과 같음(블록·블록엔티티) []
+✓ 되돌린 뒤 원반 상자에 원반·소리통 빔·모래시계 막힘 
+✓ 두 번째: 다리 남북 
+✓ 두 번째: 판 길 문 열림 
+✓ 두 번째: 원반 상자 → 소리통 → 모래시계 바닥 열림 
+✓ now2 뒤 기준과 같음 []
+✓ 서버 끔 170초

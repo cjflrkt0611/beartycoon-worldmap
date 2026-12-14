@@ -1,0 +1,28 @@
+{
+ "load": [
+  "scoreboard objectives add bt_shard2 dummy",
+  "scoreboard players add #d2_new bt_dg 0",
+  "scoreboard players add #d2_dirty bt_dg 0",
+  "scoreboard players add #d2_idle bt_dg 0",
+  "scoreboard players add #d2_count bt_dg 0",
+  "scoreboard players add #d2_br bt_dg 0",
+  "scoreboard players add #d2_busy bt_dg 0",
+  "scoreboard players add #d2_bp bt_dg 0",
+  "scoreboard players add #d2_scale bt_dg 0",
+  "scoreboard players add #d2_sand bt_dg 0",
+  "scoreboard players add #d2_pp bt_dg 0",
+  "scoreboard players add #d2_key bt_dg 0",
+  "scoreboard players add #d2_lift bt_dg 0",
+  "scoreboard players add #d2_se bt_dg 0",
+  "scoreboard players add #d2_fin bt_dg 0",
+  "scoreboard players add #d2_in bt_dg 0",
+  "scoreboard players add #d2_fresh bt_dg 0"
+ ],
+ "off": [
+  "schedule clear bt_dungeon:d2/fast",
+  "schedule clear bt_dungeon:d2/br_put"
+ ],
+ "loop": [
+  "function bt_dungeon:d2/check"
+ ]
+}

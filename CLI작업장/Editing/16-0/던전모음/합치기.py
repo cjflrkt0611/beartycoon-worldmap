@@ -29,7 +29,7 @@ if OLD3:
 DONE = {7}  # 정본에 칸을 쓴 호만
 for no, b in ((4, "던전4"), (5, "던전5"), (7, "던전7호")):
     if no in DONE: merge(no, b)
-REMOVE = {1, 4, 6}  # 새 던전 칸을 정본에 쓴 옛 호(옛 장치를 뺌). 3·5호는 위에서 이미 안 넣음
+REMOVE = {1, 2, 4, 6}  # 새 던전 칸을 정본에 쓴 옛 호(옛 장치를 뺌). 3·5호는 위에서 이미 안 넣음
 for n in REMOVE:
     shutil.rmtree(F/f'd{n}', ignore_errors=True); (F/f'now{n}.mcfunction').unlink(missing_ok=True)
     for k in ('load', 'loop', 'off'):
