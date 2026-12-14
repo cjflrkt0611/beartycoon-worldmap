@@ -1,0 +1,27 @@
+{
+ "load": [
+  "scoreboard objectives add bt_shard5 dummy",
+  "# 5호(새 개념): 옛 5호 데이터팩에서 바뀌면 첫 채우기를 다시 하게(#d5_ver 2)",
+  "execute unless score #d5_ver bt_dg matches 2 run scoreboard players set #d5_new bt_dg 0",
+  "scoreboard players set #d5_ver bt_dg 2",
+  "scoreboard players set #d5_built bt_dg 1",
+  "scoreboard players add #d5_new bt_dg 0",
+  "scoreboard players add #d5_dirty bt_dg 0",
+  "scoreboard players add #d5_idle bt_dg 0",
+  "scoreboard players add #d5_count bt_dg 0",
+  "scoreboard players add #d5_s1 bt_dg 0",
+  "scoreboard players add #d5_s2 bt_dg 0",
+  "scoreboard players add #d5_s3 bt_dg 0",
+  "scoreboard players add #d5_s4 bt_dg 0",
+  "scoreboard players add #d5_m bt_dg 0",
+  "scoreboard players add #d5_e1 bt_dg 0",
+  "scoreboard players add #d5_e2 bt_dg 0"
+ ],
+ "off": [
+  "schedule clear bt_dungeon:d5/fast"
+ ],
+ "loop": [
+  "# 5호 별똥 샘 밑 굴",
+  "execute if score #d5_built bt_dg matches 1 run function bt_dungeon:d5/check"
+ ]
+}
