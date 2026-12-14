@@ -1,0 +1,1171 @@
+{
+ "장치": {
+  "문_목록": {
+   "닫힘": {
+    "545,63,2767": "iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]",
+    "545,64,2767": "iron_door[facing=east,half=upper,hinge=left,open=false,powered=false]"
+   },
+   "열림": {
+    "545,63,2767": "iron_door[facing=east,half=lower,hinge=left,open=true,powered=false]",
+    "545,64,2767": "iron_door[facing=east,half=upper,hinge=left,open=true,powered=false]"
+   }
+  },
+  "문_지도": {
+   "닫힘": {
+    "534,53,2766": "iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]",
+    "534,54,2766": "iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]"
+   },
+   "열림": {
+    "534,53,2766": "iron_door[facing=west,half=lower,hinge=left,open=true,powered=false]",
+    "534,54,2766": "iron_door[facing=west,half=upper,hinge=left,open=true,powered=false]"
+   }
+  },
+  "문_봉인": {
+   "닫힘": {
+    "579,43,2723": "iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]",
+    "579,44,2723": "iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]"
+   },
+   "열림": {
+    "579,43,2723": "iron_door[facing=south,half=lower,hinge=left,open=true,powered=false]",
+    "579,44,2723": "iron_door[facing=south,half=upper,hinge=left,open=true,powered=false]"
+   }
+  },
+  "책장_북동": {
+   "닫힘": {
+    "591,53,2704": "bookshelf",
+    "591,53,2705": "bookshelf",
+    "591,54,2704": "bookshelf",
+    "591,54,2705": "bookshelf"
+   },
+   "열림": {
+    "591,53,2704": "cave_air",
+    "591,53,2705": "cave_air",
+    "591,54,2704": "cave_air",
+    "591,54,2705": "cave_air"
+   }
+  },
+  "책장_gK": {
+   "닫힘": {
+    "589,53,2763": "bookshelf",
+    "590,53,2763": "bookshelf",
+    "589,54,2763": "bookshelf",
+    "590,54,2763": "bookshelf",
+    "589,55,2763": "bookshelf",
+    "590,55,2763": "bookshelf"
+   },
+   "열림": {
+    "589,53,2763": "cave_air",
+    "590,53,2763": "cave_air",
+    "589,54,2763": "cave_air",
+    "590,54,2763": "cave_air",
+    "589,55,2763": "cave_air",
+    "590,55,2763": "cave_air"
+   }
+  },
+  "책장_gX": {
+   "닫힘": {
+    "589,53,2757": "bookshelf",
+    "589,54,2757": "bookshelf",
+    "590,53,2757": "bookshelf",
+    "590,54,2757": "bookshelf"
+   },
+   "열림": {
+    "589,53,2757": "cave_air",
+    "589,54,2757": "cave_air",
+    "590,53,2757": "cave_air",
+    "590,54,2757": "cave_air"
+   }
+  },
+  "책장_발코니": {
+   "닫힘": {
+    "576,63,2745": "bookshelf",
+    "576,63,2746": "bookshelf",
+    "576,64,2745": "bookshelf",
+    "576,64,2746": "bookshelf"
+   },
+   "열림": {
+    "576,63,2745": "cave_air",
+    "576,63,2746": "cave_air",
+    "576,64,2745": "cave_air",
+    "576,64,2746": "cave_air"
+   }
+  },
+  "다락문": {
+   "닫힘": {
+    "530,52,2705": "iron_trapdoor[facing=south,half=top,open=false,powered=false,waterlogged=false]",
+    "531,50,2705": "lever[face=wall,facing=west,powered=false]"
+   },
+   "열림": {
+    "530,52,2705": "iron_trapdoor[facing=south,half=top,open=true,powered=false,waterlogged=false]",
+    "531,50,2705": "lever[face=wall,facing=west,powered=true]"
+   }
+  },
+  "승강": {
+   "닫힘": {
+    "537,43,2747": "cave_air",
+    "537,44,2747": "cave_air",
+    "537,45,2747": "cave_air",
+    "537,46,2747": "cave_air",
+    "537,47,2747": "cave_air",
+    "537,48,2747": "cave_air",
+    "537,49,2747": "cave_air",
+    "537,50,2747": "cave_air",
+    "537,51,2747": "cave_air",
+    "537,52,2747": "cave_air",
+    "537,53,2747": "cave_air",
+    "537,54,2747": "cave_air",
+    "537,55,2747": "cave_air",
+    "537,56,2747": "cave_air",
+    "537,57,2747": "cave_air",
+    "537,58,2747": "cave_air",
+    "537,59,2747": "cave_air",
+    "537,60,2747": "cave_air",
+    "537,61,2747": "cave_air",
+    "537,62,2747": "iron_trapdoor[facing=north,half=top,open=false,powered=false,waterlogged=false]",
+    "537,42,2747": "packed_mud",
+    "571,44,2770": "lever[face=wall,facing=east,powered=false]"
+   },
+   "열림": {
+    "537,43,2747": "bubble_column[drag=false]",
+    "537,44,2747": "bubble_column[drag=false]",
+    "537,45,2747": "bubble_column[drag=false]",
+    "537,46,2747": "bubble_column[drag=false]",
+    "537,47,2747": "bubble_column[drag=false]",
+    "537,48,2747": "bubble_column[drag=false]",
+    "537,49,2747": "bubble_column[drag=false]",
+    "537,50,2747": "bubble_column[drag=false]",
+    "537,51,2747": "bubble_column[drag=false]",
+    "537,52,2747": "bubble_column[drag=false]",
+    "537,53,2747": "bubble_column[drag=false]",
+    "537,54,2747": "bubble_column[drag=false]",
+    "537,55,2747": "bubble_column[drag=false]",
+    "537,56,2747": "bubble_column[drag=false]",
+    "537,57,2747": "bubble_column[drag=false]",
+    "537,58,2747": "bubble_column[drag=false]",
+    "537,59,2747": "bubble_column[drag=false]",
+    "537,60,2747": "bubble_column[drag=false]",
+    "537,61,2747": "bubble_column[drag=false]",
+    "537,62,2747": "iron_trapdoor[facing=north,half=top,open=true,powered=false,waterlogged=true]",
+    "537,42,2747": "soul_sand",
+    "571,44,2770": "lever[face=wall,facing=east,powered=true]"
+   }
+  },
+  "수문": {
+   "닫힘": {
+    "568,43,2753": "iron_bars[east=true,north=false,south=false,waterlogged=false,west=false]",
+    "568,43,2760": "iron_bars[east=true,north=false,south=false,waterlogged=false,west=false]",
+    "568,44,2753": "iron_bars[east=true,north=false,south=false,waterlogged=false,west=false]",
+    "568,44,2760": "iron_bars[east=true,north=false,south=false,waterlogged=false,west=false]",
+    "568,45,2753": "iron_bars[east=true,north=false,south=false,waterlogged=false,west=false]",
+    "568,45,2760": "iron_bars[east=true,north=false,south=false,waterlogged=false,west=false]",
+    "569,43,2753": "iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]",
+    "569,43,2760": "iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]",
+    "569,44,2753": "iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]",
+    "569,44,2760": "iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]",
+    "569,45,2753": "iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]",
+    "569,45,2760": "iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]",
+    "568,43,2754": "water[level=0]",
+    "568,43,2755": "water[level=0]",
+    "568,43,2756": "water[level=0]",
+    "568,43,2757": "water[level=0]",
+    "568,43,2758": "water[level=0]",
+    "568,43,2759": "water[level=0]",
+    "568,44,2754": "water[level=0]",
+    "568,44,2755": "water[level=0]",
+    "568,44,2756": "water[level=0]",
+    "568,44,2757": "water[level=0]",
+    "568,44,2758": "water[level=0]",
+    "568,44,2759": "water[level=0]",
+    "568,45,2754": "water[level=0]",
+    "568,45,2755": "water[level=0]",
+    "568,45,2756": "water[level=0]",
+    "568,45,2757": "water[level=0]",
+    "568,45,2758": "water[level=0]",
+    "568,45,2759": "water[level=0]",
+    "569,43,2754": "water[level=0]",
+    "569,43,2755": "water[level=0]",
+    "569,43,2756": "water[level=0]",
+    "569,43,2757": "water[level=0]",
+    "569,43,2758": "water[level=0]",
+    "569,43,2759": "water[level=0]",
+    "569,44,2754": "water[level=0]",
+    "569,44,2755": "water[level=0]",
+    "569,44,2756": "water[level=0]",
+    "569,44,2757": "water[level=0]",
+    "569,44,2758": "water[level=0]",
+    "569,44,2759": "water[level=0]",
+    "569,45,2754": "water[level=0]",
+    "569,45,2755": "water[level=0]",
+    "569,45,2756": "water[level=0]",
+    "569,45,2757": "water[level=0]",
+    "569,45,2758": "water[level=0]",
+    "569,45,2759": "water[level=0]"
+   },
+   "열림": {
+    "568,43,2753": "cave_air",
+    "568,43,2760": "cave_air",
+    "568,44,2753": "cave_air",
+    "568,44,2760": "cave_air",
+    "568,45,2753": "cave_air",
+    "568,45,2760": "cave_air",
+    "569,43,2753": "cave_air",
+    "569,43,2760": "cave_air",
+    "569,44,2753": "cave_air",
+    "569,44,2760": "cave_air",
+    "569,45,2753": "cave_air",
+    "569,45,2760": "cave_air",
+    "568,43,2754": "cave_air",
+    "568,43,2755": "cave_air",
+    "568,43,2756": "cave_air",
+    "568,43,2757": "cave_air",
+    "568,43,2758": "cave_air",
+    "568,43,2759": "cave_air",
+    "568,44,2754": "cave_air",
+    "568,44,2755": "cave_air",
+    "568,44,2756": "cave_air",
+    "568,44,2757": "cave_air",
+    "568,44,2758": "cave_air",
+    "568,44,2759": "cave_air",
+    "568,45,2754": "cave_air",
+    "568,45,2755": "cave_air",
+    "568,45,2756": "cave_air",
+    "568,45,2757": "cave_air",
+    "568,45,2758": "cave_air",
+    "568,45,2759": "cave_air",
+    "569,43,2754": "cave_air",
+    "569,43,2755": "cave_air",
+    "569,43,2756": "cave_air",
+    "569,43,2757": "cave_air",
+    "569,43,2758": "cave_air",
+    "569,43,2759": "cave_air",
+    "569,44,2754": "cave_air",
+    "569,44,2755": "cave_air",
+    "569,44,2756": "cave_air",
+    "569,44,2757": "cave_air",
+    "569,44,2758": "cave_air",
+    "569,44,2759": "cave_air",
+    "569,45,2754": "cave_air",
+    "569,45,2755": "cave_air",
+    "569,45,2756": "cave_air",
+    "569,45,2757": "cave_air",
+    "569,45,2758": "cave_air",
+    "569,45,2759": "cave_air"
+   }
+  }
+ },
+ "처음열림": [
+  "책장_gK"
+ ],
+ "상자": [
+  {
+   "키": "guide",
+   "x": 525,
+   "y": 63,
+   "z": 2738,
+   "상태": "chest[facing=east,type=single,waterlogged=false]",
+   "Items": [
+    [
+     13,
+     "GUIDE",
+     1
+    ]
+   ],
+   "보물표": null,
+   "이름": null
+  },
+  {
+   "키": "w",
+   "x": 541,
+   "y": 63,
+   "z": 2774,
+   "상태": "chest[facing=north,type=single,waterlogged=false]",
+   "Items": [
+    [
+     10,
+     "W",
+     1
+    ],
+    [
+     11,
+     "W",
+     1
+    ],
+    [
+     12,
+     "W",
+     1
+    ],
+    [
+     13,
+     "W",
+     1
+    ],
+    [
+     14,
+     "W",
+     1
+    ],
+    [
+     15,
+     "W",
+     1
+    ]
+   ],
+   "보물표": null,
+   "이름": null
+  },
+  {
+   "키": "bal",
+   "x": 575,
+   "y": 63,
+   "z": 2734,
+   "상태": "chest[facing=west,type=single,waterlogged=false]",
+   "Items": [
+    [
+     0,
+     "minecraft:bread",
+     4
+    ],
+    [
+     1,
+     "minecraft:glow_berries",
+     6
+    ]
+   ],
+   "보물표": null,
+   "이름": null
+  },
+  {
+   "키": "key",
+   "x": 521,
+   "y": 53,
+   "z": 2716,
+   "상태": "chest[facing=east,type=single,waterlogged=false]",
+   "Items": [
+    [
+     13,
+     "KEY",
+     1
+    ]
+   ],
+   "보물표": null,
+   "이름": null
+  },
+  {
+   "키": "map",
+   "x": 521,
+   "y": 53,
+   "z": 2770,
+   "상태": "chest[facing=east,type=single,waterlogged=false]",
+   "Items": [],
+   "보물표": "minecraft:chests/simple_dungeon",
+   "이름": null
+  },
+  {
+   "키": "r",
+   "x": 568,
+   "y": 53,
+   "z": 2705,
+   "상태": "chest[facing=north,type=single,waterlogged=false]",
+   "Items": [
+    [
+     13,
+     "R",
+     1
+    ]
+   ],
+   "보물표": null,
+   "이름": null
+  },
+  {
+   "키": "b",
+   "x": 574,
+   "y": 53,
+   "z": 2714,
+   "상태": "chest[facing=north,type=single,waterlogged=false]",
+   "Items": [
+    [
+     13,
+     "B",
+     1
+    ]
+   ],
+   "보물표": null,
+   "이름": null
+  },
+  {
+   "키": "g",
+   "x": 571,
+   "y": 53,
+   "z": 2762,
+   "상태": "chest[facing=north,type=single,waterlogged=false]",
+   "Items": [
+    [
+     13,
+     "G",
+     1
+    ]
+   ],
+   "보물표": null,
+   "이름": null
+  },
+  {
+   "키": "fin",
+   "x": 587,
+   "y": 43,
+   "z": 2765,
+   "상태": "chest[facing=west,type=single,waterlogged=false]",
+   "Items": [
+    [
+     11,
+     "minecraft:gold_ingot",
+     4
+    ],
+    [
+     13,
+     "minecraft:bread",
+     4
+    ],
+    [
+     15,
+     "minecraft:glow_berries",
+     8
+    ]
+   ],
+   "보물표": null,
+   "이름": null
+  },
+  {
+   "키": "fin2",
+   "x": 587,
+   "y": 43,
+   "z": 2768,
+   "상태": "chest[facing=west,type=single,waterlogged=false]",
+   "Items": [],
+   "보물표": "minecraft:chests/simple_dungeon",
+   "이름": null
+  }
+ ],
+ "표지": [
+  {
+   "x": 508,
+   "y": 76,
+   "z": 2738,
+   "상태": "spruce_wall_sign[facing=west,waterlogged=false]",
+   "글": [
+    "뿌리 서고",
+    "엘프의 옛 책 창고",
+    "맨 밑 첫 책의 방에",
+    "증표가 있다"
+   ]
+  },
+  {
+   "x": 508,
+   "y": 76,
+   "z": 2744,
+   "상태": "spruce_wall_sign[facing=west,waterlogged=false]",
+   "글": [
+    "길잡이",
+    "책 세 권을 모아",
+    "봉인 서고 독서대에",
+    "같은 색끼리 올려라"
+   ]
+  },
+  {
+   "x": 524,
+   "y": 64,
+   "z": 2738,
+   "상태": "spruce_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "열람 마당",
+    "북: 목록실·미끄럼",
+    "남: 목록실·금색 접시",
+    "동: 뿌리 계단 ↓"
+   ]
+  },
+  {
+   "x": 534,
+   "y": 64,
+   "z": 2749,
+   "상태": "spruce_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "뿌리 승강(다락문)",
+    "첫 책의 방 레버로",
+    "열리면 물기둥이",
+    "밑에서 올라온다"
+   ]
+  },
+  {
+   "x": 541,
+   "y": 64,
+   "z": 2737,
+   "상태": "spruce_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "뿌리 계단 ↓",
+    "동쪽 난간 끝에서",
+    "남쪽으로 내려가면",
+    "뿌리 기둥 둘레"
+   ]
+  },
+  {
+   "x": 526,
+   "y": 65,
+   "z": 2711,
+   "상태": "spruce_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "책장 틈 뒤 미끄럼",
+    "밑 잉크 공방으로",
+    "떨어진다(물이라",
+    "안 다침)"
+   ]
+  },
+  {
+   "x": 537,
+   "y": 63,
+   "z": 2772,
+   "상태": "spruce_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "금색 접시 문",
+    "받침 위 촛불 수만큼",
+    "돌 추를 접시에",
+    "Q로 던져라"
+   ]
+  },
+  {
+   "x": 539,
+   "y": 64,
+   "z": 2774,
+   "상태": "spruce_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "추가 많으면",
+    "접시 칸에 들어가",
+    "주워서 다시",
+    "(추는 상자에)"
+   ]
+  },
+  {
+   "x": 568,
+   "y": 64,
+   "z": 2749,
+   "상태": "spruce_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "위층 발코니",
+    "밑은 뿌리 기둥 둘레",
+    "남쪽 굴: 목록실",
+    "동쪽 책장은 꿈쩍 않음"
+   ]
+  },
+  {
+   "x": 551,
+   "y": 54,
+   "z": 2756,
+   "상태": "spruce_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "뿌리 기둥 둘레",
+    "북동·남동: 서가 미로",
+    "남: 지도실(잉크 열쇠)",
+    "북: 잉크 공방"
+   ]
+  },
+  {
+   "x": 559,
+   "y": 53,
+   "z": 2745,
+   "상태": "spruce_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "뿌리 틈 ↓ 밑은 물",
+    "떨어지면 서쪽 굴",
+    "사다리로 잉크 공방",
+    "으로 돌아온다"
+   ]
+  },
+  {
+   "x": 527,
+   "y": 54,
+   "z": 2718,
+   "상태": "spruce_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "잉크 공방",
+    "상자에 잉크 열쇠",
+    "지도실 문 앞에서",
+    "손에 들고 서라"
+   ]
+  },
+  {
+   "x": 535,
+   "y": 54,
+   "z": 2767,
+   "상태": "spruce_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "지도실",
+    "잉크 열쇠를 손에 들고",
+    "문 앞에 서면",
+    "열린다"
+   ]
+  },
+  {
+   "x": 567,
+   "y": 54,
+   "z": 2724,
+   "상태": "spruce_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "북동 서가 미로",
+    "천장 뿌리를 따라가면",
+    "붉은 책등 단추",
+    "책 둘은 막다른 곳 상자"
+   ]
+  },
+  {
+   "x": 567,
+   "y": 54,
+   "z": 2757,
+   "상태": "spruce_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "남동 서가 미로",
+    "단추를 누를 때마다",
+    "책장 둘이 자리를 바꾼다",
+    "책 하나 + 발코니 길"
+   ]
+  },
+  {
+   "x": 548,
+   "y": 44,
+   "z": 2733,
+   "상태": "spruce_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "뿌리 밑 물웅덩이",
+    "서쪽 굴 → 사다리로",
+    "잉크 공방(레버)",
+    "동쪽 수문: 봉인 뒤"
+   ]
+  },
+  {
+   "x": 531,
+   "y": 44,
+   "z": 2706,
+   "상태": "spruce_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "사다리 꼭대기 레버",
+    "→ 잉크 공방 다락문",
+    "이 열린다",
+    "(밑에서만)"
+   ]
+  },
+  {
+   "x": 579,
+   "y": 45,
+   "z": 2722,
+   "상태": "spruce_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "봉인 서고",
+    "책 세 권을 책 색과",
+    "같은 색 독서대에",
+    "오른쪽 클릭으로 올려라"
+   ]
+  },
+  {
+   "x": 586,
+   "y": 44,
+   "z": 2722,
+   "상태": "spruce_wall_sign[facing=north,waterlogged=false]",
+   "글": [
+    "붉은·푸른 책: 북동 미로",
+    "초록 책: 남동 미로",
+    "셋 다 맞으면 문이 열리고",
+    "수문 물이 빠진다"
+   ]
+  },
+  {
+   "x": 569,
+   "y": 44,
+   "z": 2752,
+   "상태": "spruce_wall_sign[facing=west,waterlogged=false]",
+   "글": [
+    "수문",
+    "봉인 서고 독서대에",
+    "책 셋이 맞으면",
+    "물이 빠진다"
+   ]
+  },
+  {
+   "x": 571,
+   "y": 44,
+   "z": 2769,
+   "상태": "spruce_wall_sign[facing=east,waterlogged=false]",
+   "글": [
+    "뿌리 승강 레버",
+    "당기면 서쪽 굴 끝",
+    "물기둥이 열려",
+    "열람 마당으로 올라감"
+   ]
+  },
+  {
+   "x": 576,
+   "y": 44,
+   "z": 2757,
+   "상태": "spruce_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "첫 책의 방",
+    "여기 들어선 사람은",
+    "뿌리 서고의 증표를",
+    "받는다(한 번)"
+   ]
+  },
+  {
+   "x": 538,
+   "y": 44,
+   "z": 2749,
+   "상태": "spruce_wall_sign[facing=south,waterlogged=false]",
+   "글": [
+    "뿌리 승강",
+    "첫 책의 방 레버를",
+    "당겼으면 문 안",
+    "물기둥을 타라"
+   ]
+  }
+ ],
+ "독서대": [
+  {
+   "c": "r",
+   "p": [
+    575,
+    43,
+    2708
+   ]
+  },
+  {
+   "c": "b",
+   "p": [
+    579,
+    43,
+    2708
+   ]
+  },
+  {
+   "c": "g",
+   "p": [
+    583,
+    43,
+    2708
+   ]
+  }
+ ],
+ "접시": [
+  537,
+  62,
+  2770
+ ],
+ "단추": {
+  "목록": [
+   546,
+   64,
+   2769
+  ],
+  "지도": [
+   533,
+   54,
+   2767
+  ],
+  "봉인": [
+   578,
+   44,
+   2724
+  ],
+  "북동": [
+   590,
+   54,
+   2704
+  ],
+  "남동": [
+   [
+    590,
+    54,
+    2759
+   ],
+   [
+    589,
+    54,
+    2764
+   ],
+   [
+    568,
+    54,
+    2759
+   ],
+   [
+    589,
+    54,
+    2756
+   ]
+  ]
+ },
+ "레버": {
+  "다락문": [
+   531,
+   50,
+   2705
+  ],
+  "승강": [
+   571,
+   44,
+   2770
+  ]
+ },
+ "표식": [
+  532,
+  68,
+  2741
+ ],
+ "표식블록": "verdant_froglight",
+ "승강칸": [
+  [
+   537,
+   43,
+   2747
+  ],
+  [
+   537,
+   61,
+   2747
+  ]
+ ],
+ "승강꼭대기": [
+  537,
+  62,
+  2747
+ ],
+ "방": {
+  "열람 마당": [
+   524,
+   540,
+   2733,
+   2749,
+   63,
+   5
+  ],
+  "북쪽 목록실": [
+   526,
+   542,
+   2706,
+   2720,
+   63,
+   5
+  ],
+  "남쪽 목록실": [
+   530,
+   544,
+   2760,
+   2774,
+   63,
+   5
+  ],
+  "위층 발코니": [
+   567,
+   575,
+   2733,
+   2749,
+   63,
+   5
+  ],
+  "뿌리 기둥 둘레": [
+   548,
+   566,
+   2726,
+   2756,
+   53,
+   15
+  ],
+  "잉크 공방": [
+   520,
+   533,
+   2704,
+   2718,
+   53,
+   5
+  ],
+  "지도실": [
+   520,
+   533,
+   2762,
+   2776,
+   53,
+   5
+  ],
+  "뿌리 밑 물웅덩이": [
+   548,
+   566,
+   2728,
+   2754,
+   43,
+   5
+  ],
+  "뿌리 굴": [
+   522,
+   534,
+   2706,
+   2718,
+   43,
+   5
+  ],
+  "봉인 서고": [
+   571,
+   588,
+   2706,
+   2722,
+   43,
+   5
+  ],
+  "첫 책의 방": [
+   571,
+   588,
+   2757,
+   2773,
+   43,
+   6
+  ]
+ },
+ "미로": {
+  "북동": {
+   "x0": 568,
+   "z0": 2704,
+   "길": [
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  "남동": {
+   "x0": 568,
+   "z0": 2758,
+   "길": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  }
+ },
+ "책칸": {
+  "r": [
+   0,
+   0
+  ],
+  "b": [
+   2,
+   3
+  ],
+  "g": [
+   1,
+   1
+  ]
+ }
+}

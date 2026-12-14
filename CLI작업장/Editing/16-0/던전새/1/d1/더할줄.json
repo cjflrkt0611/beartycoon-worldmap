@@ -1,0 +1,31 @@
+{
+ "load": [
+  "scoreboard objectives add bt_shard1 dummy",
+  "scoreboard objectives add bt_final dummy",
+  "# 1호 새 칸(던전새): 옛 #d1_new 가 1 이어도 한 번 다시 첫 채우기",
+  "execute unless score #d1_ver bt_dg matches 2 run scoreboard players set #d1_new bt_dg 0",
+  "scoreboard players set #d1_ver bt_dg 2",
+  "scoreboard players add #d1_new bt_dg 0",
+  "scoreboard players add #d1_here bt_dg 0",
+  "scoreboard players add #d1_in bt_dg 0",
+  "scoreboard players add #d1_dirty bt_dg 0",
+  "scoreboard players add #d1_idle bt_dg 0",
+  "scoreboard players add #d1_fresh bt_dg 0",
+  "scoreboard players add #d1_count bt_dg 0",
+  "scoreboard players add #d1_gate bt_dg 0",
+  "scoreboard players add #d1_bell bt_dg 0",
+  "scoreboard players add #d1_sl bt_dg 0",
+  "scoreboard players add #d1_pfin bt_dg 0",
+  "scoreboard players add #d1_lift bt_dg 0",
+  "scoreboard players add #d1_dr bt_dg 0",
+  "scoreboard players add #d1_crk bt_dg 0",
+  "scoreboard players add #d1_seq bt_dg 0"
+ ],
+ "off": [
+  "schedule clear bt_dungeon:d1/fast",
+  "schedule clear bt_dungeon:d1/bell2"
+ ],
+ "loop": [
+  "function bt_dungeon:d1/check"
+ ]
+}
