@@ -15,7 +15,8 @@ sys.path.insert(0, r'C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업
 import numpy as np
 import b31_io as io
 
-D = 48; DS = 3
+D = int(__import__('os').environ.get('BT_D', '48'))  # 낮출 칸 수(16의 배수). 12/14 1차 48, 2차 32
+DS = D // 16
 BED = io.REG.get('bedrock')
 
 def gi(v):  # (tag, raw) → int
@@ -73,7 +74,7 @@ def chunk(root, kind, st):
         new.append(s)
     top = secs.get(max(secs)) if secs else None
     have = {struct.unpack('>b', s['Y'][1])[0] for s in new}
-    for y in range(17, 20):
+    for y in range(20-DS, 20):
         if y in have: continue
         s = {'Y': si(1, y), 'block_states': (10, {'palette': (9, (10, [{'Name': (8, 'minecraft:air')}]))})}
         if top is not None and 'biomes' in top: s['biomes'] = top['biomes']

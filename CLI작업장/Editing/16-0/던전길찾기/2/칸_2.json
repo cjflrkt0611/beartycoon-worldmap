@@ -1,0 +1,1150 @@
+[
+{
+"x": 4407,
+"y": -2,
+"z": 3679,
+"전": "minecraft:cut_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4407,
+"y": -2,
+"z": 3680,
+"전": "minecraft:cut_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4407,
+"y": -2,
+"z": 3681,
+"전": "minecraft:cut_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4407,
+"y": -1,
+"z": 3679,
+"전": "minecraft:sand",
+"후": "minecraft:air"
+},
+{
+"x": 4407,
+"y": -1,
+"z": 3680,
+"전": "minecraft:sand",
+"후": "minecraft:air"
+},
+{
+"x": 4407,
+"y": -1,
+"z": 3681,
+"전": "minecraft:sand",
+"후": "minecraft:air"
+},
+{
+"x": 4408,
+"y": -2,
+"z": 3679,
+"전": "minecraft:cut_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4408,
+"y": -2,
+"z": 3680,
+"전": "minecraft:cut_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4408,
+"y": -2,
+"z": 3681,
+"전": "minecraft:cut_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4408,
+"y": -1,
+"z": 3679,
+"전": "minecraft:sand",
+"후": "minecraft:air"
+},
+{
+"x": 4408,
+"y": -1,
+"z": 3680,
+"전": "minecraft:sand",
+"후": "minecraft:air"
+},
+{
+"x": 4408,
+"y": -1,
+"z": 3681,
+"전": "minecraft:sand",
+"후": "minecraft:air"
+},
+{
+"x": 4409,
+"y": -2,
+"z": 3679,
+"전": "minecraft:cut_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4409,
+"y": -2,
+"z": 3680,
+"전": "minecraft:cut_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4409,
+"y": -2,
+"z": 3681,
+"전": "minecraft:cut_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4409,
+"y": -1,
+"z": 3679,
+"전": "minecraft:sand",
+"후": "minecraft:air"
+},
+{
+"x": 4409,
+"y": -1,
+"z": 3680,
+"전": "minecraft:sand",
+"후": "minecraft:air"
+},
+{
+"x": 4409,
+"y": -1,
+"z": 3681,
+"전": "minecraft:sand",
+"후": "minecraft:air"
+},
+{
+"x": 4427,
+"y": 1,
+"z": 3660,
+"전": "minecraft:stone_button[face=wall,facing=east,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4436,
+"y": 1,
+"z": 3649,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4436,
+"y": 1,
+"z": 3671,
+"전": "minecraft:stone_button[face=wall,facing=north,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4437,
+"y": -1,
+"z": 3651,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4437,
+"y": -1,
+"z": 3652,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4437,
+"y": -1,
+"z": 3653,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4437,
+"y": -1,
+"z": 3654,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4437,
+"y": -1,
+"z": 3655,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4437,
+"y": -1,
+"z": 3656,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4437,
+"y": -1,
+"z": 3657,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4437,
+"y": -1,
+"z": 3663,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4437,
+"y": -1,
+"z": 3664,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4437,
+"y": -1,
+"z": 3665,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4437,
+"y": -1,
+"z": 3666,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4437,
+"y": -1,
+"z": 3667,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4437,
+"y": -1,
+"z": 3668,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4437,
+"y": -1,
+"z": 3669,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4437,
+"y": 1,
+"z": 3660,
+"전": "minecraft:stone_button[face=wall,facing=west,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4438,
+"y": -1,
+"z": 3651,
+"전": "minecraft:air",
+"후": "minecraft:waxed_oxidized_cut_copper"
+},
+{
+"x": 4438,
+"y": -1,
+"z": 3652,
+"전": "minecraft:air",
+"후": "minecraft:waxed_oxidized_cut_copper"
+},
+{
+"x": 4438,
+"y": -1,
+"z": 3653,
+"전": "minecraft:air",
+"후": "minecraft:waxed_oxidized_cut_copper"
+},
+{
+"x": 4438,
+"y": -1,
+"z": 3654,
+"전": "minecraft:air",
+"후": "minecraft:waxed_oxidized_cut_copper"
+},
+{
+"x": 4438,
+"y": -1,
+"z": 3655,
+"전": "minecraft:air",
+"후": "minecraft:waxed_oxidized_cut_copper"
+},
+{
+"x": 4438,
+"y": -1,
+"z": 3656,
+"전": "minecraft:air",
+"후": "minecraft:waxed_oxidized_cut_copper"
+},
+{
+"x": 4438,
+"y": -1,
+"z": 3657,
+"전": "minecraft:air",
+"후": "minecraft:waxed_oxidized_cut_copper"
+},
+{
+"x": 4438,
+"y": -1,
+"z": 3663,
+"전": "minecraft:air",
+"후": "minecraft:waxed_oxidized_cut_copper"
+},
+{
+"x": 4438,
+"y": -1,
+"z": 3664,
+"전": "minecraft:air",
+"후": "minecraft:waxed_oxidized_cut_copper"
+},
+{
+"x": 4438,
+"y": -1,
+"z": 3665,
+"전": "minecraft:air",
+"후": "minecraft:waxed_oxidized_cut_copper"
+},
+{
+"x": 4438,
+"y": -1,
+"z": 3666,
+"전": "minecraft:air",
+"후": "minecraft:waxed_oxidized_cut_copper"
+},
+{
+"x": 4438,
+"y": -1,
+"z": 3667,
+"전": "minecraft:air",
+"후": "minecraft:waxed_oxidized_cut_copper"
+},
+{
+"x": 4438,
+"y": -1,
+"z": 3668,
+"전": "minecraft:air",
+"후": "minecraft:waxed_oxidized_cut_copper"
+},
+{
+"x": 4438,
+"y": -1,
+"z": 3669,
+"전": "minecraft:air",
+"후": "minecraft:waxed_oxidized_cut_copper"
+},
+{
+"x": 4438,
+"y": 1,
+"z": 3659,
+"전": "minecraft:stone_button[face=wall,facing=north,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4438,
+"y": 1,
+"z": 3661,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4439,
+"y": -1,
+"z": 3651,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4439,
+"y": -1,
+"z": 3652,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4439,
+"y": -1,
+"z": 3653,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4439,
+"y": -1,
+"z": 3654,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4439,
+"y": -1,
+"z": 3655,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4439,
+"y": -1,
+"z": 3656,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4439,
+"y": -1,
+"z": 3657,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4439,
+"y": -1,
+"z": 3663,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4439,
+"y": -1,
+"z": 3664,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4439,
+"y": -1,
+"z": 3665,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4439,
+"y": -1,
+"z": 3666,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4439,
+"y": -1,
+"z": 3667,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4439,
+"y": -1,
+"z": 3668,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4439,
+"y": -1,
+"z": 3669,
+"전": "minecraft:air",
+"후": "minecraft:smooth_sandstone"
+},
+{
+"x": 4439,
+"y": 1,
+"z": 3660,
+"전": "minecraft:stone_button[face=wall,facing=east,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4449,
+"y": 1,
+"z": 3658,
+"전": "minecraft:stone_button[face=wall,facing=west,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4461,
+"y": 0,
+"z": 3627,
+"전": "minecraft:iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=west,half=lower,hinge=left,open=true,powered=false]"
+},
+{
+"x": 4461,
+"y": 1,
+"z": 3627,
+"전": "minecraft:iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=west,half=upper,hinge=left,open=true,powered=false]"
+},
+{
+"x": 4463,
+"y": 0,
+"z": 3631,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4463,
+"y": 0,
+"z": 3632,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4463,
+"y": 0,
+"z": 3633,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4463,
+"y": 0,
+"z": 3634,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4463,
+"y": 0,
+"z": 3635,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4463,
+"y": 0,
+"z": 3636,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4463,
+"y": 0,
+"z": 3637,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4463,
+"y": 0,
+"z": 3638,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4463,
+"y": 0,
+"z": 3639,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4463,
+"y": 1,
+"z": 3628,
+"전": "minecraft:stone_button[face=wall,facing=north,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4463,
+"y": 1,
+"z": 3642,
+"전": "minecraft:stone_button[face=wall,facing=north,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4464,
+"y": 0,
+"z": 3631,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4464,
+"y": 0,
+"z": 3632,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4464,
+"y": 0,
+"z": 3633,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4464,
+"y": 0,
+"z": 3634,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4464,
+"y": 0,
+"z": 3635,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4464,
+"y": 0,
+"z": 3636,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4464,
+"y": 0,
+"z": 3637,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4464,
+"y": 0,
+"z": 3638,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4464,
+"y": 0,
+"z": 3639,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4465,
+"y": 0,
+"z": 3629,
+"전": "minecraft:iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=north,half=lower,hinge=left,open=true,powered=false]"
+},
+{
+"x": 4465,
+"y": 0,
+"z": 3631,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4465,
+"y": 0,
+"z": 3632,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4465,
+"y": 0,
+"z": 3633,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4465,
+"y": 0,
+"z": 3634,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4465,
+"y": 0,
+"z": 3635,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4465,
+"y": 0,
+"z": 3636,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4465,
+"y": 0,
+"z": 3637,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4465,
+"y": 0,
+"z": 3638,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4465,
+"y": 0,
+"z": 3639,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4465,
+"y": 1,
+"z": 3629,
+"전": "minecraft:iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=north,half=upper,hinge=left,open=true,powered=false]"
+},
+{
+"x": 4466,
+"y": 0,
+"z": 3631,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4466,
+"y": 0,
+"z": 3632,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4466,
+"y": 0,
+"z": 3633,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4466,
+"y": 0,
+"z": 3634,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4466,
+"y": 0,
+"z": 3635,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4466,
+"y": 0,
+"z": 3636,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4466,
+"y": 0,
+"z": 3637,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4466,
+"y": 0,
+"z": 3638,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4466,
+"y": 0,
+"z": 3639,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4467,
+"y": 0,
+"z": 3631,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4467,
+"y": 0,
+"z": 3632,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4467,
+"y": 0,
+"z": 3633,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4467,
+"y": 0,
+"z": 3634,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4467,
+"y": 0,
+"z": 3635,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4467,
+"y": 0,
+"z": 3636,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4467,
+"y": 0,
+"z": 3637,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4467,
+"y": 0,
+"z": 3638,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4467,
+"y": 0,
+"z": 3639,
+"전": "minecraft:stone_pressure_plate[powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 5,
+"z": 3680,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 5,
+"z": 3681,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 5,
+"z": 3682,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 6,
+"z": 3680,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 6,
+"z": 3681,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 6,
+"z": 3682,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 7,
+"z": 3680,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 7,
+"z": 3681,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 7,
+"z": 3682,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 8,
+"z": 3680,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 8,
+"z": 3681,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 8,
+"z": 3682,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 9,
+"z": 3680,
+"전": "minecraft:waxed_weathered_cut_copper",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 9,
+"z": 3681,
+"전": "minecraft:waxed_weathered_cut_copper",
+"후": "minecraft:air"
+},
+{
+"x": 4470,
+"y": 9,
+"z": 3682,
+"전": "minecraft:waxed_weathered_cut_copper",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 5,
+"z": 3680,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 5,
+"z": 3681,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 5,
+"z": 3682,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 6,
+"z": 3680,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 6,
+"z": 3681,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 6,
+"z": 3682,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 7,
+"z": 3680,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 7,
+"z": 3681,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 7,
+"z": 3682,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 8,
+"z": 3680,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 8,
+"z": 3681,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 8,
+"z": 3682,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 9,
+"z": 3680,
+"전": "minecraft:waxed_weathered_cut_copper",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 9,
+"z": 3681,
+"전": "minecraft:waxed_weathered_cut_copper",
+"후": "minecraft:air"
+},
+{
+"x": 4471,
+"y": 9,
+"z": 3682,
+"전": "minecraft:waxed_weathered_cut_copper",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 5,
+"z": 3680,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 5,
+"z": 3681,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 5,
+"z": 3682,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 6,
+"z": 3680,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 6,
+"z": 3681,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 6,
+"z": 3682,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 7,
+"z": 3680,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 7,
+"z": 3681,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 7,
+"z": 3682,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 8,
+"z": 3680,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 8,
+"z": 3681,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 8,
+"z": 3682,
+"전": "minecraft:smooth_sandstone",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 9,
+"z": 3680,
+"전": "minecraft:waxed_weathered_cut_copper",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 9,
+"z": 3681,
+"전": "minecraft:waxed_weathered_cut_copper",
+"후": "minecraft:air"
+},
+{
+"x": 4472,
+"y": 9,
+"z": 3682,
+"전": "minecraft:waxed_weathered_cut_copper",
+"후": "minecraft:air"
+}
+]

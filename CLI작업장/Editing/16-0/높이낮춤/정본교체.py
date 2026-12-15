@@ -1,6 +1,6 @@
 """낮춘 사본을 정본에 넣는다. 게임 꺼짐·세계잠금 0 확인 뒤. 백업: CLI작업장/백업/높이낮춤_전 (보호)."""
 import os, shutil, subprocess, sys; from pathlib import Path
-S = Path(os.path.expandvars(r'%APPDATA%\.minecraft\saves\BearTycoon_W07_건축배치')); W = Path(__file__).resolve().parent/'세계/BearTycoon_W07_건축배치'
+S = Path(os.path.expandvars(r'%APPDATA%\.minecraft\saves\BearTycoon_W07_건축배치')); W = Path(__file__).resolve().parent/(sys.argv[1] if len(sys.argv) > 1 else '세계')/'BearTycoon_W07_건축배치'
 assert b'javaw.exe' not in subprocess.run(['tasklist', '/FI', 'IMAGENAME eq javaw.exe', '/NH'], capture_output=True).stdout.lower()
 assert (S.parent.parent.parent/'Desktop').exists() or True
 dirs = [f'dimensions/minecraft/overworld/{s}' for s in ('region', 'entities', 'poi')]

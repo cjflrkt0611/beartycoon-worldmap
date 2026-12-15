@@ -1,0 +1,109 @@
+{
+"칸": [
+{
+"x": 3644,
+"y": -24,
+"z": 2447,
+"전": "minecraft:polished_blackstone_button[face=floor,facing=east,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 3644,
+"y": -24,
+"z": 2459,
+"전": "minecraft:polished_blackstone_button[face=floor,facing=east,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 3647,
+"y": 3,
+"z": 2446,
+"전": "minecraft:iron_trapdoor[facing=south,half=top,open=true,powered=true,waterlogged=false]",
+"후": "minecraft:iron_trapdoor[facing=south,half=top,open=false,powered=false,waterlogged=false]"
+},
+{
+"x": 3648,
+"y": 2,
+"z": 2446,
+"전": "minecraft:lever[face=ceiling,facing=south,powered=true]",
+"후": "minecraft:lever[face=ceiling,facing=south,powered=false]"
+},
+{
+"x": 3655,
+"y": -24,
+"z": 2453,
+"전": "minecraft:polished_blackstone_button[face=floor,facing=west,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 3655,
+"y": -24,
+"z": 2465,
+"전": "minecraft:polished_blackstone_button[face=floor,facing=west,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 3689,
+"y": -8,
+"z": 2493,
+"전": "minecraft:iron_door[facing=north,half=lower,hinge=left,open=true,powered=true]",
+"후": "minecraft:iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]"
+},
+{
+"x": 3689,
+"y": -7,
+"z": 2493,
+"전": "minecraft:iron_door[facing=north,half=upper,hinge=left,open=true,powered=true]",
+"후": "minecraft:iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]"
+},
+{
+"x": 3690,
+"y": -7,
+"z": 2494,
+"전": "minecraft:lever[face=wall,facing=south,powered=true]",
+"후": "minecraft:lever[face=wall,facing=south,powered=false]"
+},
+{
+"x": 3699,
+"y": 4,
+"z": 2451,
+"전": "minecraft:iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=east,half=lower,hinge=left,open=true,powered=false]"
+},
+{
+"x": 3699,
+"y": 5,
+"z": 2451,
+"전": "minecraft:iron_door[facing=east,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=east,half=upper,hinge=left,open=true,powered=false]"
+},
+{
+"x": 3712,
+"y": -8,
+"z": 2511,
+"전": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=true,powered=true]",
+"후": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]"
+},
+{
+"x": 3712,
+"y": -7,
+"z": 2511,
+"전": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=true,powered=true]",
+"후": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]"
+},
+{
+"x": 3713,
+"y": -7,
+"z": 2510,
+"전": "minecraft:lever[face=wall,facing=north,powered=true]",
+"후": "minecraft:lever[face=wall,facing=north,powered=false]"
+},
+{
+"x": 3714,
+"y": -7,
+"z": 2507,
+"전": "minecraft:lever[face=wall,facing=west,powered=true]",
+"후": "minecraft:air"
+}
+]
+}

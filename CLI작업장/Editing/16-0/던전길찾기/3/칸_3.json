@@ -1,0 +1,482 @@
+[
+{
+"x": 3814,
+"y": 38,
+"z": 715,
+"전": "minecraft:packed_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3814,
+"y": 38,
+"z": 716,
+"전": "minecraft:packed_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3814,
+"y": 38,
+"z": 717,
+"전": "minecraft:packed_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3814,
+"y": 39,
+"z": 715,
+"전": "minecraft:packed_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3814,
+"y": 39,
+"z": 716,
+"전": "minecraft:blue_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3814,
+"y": 39,
+"z": 717,
+"전": "minecraft:packed_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3814,
+"y": 40,
+"z": 715,
+"전": "minecraft:blue_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3814,
+"y": 40,
+"z": 716,
+"전": "minecraft:packed_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3814,
+"y": 40,
+"z": 717,
+"전": "minecraft:packed_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3815,
+"y": 38,
+"z": 715,
+"전": "minecraft:packed_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3815,
+"y": 38,
+"z": 716,
+"전": "minecraft:packed_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3815,
+"y": 38,
+"z": 717,
+"전": "minecraft:blue_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3815,
+"y": 39,
+"z": 715,
+"전": "minecraft:packed_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3815,
+"y": 39,
+"z": 716,
+"전": "minecraft:packed_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3815,
+"y": 39,
+"z": 717,
+"전": "minecraft:blue_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3815,
+"y": 40,
+"z": 715,
+"전": "minecraft:packed_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3815,
+"y": 40,
+"z": 716,
+"전": "minecraft:blue_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3815,
+"y": 40,
+"z": 717,
+"전": "minecraft:blue_ice",
+"후": "minecraft:cave_air",
+"왜": "얼음 벽 걷음"
+},
+{
+"x": 3832,
+"y": 36,
+"z": 717,
+"전": "minecraft:packed_ice",
+"후": "minecraft:ladder[facing=west,waterlogged=false]",
+"왜": "틈 마개 → 사다리"
+},
+{
+"x": 3832,
+"y": 37,
+"z": 717,
+"전": "minecraft:packed_ice",
+"후": "minecraft:ladder[facing=west,waterlogged=false]",
+"왜": "틈 마개 → 사다리"
+},
+{
+"x": 3784,
+"y": 10,
+"z": 703,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3784,
+"y": 10,
+"z": 704,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3784,
+"y": 10,
+"z": 705,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3784,
+"y": 10,
+"z": 706,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3784,
+"y": 10,
+"z": 707,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3784,
+"y": 10,
+"z": 708,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3784,
+"y": 10,
+"z": 709,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3784,
+"y": 10,
+"z": 710,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3784,
+"y": 10,
+"z": 711,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3784,
+"y": 10,
+"z": 712,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3784,
+"y": 10,
+"z": 713,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3784,
+"y": 10,
+"z": 714,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3785,
+"y": 10,
+"z": 703,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3785,
+"y": 10,
+"z": 704,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3785,
+"y": 10,
+"z": 705,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3785,
+"y": 10,
+"z": 706,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3785,
+"y": 10,
+"z": 707,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3785,
+"y": 10,
+"z": 708,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3785,
+"y": 10,
+"z": 709,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3785,
+"y": 10,
+"z": 710,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3785,
+"y": 10,
+"z": 711,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3785,
+"y": 10,
+"z": 712,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3785,
+"y": 10,
+"z": 713,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3785,
+"y": 10,
+"z": 714,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3786,
+"y": 10,
+"z": 703,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3786,
+"y": 10,
+"z": 704,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3786,
+"y": 10,
+"z": 705,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3786,
+"y": 10,
+"z": 706,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3786,
+"y": 10,
+"z": 707,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3786,
+"y": 10,
+"z": 708,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3786,
+"y": 10,
+"z": 709,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3786,
+"y": 10,
+"z": 710,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3786,
+"y": 10,
+"z": 711,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3786,
+"y": 10,
+"z": 712,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3786,
+"y": 10,
+"z": 713,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3786,
+"y": 10,
+"z": 714,
+"전": "minecraft:powder_snow",
+"후": "minecraft:snow_block",
+"왜": "가루눈 다리 → 눈 다리"
+},
+{
+"x": 3810,
+"y": 24,
+"z": 745,
+"전": "minecraft:ice",
+"후": "minecraft:cave_air",
+"왜": "얇은 얼음 → 얼음 구멍"
+},
+{
+"x": 3810,
+"y": 24,
+"z": 746,
+"전": "minecraft:ice",
+"후": "minecraft:cave_air",
+"왜": "얇은 얼음 → 얼음 구멍"
+},
+{
+"x": 3811,
+"y": 24,
+"z": 745,
+"전": "minecraft:ice",
+"후": "minecraft:cave_air",
+"왜": "얇은 얼음 → 얼음 구멍"
+},
+{
+"x": 3811,
+"y": 24,
+"z": 746,
+"전": "minecraft:ice",
+"후": "minecraft:cave_air",
+"왜": "얇은 얼음 → 얼음 구멍"
+}
+]

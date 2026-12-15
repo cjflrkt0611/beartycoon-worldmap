@@ -1,0 +1,492 @@
+{
+"칸": [
+{
+"x": 3066,
+"y": 6,
+"z": 4309,
+"전": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=true,powered=false]",
+"무엇": "문 DS 창고 종점 열림"
+},
+{
+"x": 3066,
+"y": 7,
+"z": 4309,
+"전": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=true,powered=false]",
+"무엇": "문 DS 창고 종점 열림"
+},
+{
+"x": 3071,
+"y": 12,
+"z": 4289,
+"전": "minecraft:iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=east,half=lower,hinge=left,open=true,powered=false]",
+"무엇": "문 DL 망루 종점 열림"
+},
+{
+"x": 3071,
+"y": 13,
+"z": 4289,
+"전": "minecraft:iron_door[facing=east,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=east,half=upper,hinge=left,open=true,powered=false]",
+"무엇": "문 DL 망루 종점 열림"
+},
+{
+"x": 3023,
+"y": 6,
+"z": 4307,
+"전": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=true,powered=false]",
+"무엇": "문 D1 열쇠 방 열림"
+},
+{
+"x": 3023,
+"y": 7,
+"z": 4307,
+"전": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=true,powered=false]",
+"무엇": "문 D1 열쇠 방 열림"
+},
+{
+"x": 3053,
+"y": 16,
+"z": 4337,
+"전": "minecraft:iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=east,half=lower,hinge=left,open=true,powered=false]",
+"무엇": "문 D2 숨은 창고 열림"
+},
+{
+"x": 3053,
+"y": 17,
+"z": 4337,
+"전": "minecraft:iron_door[facing=east,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=east,half=upper,hinge=left,open=true,powered=false]",
+"무엇": "문 D2 숨은 창고 열림"
+},
+{
+"x": 3036,
+"y": -5,
+"z": 4325,
+"전": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=true,powered=false]",
+"무엇": "문 D3 금고 열림"
+},
+{
+"x": 3036,
+"y": -4,
+"z": 4325,
+"전": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=true,powered=false]",
+"무엇": "문 D3 금고 열림"
+},
+{
+"x": 3061,
+"y": 6,
+"z": 4317,
+"전": "minecraft:iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=west,half=lower,hinge=left,open=true,powered=false]",
+"무엇": "문 S1 창고→갈래 굴 열림"
+},
+{
+"x": 3061,
+"y": 7,
+"z": 4317,
+"전": "minecraft:iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=west,half=upper,hinge=left,open=true,powered=false]",
+"무엇": "문 S1 창고→갈래 굴 열림"
+},
+{
+"x": 3037,
+"y": -4,
+"z": 4326,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air",
+"무엇": "D3 안쪽 단추 걷음"
+},
+{
+"x": 3024,
+"y": 7,
+"z": 4308,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air",
+"무엇": "D1 안쪽 단추 걷음"
+},
+{
+"x": 3067,
+"y": 7,
+"z": 4310,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air",
+"무엇": "DS 안쪽 단추 걷음"
+},
+{
+"x": 3062,
+"y": 7,
+"z": 4318,
+"전": "minecraft:stone_button[face=wall,facing=east,powered=false]",
+"후": "minecraft:air",
+"무엇": "S1 단추 걷음"
+},
+{
+"x": 3072,
+"y": 13,
+"z": 4290,
+"전": "minecraft:stone_button[face=wall,facing=east,powered=false]",
+"후": "minecraft:air",
+"무엇": "DL 안쪽 단추 걷음"
+},
+{
+"x": 3054,
+"y": 17,
+"z": 4338,
+"전": "minecraft:stone_button[face=wall,facing=east,powered=false]",
+"후": "minecraft:air",
+"무엇": "D2 안쪽 단추 걷음"
+},
+{
+"x": 3052,
+"y": 17,
+"z": 4332,
+"전": "minecraft:stone_button[face=wall,facing=west,powered=false]",
+"후": "minecraft:air",
+"무엇": "주점 신호등 단추1 걷음"
+},
+{
+"x": 3052,
+"y": 17,
+"z": 4333,
+"전": "minecraft:stone_button[face=wall,facing=west,powered=false]",
+"후": "minecraft:air",
+"무엇": "주점 신호등 단추2 걷음"
+},
+{
+"x": 3052,
+"y": 17,
+"z": 4334,
+"전": "minecraft:stone_button[face=wall,facing=west,powered=false]",
+"후": "minecraft:air",
+"무엇": "주점 신호등 단추3 걷음"
+},
+{
+"x": 3021,
+"y": 17,
+"z": 4304,
+"전": "minecraft:lever[face=floor,facing=north,powered=false]",
+"후": "minecraft:air",
+"무엇": "붉은 갈림 레버 걷음"
+},
+{
+"x": 3028,
+"y": 17,
+"z": 4304,
+"전": "minecraft:lever[face=floor,facing=north,powered=false]",
+"후": "minecraft:air",
+"무엇": "노란 갈림 레버 걷음"
+},
+{
+"x": 3036,
+"y": 17,
+"z": 4304,
+"전": "minecraft:lever[face=floor,facing=north,powered=false]",
+"후": "minecraft:air",
+"무엇": "푸른 갈림 레버 걷음"
+},
+{
+"x": 3034,
+"y": 17,
+"z": 4334,
+"전": "minecraft:lever[face=wall,facing=west,powered=false]",
+"후": "minecraft:air",
+"무엇": "술통 문 레버 걷음"
+},
+{
+"x": 3068,
+"y": 14,
+"z": 4349,
+"전": "minecraft:lever[face=ceiling,facing=east,powered=false]",
+"후": "minecraft:air",
+"무엇": "밧줄 뚜껑 레버 걷음"
+},
+{
+"x": 3035,
+"y": 16,
+"z": 4335,
+"전": "minecraft:barrel[facing=east,open=false]",
+"후": "minecraft:air",
+"무엇": "술통 문 술통 걷음"
+},
+{
+"x": 3035,
+"y": 17,
+"z": 4335,
+"전": "minecraft:barrel[facing=east,open=false]",
+"후": "minecraft:air",
+"무엇": "술통 문 술통 걷음"
+},
+{
+"x": 3069,
+"y": 15,
+"z": 4349,
+"전": "minecraft:iron_trapdoor[facing=north,half=top,open=false,powered=false,waterlogged=false]",
+"후": "minecraft:iron_trapdoor[facing=north,half=top,open=true,powered=false,waterlogged=false]",
+"무엇": "밧줄 뚜껑 열림"
+},
+{
+"x": 3013,
+"y": 4,
+"z": 4297,
+"전": "minecraft:iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+"후": "minecraft:iron_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]",
+"무엇": "낙하 굴 다락문 Y4 열림"
+},
+{
+"x": 3013,
+"y": 4,
+"z": 4298,
+"전": "minecraft:iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+"후": "minecraft:iron_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]",
+"무엇": "낙하 굴 다락문 Y4 열림"
+},
+{
+"x": 3014,
+"y": 4,
+"z": 4297,
+"전": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+"후": "minecraft:iron_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]",
+"무엇": "낙하 굴 다락문 Y4 열림"
+},
+{
+"x": 3014,
+"y": 4,
+"z": 4298,
+"전": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+"후": "minecraft:iron_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]",
+"무엇": "낙하 굴 다락문 Y4 열림"
+},
+{
+"x": 3013,
+"y": 1,
+"z": 4297,
+"전": "minecraft:iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+"후": "minecraft:iron_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]",
+"무엇": "낙하 굴 다락문 Y1 열림"
+},
+{
+"x": 3013,
+"y": 1,
+"z": 4298,
+"전": "minecraft:iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+"후": "minecraft:iron_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]",
+"무엇": "낙하 굴 다락문 Y1 열림"
+},
+{
+"x": 3014,
+"y": 1,
+"z": 4297,
+"전": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+"후": "minecraft:iron_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]",
+"무엇": "낙하 굴 다락문 Y1 열림"
+},
+{
+"x": 3014,
+"y": 1,
+"z": 4298,
+"전": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+"후": "minecraft:iron_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]",
+"무엇": "낙하 굴 다락문 Y1 열림"
+},
+{
+"x": 3013,
+"y": -2,
+"z": 4297,
+"전": "minecraft:iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+"후": "minecraft:iron_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]",
+"무엇": "낙하 굴 다락문 Y-2 열림"
+},
+{
+"x": 3013,
+"y": -2,
+"z": 4298,
+"전": "minecraft:iron_trapdoor[facing=east,half=bottom,open=false,powered=false,waterlogged=false]",
+"후": "minecraft:iron_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]",
+"무엇": "낙하 굴 다락문 Y-2 열림"
+},
+{
+"x": 3014,
+"y": -2,
+"z": 4297,
+"전": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+"후": "minecraft:iron_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]",
+"무엇": "낙하 굴 다락문 Y-2 열림"
+},
+{
+"x": 3014,
+"y": -2,
+"z": 4298,
+"전": "minecraft:iron_trapdoor[facing=west,half=bottom,open=false,powered=false,waterlogged=false]",
+"후": "minecraft:iron_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]",
+"무엇": "낙하 굴 다락문 Y-2 열림"
+},
+{
+"x": 3009,
+"y": 7,
+"z": 4297,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]",
+"무엇": "낙하 방 등 켬"
+},
+{
+"x": 3009,
+"y": 7,
+"z": 4298,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]",
+"무엇": "낙하 방 등 켬"
+},
+{
+"x": 3009,
+"y": 8,
+"z": 4297,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]",
+"무엇": "낙하 방 등 켬"
+},
+{
+"x": 3009,
+"y": 8,
+"z": 4298,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]",
+"무엇": "낙하 방 등 켬"
+},
+{
+"x": 3009,
+"y": 9,
+"z": 4297,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]",
+"무엇": "낙하 방 등 켬"
+},
+{
+"x": 3009,
+"y": 9,
+"z": 4298,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]",
+"무엇": "낙하 방 등 켬"
+},
+{
+"x": 3075,
+"y": -8,
+"z": 4331,
+"전": "minecraft:iron_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=true]",
+"후": "minecraft:water[level=0]",
+"무엇": "물속 덮개 걷음"
+},
+{
+"x": 3075,
+"y": -7,
+"z": 4331,
+"전": "minecraft:iron_trapdoor[facing=north,half=top,open=true,powered=false,waterlogged=true]",
+"후": "minecraft:water[level=0]",
+"무엇": "물속 덮개 걷음"
+},
+{
+"x": 3076,
+"y": -8,
+"z": 4331,
+"전": "minecraft:iron_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=true]",
+"후": "minecraft:water[level=0]",
+"무엇": "물속 덮개 걷음"
+},
+{
+"x": 3076,
+"y": -7,
+"z": 4331,
+"전": "minecraft:iron_trapdoor[facing=north,half=top,open=true,powered=false,waterlogged=true]",
+"후": "minecraft:water[level=0]",
+"무엇": "물속 덮개 걷음"
+},
+{
+"x": 3021,
+"y": 16,
+"z": 4305,
+"전": "minecraft:spruce_wall_sign[facing=south,waterlogged=false]",
+"후": "minecraft:air",
+"무엇": "붉은 갈림 표지 걷음"
+},
+{
+"x": 3028,
+"y": 16,
+"z": 4305,
+"전": "minecraft:spruce_wall_sign[facing=south,waterlogged=false]",
+"후": "minecraft:air",
+"무엇": "노란 갈림 표지 걷음"
+},
+{
+"x": 3036,
+"y": 16,
+"z": 4305,
+"전": "minecraft:spruce_wall_sign[facing=south,waterlogged=false]",
+"후": "minecraft:air",
+"무엇": "푸른 갈림 표지 걷음"
+},
+{
+"x": 3070,
+"y": 13,
+"z": 4291,
+"전": "minecraft:spruce_wall_sign[facing=west,waterlogged=false]",
+"후": "minecraft:air",
+"무엇": "수레로 와야 표지 걷음"
+},
+{
+"x": 3020,
+"y": 8,
+"z": 4302,
+"전": "minecraft:spruce_wall_sign[facing=west,waterlogged=false]",
+"후": "minecraft:air",
+"무엇": "금고 열쇠 먼저 표지 걷음"
+},
+{
+"x": 3062,
+"y": 7,
+"z": 4325,
+"전": "minecraft:spruce_wall_sign[facing=east,waterlogged=false]",
+"후": "minecraft:air",
+"무엇": "세 통이 맞으면 표지 걷음"
+},
+{
+"x": 3029,
+"y": -3,
+"z": 4320,
+"전": "minecraft:spruce_wall_sign[facing=east,waterlogged=false]",
+"후": "minecraft:air",
+"무엇": "열쇠는 2층 표지 걷음"
+},
+{
+"x": 3038,
+"y": -4,
+"z": 4326,
+"전": "minecraft:spruce_wall_sign[facing=south,waterlogged=false]",
+"후": "minecraft:air",
+"무엇": "단추로 나간다 표지(D3) 걷음"
+},
+{
+"x": 3025,
+"y": 7,
+"z": 4308,
+"전": "minecraft:spruce_wall_sign[facing=south,waterlogged=false]",
+"후": "minecraft:air",
+"무엇": "단추로 나간다 표지(D1) 걷음"
+},
+{
+"x": 3054,
+"y": 18,
+"z": 4338,
+"전": "minecraft:spruce_wall_sign[facing=east,waterlogged=false]",
+"후": "minecraft:air",
+"무엇": "단추로 나간다 표지(D2) 걷음"
+}
+]
+}

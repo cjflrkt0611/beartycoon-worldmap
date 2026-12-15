@@ -5,7 +5,7 @@ loot insert·spawn·mine / spawnpoint / setworldspawn. ~ ^ 상대 좌표는 그�
 선택자 [ … y=N … ] 의 y 만(dy 그대로). tellraw·title 같은 JSON 글 안 '수 수 수' 세 개 묶음의 가운데(보여 주는 좌표·/tp 클릭)."""
 import re, sys, shutil
 from pathlib import Path
-D = 48
+D = int(__import__('os').environ.get('BT_D', '48'))  # 낮출 칸 수(16의 배수). 12/14 1차 48, 2차 32
 NUM = re.compile(r'^-?(\d+\.?\d*|\.\d+)$')
 
 def isnum(t): return bool(NUM.match(t))

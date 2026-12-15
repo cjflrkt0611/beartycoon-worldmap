@@ -1,0 +1,5 @@
+버린BE 199 맵안 1 [('minecraft:chest', 46), ('minecraft:mob_spawner', 41), ('minecraft:vault', 25), ('minecraft:dispenser', 25), ('minecraft:trial_spawner', 22), ('minecraft:decorated_pot', 17), ('minecraft:barrel', 15), ('minecraft:hopper', 8)]
+  맵안 BE ('minecraft:chest', 3775, -47, 4797, True, True)
+버린개체 131 맵안 0 [('minecraft:falling_block', 111), ('minecraft:chest_minecart', 20)]
+  맵안 개체 y 범위 None None
+명령 글 든 BE·개체 0

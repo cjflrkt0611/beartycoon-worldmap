@@ -1,0 +1,15 @@
+{
+ "load": [
+  {"할일": "바꿈", "줄": "execute unless score #d1_ver bt_dg matches 2 run scoreboard players set #d1_new bt_dg 0", "새줄": "execute unless score #d1_ver bt_dg matches 3 run scoreboard players set #d1_new bt_dg 0"},
+  {"할일": "바꿈", "줄": "scoreboard players set #d1_ver bt_dg 2", "새줄": "scoreboard players set #d1_ver bt_dg 3"},
+  {"할일": "바꿈", "줄": "# 1호 새 칸(던전새): 옛 #d1_new 가 1 이어도 한 번 다시 첫 채우기", "새줄": "# 1호 길찾기형(#d1_ver 3): 옛 #d1_new 가 1 이어도 한 번 다시 첫 채우기(표지·상자·문을 새 판으로)"},
+  {"할일": "뺌", "줄": "scoreboard players add #d1_bell bt_dg 0"},
+  {"할일": "뺌", "줄": "scoreboard players add #d1_sl bt_dg 0"},
+  {"할일": "뺌", "줄": "scoreboard players add #d1_pfin bt_dg 0"},
+  {"할일": "뺌", "줄": "scoreboard players add #d1_dr bt_dg 0"},
+  {"할일": "뺌", "줄": "scoreboard players add #d1_seq bt_dg 0"}
+ ],
+ "off": [
+  {"할일": "뺌", "줄": "schedule clear bt_dungeon:d1/bell2"}
+ ]
+}

@@ -1,0 +1,296 @@
+[
+{
+"x": 2875,
+"y": 3,
+"z": 1356,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2875,
+"y": 3,
+"z": 1358,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2875,
+"y": 3,
+"z": 1360,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2875,
+"y": 3,
+"z": 1362,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2875,
+"y": 3,
+"z": 1364,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2875,
+"y": 3,
+"z": 1366,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2875,
+"y": 3,
+"z": 1368,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2888,
+"y": 4,
+"z": 1365,
+"전": "minecraft:stone_button[face=wall,facing=west,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2889,
+"y": 3,
+"z": 1366,
+"전": "minecraft:iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=west,half=lower,hinge=left,open=true,powered=false]"
+},
+{
+"x": 2889,
+"y": 4,
+"z": 1366,
+"전": "minecraft:iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=west,half=upper,hinge=left,open=true,powered=false]"
+},
+{
+"x": 2889,
+"y": 5,
+"z": 1366,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2899,
+"y": 16,
+"z": 1319,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2900,
+"y": 16,
+"z": 1331,
+"전": "minecraft:stone_button[face=wall,facing=north,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2901,
+"y": -6,
+"z": 1360,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2902,
+"y": -8,
+"z": 1361,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2903,
+"y": -9,
+"z": 1360,
+"전": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=true,powered=false]"
+},
+{
+"x": 2903,
+"y": -8,
+"z": 1360,
+"전": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=true,powered=false]"
+},
+{
+"x": 2905,
+"y": -6,
+"z": 1360,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2910,
+"y": 16,
+"z": 1333,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2911,
+"y": 15,
+"z": 1332,
+"전": "minecraft:iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=north,half=lower,hinge=left,open=true,powered=false]"
+},
+{
+"x": 2911,
+"y": 16,
+"z": 1332,
+"전": "minecraft:iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=north,half=upper,hinge=left,open=true,powered=false]"
+},
+{
+"x": 2912,
+"y": 18,
+"z": 1322,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2912,
+"y": 18,
+"z": 1328,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2918,
+"y": 16,
+"z": 1317,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2918,
+"y": 20,
+"z": 1317,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2920,
+"y": 18,
+"z": 1317,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2920,
+"y": 20,
+"z": 1317,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2922,
+"y": 18,
+"z": 1317,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+},
+{
+"x": 2925,
+"y": 16,
+"z": 1318,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2925,
+"y": 17,
+"z": 1318,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2925,
+"y": 18,
+"z": 1318,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2926,
+"y": 16,
+"z": 1318,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2926,
+"y": 17,
+"z": 1318,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2926,
+"y": 18,
+"z": 1318,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2927,
+"y": 16,
+"z": 1318,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2927,
+"y": 17,
+"z": 1318,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2927,
+"y": 18,
+"z": 1318,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2928,
+"y": 16,
+"z": 1320,
+"전": "minecraft:stone_button[face=wall,facing=west,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2933,
+"y": 4,
+"z": 1361,
+"전": "minecraft:stone_button[face=wall,facing=west,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 2934,
+"y": 3,
+"z": 1362,
+"전": "minecraft:iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=east,half=lower,hinge=left,open=true,powered=false]"
+},
+{
+"x": 2934,
+"y": 4,
+"z": 1362,
+"전": "minecraft:iron_door[facing=east,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=east,half=upper,hinge=left,open=true,powered=false]"
+},
+{
+"x": 2934,
+"y": 5,
+"z": 1362,
+"전": "minecraft:waxed_copper_bulb[lit=false,powered=false]",
+"후": "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+}
+]

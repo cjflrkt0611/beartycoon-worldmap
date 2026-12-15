@@ -6,7 +6,7 @@ import sys, gzip, struct, json
 from pathlib import Path
 sys.path.insert(0, r'C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Source')
 import b31_io as io
-D = 48
+D = int(__import__('os').environ.get('BT_D', '48'))  # 낮출 칸 수(16의 배수). 12/14 1차 48, 2차 32
 W = Path(sys.argv[1]); log = []
 
 def rd(f):

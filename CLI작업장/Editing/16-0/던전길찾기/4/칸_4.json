@@ -1,0 +1,1226 @@
+[
+{
+"x": 1784,
+"y": 1,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1784,
+"y": 1,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1784,
+"y": 1,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1784,
+"y": 2,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1785,
+"y": 2,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1784,
+"y": 2,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1785,
+"y": 2,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1784,
+"y": 2,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1785,
+"y": 2,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1784,
+"y": 3,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1785,
+"y": 3,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1786,
+"y": 3,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1784,
+"y": 3,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1785,
+"y": 3,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1786,
+"y": 3,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1784,
+"y": 3,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1785,
+"y": 3,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1786,
+"y": 3,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1785,
+"y": 4,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1786,
+"y": 4,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1787,
+"y": 4,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1785,
+"y": 4,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1786,
+"y": 4,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1787,
+"y": 4,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1785,
+"y": 4,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1786,
+"y": 4,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1787,
+"y": 4,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1786,
+"y": 5,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1787,
+"y": 5,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1788,
+"y": 5,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1786,
+"y": 5,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1787,
+"y": 5,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1788,
+"y": 5,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1786,
+"y": 5,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1787,
+"y": 5,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1788,
+"y": 5,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1787,
+"y": 6,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1788,
+"y": 6,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1789,
+"y": 6,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1787,
+"y": 6,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1788,
+"y": 6,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1789,
+"y": 6,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1787,
+"y": 6,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1788,
+"y": 6,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1789,
+"y": 6,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1788,
+"y": 7,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1789,
+"y": 7,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1790,
+"y": 7,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1788,
+"y": 7,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1789,
+"y": 7,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1790,
+"y": 7,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1788,
+"y": 7,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1789,
+"y": 7,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1790,
+"y": 7,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1789,
+"y": 8,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1790,
+"y": 8,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1791,
+"y": 8,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1789,
+"y": 8,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1790,
+"y": 8,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1791,
+"y": 8,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1789,
+"y": 8,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1790,
+"y": 8,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1791,
+"y": 8,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1790,
+"y": 9,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1791,
+"y": 9,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1792,
+"y": 9,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1790,
+"y": 9,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1791,
+"y": 9,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1792,
+"y": 9,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1790,
+"y": 9,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1791,
+"y": 9,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1792,
+"y": 9,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1791,
+"y": 10,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1792,
+"y": 10,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1793,
+"y": 10,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1791,
+"y": 10,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1792,
+"y": 10,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1793,
+"y": 10,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1791,
+"y": 10,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1792,
+"y": 10,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1793,
+"y": 10,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1792,
+"y": 11,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1793,
+"y": 11,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1794,
+"y": 11,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1792,
+"y": 11,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1793,
+"y": 11,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1794,
+"y": 11,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1792,
+"y": 11,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1793,
+"y": 11,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1794,
+"y": 11,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1793,
+"y": 12,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1794,
+"y": 12,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1795,
+"y": 12,
+"z": 4409,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1793,
+"y": 12,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1794,
+"y": 12,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1795,
+"y": 12,
+"z": 4410,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1793,
+"y": 12,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1794,
+"y": 12,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1795,
+"y": 12,
+"z": 4411,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air",
+"왜": "잠긴 계단 물 뺌"
+},
+{
+"x": 1784,
+"y": 1,
+"z": 4408,
+"전": "minecraft:iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=north,half=lower,hinge=left,open=true,powered=false]",
+"왜": "잠긴 계단 밑 수문(진흙 굴)"
+},
+{
+"x": 1784,
+"y": 2,
+"z": 4408,
+"전": "minecraft:iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=north,half=upper,hinge=left,open=true,powered=false]",
+"왜": "잠긴 계단 밑 수문(진흙 굴)"
+},
+{
+"x": 1809,
+"y": 24,
+"z": 4388,
+"전": "minecraft:stone_button[face=wall,facing=east,powered=false]",
+"후": "minecraft:cave_air",
+"왜": "물 올림 단추 걷음"
+},
+{
+"x": 1809,
+"y": 24,
+"z": 4392,
+"전": "minecraft:stone_button[face=wall,facing=east,powered=false]",
+"후": "minecraft:cave_air",
+"왜": "물 내림 단추 걷음"
+},
+{
+"x": 1809,
+"y": 23,
+"z": 4388,
+"전": "minecraft:mangrove_wall_sign[facing=east,waterlogged=false]",
+"후": "minecraft:cave_air",
+"왜": "물 올림 표지 걷음"
+},
+{
+"x": 1809,
+"y": 23,
+"z": 4392,
+"전": "minecraft:mangrove_wall_sign[facing=east,waterlogged=false]",
+"후": "minecraft:cave_air",
+"왜": "물 내림 표지 걷음"
+},
+{
+"x": 1803,
+"y": 14,
+"z": 4378,
+"전": "minecraft:lever[face=wall,facing=south,powered=false]",
+"후": "minecraft:cave_air",
+"왜": "개구리불 레버 걷음"
+},
+{
+"x": 1803,
+"y": 13,
+"z": 4378,
+"전": "minecraft:mangrove_wall_sign[facing=south,waterlogged=false]",
+"후": "minecraft:cave_air",
+"왜": "레버 색 표지 걷음"
+},
+{
+"x": 1806,
+"y": 14,
+"z": 4378,
+"전": "minecraft:lever[face=wall,facing=south,powered=false]",
+"후": "minecraft:cave_air",
+"왜": "개구리불 레버 걷음"
+},
+{
+"x": 1806,
+"y": 13,
+"z": 4378,
+"전": "minecraft:mangrove_wall_sign[facing=south,waterlogged=false]",
+"후": "minecraft:cave_air",
+"왜": "레버 색 표지 걷음"
+},
+{
+"x": 1809,
+"y": 14,
+"z": 4378,
+"전": "minecraft:lever[face=wall,facing=south,powered=false]",
+"후": "minecraft:cave_air",
+"왜": "개구리불 레버 걷음"
+},
+{
+"x": 1809,
+"y": 13,
+"z": 4378,
+"전": "minecraft:mangrove_wall_sign[facing=south,waterlogged=false]",
+"후": "minecraft:cave_air",
+"왜": "레버 색 표지 걷음"
+},
+{
+"x": 1812,
+"y": 14,
+"z": 4378,
+"전": "minecraft:lever[face=wall,facing=south,powered=false]",
+"후": "minecraft:cave_air",
+"왜": "개구리불 레버 걷음"
+},
+{
+"x": 1812,
+"y": 13,
+"z": 4378,
+"전": "minecraft:mangrove_wall_sign[facing=south,waterlogged=false]",
+"후": "minecraft:cave_air",
+"왜": "레버 색 표지 걷음"
+},
+{
+"x": 1815,
+"y": 14,
+"z": 4378,
+"전": "minecraft:lever[face=wall,facing=south,powered=false]",
+"후": "minecraft:cave_air",
+"왜": "개구리불 레버 걷음"
+},
+{
+"x": 1815,
+"y": 13,
+"z": 4378,
+"전": "minecraft:mangrove_wall_sign[facing=south,waterlogged=false]",
+"후": "minecraft:cave_air",
+"왜": "레버 색 표지 걷음"
+},
+{
+"x": 1819,
+"y": 14,
+"z": 4382,
+"전": "minecraft:gray_concrete",
+"후": "minecraft:verdant_froglight[axis=y]",
+"왜": "개구리불 벽 등 늘 켬"
+},
+{
+"x": 1819,
+"y": 15,
+"z": 4382,
+"전": "minecraft:gray_concrete",
+"후": "minecraft:verdant_froglight[axis=y]",
+"왜": "개구리불 벽 등 늘 켬"
+},
+{
+"x": 1819,
+"y": 14,
+"z": 4383,
+"전": "minecraft:gray_concrete",
+"후": "minecraft:verdant_froglight[axis=y]",
+"왜": "개구리불 벽 등 늘 켬"
+},
+{
+"x": 1819,
+"y": 15,
+"z": 4383,
+"전": "minecraft:gray_concrete",
+"후": "minecraft:verdant_froglight[axis=y]",
+"왜": "개구리불 벽 등 늘 켬"
+},
+{
+"x": 1819,
+"y": 14,
+"z": 4385,
+"전": "minecraft:gray_concrete",
+"후": "minecraft:pearlescent_froglight[axis=y]",
+"왜": "개구리불 벽 등 늘 켬"
+},
+{
+"x": 1819,
+"y": 15,
+"z": 4385,
+"전": "minecraft:gray_concrete",
+"후": "minecraft:pearlescent_froglight[axis=y]",
+"왜": "개구리불 벽 등 늘 켬"
+},
+{
+"x": 1819,
+"y": 14,
+"z": 4386,
+"전": "minecraft:gray_concrete",
+"후": "minecraft:pearlescent_froglight[axis=y]",
+"왜": "개구리불 벽 등 늘 켬"
+},
+{
+"x": 1819,
+"y": 15,
+"z": 4386,
+"전": "minecraft:gray_concrete",
+"후": "minecraft:pearlescent_froglight[axis=y]",
+"왜": "개구리불 벽 등 늘 켬"
+},
+{
+"x": 1806,
+"y": 14,
+"z": 4392,
+"전": "minecraft:mangrove_wall_sign[facing=north,waterlogged=false]",
+"후": "minecraft:cave_air",
+"왜": "레버 차례 설명 표지 걷음"
+},
+{
+"x": 1814,
+"y": 13,
+"z": 4393,
+"전": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=true,powered=false]",
+"왜": "개구리불 방 남쪽 철문(→ 저장칸)"
+},
+{
+"x": 1814,
+"y": 14,
+"z": 4393,
+"전": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=true,powered=false]",
+"왜": "개구리불 방 남쪽 철문(→ 저장칸)"
+},
+{
+"x": 1819,
+"y": 13,
+"z": 4388,
+"전": "minecraft:iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=east,half=lower,hinge=left,open=true,powered=false]",
+"왜": "개구리불 방 동쪽 뒷문(→ 조종실 사다리)"
+},
+{
+"x": 1819,
+"y": 14,
+"z": 4388,
+"전": "minecraft:iron_door[facing=east,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=east,half=upper,hinge=left,open=true,powered=false]",
+"왜": "개구리불 방 동쪽 뒷문(→ 조종실 사다리)"
+},
+{
+"x": 1849,
+"y": 14,
+"z": 4400,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:cave_air",
+"왜": "관 판 단추 걷음"
+},
+{
+"x": 1849,
+"y": 17,
+"z": 4400,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:cave_air",
+"왜": "관 판 단추 걷음"
+},
+{
+"x": 1852,
+"y": 14,
+"z": 4400,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:cave_air",
+"왜": "관 판 단추 걷음"
+},
+{
+"x": 1852,
+"y": 17,
+"z": 4400,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:cave_air",
+"왜": "관 판 단추 걷음"
+},
+{
+"x": 1855,
+"y": 14,
+"z": 4400,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:cave_air",
+"왜": "관 판 단추 걷음"
+},
+{
+"x": 1855,
+"y": 17,
+"z": 4400,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:cave_air",
+"왜": "관 판 단추 걷음"
+},
+{
+"x": 1853,
+"y": 1,
+"z": 4372,
+"전": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=true,powered=false]",
+"왜": "기계 심장 열쇠 철문"
+},
+{
+"x": 1853,
+"y": 2,
+"z": 4372,
+"전": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=true,powered=false]",
+"왜": "기계 심장 열쇠 철문"
+},
+{
+"x": 1828,
+"y": 23,
+"z": 4374,
+"전": "minecraft:iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=west,half=lower,hinge=left,open=true,powered=false]",
+"왜": "다락 창고 뒷문"
+},
+{
+"x": 1828,
+"y": 24,
+"z": 4374,
+"전": "minecraft:iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=west,half=upper,hinge=left,open=true,powered=false]",
+"왜": "다락 창고 뒷문"
+},
+{
+"x": 1829,
+"y": 24,
+"z": 4373,
+"전": "minecraft:stone_button[face=wall,facing=east,powered=false]",
+"후": "minecraft:cave_air",
+"왜": "다락 뒷문 단추 걷음"
+},
+{
+"x": 1845,
+"y": 4,
+"z": 4411,
+"전": "minecraft:mud_bricks",
+"후": "minecraft:cave_air",
+"왜": "배수 계단 머리 높이 팜"
+},
+{
+"x": 1846,
+"y": 5,
+"z": 4411,
+"전": "minecraft:mud_bricks",
+"후": "minecraft:cave_air",
+"왜": "배수 계단 머리 높이 팜"
+},
+{
+"x": 1848,
+"y": 7,
+"z": 4411,
+"전": "minecraft:mud_bricks",
+"후": "minecraft:cave_air",
+"왜": "배수 계단 머리 높이 팜"
+},
+{
+"x": 1849,
+"y": 8,
+"z": 4411,
+"전": "minecraft:mud_bricks",
+"후": "minecraft:cave_air",
+"왜": "배수 계단 머리 높이 팜"
+},
+{
+"x": 1851,
+"y": 10,
+"z": 4411,
+"전": "minecraft:mud_bricks",
+"후": "minecraft:cave_air",
+"왜": "배수 계단 머리 높이 팜"
+},
+{
+"x": 1852,
+"y": 11,
+"z": 4411,
+"전": "minecraft:mud_bricks",
+"후": "minecraft:cave_air",
+"왜": "배수 계단 머리 높이 팜"
+},
+{
+"x": 1853,
+"y": 12,
+"z": 4411,
+"전": "minecraft:mossy_stone_bricks",
+"후": "minecraft:cave_air",
+"왜": "배수 계단 머리 높이 팜"
+},
+{
+"x": 1845,
+"y": 4,
+"z": 4412,
+"전": "minecraft:packed_mud",
+"후": "minecraft:cave_air",
+"왜": "배수 계단 머리 높이 팜"
+},
+{
+"x": 1846,
+"y": 5,
+"z": 4412,
+"전": "minecraft:mud_bricks",
+"후": "minecraft:cave_air",
+"왜": "배수 계단 머리 높이 팜"
+},
+{
+"x": 1847,
+"y": 6,
+"z": 4412,
+"전": "minecraft:mud_bricks",
+"후": "minecraft:cave_air",
+"왜": "배수 계단 머리 높이 팜"
+},
+{
+"x": 1848,
+"y": 7,
+"z": 4412,
+"전": "minecraft:mud_bricks",
+"후": "minecraft:cave_air",
+"왜": "배수 계단 머리 높이 팜"
+},
+{
+"x": 1849,
+"y": 8,
+"z": 4412,
+"전": "minecraft:mud_bricks",
+"후": "minecraft:cave_air",
+"왜": "배수 계단 머리 높이 팜"
+},
+{
+"x": 1850,
+"y": 9,
+"z": 4412,
+"전": "minecraft:mud_bricks",
+"후": "minecraft:cave_air",
+"왜": "배수 계단 머리 높이 팜"
+},
+{
+"x": 1851,
+"y": 10,
+"z": 4412,
+"전": "minecraft:mud_bricks",
+"후": "minecraft:cave_air",
+"왜": "배수 계단 머리 높이 팜"
+}
+]

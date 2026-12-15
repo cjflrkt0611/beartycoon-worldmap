@@ -1,0 +1,508 @@
+{
+"칸": [
+{
+"x": 533,
+"y": 6,
+"z": 2767,
+"전": "minecraft:stone_button[face=wall,facing=west,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 534,
+"y": 5,
+"z": 2766,
+"전": "minecraft:iron_door[facing=west,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=west,half=lower,hinge=left,open=true,powered=false]"
+},
+{
+"x": 534,
+"y": 6,
+"z": 2766,
+"전": "minecraft:iron_door[facing=west,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=west,half=upper,hinge=left,open=true,powered=false]"
+},
+{
+"x": 545,
+"y": 15,
+"z": 2767,
+"전": "minecraft:iron_door[facing=east,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=east,half=lower,hinge=left,open=true,powered=false]"
+},
+{
+"x": 545,
+"y": 16,
+"z": 2767,
+"전": "minecraft:iron_door[facing=east,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=east,half=upper,hinge=left,open=true,powered=false]"
+},
+{
+"x": 546,
+"y": 16,
+"z": 2769,
+"전": "minecraft:stone_button[face=wall,facing=north,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 568,
+"y": -5,
+"z": 2753,
+"전": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=false]",
+"후": "minecraft:iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]"
+},
+{
+"x": 568,
+"y": -5,
+"z": 2754,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -5,
+"z": 2755,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -5,
+"z": 2756,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -5,
+"z": 2757,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -5,
+"z": 2758,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -5,
+"z": 2759,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -5,
+"z": 2760,
+"전": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=false]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -4,
+"z": 2753,
+"전": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=false]",
+"후": "minecraft:iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]"
+},
+{
+"x": 568,
+"y": -4,
+"z": 2754,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -4,
+"z": 2755,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -4,
+"z": 2756,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -4,
+"z": 2757,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -4,
+"z": 2758,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -4,
+"z": 2759,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -4,
+"z": 2760,
+"전": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=false]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -3,
+"z": 2754,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -3,
+"z": 2755,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -3,
+"z": 2756,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -3,
+"z": 2757,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -3,
+"z": 2758,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -3,
+"z": 2759,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": -3,
+"z": 2760,
+"전": "minecraft:iron_bars[east=true,north=false,south=false,waterlogged=false,west=false]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 568,
+"y": 6,
+"z": 2759,
+"전": "minecraft:crimson_button[face=wall,facing=north,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 569,
+"y": -5,
+"z": 2753,
+"전": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]",
+"후": "minecraft:iron_door[facing=north,half=lower,hinge=right,open=false,powered=false]"
+},
+{
+"x": 569,
+"y": -5,
+"z": 2754,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -5,
+"z": 2755,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -5,
+"z": 2756,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -5,
+"z": 2757,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -5,
+"z": 2758,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -5,
+"z": 2759,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -5,
+"z": 2760,
+"전": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -4,
+"z": 2753,
+"전": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]",
+"후": "minecraft:iron_door[facing=north,half=upper,hinge=right,open=false,powered=false]"
+},
+{
+"x": 569,
+"y": -4,
+"z": 2754,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:lever[face=wall,facing=west,powered=false]"
+},
+{
+"x": 569,
+"y": -4,
+"z": 2755,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -4,
+"z": 2756,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -4,
+"z": 2757,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -4,
+"z": 2758,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -4,
+"z": 2759,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -4,
+"z": 2760,
+"전": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -3,
+"z": 2754,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -3,
+"z": 2755,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -3,
+"z": 2756,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -3,
+"z": 2757,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -3,
+"z": 2758,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -3,
+"z": 2759,
+"전": "minecraft:water[level=0]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 569,
+"y": -3,
+"z": 2760,
+"전": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]",
+"후": "minecraft:cave_air"
+},
+{
+"x": 576,
+"y": 15,
+"z": 2745,
+"전": "minecraft:bookshelf",
+"후": "minecraft:cave_air"
+},
+{
+"x": 576,
+"y": 15,
+"z": 2746,
+"전": "minecraft:bookshelf",
+"후": "minecraft:cave_air"
+},
+{
+"x": 576,
+"y": 16,
+"z": 2745,
+"전": "minecraft:bookshelf",
+"후": "minecraft:cave_air"
+},
+{
+"x": 576,
+"y": 16,
+"z": 2746,
+"전": "minecraft:bookshelf",
+"후": "minecraft:cave_air"
+},
+{
+"x": 578,
+"y": -4,
+"z": 2724,
+"전": "minecraft:stone_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 579,
+"y": -5,
+"z": 2723,
+"전": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=south,half=lower,hinge=left,open=true,powered=false]"
+},
+{
+"x": 579,
+"y": -4,
+"z": 2723,
+"전": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=false,powered=false]",
+"후": "minecraft:iron_door[facing=south,half=upper,hinge=left,open=true,powered=false]"
+},
+{
+"x": 589,
+"y": 5,
+"z": 2757,
+"전": "minecraft:bookshelf",
+"후": "minecraft:cave_air"
+},
+{
+"x": 589,
+"y": 6,
+"z": 2756,
+"전": "minecraft:crimson_button[face=wall,facing=east,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 589,
+"y": 6,
+"z": 2757,
+"전": "minecraft:bookshelf",
+"후": "minecraft:cave_air"
+},
+{
+"x": 589,
+"y": 6,
+"z": 2764,
+"전": "minecraft:crimson_button[face=wall,facing=east,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 590,
+"y": 5,
+"z": 2757,
+"전": "minecraft:bookshelf",
+"후": "minecraft:cave_air"
+},
+{
+"x": 590,
+"y": 6,
+"z": 2704,
+"전": "minecraft:mangrove_button[face=wall,facing=south,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 590,
+"y": 6,
+"z": 2757,
+"전": "minecraft:bookshelf",
+"후": "minecraft:cave_air"
+},
+{
+"x": 590,
+"y": 6,
+"z": 2759,
+"전": "minecraft:crimson_button[face=wall,facing=west,powered=false]",
+"후": "minecraft:air"
+},
+{
+"x": 591,
+"y": 5,
+"z": 2704,
+"전": "minecraft:bookshelf",
+"후": "minecraft:cave_air"
+},
+{
+"x": 591,
+"y": 5,
+"z": 2705,
+"전": "minecraft:bookshelf",
+"후": "minecraft:cave_air"
+},
+{
+"x": 591,
+"y": 6,
+"z": 2704,
+"전": "minecraft:bookshelf",
+"후": "minecraft:cave_air"
+},
+{
+"x": 591,
+"y": 6,
+"z": 2705,
+"전": "minecraft:bookshelf",
+"후": "minecraft:cave_air"
+}
+]
+}

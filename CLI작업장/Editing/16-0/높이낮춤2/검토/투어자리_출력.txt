@@ -1,0 +1,22 @@
+tp 줄 179 설 수 있음 179 x·z 바뀐 줄 21
+ xz바뀜 p\p118.mcfunction 옛 [2889.0, 23.0, 4621.0] 새 [2985.0, -9.0, 4529.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p119.mcfunction 옛 [3002.0, 52.0, 4617.0] 새 [3098.0, 20.0, 4525.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p120.mcfunction 옛 [3170.0, 50.0, 5004.0] 새 [3170.0, 18.0, 5096.0] 새판정 True 옛xz판정 True 백업옛 True 백업새 True
+ xz바뀜 p\p121.mcfunction 옛 [150.0, 31.0, 3840.0] 새 [3911.0, -1.0, 4950.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p122.mcfunction 옛 [180.0, 20.0, 4374.0] 새 [3518.0, -12.0, 4551.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p123.mcfunction 옛 [3047.0, 21.0, 5140.0] 새 [3047.0, -11.0, 5232.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p124.mcfunction 옛 [3207.0, 22.0, 5040.0] 새 [3207.0, -10.0, 5132.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p125.mcfunction 옛 [3124.0, 20.0, 4862.0] 새 [3124.0, -12.0, 4954.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p126.mcfunction 옛 [3056.0, 25.0, 4952.0] 새 [3056.0, -7.0, 5044.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p127.mcfunction 옛 [3180.0, 21.0, 5078.0] 새 [3180.0, -11.0, 5170.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p146.mcfunction 옛 [166.0, 44.0, 4404.0] 새 [3548.0, 12.0, 4565.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p147.mcfunction 옛 [154.0, 27.0, 4063.0] 새 [3688.0, -5.0, 4954.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p148.mcfunction 옛 [3131.0, 50.0, 4929.0] 새 [3131.0, 18.0, 5021.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p195.mcfunction 옛 [2955.0, 33.0, 4403.0] 새 [3051.0, 1.0, 4311.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p59.mcfunction 옛 [2981.0, 30.0, 4531.0] 새 [3077.0, -2.0, 4439.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p60.mcfunction 옛 [3117.0, 51.0, 4991.0] 새 [3117.0, 19.0, 5083.0] 새판정 True 옛xz판정 True 백업옛 True 백업새 True
+ xz바뀜 p\p61.mcfunction 옛 [3039.0, 55.0, 4794.0] 새 [3039.0, 23.0, 4886.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p62.mcfunction 옛 [264.0, 33.0, 3930.0] 새 [3821.0, 1.0, 5064.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p63.mcfunction 옛 [312.0, 19.0, 4566.0] 새 [3710.0, -17.0, 4417.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p69.mcfunction 옛 [2958.0, 22.0, 4892.0] 새 [2958.0, -10.0, 4984.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True
+ xz바뀜 p\p70.mcfunction 옛 [3200.0, 50.0, 4888.0] 새 [3200.0, 18.0, 4980.0] 새판정 True 옛xz판정 False 백업옛 False 백업새 True

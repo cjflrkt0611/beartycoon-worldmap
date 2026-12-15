@@ -6,7 +6,8 @@ import sys, json, struct
 from pathlib import Path
 from multiprocessing import Pool
 sys.path.insert(0, r'C:\Users\처리\Desktop\베어타이쿤 월드맵\CLI작업장\Source')
-import numpy as np
+import numpy as np, os
+D = int(os.environ.get('BT_D', '48'))
 import b31_io as io
 AIR = io.REG.get('air'); CAIR = io.REG.get('cave_air'); VAIR = io.REG.get('void_air'); BED = io.REG.get('bedrock')
 
@@ -23,12 +24,12 @@ def one(a):
         if not q: r['없어진청크'] += 1; continue
         ra = io.parse(p)[1]; rb = io.parse(q)[1]; r['청크'] += 1
         va = io.chunk_volume(ra); vb = io.chunk_volume(rb)
-        d = (vb[5:336] != va[53:384]).sum(); r['블록다름'] += int(d)
-        top = vb[336:]; r['위공기아님'] += int(((top != AIR) & (top != CAIR) & (top != VAIR)).sum())
-        bot = vb[:5]; ok = (bot == va[48:53]) | (bot == BED); r['밑다름'] += int((~ok).sum())
+        d = (vb[5:384-D] != va[5+D:384]).sum(); r['블록다름'] += int(d)
+        top = vb[384-D:]; r['위공기아님'] += int(((top != AIR) & (top != CAIR) & (top != VAIR)).sum())
+        bot = vb[:5]; ok = (bot == va[D:D+5]) | (bot == BED); r['밑다름'] += int((~ok).sum())
         ba = io.chunk_biomes(ra); bb = io.chunk_biomes(rb)
-        r['바이옴다름'] += int((bb[0:17] != ba[3:20]).sum())
-        r['BE원'] += sum(1 for b in ra['block_entities'][1][1] if io.gint(b, 'y') - 48 >= -59); r['BE새'] += be_count(rb)
+        r['바이옴다름'] += int((bb[0:20-D//16] != ba[D//16:20]).sum())
+        r['BE원'] += sum(1 for b in ra['block_entities'][1][1] if io.gint(b, 'y') - D >= -59); r['BE새'] += be_count(rb)
     for sub in ('entities',):
         fa = Path(src)/sub/fn; fb = Path(dst)/sub/fn
         if fa.exists():

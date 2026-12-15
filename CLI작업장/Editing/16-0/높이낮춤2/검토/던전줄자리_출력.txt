@@ -1,0 +1,51 @@
+바뀐 수 자리 맞음 1691 이상 0
+바뀐 줄 첫 명령 {'execute': 146, 'setblock': 937, 'fill': 7, 'playsound': 8, 'particle': 1, 'title': 8, 'kill': 18, 'effect': 7, 'tp': 1, 'tag': 4}
+바뀌지 않은 줄의 y:/y=/Pos 후보 0
+[y=] data\bt_dungeon\function\d4\check.mcfunction
+  - tag @a[x=1782,y=-4,z=4369,dx=77,dy=33,dz=45,gamemode=!spectator] add bt_d4in
+  + tag @a[x=1782,y=-36,z=4369,dx=77,dy=33,dz=45,gamemode=!spectator] add bt_d4in
+[y=] data\bt_dungeon\function\d1\altar.mcfunction
+  - execute if entity @a[x=3680,y=-25,z=2520,dx=20,dy=12,dz=22,gamemode=!spectator,scores={bt_shard5=1..}] run scoreboard players set #d1_h bt_dg 1
+  + execute if entity @a[x=3680,y=-57,z=2520,dx=20,dy=12,dz=22,gamemode=!spectator,scores={bt_shard5=1..}] run scoreboard players set #d1_h bt_dg 1
+[unless block] data\bt_dungeon\function\d4\reset.mcfunction
+  - execute unless block 1842 1 4392 minecraft:iron_door run return run tellraw @a[tag=bt_dg_log] {"text":"[bt_dungeon] 4호 칸이 없음(우물 동벽 수문)","color":"gray"}
+  + execute unless block 1842 -31 4392 minecraft:iron_door run return run tellraw @a[tag=bt_dg_log] {"text":"[bt_dungeon] 4호 칸이 없음(우물 동벽 수문)","color":"gray"}
+[unless block] data\bt_dungeon\function\d1\altar.mcfunction
+  - execute if score #d1_h bt_dg matches 1 unless block 3695 -22 2537 minecraft:amethyst_cluster run playsound minecraft:block.amethyst_block.resonate block @a 3695 -22 2537 1.5 1.30
+  + execute if score #d1_h bt_dg matches 1 unless block 3695 -54 2537 minecraft:amethyst_cluster run playsound minecraft:block.amethyst_block.resonate block @a 3695 -54 2537 1.5 1.30
+[setblock] data\bt_dungeon\function\d7\reset.mcfunction
+  - setblock 3040 7 4304 minecraft:air
+  + setblock 3040 -25 4304 minecraft:air
+[setblock] data\bt_dungeon\function\d4\reset.mcfunction
+  - setblock 1810 14 4392 minecraft:air
+  + setblock 1810 -18 4392 minecraft:air
+[fill] data\bt_dungeon\function\d1\collapse.mcfunction
+  - fill 3655 3 2497 3657 3 2499 minecraft:air destroy
+  + fill 3655 -29 2497 3657 -29 2499 minecraft:air destroy
+[fill] data\bt_dungeon\function\d1\altar_open.mcfunction
+  - fill 3689 -24 2542 3691 -21 2542 minecraft:cave_air
+  + fill 3689 -56 2542 3691 -53 2542 minecraft:cave_air
+[기타] data\bt_dungeon\function\d5\check.mcfunction
+  - execute if score #d5_dirty bt_dg matches 1 if score #d5_idle bt_dg >= #reset_sec bt_dg if loaded 2864 -48 1312 if loaded 2864 -48 1328 if loaded 2864 -48 1344 if loaded 2864 -48 1360 if loaded 2864 -48 1376 if loaded 2880 -48 1312
+  + execute if score #d5_dirty bt_dg matches 1 if score #d5_idle bt_dg >= #reset_sec bt_dg if loaded 2864 -80 1312 if loaded 2864 -80 1328 if loaded 2864 -80 1344 if loaded 2864 -80 1360 if loaded 2864 -80 1376 if loaded 2880 -80 1312
+[기타] data\bt_dungeon\function\d4\check.mcfunction
+  - execute if score #d4_dirty bt_dg matches 1 if score #d4_idle bt_dg >= #reset_sec bt_dg if loaded 1776 -48 4352 if loaded 1776 -48 4368 if loaded 1776 -48 4384 if loaded 1776 -48 4400 if loaded 1776 -48 4416 if loaded 1792 -48 4352
+  + execute if score #d4_dirty bt_dg matches 1 if score #d4_idle bt_dg >= #reset_sec bt_dg if loaded 1776 -80 4352 if loaded 1776 -80 4368 if loaded 1776 -80 4384 if loaded 1776 -80 4400 if loaded 1776 -80 4416 if loaded 1792 -80 4352
+[particle] data\bt_dungeon\function\d1\altar_open.mcfunction
+  - particle minecraft:end_rod 3690.5 -22 2541.5 1.2 1.5 0.3 0.04 80
+  + particle minecraft:end_rod 3690.5 -54 2541.5 1.2 1.5 0.3 0.04 80
+[particle] data\bt_dungeon\function\d3\check.mcfunction
+  - execute if entity @a[x=3755,y=34,z=696,dx=20,dy=10,dz=16] run particle minecraft:snowflake 3766 39.5 705 2.5 1.2 2.5 0.03 60 normal
+  + execute if entity @a[x=3755,y=2,z=696,dx=20,dy=10,dz=16] run particle minecraft:snowflake 3766 7.5 705 2.5 1.2 2.5 0.03 60 normal
+[if block] data\bt_dungeon\function\d2\fast.mcfunction
+  - execute if score #d2_se bt_dg matches 0 if block 4463 1 3674 minecraft:stone_button[powered=true] run function bt_dungeon:d2/se_open
+  + execute if score #d2_se bt_dg matches 0 if block 4463 -31 3674 minecraft:stone_button[powered=true] run function bt_dungeon:d2/se_open
+[if block] data\bt_dungeon\function\d1\check.mcfunction
+  - execute if loaded 3682 -25 2478 store success score #d1_here bt_dg if block 3682 -25 2478 minecraft:gilded_blackstone
+  + execute if loaded 3682 -57 2478 store success score #d1_here bt_dg if block 3682 -57 2478 minecraft:gilded_blackstone
+[positioned] data\bt_dungeon\function\d1\lift_on.mcfunction
+  - execute positioned 3662 -23 2456 run playsound minecraft:block.chain.place block @a[x=3628,y=-27,z=2434,dx=88,dy=39,dz=84] ~ ~ ~ 1 0.6
+  + execute positioned 3662 -55 2456 run playsound minecraft:block.chain.place block @a[x=3628,y=-59,z=2434,dx=88,dy=39,dz=84] ~ ~ ~ 1 0.6
+[positioned] data\bt_dungeon\function\d1\lift_on.mcfunction
+  - execute positioned 3662 -23 2456 run playsound minecraft:block.iron_trapdoor.open block @a[x=3628,y=-27,z=2434,dx=88,dy=39,dz=84] ~ ~ ~ 1 0.7
+  + execute positioned 3662 -55 2456 run playsound minecraft:block.iron_trapdoor.open block @a[x=3628,y=-59,z=2434,dx=88,dy=39,dz=84] ~ ~ ~ 1 0.7

@@ -1,0 +1,19 @@
+{
+ "load": [
+  {"할일": "뒤에더함", "뒤": "scoreboard objectives add bt_shard6 dummy", "새줄": ["# 6호 길찾기형(#d6_ver 3): 한 번 다시 첫 채우기(표지·상자·문을 새 판으로)", "execute unless score #d6_ver bt_dg matches 3 run scoreboard players set #d6_new bt_dg 0", "scoreboard players set #d6_ver bt_dg 3", "scoreboard players add #d6_pg bt_dg 0"]},
+  {"할일": "뺌", "줄": "scoreboard players add #d6_pc bt_dg 0"},
+  {"할일": "뺌", "줄": "scoreboard players add #d6_pm bt_dg 0"},
+  {"할일": "뺌", "줄": "scoreboard players add #d6_pd bt_dg 0"},
+  {"할일": "뺌", "줄": "scoreboard players add #d6_ps bt_dg 0"},
+  {"할일": "뺌", "줄": "scoreboard players add #d6_p1 bt_dg 0"},
+  {"할일": "뺌", "줄": "scoreboard players add #d6_pb bt_dg 0"},
+  {"할일": "뺌", "줄": "scoreboard players add #d6_sw bt_dg 0"},
+  {"할일": "뺌", "줄": "scoreboard players add #d6_nx bt_dg 0"},
+  {"할일": "뺌", "줄": "scoreboard players add #d6_tk bt_dg 0"},
+  {"할일": "뺌", "줄": "scoreboard players add #d6_w bt_dg 0"},
+  {"할일": "뺌", "줄": "scoreboard players add #d6_bk bt_dg 0"}
+ ],
+ "off": [
+  {"할일": "뺌", "줄": "schedule clear bt_dungeon:d6/fast"}
+ ]
+}

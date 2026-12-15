@@ -1,0 +1,16 @@
+{"호": 1, "종류": "입구", "tp": [3642, -15, 2540], "설수있음": true, "밑": "minecraft:polished_deepslate", "발": "minecraft:air", "머리": "minecraft:air", "판정상자안": null, "백업같은자리밑": "minecraft:polished_deepslate"}
+{"호": 1, "종류": "목적지", "tp": [3672, -56, 2452], "설수있음": true, "밑": "minecraft:polished_blackstone_bricks", "발": "minecraft:cave_air", "머리": "minecraft:cave_air", "판정상자안": true, "백업같은자리밑": "minecraft:polished_blackstone_bricks"}
+{"호": 2, "종류": "입구", "tp": [4438, -9, 3708], "설수있음": true, "밑": "minecraft:sand", "발": "minecraft:air", "머리": "minecraft:air", "판정상자안": null, "백업같은자리밑": "minecraft:sand"}
+{"호": 2, "종류": "목적지", "tp": [4434, -44, 3634], "설수있음": true, "밑": "minecraft:smooth_sandstone", "발": "minecraft:cave_air", "머리": "minecraft:cave_air", "판정상자안": true, "백업같은자리밑": "minecraft:smooth_sandstone"}
+{"호": 3, "종류": "입구", "tp": [3766, 22, 735], "설수있음": true, "밑": "minecraft:snow_block", "발": "minecraft:air", "머리": "minecraft:air", "판정상자안": null, "백업같은자리밑": "minecraft:snow_block"}
+{"호": 3, "종류": "목적지", "tp": [3820, -21, 699], "설수있음": true, "밑": "minecraft:packed_ice", "발": "minecraft:cave_air", "머리": "minecraft:cave_air", "판정상자안": true, "백업같은자리밑": "minecraft:packed_ice"}
+{"호": 4, "종류": "입구", "tp": [1838, 2, 4426], "설수있음": true, "밑": "minecraft:packed_mud", "발": "minecraft:air", "머리": "minecraft:air", "판정상자안": null, "백업같은자리밑": "minecraft:packed_mud"}
+{"호": 4, "종류": "목적지", "tp": [1849, -31, 4390], "설수있음": true, "밑": "minecraft:mud_bricks", "발": "minecraft:cave_air", "머리": "minecraft:cave_air", "판정상자안": true, "백업같은자리밑": "minecraft:mud_bricks"}
+{"호": 5, "종류": "입구", "tp": [2911, 6, 1297], "설수있음": true, "밑": "minecraft:tuff", "발": "minecraft:air", "머리": "minecraft:air", "판정상자안": null, "백업같은자리밑": "minecraft:tuff"}
+{"호": 5, "종류": "목적지", "tp": [2906, -41, 1372], "설수있음": true, "밑": "minecraft:blackstone", "발": "minecraft:cave_air", "머리": "minecraft:cave_air", "판정상자안": true, "백업같은자리밑": "minecraft:blackstone"}
+{"호": 6, "종류": "입구", "tp": [503.5, -6, 2741.5], "설수있음": true, "밑": "minecraft:grass_block[snowy=false]", "발": "minecraft:air", "머리": "minecraft:air", "판정상자안": null, "백업같은자리밑": "minecraft:grass_block[snowy=false]"}
+{"호": 6, "종류": "목적지", "tp": [579, -37, 2765], "설수있음": true, "밑": "minecraft:mossy_stone_bricks", "발": "minecraft:cave_air", "머리": "minecraft:cave_air", "판정상자안": true, "백업같은자리밑": "minecraft:mossy_stone_bricks"}
+{"호": 7, "종류": "입구", "tp": [3051, 1, 4311], "설수있음": true, "밑": "minecraft:grass_block[snowy=false]", "발": "minecraft:air", "머리": "minecraft:air", "판정상자안": null, "백업같은자리밑": "minecraft:grass_block[snowy=false]"}
+{"호": 7, "종류": "목적지", "tp": [3036, -37, 4332], "설수있음": true, "밑": "minecraft:stone_bricks", "발": "minecraft:cave_air", "머리": "minecraft:cave_air", "판정상자안": true, "백업같은자리밑": "minecraft:stone_bricks"}
+{"호": "제단", "종류": "목적지", "tp": [3690, -56, 2518], "설수있음": true, "밑": "minecraft:gilded_blackstone", "발": "minecraft:cave_air", "머리": "minecraft:cave_air", "판정상자안": false, "백업같은자리밑": "minecraft:gilded_blackstone"}
+설 수 있음 15 / 15 상자 안 7 / 8
