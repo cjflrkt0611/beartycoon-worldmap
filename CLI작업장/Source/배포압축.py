@@ -2,7 +2,7 @@
 python -I -X utf8 배포압축.py <세계 폴더> <출력 zip> <zip 안 폴더 이름>
 - 게임(javaw)이 켜져 있으면 멈춘다.
 - 빼는 것: session.lock, 플레이어 개인 기록(players/·ec_player_profiles/·modplayerdata/·essentialcommands/·playerdata/·stats/·advancements/)
-- 12/15부터 같이 빼는 것: 제작자 검수용 팩 bt_tour16, 되돌리기 보관 차원(dimensions/bt_place)의 .mca, 제작자 점수(배포사본손질.py)
+- 12/15부터 같이 빼는 것: 제작자 검수용 팩 bt_tour16, 건축물 설치 도구 bt_place(데이터팩·저장소·되돌리기 차원, 사용자 12/15), 두 팩의 점수판과 제작자 점수(배포사본손질.py)
 - 끝에 zip을 다시 열어 파일 수·CRC 검사(testzip)를 하고 SHA256을 출력한다.
 """
 import hashlib, os, shutil, subprocess, sys, tempfile, zipfile
@@ -22,9 +22,11 @@ with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as z:
             dn[:] = [d for d in dn if d not in SKIP_DIRS]
         relp = rel.replace('\\', '/')
         if relp == 'datapacks':
-            dn[:] = [d for d in dn if d != 'bt_tour16']
+            dn[:] = [d for d in dn if d not in ('bt_tour16', 'bt_place')]
+        if relp in ('data', 'dimensions'):
+            dn[:] = [d for d in dn if d != 'bt_place']
         for f in fn:
-            if f == 'session.lock' or (relp.startswith('dimensions/bt_place') and f.endswith('.mca')):
+            if f == 'session.lock':
                 continue
             p = os.path.join(dp, f)
             if rel == '.' and f in ('level.dat', 'level.dat_old'):  # 계정 UUID(singleplayer_uuid) 등 개인 정보 뺀 사본으로
@@ -33,10 +35,10 @@ with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as z:
                 subprocess.run([sys.executable, '-I', '-X', 'utf8', os.path.join(os.path.dirname(os.path.abspath(__file__)), '레벨개인정보빼기.py'), tmp], check=True)
                 fix(tmp, 'level')
                 p = tmp
-            elif (relp, f) == ('data/bt_place', 'command_storage.dat') or f == 'scoreboard.dat':
+            elif f == 'scoreboard.dat':
                 tmp = os.path.join(tempfile.mkdtemp(), f)
                 shutil.copy2(p, tmp)
-                fix(tmp, 'storage' if f == 'command_storage.dat' else 'scoreboard')
+                fix(tmp, 'scoreboard')
                 p = tmp
             z.write(p, os.path.join(top, os.path.relpath(os.path.join(dp, f), src)).replace('\\', '/'))
             n += 1
