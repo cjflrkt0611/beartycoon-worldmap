@@ -1,0 +1,14888 @@
+[
+{
+"동네": [
+3328,
+4032
+],
+"무리": 1,
+"칸": 4079,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"dirt": 1,
+"stone": 1,
+"grass_block": 1
+},
+"큰무리": {
+"x": 3350,
+"y": 134,
+"z": 4050,
+"n": 4079,
+"blk": [
+"dirt",
+"stone",
+"grass_block"
+]
+}
+},
+{
+"동네": [
+1728,
+4800
+],
+"무리": 109,
+"칸": 683,
+"곳": {
+"건물·설치 상자 안": 109
+},
+"블록": {
+"yellow_carpet": 36,
+"yellow_terracotta": 36,
+"deepslate_bricks": 27,
+"blue_wool": 10
+},
+"큰무리": {
+"x": 1751,
+"y": 173,
+"z": 4845,
+"n": 111,
+"blk": [
+"deepslate_bricks",
+"stone",
+"light_gray_concrete_powder"
+]
+}
+},
+{
+"동네": [
+4800,
+3328
+],
+"무리": 2,
+"칸": 397,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"cut_sandstone": 2,
+"chiseled_sandstone": 1,
+"orange_terracotta": 1,
+"gold_block": 1
+},
+"큰무리": {
+"x": 4837,
+"y": 38,
+"z": 3362,
+"n": 205,
+"blk": [
+"cut_sandstone",
+"gold_block",
+"raw_gold_block"
+]
+}
+},
+{
+"동네": [
+4800,
+3584
+],
+"무리": 2,
+"칸": 397,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"cut_sandstone": 2,
+"chiseled_sandstone": 1,
+"orange_terracotta": 1,
+"gold_block": 1
+},
+"큰무리": {
+"x": 4837,
+"y": 38,
+"z": 3618,
+"n": 205,
+"blk": [
+"cut_sandstone",
+"gold_block",
+"raw_gold_block"
+]
+}
+},
+{
+"동네": [
+5056,
+3328
+],
+"무리": 2,
+"칸": 397,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"cut_sandstone": 2,
+"chiseled_sandstone": 1,
+"orange_terracotta": 1,
+"gold_block": 1
+},
+"큰무리": {
+"x": 5093,
+"y": 38,
+"z": 3362,
+"n": 205,
+"blk": [
+"cut_sandstone",
+"gold_block",
+"raw_gold_block"
+]
+}
+},
+{
+"동네": [
+5056,
+3584
+],
+"무리": 2,
+"칸": 397,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"cut_sandstone": 2,
+"chiseled_sandstone": 1,
+"orange_terracotta": 1,
+"gold_block": 1
+},
+"큰무리": {
+"x": 5093,
+"y": 38,
+"z": 3618,
+"n": 205,
+"blk": [
+"cut_sandstone",
+"gold_block",
+"raw_gold_block"
+]
+}
+},
+{
+"동네": [
+3648,
+3264
+],
+"무리": 2,
+"칸": 365,
+"곳": {
+"건물·설치 상자 안": 2
+},
+"블록": {
+"barrel": 1,
+"spruce_planks": 1,
+"spruce_slab": 1,
+"stripped_spruce_log": 1
+},
+"큰무리": {
+"x": 3678,
+"y": 103,
+"z": 3275,
+"n": 364,
+"blk": [
+"spruce_planks",
+"spruce_slab",
+"stripped_spruce_log"
+]
+}
+},
+{
+"동네": [
+2880,
+3136
+],
+"무리": 1,
+"칸": 364,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"spruce_planks": 1,
+"spruce_slab": 1,
+"stripped_spruce_log": 1
+},
+"큰무리": {
+"x": 2901,
+"y": 110,
+"z": 3187,
+"n": 364,
+"blk": [
+"spruce_planks",
+"spruce_slab",
+"stripped_spruce_log"
+]
+}
+},
+{
+"동네": [
+832,
+3136
+],
+"무리": 101,
+"칸": 349,
+"곳": {
+"인공 3칸 안": 101
+},
+"블록": {
+"black_stained_glass": 96,
+"oak_leaves": 29,
+"lime_stained_glass": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 874,
+"y": 77,
+"z": 3164,
+"n": 73,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+2368,
+2496
+],
+"무리": 15,
+"칸": 336,
+"곳": {
+"건물·설치 상자 안": 15
+},
+"블록": {
+"spruce_stairs": 9,
+"spruce_planks": 6,
+"spruce_slab": 4,
+"iron_bars": 3
+},
+"큰무리": {
+"x": 2400,
+"y": -7,
+"z": 2536,
+"n": 231,
+"blk": [
+"dark_oak_wood",
+"spruce_slab",
+"iron_block"
+]
+}
+},
+{
+"동네": [
+1728,
+4736
+],
+"무리": 47,
+"칸": 335,
+"곳": {
+"건물·설치 상자 안": 47
+},
+"블록": {
+"stone": 29,
+"stone_bricks": 7,
+"andesite_wall": 6,
+"andesite_slab": 4
+},
+"큰무리": {
+"x": 1744,
+"y": 76,
+"z": 4764,
+"n": 83,
+"blk": [
+"deepslate_bricks",
+"cobbled_deepslate",
+"polished_deepslate_wall"
+]
+}
+},
+{
+"동네": [
+832,
+2816
+],
+"무리": 142,
+"칸": 318,
+"곳": {
+"인공 3칸 안": 142
+},
+"블록": {
+"black_stained_glass": 128,
+"oak_leaves": 37,
+"lime_stained_glass": 6,
+"red_stained_glass": 4
+},
+"큰무리": {
+"x": 892,
+"y": -2,
+"z": 2816,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+3584,
+4224
+],
+"무리": 2,
+"칸": 310,
+"곳": {
+"자연": 2
+},
+"블록": {
+"jungle_leaves": 6
+},
+"큰무리": {
+"x": 3639,
+"y": -7,
+"z": 4226,
+"n": 225,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3136,
+3520
+],
+"무리": 6,
+"칸": 298,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"oak_leaves": 10,
+"oak_log": 3,
+"oak_fence": 2,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 3161,
+"y": 97,
+"z": 3566,
+"n": 105,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1088,
+2944
+],
+"무리": 130,
+"칸": 289,
+"곳": {
+"인공 3칸 안": 130
+},
+"블록": {
+"black_stained_glass": 110,
+"oak_leaves": 33,
+"yellow_stained_glass": 5,
+"red_stained_glass": 4
+},
+"큰무리": {
+"x": 1097,
+"y": 1,
+"z": 2949,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+1024,
+3008
+],
+"무리": 138,
+"칸": 284,
+"곳": {
+"인공 3칸 안": 138
+},
+"블록": {
+"black_stained_glass": 116,
+"oak_leaves": 35,
+"lime_stained_glass": 8,
+"yellow_stained_glass": 5
+},
+"큰무리": {
+"x": 1055,
+"y": 2,
+"z": 3010,
+"n": 30,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+832,
+2880
+],
+"무리": 134,
+"칸": 273,
+"곳": {
+"인공 3칸 안": 134
+},
+"블록": {
+"black_stained_glass": 111,
+"oak_leaves": 32,
+"lime_stained_glass": 6,
+"yellow_stained_glass": 5
+},
+"큰무리": {
+"x": 878,
+"y": 3,
+"z": 2908,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+896,
+2688
+],
+"무리": 127,
+"칸": 267,
+"곳": {
+"인공 3칸 안": 127
+},
+"블록": {
+"black_stained_glass": 112,
+"oak_leaves": 32,
+"lime_stained_glass": 6,
+"magenta_stained_glass": 4
+},
+"큰무리": {
+"x": 937,
+"y": 1,
+"z": 2713,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+3008,
+3456
+],
+"무리": 5,
+"칸": 261,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"oak_leaves": 8,
+"oak_log": 2,
+"oak_fence": 1,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 3041,
+"y": 98,
+"z": 3509,
+"n": 114,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1088,
+3136
+],
+"무리": 109,
+"칸": 244,
+"곳": {
+"인공 3칸 안": 109
+},
+"블록": {
+"black_stained_glass": 102,
+"oak_leaves": 30,
+"lime_stained_glass": 6,
+"oak_wood": 2
+},
+"큰무리": {
+"x": 1124,
+"y": 126,
+"z": 3192,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+1536,
+2496
+],
+"무리": 107,
+"칸": 240,
+"곳": {
+"인공 3칸 안": 107
+},
+"블록": {
+"black_stained_glass": 97,
+"oak_leaves": 28,
+"lime_stained_glass": 6,
+"yellow_stained_glass": 5
+},
+"큰무리": {
+"x": 1555,
+"y": 14,
+"z": 2557,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+1728,
+4864
+],
+"무리": 49,
+"칸": 238,
+"곳": {
+"건물·설치 상자 안": 49
+},
+"블록": {
+"stone": 23,
+"andesite_wall": 16,
+"stone_slab": 12,
+"deepslate_bricks": 11
+},
+"큰무리": {
+"x": 1742,
+"y": 107,
+"z": 4895,
+"n": 20,
+"blk": [
+"deepslate_bricks"
+]
+}
+},
+{
+"동네": [
+1024,
+2752
+],
+"무리": 119,
+"칸": 236,
+"곳": {
+"인공 3칸 안": 117,
+"건물·설치 상자 안": 2
+},
+"블록": {
+"black_stained_glass": 106,
+"oak_leaves": 31,
+"lime_stained_glass": 6,
+"blue_stained_glass": 3
+},
+"큰무리": {
+"x": 1077,
+"y": 9,
+"z": 2801,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+192,
+2560
+],
+"무리": 102,
+"칸": 227,
+"곳": {
+"인공 3칸 안": 102
+},
+"블록": {
+"black_stained_glass": 97,
+"oak_leaves": 25,
+"lime_stained_glass": 6,
+"oak_wood": 2
+},
+"큰무리": {
+"x": 242,
+"y": -4,
+"z": 2577,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+2880,
+3456
+],
+"무리": 4,
+"칸": 224,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"oak_leaves": 8,
+"oak_log": 2,
+"jungle_leaves": 1,
+"spruce_leaves": 1
+},
+"큰무리": {
+"x": 2926,
+"y": 101,
+"z": 3488,
+"n": 95,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3072,
+3392
+],
+"무리": 7,
+"칸": 222,
+"곳": {
+"인공 3칸 안": 7
+},
+"블록": {
+"oak_leaves": 7,
+"oak_log": 5,
+"jungle_leaves": 3,
+"oak_fence": 3
+},
+"큰무리": {
+"x": 3074,
+"y": 94,
+"z": 3444,
+"n": 96,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+960,
+3008
+],
+"무리": 100,
+"칸": 222,
+"곳": {
+"인공 3칸 안": 100
+},
+"블록": {
+"black_stained_glass": 84,
+"oak_leaves": 25,
+"red_stained_glass": 4,
+"lime_stained_glass": 4
+},
+"큰무리": {
+"x": 991,
+"y": 5,
+"z": 3059,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+448,
+3072
+],
+"무리": 107,
+"칸": 221,
+"곳": {
+"인공 3칸 안": 107
+},
+"블록": {
+"black_stained_glass": 98,
+"oak_leaves": 30,
+"lime_stained_glass": 6,
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 466,
+"y": 10,
+"z": 3120,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+3456,
+3328
+],
+"무리": 8,
+"칸": 211,
+"곳": {
+"인공 3칸 안": 8
+},
+"블록": {
+"oak_leaves": 8,
+"oak_log": 6,
+"oak_fence": 3,
+"jungle_leaves": 3
+},
+"큰무리": {
+"x": 3459,
+"y": 111,
+"z": 3380,
+"n": 60,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3264,
+3520
+],
+"무리": 3,
+"칸": 210,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"oak_leaves": 6,
+"oak_fence": 1
+},
+"큰무리": {
+"x": 3298,
+"y": 95,
+"z": 3550,
+"n": 114,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1024,
+2944
+],
+"무리": 105,
+"칸": 209,
+"곳": {
+"인공 3칸 안": 105
+},
+"블록": {
+"black_stained_glass": 84,
+"oak_leaves": 24,
+"yellow_stained_glass": 7,
+"red_stained_glass": 4
+},
+"큰무리": {
+"x": 1082,
+"y": 2,
+"z": 2995,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+704,
+2816
+],
+"무리": 100,
+"칸": 209,
+"곳": {
+"인공 3칸 안": 100
+},
+"블록": {
+"black_stained_glass": 91,
+"oak_leaves": 27,
+"lime_stained_glass": 4,
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 732,
+"y": 8,
+"z": 2872,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+832,
+2752
+],
+"무리": 93,
+"칸": 202,
+"곳": {
+"인공 3칸 안": 93
+},
+"블록": {
+"black_stained_glass": 88,
+"oak_leaves": 29,
+"lime_stained_glass": 6,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 880,
+"y": 4,
+"z": 2808,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+1344,
+2304
+],
+"무리": 98,
+"칸": 201,
+"곳": {
+"인공 3칸 안": 98
+},
+"블록": {
+"black_stained_glass": 93,
+"oak_leaves": 27,
+"lime_stained_glass": 6,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 1361,
+"y": 23,
+"z": 2344,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+3328,
+3456
+],
+"무리": 4,
+"칸": 201,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"oak_leaves": 7,
+"oak_log": 2,
+"jungle_leaves": 1,
+"oak_fence": 1
+},
+"큰무리": {
+"x": 3361,
+"y": 91,
+"z": 3457,
+"n": 96,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+1152,
+2944
+],
+"무리": 93,
+"칸": 195,
+"곳": {
+"인공 3칸 안": 93
+},
+"블록": {
+"black_stained_glass": 82,
+"oak_leaves": 24,
+"red_stained_glass": 4,
+"yellow_stained_glass": 4
+},
+"큰무리": {
+"x": 1192,
+"y": 4,
+"z": 2996,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+1088,
+3392
+],
+"무리": 54,
+"칸": 195,
+"곳": {
+"인공 3칸 안": 53,
+"자연": 1
+},
+"블록": {
+"black_stained_glass": 51,
+"oak_leaves": 17,
+"lime_stained_glass": 3,
+"magenta_stained_glass": 1
+},
+"큰무리": {
+"x": 1132,
+"y": -6,
+"z": 3446,
+"n": 72,
+"blk": [
+"oak_leaves",
+"black_stained_glass"
+]
+}
+},
+{
+"동네": [
+640,
+2816
+],
+"무리": 94,
+"칸": 194,
+"곳": {
+"인공 3칸 안": 94
+},
+"블록": {
+"black_stained_glass": 85,
+"oak_leaves": 27,
+"lime_stained_glass": 6,
+"magenta_stained_glass": 3
+},
+"큰무리": {
+"x": 687,
+"y": 4,
+"z": 2846,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+3328,
+3392
+],
+"무리": 4,
+"칸": 191,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"oak_leaves": 7,
+"oak_log": 2,
+"oak_fence": 1,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 3369,
+"y": 92,
+"z": 3449,
+"n": 98,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1408,
+2240
+],
+"무리": 95,
+"칸": 188,
+"곳": {
+"인공 3칸 안": 95
+},
+"블록": {
+"black_stained_glass": 86,
+"oak_leaves": 24,
+"red_stained_glass": 4,
+"light_gray_stained_glass": 3
+},
+"큰무리": {
+"x": 1439,
+"y": 22,
+"z": 2276,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+2752,
+2752
+],
+"무리": 5,
+"칸": 188,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"oak_leaves": 6,
+"oak_log": 4,
+"jungle_leaves": 2,
+"spruce_leaves": 1
+},
+"큰무리": {
+"x": 2796,
+"y": 98,
+"z": 2795,
+"n": 82,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+768,
+2304
+],
+"무리": 88,
+"칸": 188,
+"곳": {
+"인공 3칸 안": 88
+},
+"블록": {
+"black_stained_glass": 78,
+"oak_leaves": 27,
+"lime_stained_glass": 6,
+"magenta_stained_glass": 2
+},
+"큰무리": {
+"x": 775,
+"y": 6,
+"z": 2353,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+576,
+2432
+],
+"무리": 83,
+"칸": 187,
+"곳": {
+"인공 3칸 안": 83
+},
+"블록": {
+"black_stained_glass": 76,
+"oak_leaves": 27,
+"lime_stained_glass": 5,
+"light_gray_stained_glass": 3
+},
+"큰무리": {
+"x": 593,
+"y": 20,
+"z": 2490,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+448,
+2112
+],
+"무리": 84,
+"칸": 185,
+"곳": {
+"인공 3칸 안": 84
+},
+"블록": {
+"black_stained_glass": 79,
+"oak_leaves": 24,
+"lime_stained_glass": 4,
+"pink_stained_glass": 2
+},
+"큰무리": {
+"x": 491,
+"y": 7,
+"z": 2167,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+448,
+3200
+],
+"무리": 93,
+"칸": 185,
+"곳": {
+"인공 3칸 안": 93
+},
+"블록": {
+"black_stained_glass": 88,
+"oak_leaves": 25,
+"lime_stained_glass": 6,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 473,
+"y": 13,
+"z": 3228,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+448,
+3392
+],
+"무리": 70,
+"칸": 185,
+"곳": {
+"인공 3칸 안": 70
+},
+"블록": {
+"black_stained_glass": 67,
+"oak_leaves": 20,
+"lime_stained_glass": 3,
+"oak_wood": 2
+},
+"큰무리": {
+"x": 462,
+"y": 5,
+"z": 3440,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+704,
+2560
+],
+"무리": 1,
+"칸": 185,
+"곳": {
+"자연": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 709,
+"y": 26,
+"z": 2598,
+"n": 185,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1728,
+320
+],
+"무리": 9,
+"칸": 177,
+"곳": {
+"자연": 1,
+"인공 3칸 안": 8
+},
+"블록": {
+"spruce_fence": 14,
+"oak_wood": 8,
+"oak_leaves": 2,
+"jungle_wood": 1
+},
+"큰무리": {
+"x": 1737,
+"y": -6,
+"z": 358,
+"n": 146,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_wood"
+]
+}
+},
+{
+"동네": [
+3392,
+3456
+],
+"무리": 6,
+"칸": 177,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"oak_leaves": 5,
+"oak_log": 3,
+"jungle_leaves": 3,
+"oak_fence": 3
+},
+"큰무리": {
+"x": 3402,
+"y": 101,
+"z": 3470,
+"n": 60,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+384,
+2688
+],
+"무리": 81,
+"칸": 175,
+"곳": {
+"인공 3칸 안": 81
+},
+"블록": {
+"black_stained_glass": 76,
+"oak_leaves": 25,
+"lime_stained_glass": 6,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 415,
+"y": 8,
+"z": 2701,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+3520,
+3200
+],
+"무리": 6,
+"칸": 171,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"oak_log": 6,
+"oak_leaves": 5,
+"jungle_leaves": 4,
+"spruce_leaves": 3
+},
+"큰무리": {
+"x": 3558,
+"y": 98,
+"z": 3254,
+"n": 46,
+"blk": [
+"oak_leaves",
+"oak_log",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+704,
+3392
+],
+"무리": 75,
+"칸": 171,
+"곳": {
+"인공 3칸 안": 75
+},
+"블록": {
+"black_stained_glass": 71,
+"oak_leaves": 22,
+"light_gray_stained_glass": 3,
+"lime_stained_glass": 2
+},
+"큰무리": {
+"x": 759,
+"y": 8,
+"z": 3452,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+384,
+2240
+],
+"무리": 73,
+"칸": 169,
+"곳": {
+"인공 3칸 안": 73
+},
+"블록": {
+"black_stained_glass": 72,
+"oak_leaves": 22,
+"lime_stained_glass": 2,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 439,
+"y": 10,
+"z": 2301,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+2944,
+4480
+],
+"무리": 4,
+"칸": 167,
+"곳": {
+"건물·설치 상자 안": 4
+},
+"블록": {
+"waxed_exposed_cut_copper": 4,
+"iron_chain": 1,
+"waxed_lightning_rod": 1
+},
+"큰무리": {
+"x": 2973,
+"y": 28,
+"z": 4526,
+"n": 64,
+"blk": [
+"waxed_exposed_cut_copper"
+]
+}
+},
+{
+"동네": [
+3264,
+5120
+],
+"무리": 4,
+"칸": 167,
+"곳": {
+"건물·설치 상자 안": 4
+},
+"블록": {
+"waxed_exposed_cut_copper": 4,
+"iron_chain": 1,
+"waxed_lightning_rod": 1
+},
+"큰무리": {
+"x": 3282,
+"y": 53,
+"z": 5125,
+"n": 64,
+"blk": [
+"waxed_exposed_cut_copper"
+]
+}
+},
+{
+"동네": [
+3840,
+4352
+],
+"무리": 3,
+"칸": 166,
+"곳": {
+"자연": 3
+},
+"블록": {
+"jungle_leaves": 6,
+"jungle_log": 1,
+"cocoa": 1
+},
+"큰무리": {
+"x": 3882,
+"y": -1,
+"z": 4356,
+"n": 87,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+2624,
+3328
+],
+"무리": 3,
+"칸": 165,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"oak_leaves": 5,
+"oak_log": 1,
+"oak_fence": 1,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 2627,
+"y": 96,
+"z": 3370,
+"n": 100,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+5120,
+3072
+],
+"무리": 9,
+"칸": 165,
+"곳": {
+"건물·설치 상자 안": 9
+},
+"블록": {
+"jungle_leaves": 18,
+"jungle_log": 8,
+"cocoa": 1
+},
+"큰무리": {
+"x": 5120,
+"y": -3,
+"z": 3078,
+"n": 20,
+"blk": [
+"jungle_leaves",
+"jungle_log",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+5184,
+3008
+],
+"무리": 9,
+"칸": 165,
+"곳": {
+"건물·설치 상자 안": 9
+},
+"블록": {
+"jungle_leaves": 18,
+"jungle_log": 8,
+"cocoa": 1
+},
+"큰무리": {
+"x": 5209,
+"y": -7,
+"z": 3024,
+"n": 21,
+"blk": [
+"jungle_leaves",
+"jungle_log",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+512,
+2112
+],
+"무리": 78,
+"칸": 164,
+"곳": {
+"인공 3칸 안": 78
+},
+"블록": {
+"black_stained_glass": 69,
+"oak_leaves": 23,
+"lime_stained_glass": 5,
+"magenta_stained_glass": 4
+},
+"큰무리": {
+"x": 554,
+"y": 3,
+"z": 2135,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+960,
+2880
+],
+"무리": 75,
+"칸": 163,
+"곳": {
+"인공 3칸 안": 75
+},
+"블록": {
+"black_stained_glass": 70,
+"oak_leaves": 18,
+"green_stained_glass": 3,
+"lime_stained_glass": 2
+},
+"큰무리": {
+"x": 1015,
+"y": 3,
+"z": 2914,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+3392,
+3008
+],
+"무리": 3,
+"칸": 161,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"oak_leaves": 4,
+"jungle_leaves": 2,
+"oak_log": 1,
+"oak_fence": 1
+},
+"큰무리": {
+"x": 3419,
+"y": 97,
+"z": 3037,
+"n": 96,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3200,
+3392
+],
+"무리": 3,
+"칸": 160,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"oak_leaves": 5,
+"oak_log": 1,
+"oak_fence": 1,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 3214,
+"y": 98,
+"z": 3413,
+"n": 95,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+448,
+2240
+],
+"무리": 72,
+"칸": 159,
+"곳": {
+"인공 3칸 안": 72
+},
+"블록": {
+"black_stained_glass": 67,
+"oak_leaves": 19,
+"lime_stained_glass": 6,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 476,
+"y": 10,
+"z": 2302,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+2624,
+3136
+],
+"무리": 3,
+"칸": 158,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"oak_leaves": 5,
+"oak_log": 2,
+"jungle_leaves": 1,
+"spruce_leaves": 1
+},
+"큰무리": {
+"x": 2644,
+"y": 93,
+"z": 3154,
+"n": 107,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3008,
+3264
+],
+"무리": 3,
+"칸": 157,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"oak_leaves": 6,
+"oak_fence": 1
+},
+"큰무리": {
+"x": 3023,
+"y": 95,
+"z": 3273,
+"n": 95,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3200,
+2688
+],
+"무리": 1,
+"칸": 153,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 3250,
+"y": 99,
+"z": 2748,
+"n": 153,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1024,
+2240
+],
+"무리": 67,
+"칸": 148,
+"곳": {
+"인공 3칸 안": 67
+},
+"블록": {
+"black_stained_glass": 61,
+"oak_leaves": 17,
+"purple_stained_glass": 4,
+"lime_stained_glass": 3
+},
+"큰무리": {
+"x": 1039,
+"y": 9,
+"z": 2258,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+2944,
+5056
+],
+"무리": 17,
+"칸": 148,
+"곳": {
+"인공 3칸 안": 6,
+"건물·설치 상자 안": 11
+},
+"블록": {
+"spruce_fence": 7,
+"waxed_copper_grate": 6,
+"oak_wood": 5,
+"acacia_leaves": 3
+},
+"큰무리": {
+"x": 2999,
+"y": 23,
+"z": 5089,
+"n": 83,
+"blk": [
+"acacia_leaves",
+"acacia_leaves",
+"acacia_leaves"
+]
+}
+},
+{
+"동네": [
+832,
+3200
+],
+"무리": 74,
+"칸": 146,
+"곳": {
+"인공 3칸 안": 74
+},
+"블록": {
+"black_stained_glass": 65,
+"oak_leaves": 19,
+"lime_stained_glass": 5,
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 834,
+"y": 7,
+"z": 3226,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+2624,
+3456
+],
+"무리": 3,
+"칸": 143,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"oak_leaves": 5,
+"oak_log": 1,
+"oak_fence": 1,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 2677,
+"y": 88,
+"z": 3496,
+"n": 78,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+960,
+2624
+],
+"무리": 60,
+"칸": 135,
+"곳": {
+"인공 3칸 안": 60
+},
+"블록": {
+"black_stained_glass": 58,
+"oak_leaves": 13,
+"lime_stained_glass": 2,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 1016,
+"y": 4,
+"z": 2659,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+1728,
+4544
+],
+"무리": 3,
+"칸": 132,
+"곳": {
+"건물·설치 상자 안": 3
+},
+"블록": {
+"spruce_fence": 3,
+"oak_wood": 2,
+"grass_block": 1,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 1755,
+"y": -7,
+"z": 4547,
+"n": 103,
+"blk": [
+"oak_leaves",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1536,
+2304
+],
+"무리": 62,
+"칸": 127,
+"곳": {
+"인공 3칸 안": 62
+},
+"블록": {
+"black_stained_glass": 58,
+"oak_leaves": 18,
+"lime_stained_glass": 4,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 1598,
+"y": 25,
+"z": 2350,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+832,
+2240
+],
+"무리": 52,
+"칸": 126,
+"곳": {
+"인공 3칸 안": 52
+},
+"블록": {
+"black_stained_glass": 51,
+"oak_leaves": 15,
+"lime_stained_glass": 2,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 832,
+"y": 1,
+"z": 2270,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+1344,
+2112
+],
+"무리": 54,
+"칸": 125,
+"곳": {
+"인공 3칸 안": 54
+},
+"블록": {
+"black_stained_glass": 49,
+"oak_leaves": 12,
+"red_stained_glass": 2,
+"lime_stained_glass": 2
+},
+"큰무리": {
+"x": 1394,
+"y": 6,
+"z": 2170,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+1472,
+2624
+],
+"무리": 65,
+"칸": 124,
+"곳": {
+"인공 3칸 안": 65
+},
+"블록": {
+"black_stained_glass": 58,
+"oak_leaves": 15,
+"green_stained_glass": 3,
+"lime_stained_glass": 2
+},
+"큰무리": {
+"x": 1475,
+"y": 11,
+"z": 2666,
+"n": 10,
+"blk": [
+"black_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+2112,
+2688
+],
+"무리": 3,
+"칸": 122,
+"곳": {
+"건물·설치 상자 안": 3
+},
+"블록": {
+"oxidized_copper": 3,
+"weathered_copper": 2,
+"iron_chain": 1,
+"deepslate_brick_wall": 1
+},
+"큰무리": {
+"x": 2137,
+"y": -3,
+"z": 2718,
+"n": 74,
+"blk": [
+"oxidized_copper",
+"iron_chain",
+"weathered_copper"
+]
+}
+},
+{
+"동네": [
+1024,
+2624
+],
+"무리": 55,
+"칸": 117,
+"곳": {
+"인공 3칸 안": 55
+},
+"블록": {
+"black_stained_glass": 48,
+"oak_leaves": 17,
+"lime_stained_glass": 4,
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 1028,
+"y": 10,
+"z": 2668,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+2880,
+3264
+],
+"무리": 5,
+"칸": 117,
+"곳": {
+"자연": 1,
+"인공 3칸 안": 4
+},
+"블록": {
+"oak_leaves": 4,
+"oak_log": 3,
+"jungle_leaves": 2,
+"grass_block": 1
+},
+"큰무리": {
+"x": 2893,
+"y": 99,
+"z": 3325,
+"n": 60,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+4288,
+576
+],
+"무리": 4,
+"칸": 117,
+"곳": {
+"건물·설치 상자 안": 4
+},
+"블록": {
+"deepslate_tiles": 4,
+"snow": 4
+},
+"큰무리": {
+"x": 4351,
+"y": 90,
+"z": 632,
+"n": 104,
+"blk": [
+"deepslate_tiles",
+"snow"
+]
+}
+},
+{
+"동네": [
+1600,
+2304
+],
+"무리": 45,
+"칸": 116,
+"곳": {
+"인공 3칸 안": 45
+},
+"블록": {
+"black_stained_glass": 44,
+"oak_leaves": 12,
+"lime_stained_glass": 2,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 1606,
+"y": 19,
+"z": 2338,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+2752,
+2944
+],
+"무리": 4,
+"칸": 116,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"oak_leaves": 4,
+"oak_log": 3,
+"jungle_leaves": 2,
+"spruce_leaves": 1
+},
+"큰무리": {
+"x": 2780,
+"y": 99,
+"z": 2957,
+"n": 60,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+2944,
+3456
+],
+"무리": 4,
+"칸": 116,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"oak_leaves": 4,
+"oak_log": 3,
+"jungle_leaves": 2,
+"spruce_leaves": 1
+},
+"큰무리": {
+"x": 2990,
+"y": 98,
+"z": 3499,
+"n": 60,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+1344,
+2176
+],
+"무리": 53,
+"칸": 115,
+"곳": {
+"인공 3칸 안": 53
+},
+"블록": {
+"black_stained_glass": 50,
+"oak_leaves": 16,
+"lime_stained_glass": 4,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 1386,
+"y": 12,
+"z": 2182,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+2944,
+2368
+],
+"무리": 9,
+"칸": 113,
+"곳": {
+"건물·설치 상자 안": 9
+},
+"블록": {
+"mossy_cobblestone": 5,
+"stone": 3,
+"andesite": 3,
+"quartz_pillar": 2
+},
+"큰무리": {
+"x": 2957,
+"y": 18,
+"z": 2398,
+"n": 40,
+"blk": [
+"stone",
+"andesite",
+"andesite_slab"
+]
+}
+},
+{
+"동네": [
+2688,
+3328
+],
+"무리": 1,
+"칸": 111,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 2,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 2723,
+"y": 93,
+"z": 3332,
+"n": 111,
+"blk": [
+"oak_leaves",
+"jungle_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1024,
+2880
+],
+"무리": 49,
+"칸": 106,
+"곳": {
+"인공 3칸 안": 49
+},
+"블록": {
+"black_stained_glass": 42,
+"oak_leaves": 16,
+"lime_stained_glass": 4,
+"yellow_stained_glass": 3
+},
+"큰무리": {
+"x": 1027,
+"y": 9,
+"z": 2923,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+3520,
+4416
+],
+"무리": 3,
+"칸": 105,
+"곳": {
+"자연": 3
+},
+"블록": {
+"jungle_leaves": 6,
+"jungle_log": 1,
+"cocoa": 1
+},
+"큰무리": {
+"x": 3544,
+"y": 10,
+"z": 4441,
+"n": 75,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3648,
+4480
+],
+"무리": 3,
+"칸": 105,
+"곳": {
+"자연": 3
+},
+"블록": {
+"jungle_leaves": 6,
+"jungle_log": 1,
+"cocoa": 1
+},
+"큰무리": {
+"x": 3681,
+"y": 3,
+"z": 4485,
+"n": 75,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3136,
+3392
+],
+"무리": 2,
+"칸": 103,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"oak_leaves": 3,
+"oak_log": 1,
+"oak_fence": 1
+},
+"큰무리": {
+"x": 3199,
+"y": 95,
+"z": 3407,
+"n": 98,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3328,
+3136
+],
+"무리": 4,
+"칸": 102,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"oak_log": 4,
+"oak_leaves": 4,
+"jungle_leaves": 2,
+"spruce_leaves": 2
+},
+"큰무리": {
+"x": 3374,
+"y": 99,
+"z": 3178,
+"n": 28,
+"blk": [
+"oak_leaves",
+"oak_log",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1408,
+2624
+],
+"무리": 40,
+"칸": 99,
+"곳": {
+"건물·설치 상자 안": 21,
+"인공 3칸 안": 19
+},
+"블록": {
+"black_stained_glass": 32,
+"oak_leaves": 13,
+"lime_stained_glass": 4,
+"weathered_copper": 3
+},
+"큰무리": {
+"x": 1469,
+"y": 13,
+"z": 2663,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+3072,
+3008
+],
+"무리": 5,
+"칸": 99,
+"곳": {
+"인공 3칸 안": 1,
+"자연": 4
+},
+"블록": {
+"grass_block": 4,
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 3117,
+"y": 104,
+"z": 3061,
+"n": 95,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3008,
+4864
+],
+"무리": 20,
+"칸": 98,
+"곳": {
+"건물·설치 상자 안": 20
+},
+"블록": {
+"waxed_exposed_cut_copper": 19,
+"waxed_lightning_rod": 4
+},
+"큰무리": {
+"x": 3055,
+"y": 37,
+"z": 4899,
+"n": 20,
+"blk": [
+"waxed_exposed_cut_copper",
+"waxed_lightning_rod",
+"waxed_lightning_rod"
+]
+}
+},
+{
+"동네": [
+3200,
+3584
+],
+"무리": 1,
+"칸": 98,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 3206,
+"y": 91,
+"z": 3601,
+"n": 98,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3072,
+5056
+],
+"무리": 20,
+"칸": 98,
+"곳": {
+"건물·설치 상자 안": 20
+},
+"블록": {
+"waxed_exposed_cut_copper": 19,
+"waxed_lightning_rod": 4
+},
+"큰무리": {
+"x": 3114,
+"y": 33,
+"z": 5072,
+"n": 20,
+"blk": [
+"waxed_exposed_cut_copper",
+"waxed_lightning_rod",
+"waxed_lightning_rod"
+]
+}
+},
+{
+"동네": [
+3136,
+3136
+],
+"무리": 2,
+"칸": 96,
+"곳": {
+"자연": 1,
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3,
+"grass_block": 1
+},
+"큰무리": {
+"x": 3161,
+"y": 98,
+"z": 3193,
+"n": 95,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1792,
+4736
+],
+"무리": 22,
+"칸": 95,
+"곳": {
+"건물·설치 상자 안": 22
+},
+"블록": {
+"dark_oak_fence": 10,
+"spruce_fence": 8,
+"stone": 4,
+"polished_deepslate_wall": 3
+},
+"큰무리": {
+"x": 1803,
+"y": 50,
+"z": 4789,
+"n": 24,
+"blk": [
+"dark_oak_fence",
+"dark_oak_fence",
+"dark_oak_fence"
+]
+}
+},
+{
+"동네": [
+2944,
+2752
+],
+"무리": 1,
+"칸": 95,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 2969,
+"y": 95,
+"z": 2772,
+"n": 95,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+2816,
+2752
+],
+"무리": 1,
+"칸": 95,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 2850,
+"y": 101,
+"z": 2800,
+"n": 95,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3136,
+2816
+],
+"무리": 1,
+"칸": 95,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 3177,
+"y": 95,
+"z": 2863,
+"n": 95,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3136,
+3584
+],
+"무리": 1,
+"칸": 95,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 3158,
+"y": 89,
+"z": 3612,
+"n": 95,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3136,
+4992
+],
+"무리": 19,
+"칸": 95,
+"곳": {
+"건물·설치 상자 안": 19
+},
+"블록": {
+"waxed_exposed_cut_copper": 18,
+"waxed_lightning_rod": 4
+},
+"큰무리": {
+"x": 3191,
+"y": 32,
+"z": 4992,
+"n": 20,
+"blk": [
+"waxed_exposed_cut_copper",
+"waxed_lightning_rod",
+"waxed_lightning_rod"
+]
+}
+},
+{
+"동네": [
+3648,
+3328
+],
+"무리": 1,
+"칸": 95,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 3674,
+"y": 87,
+"z": 3374,
+"n": 95,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+768,
+3200
+],
+"무리": 37,
+"칸": 94,
+"곳": {
+"인공 3칸 안": 37
+},
+"블록": {
+"black_stained_glass": 34,
+"oak_leaves": 9,
+"cyan_stained_glass": 2,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 825,
+"y": 1,
+"z": 3238,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+2624,
+2944
+],
+"무리": 3,
+"칸": 93,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"oak_leaves": 4,
+"oak_log": 2,
+"oak_fence": 1,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 2654,
+"y": 91,
+"z": 2983,
+"n": 60,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+1728,
+4672
+],
+"무리": 18,
+"칸": 90,
+"곳": {
+"건물·설치 상자 안": 18
+},
+"블록": {
+"stone": 13,
+"stone_bricks": 7,
+"andesite_wall": 6,
+"smooth_stone_slab": 2
+},
+"큰무리": {
+"x": 1771,
+"y": 42,
+"z": 4729,
+"n": 26,
+"blk": [
+"stone",
+"andesite_wall",
+"stone_bricks"
+]
+}
+},
+{
+"동네": [
+3776,
+4480
+],
+"무리": 4,
+"칸": 90,
+"곳": {
+"건물·설치 상자 안": 3,
+"자연": 1
+},
+"블록": {
+"mangrove_fence": 3,
+"jungle_leaves": 3
+},
+"큰무리": {
+"x": 3829,
+"y": 12,
+"z": 4518,
+"n": 87,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+1088,
+3456
+],
+"무리": 38,
+"칸": 88,
+"곳": {
+"인공 3칸 안": 38
+},
+"블록": {
+"black_stained_glass": 34,
+"oak_leaves": 8,
+"magenta_stained_glass": 4,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 1136,
+"y": -4,
+"z": 3457,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+5120,
+3008
+],
+"무리": 5,
+"칸": 88,
+"곳": {
+"건물·설치 상자 안": 5
+},
+"블록": {
+"jungle_leaves": 10,
+"jungle_log": 4,
+"cocoa": 1
+},
+"큰무리": {
+"x": 5132,
+"y": -5,
+"z": 3015,
+"n": 19,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_log"
+]
+}
+},
+{
+"동네": [
+3520,
+4224
+],
+"무리": 1,
+"칸": 87,
+"곳": {
+"자연": 1
+},
+"블록": {
+"jungle_leaves": 3
+},
+"큰무리": {
+"x": 3532,
+"y": 1,
+"z": 4287,
+"n": 87,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+2880,
+4928
+],
+"무리": 16,
+"칸": 86,
+"곳": {
+"인공 3칸 안": 2,
+"건물·설치 상자 안": 14
+},
+"블록": {
+"waxed_exposed_cut_copper": 14,
+"spruce_fence": 4,
+"oak_wood": 2,
+"iron_chain": 1
+},
+"큰무리": {
+"x": 2936,
+"y": 52,
+"z": 4957,
+"n": 32,
+"blk": [
+"waxed_exposed_cut_copper"
+]
+}
+},
+{
+"동네": [
+2944,
+4992
+],
+"무리": 16,
+"칸": 86,
+"곳": {
+"건물·설치 상자 안": 16
+},
+"블록": {
+"waxed_exposed_cut_copper": 15,
+"waxed_lightning_rod": 4
+},
+"큰무리": {
+"x": 3006,
+"y": 32,
+"z": 5025,
+"n": 20,
+"blk": [
+"waxed_exposed_cut_copper",
+"waxed_lightning_rod",
+"waxed_lightning_rod"
+]
+}
+},
+{
+"동네": [
+3520,
+4544
+],
+"무리": 1,
+"칸": 85,
+"곳": {
+"자연": 1
+},
+"블록": {
+"jungle_leaves": 3
+},
+"큰무리": {
+"x": 3563,
+"y": 15,
+"z": 4579,
+"n": 85,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3712,
+4544
+],
+"무리": 1,
+"칸": 85,
+"곳": {
+"자연": 1
+},
+"블록": {
+"jungle_leaves": 3
+},
+"큰무리": {
+"x": 3721,
+"y": 8,
+"z": 4545,
+"n": 85,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3712,
+4608
+],
+"무리": 1,
+"칸": 85,
+"곳": {
+"자연": 1
+},
+"블록": {
+"jungle_leaves": 3
+},
+"큰무리": {
+"x": 3730,
+"y": -7,
+"z": 4633,
+"n": 85,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3840,
+4224
+],
+"무리": 1,
+"칸": 85,
+"곳": {
+"자연": 1
+},
+"블록": {
+"jungle_leaves": 3
+},
+"큰무리": {
+"x": 3881,
+"y": 1,
+"z": 4268,
+"n": 85,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3392,
+4736
+],
+"무리": 28,
+"칸": 84,
+"곳": {
+"건물·설치 상자 안": 28
+},
+"블록": {
+"waxed_exposed_cut_copper": 28
+},
+"큰무리": {
+"x": 3429,
+"y": 13,
+"z": 4745,
+"n": 6,
+"blk": [
+"waxed_exposed_cut_copper"
+]
+}
+},
+{
+"동네": [
+1664,
+4736
+],
+"무리": 21,
+"칸": 83,
+"곳": {
+"건물·설치 상자 안": 21
+},
+"블록": {
+"stone": 21,
+"stone_bricks": 2
+},
+"큰무리": {
+"x": 1721,
+"y": 21,
+"z": 4771,
+"n": 50,
+"blk": [
+"stone",
+"stone_bricks"
+]
+}
+},
+{
+"동네": [
+768,
+2240
+],
+"무리": 46,
+"칸": 82,
+"곳": {
+"인공 3칸 안": 46
+},
+"블록": {
+"black_stained_glass": 40,
+"oak_leaves": 13,
+"lime_stained_glass": 4,
+"blue_stained_glass": 2
+},
+"큰무리": {
+"x": 830,
+"y": 0,
+"z": 2266,
+"n": 8,
+"blk": [
+"oak_leaves",
+"black_stained_glass"
+]
+}
+},
+{
+"동네": [
+2944,
+3264
+],
+"무리": 2,
+"칸": 79,
+"곳": {
+"인공 3칸 안": 1,
+"자연": 1
+},
+"블록": {
+"oak_leaves": 3,
+"grass_block": 1
+},
+"큰무리": {
+"x": 3005,
+"y": 95,
+"z": 3300,
+"n": 78,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3520,
+4352
+],
+"무리": 2,
+"칸": 79,
+"곳": {
+"자연": 2
+},
+"블록": {
+"jungle_leaves": 3,
+"jungle_log": 1,
+"cocoa": 1
+},
+"큰무리": {
+"x": 3572,
+"y": 8,
+"z": 4398,
+"n": 75,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3584,
+4352
+],
+"무리": 2,
+"칸": 79,
+"곳": {
+"자연": 2
+},
+"블록": {
+"jungle_leaves": 3,
+"jungle_log": 1,
+"cocoa": 1
+},
+"큰무리": {
+"x": 3629,
+"y": -3,
+"z": 4412,
+"n": 75,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3584,
+4480
+],
+"무리": 2,
+"칸": 79,
+"곳": {
+"자연": 2
+},
+"블록": {
+"jungle_leaves": 3,
+"jungle_log": 1,
+"cocoa": 1
+},
+"큰무리": {
+"x": 3614,
+"y": 6,
+"z": 4513,
+"n": 75,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+2688,
+2944
+],
+"무리": 1,
+"칸": 78,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 2727,
+"y": 91,
+"z": 2959,
+"n": 78,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+2752,
+3200
+],
+"무리": 1,
+"칸": 78,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 2770,
+"y": 91,
+"z": 3224,
+"n": 78,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+2816,
+2880
+],
+"무리": 1,
+"칸": 78,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 2868,
+"y": 104,
+"z": 2943,
+"n": 78,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3392,
+3264
+],
+"무리": 1,
+"칸": 78,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 3430,
+"y": 107,
+"z": 3316,
+"n": 78,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+2880,
+4864
+],
+"무리": 14,
+"칸": 77,
+"곳": {
+"건물·설치 상자 안": 14
+},
+"블록": {
+"waxed_exposed_cut_copper": 14,
+"iron_chain": 1,
+"lantern": 1
+},
+"큰무리": {
+"x": 2937,
+"y": 52,
+"z": 4901,
+"n": 32,
+"blk": [
+"waxed_exposed_cut_copper"
+]
+}
+},
+{
+"동네": [
+1152,
+3008
+],
+"무리": 33,
+"칸": 73,
+"곳": {
+"인공 3칸 안": 33
+},
+"블록": {
+"black_stained_glass": 30,
+"oak_leaves": 9,
+"lime_stained_glass": 4,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 1184,
+"y": 10,
+"z": 3008,
+"n": 19,
+"blk": [
+"oak_leaves",
+"black_stained_glass",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+3008,
+3200
+],
+"무리": 1,
+"칸": 73,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 3028,
+"y": 93,
+"z": 3261,
+"n": 73,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1280,
+3200
+],
+"무리": 3,
+"칸": 72,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"oak_leaves": 3,
+"magenta_stained_glass": 2
+},
+"큰무리": {
+"x": 1294,
+"y": 10,
+"z": 3240,
+"n": 70,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+2880,
+2752
+],
+"무리": 1,
+"칸": 72,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 2908,
+"y": 94,
+"z": 2813,
+"n": 72,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3200,
+2752
+],
+"무리": 1,
+"칸": 72,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 3257,
+"y": 99,
+"z": 2757,
+"n": 72,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3136,
+3456
+],
+"무리": 1,
+"칸": 72,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 3138,
+"y": 94,
+"z": 3461,
+"n": 72,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3456,
+3200
+],
+"무리": 1,
+"칸": 72,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 3
+},
+"큰무리": {
+"x": 3515,
+"y": 99,
+"z": 3251,
+"n": 72,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3392,
+3840
+],
+"무리": 2,
+"칸": 70,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"dark_oak_planks": 2
+},
+"큰무리": {
+"x": 3447,
+"y": -16,
+"z": 3858,
+"n": 35,
+"blk": [
+"dark_oak_planks"
+]
+}
+},
+{
+"동네": [
+5184,
+3072
+],
+"무리": 4,
+"칸": 68,
+"곳": {
+"건물·설치 상자 안": 4
+},
+"블록": {
+"jungle_leaves": 8,
+"jungle_log": 3,
+"cocoa": 1
+},
+"큰무리": {
+"x": 5186,
+"y": -3,
+"z": 3092,
+"n": 18,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_log"
+]
+}
+},
+{
+"동네": [
+3072,
+4864
+],
+"무리": 12,
+"칸": 66,
+"곳": {
+"건물·설치 상자 안": 12
+},
+"블록": {
+"waxed_copper_grate": 7,
+"polished_deepslate": 4,
+"waxed_cut_copper": 3,
+"waxed_copper_bars": 3
+},
+"큰무리": {
+"x": 3118,
+"y": 19,
+"z": 4898,
+"n": 19,
+"blk": [
+"polished_deepslate",
+"waxed_copper_grate",
+"waxed_copper_block"
+]
+}
+},
+{
+"동네": [
+3712,
+3136
+],
+"무리": 4,
+"칸": 66,
+"곳": {
+"인공 3칸 안": 3,
+"자연": 1
+},
+"블록": {
+"dirt": 3,
+"oak_leaves": 2,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 3713,
+"y": 99,
+"z": 3193,
+"n": 60,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+2624,
+3264
+],
+"무리": 2,
+"칸": 65,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"oak_leaves": 2,
+"oak_log": 1,
+"oak_fence": 1,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 2684,
+"y": 99,
+"z": 3320,
+"n": 60,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+2688,
+3456
+],
+"무리": 2,
+"칸": 65,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"oak_leaves": 2,
+"oak_log": 1,
+"oak_fence": 1,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 2723,
+"y": 97,
+"z": 3515,
+"n": 60,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+2816,
+2816
+],
+"무리": 2,
+"칸": 65,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"oak_leaves": 2,
+"jungle_leaves": 1,
+"oak_log": 1,
+"oak_fence": 1
+},
+"큰무리": {
+"x": 2825,
+"y": 104,
+"z": 2817,
+"n": 60,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3520,
+3136
+],
+"무리": 2,
+"칸": 65,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"oak_leaves": 2,
+"oak_log": 1,
+"oak_fence": 1,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 3572,
+"y": 94,
+"z": 3157,
+"n": 60,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3328,
+3200
+],
+"무리": 2,
+"칸": 65,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"oak_leaves": 2,
+"oak_log": 1,
+"oak_fence": 1,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 3361,
+"y": 117,
+"z": 3249,
+"n": 60,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3392,
+3328
+],
+"무리": 2,
+"칸": 65,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"oak_leaves": 2,
+"oak_log": 1,
+"oak_fence": 1,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 3453,
+"y": 108,
+"z": 3370,
+"n": 60,
+"blk": [
+"oak_leaves",
+"oak_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3072,
+4992
+],
+"무리": 15,
+"칸": 64,
+"곳": {
+"인공 3칸 안": 4,
+"건물·설치 상자 안": 11
+},
+"블록": {
+"spruce_fence": 6,
+"waxed_copper_grate": 6,
+"oak_wood": 4,
+"polished_deepslate": 3
+},
+"큰무리": {
+"x": 3119,
+"y": 34,
+"z": 5002,
+"n": 19,
+"blk": [
+"waxed_copper_grate",
+"polished_deepslate",
+"waxed_copper_block"
+]
+}
+},
+{
+"동네": [
+5376,
+2048
+],
+"무리": 2,
+"칸": 63,
+"곳": {
+"건물·설치 상자 안": 2
+},
+"블록": {
+"spruce_fence": 2,
+"hay_block": 1,
+"water_cauldron": 1
+},
+"큰무리": {
+"x": 5398,
+"y": 147,
+"z": 2067,
+"n": 62,
+"blk": [
+"spruce_fence",
+"spruce_fence",
+"hay_block"
+]
+}
+},
+{
+"동네": [
+3136,
+3264
+],
+"무리": 5,
+"칸": 59,
+"곳": {
+"자연": 3,
+"건물·설치 상자 안": 2
+},
+"블록": {
+"stone": 2,
+"diorite": 1,
+"tuff_bricks": 1,
+"chiseled_tuff_bricks": 1
+},
+"큰무리": {
+"x": 3163,
+"y": 147,
+"z": 3284,
+"n": 51,
+"blk": [
+"polished_diorite",
+"smooth_quartz"
+]
+}
+},
+{
+"동네": [
+3136,
+5184
+],
+"무리": 14,
+"칸": 58,
+"곳": {
+"인공 3칸 안": 3,
+"건물·설치 상자 안": 11
+},
+"블록": {
+"waxed_copper_grate": 6,
+"spruce_fence": 5,
+"oak_wood": 3,
+"polished_deepslate": 3
+},
+"큰무리": {
+"x": 3143,
+"y": 24,
+"z": 5230,
+"n": 19,
+"blk": [
+"waxed_copper_grate",
+"polished_deepslate",
+"waxed_copper_block"
+]
+}
+},
+{
+"동네": [
+448,
+2304
+],
+"무리": 32,
+"칸": 54,
+"곳": {
+"인공 3칸 안": 32
+},
+"블록": {
+"black_stained_glass": 24,
+"oak_leaves": 8,
+"green_stained_glass": 4,
+"magenta_stained_glass": 4
+},
+"큰무리": {
+"x": 471,
+"y": -2,
+"z": 2306,
+"n": 4,
+"blk": [
+"black_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+4160,
+2688
+],
+"무리": 3,
+"칸": 52,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"stone_bricks": 3
+},
+"큰무리": {
+"x": 4175,
+"y": -5,
+"z": 2722,
+"n": 44,
+"blk": [
+"stone_bricks"
+]
+}
+},
+{
+"동네": [
+2624,
+3200
+],
+"무리": 2,
+"칸": 51,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"oak_log": 2,
+"oak_leaves": 2,
+"jungle_leaves": 1,
+"spruce_leaves": 1
+},
+"큰무리": {
+"x": 2657,
+"y": 95,
+"z": 3201,
+"n": 28,
+"blk": [
+"oak_leaves",
+"oak_log",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+2752,
+3264
+],
+"무리": 2,
+"칸": 51,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"oak_log": 2,
+"oak_leaves": 2,
+"jungle_leaves": 1,
+"spruce_leaves": 1
+},
+"큰무리": {
+"x": 2786,
+"y": 96,
+"z": 3282,
+"n": 28,
+"blk": [
+"oak_leaves",
+"oak_log",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3520,
+3456
+],
+"무리": 2,
+"칸": 51,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"oak_log": 2,
+"oak_leaves": 2,
+"jungle_leaves": 1,
+"spruce_leaves": 1
+},
+"큰무리": {
+"x": 3542,
+"y": 94,
+"z": 3471,
+"n": 28,
+"blk": [
+"oak_leaves",
+"oak_log",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+960,
+3072
+],
+"무리": 28,
+"칸": 50,
+"곳": {
+"인공 3칸 안": 28
+},
+"블록": {
+"black_stained_glass": 27,
+"oak_leaves": 8,
+"lime_stained_glass": 2
+},
+"큰무리": {
+"x": 978,
+"y": -1,
+"z": 3075,
+"n": 4,
+"blk": [
+"black_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+960,
+2304
+],
+"무리": 32,
+"칸": 49,
+"곳": {
+"자연": 25,
+"인공 3칸 안": 7
+},
+"블록": {
+"grass_block": 23,
+"yellow_stained_glass": 5,
+"moss_block": 3,
+"fern": 2
+},
+"큰무리": {
+"x": 988,
+"y": -8,
+"z": 2330,
+"n": 14,
+"blk": [
+"grass_block",
+"moss_block",
+"fern"
+]
+}
+},
+{
+"동네": [
+1792,
+4800
+],
+"무리": 13,
+"칸": 48,
+"곳": {
+"건물·설치 상자 안": 13
+},
+"블록": {
+"deepslate_bricks": 8,
+"andesite_wall": 5,
+"stone": 4,
+"andesite_slab": 1
+},
+"큰무리": {
+"x": 1822,
+"y": 34,
+"z": 4817,
+"n": 10,
+"blk": [
+"andesite_slab",
+"andesite_wall",
+"andesite_wall"
+]
+}
+},
+{
+"동네": [
+704,
+2880
+],
+"무리": 18,
+"칸": 48,
+"곳": {
+"인공 3칸 안": 18
+},
+"블록": {
+"black_stained_glass": 16,
+"oak_leaves": 3,
+"red_stained_glass": 2,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 744,
+"y": 2,
+"z": 2880,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+2944,
+4288
+],
+"무리": 11,
+"칸": 47,
+"곳": {
+"건물·설치 상자 안": 11
+},
+"블록": {
+"waxed_copper_grate": 6,
+"polished_deepslate": 3,
+"waxed_cut_copper": 3,
+"waxed_copper_bars": 3
+},
+"큰무리": {
+"x": 3006,
+"y": 25,
+"z": 4347,
+"n": 19,
+"blk": [
+"waxed_copper_grate",
+"polished_deepslate",
+"waxed_copper_block"
+]
+}
+},
+{
+"동네": [
+3072,
+4480
+],
+"무리": 11,
+"칸": 47,
+"곳": {
+"건물·설치 상자 안": 11
+},
+"블록": {
+"waxed_copper_grate": 6,
+"polished_deepslate": 3,
+"waxed_cut_copper": 3,
+"waxed_copper_bars": 3
+},
+"큰무리": {
+"x": 3087,
+"y": 34,
+"z": 4520,
+"n": 19,
+"blk": [
+"waxed_copper_grate",
+"polished_deepslate",
+"waxed_copper_block"
+]
+}
+},
+{
+"동네": [
+3264,
+5184
+],
+"무리": 11,
+"칸": 47,
+"곳": {
+"건물·설치 상자 안": 11
+},
+"블록": {
+"waxed_copper_grate": 6,
+"polished_deepslate": 3,
+"waxed_cut_copper": 3,
+"waxed_copper_bars": 3
+},
+"큰무리": {
+"x": 3289,
+"y": 31,
+"z": 5199,
+"n": 19,
+"blk": [
+"waxed_copper_grate",
+"polished_deepslate",
+"waxed_copper_block"
+]
+}
+},
+{
+"동네": [
+704,
+3456
+],
+"무리": 30,
+"칸": 47,
+"곳": {
+"인공 3칸 안": 30
+},
+"블록": {
+"black_stained_glass": 26,
+"oak_leaves": 7,
+"lime_stained_glass": 4
+},
+"큰무리": {
+"x": 749,
+"y": 1,
+"z": 3461,
+"n": 6,
+"blk": [
+"black_stained_glass"
+]
+}
+},
+{
+"동네": [
+2688,
+3264
+],
+"무리": 1,
+"칸": 46,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 1,
+"oak_log": 1,
+"jungle_leaves": 1
+},
+"큰무리": {
+"x": 2699,
+"y": 89,
+"z": 3272,
+"n": 46,
+"blk": [
+"oak_leaves",
+"oak_log",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+384,
+2304
+],
+"무리": 31,
+"칸": 45,
+"곳": {
+"인공 3칸 안": 31
+},
+"블록": {
+"black_stained_glass": 27,
+"oak_leaves": 5,
+"lime_stained_glass": 4
+},
+"큰무리": {
+"x": 429,
+"y": 3,
+"z": 2310,
+"n": 6,
+"blk": [
+"black_stained_glass"
+]
+}
+},
+{
+"동네": [
+3136,
+4352
+],
+"무리": 2,
+"칸": 45,
+"곳": {
+"건물·설치 상자 안": 2
+},
+"블록": {
+"waxed_exposed_cut_copper": 2,
+"waxed_exposed_copper": 1
+},
+"큰무리": {
+"x": 3191,
+"y": 22,
+"z": 4360,
+"n": 35,
+"blk": [
+"waxed_exposed_cut_copper",
+"waxed_exposed_copper"
+]
+}
+},
+{
+"동네": [
+704,
+2304
+],
+"무리": 16,
+"칸": 45,
+"곳": {
+"인공 3칸 안": 16
+},
+"블록": {
+"black_stained_glass": 16,
+"oak_leaves": 3,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 766,
+"y": 0,
+"z": 2365,
+"n": 24,
+"blk": [
+"black_stained_glass",
+"oak_leaves",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+3392,
+4672
+],
+"무리": 10,
+"칸": 44,
+"곳": {
+"건물·설치 상자 안": 10
+},
+"블록": {
+"waxed_exposed_cut_copper": 10
+},
+"큰무리": {
+"x": 3452,
+"y": -6,
+"z": 4727,
+"n": 10,
+"blk": [
+"waxed_exposed_cut_copper"
+]
+}
+},
+{
+"동네": [
+1600,
+896
+],
+"무리": 10,
+"칸": 40,
+"곳": {
+"인공 3칸 안": 10
+},
+"블록": {
+"spruce_fence": 15,
+"oak_wood": 10
+},
+"큰무리": {
+"x": 1645,
+"y": -11,
+"z": 939,
+"n": 9,
+"blk": [
+"oak_wood",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1664,
+4800
+],
+"무리": 26,
+"칸": 39,
+"곳": {
+"건물·설치 상자 안": 26
+},
+"블록": {
+"cobblestone": 15,
+"stone_bricks": 10,
+"cyan_stained_glass_pane": 3,
+"white_stained_glass_pane": 1
+},
+"큰무리": {
+"x": 1694,
+"y": -13,
+"z": 4854,
+"n": 9,
+"blk": [
+"stone_bricks",
+"cobblestone"
+]
+}
+},
+{
+"동네": [
+3200,
+5056
+],
+"무리": 13,
+"칸": 39,
+"곳": {
+"건물·설치 상자 안": 13
+},
+"블록": {
+"waxed_exposed_cut_copper": 13,
+"waxed_lightning_rod": 1,
+"waxed_copper_block": 1
+},
+"큰무리": {
+"x": 3255,
+"y": 59,
+"z": 5058,
+"n": 11,
+"blk": [
+"waxed_exposed_cut_copper",
+"waxed_lightning_rod",
+"waxed_copper_block"
+]
+}
+},
+{
+"동네": [
+1088,
+3008
+],
+"무리": 31,
+"칸": 38,
+"곳": {
+"인공 3칸 안": 31
+},
+"블록": {
+"black_stained_glass": 12,
+"magenta_stained_glass": 4,
+"oak_leaves": 4,
+"purple_stained_glass": 4
+},
+"큰무리": {
+"x": 1088,
+"y": 5,
+"z": 3017,
+"n": 3,
+"blk": [
+"oak_leaves",
+"black_stained_glass"
+]
+}
+},
+{
+"동네": [
+1536,
+960
+],
+"무리": 9,
+"칸": 38,
+"곳": {
+"인공 3칸 안": 9
+},
+"블록": {
+"spruce_fence": 14,
+"oak_wood": 9
+},
+"큰무리": {
+"x": 1568,
+"y": -11,
+"z": 962,
+"n": 9,
+"blk": [
+"oak_wood",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1856,
+1152
+],
+"무리": 9,
+"칸": 38,
+"곳": {
+"인공 3칸 안": 9
+},
+"블록": {
+"spruce_fence": 14,
+"oak_wood": 9
+},
+"큰무리": {
+"x": 1892,
+"y": -12,
+"z": 1159,
+"n": 9,
+"blk": [
+"oak_wood",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+256,
+1792
+],
+"무리": 9,
+"칸": 38,
+"곳": {
+"인공 3칸 안": 9
+},
+"블록": {
+"spruce_fence": 14,
+"oak_wood": 9
+},
+"큰무리": {
+"x": 287,
+"y": -4,
+"z": 1831,
+"n": 9,
+"blk": [
+"oak_wood",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+5056,
+3008
+],
+"무리": 2,
+"칸": 37,
+"곳": {
+"건물·설치 상자 안": 2
+},
+"블록": {
+"jungle_leaves": 4,
+"jungle_log": 2
+},
+"큰무리": {
+"x": 5117,
+"y": -3,
+"z": 3050,
+"n": 19,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_log"
+]
+}
+},
+{
+"동네": [
+1536,
+4864
+],
+"무리": 3,
+"칸": 35,
+"곳": {
+"건물·설치 상자 안": 3
+},
+"블록": {
+"andesite": 2,
+"stone": 2,
+"cobblestone": 1,
+"stone_bricks": 1
+},
+"큰무리": {
+"x": 1596,
+"y": 21,
+"z": 4877,
+"n": 32,
+"blk": [
+"stone",
+"cobblestone",
+"stone_bricks"
+]
+}
+},
+{
+"동네": [
+1792,
+4672
+],
+"무리": 15,
+"칸": 35,
+"곳": {
+"건물·설치 상자 안": 15
+},
+"블록": {
+"stone": 6,
+"spruce_fence": 4,
+"light_blue_stained_glass_pane": 4,
+"oak_wood": 2
+},
+"큰무리": {
+"x": 1810,
+"y": 2,
+"z": 4714,
+"n": 11,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+3200,
+3200
+],
+"무리": 5,
+"칸": 35,
+"곳": {
+"건물·설치 상자 안": 5
+},
+"블록": {
+"spruce_stairs": 4,
+"spruce_slab": 1
+},
+"큰무리": {
+"x": 3226,
+"y": 130,
+"z": 3228,
+"n": 7,
+"blk": [
+"spruce_stairs"
+]
+}
+},
+{
+"동네": [
+3520,
+3072
+],
+"무리": 5,
+"칸": 35,
+"곳": {
+"건물·설치 상자 안": 5
+},
+"블록": {
+"spruce_stairs": 4,
+"spruce_slab": 1
+},
+"큰무리": {
+"x": 3530,
+"y": 96,
+"z": 3084,
+"n": 7,
+"blk": [
+"spruce_stairs"
+]
+}
+},
+{
+"동네": [
+192,
+1664
+],
+"무리": 10,
+"칸": 34,
+"곳": {
+"인공 3칸 안": 10
+},
+"블록": {
+"spruce_fence": 15,
+"oak_wood": 10
+},
+"큰무리": {
+"x": 249,
+"y": -8,
+"z": 1716,
+"n": 8,
+"blk": [
+"oak_wood",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1152,
+3392
+],
+"무리": 20,
+"칸": 33,
+"곳": {
+"인공 3칸 안": 20
+},
+"블록": {
+"black_stained_glass": 13,
+"oak_leaves": 5,
+"red_stained_glass": 3,
+"cyan_stained_glass": 2
+},
+"큰무리": {
+"x": 1155,
+"y": -5,
+"z": 3453,
+"n": 6,
+"blk": [
+"black_stained_glass"
+]
+}
+},
+{
+"동네": [
+3200,
+4992
+],
+"무리": 1,
+"칸": 32,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"waxed_exposed_cut_copper": 1
+},
+"큰무리": {
+"x": 3254,
+"y": 56,
+"z": 5055,
+"n": 32,
+"blk": [
+"waxed_exposed_cut_copper"
+]
+}
+},
+{
+"동네": [
+1728,
+4608
+],
+"무리": 2,
+"칸": 30,
+"곳": {
+"건물·설치 상자 안": 2
+},
+"블록": {
+"spruce_fence": 6
+},
+"큰무리": {
+"x": 1756,
+"y": -11,
+"z": 4615,
+"n": 16,
+"blk": [
+"spruce_fence",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1792,
+4544
+],
+"무리": 30,
+"칸": 30,
+"곳": {
+"건물·설치 상자 안": 30
+},
+"블록": {
+"deepslate_bricks": 30
+},
+"큰무리": {
+"x": 1842,
+"y": 9,
+"z": 4592,
+"n": 1,
+"blk": [
+"deepslate_bricks"
+]
+}
+},
+{
+"동네": [
+3840,
+4416
+],
+"무리": 2,
+"칸": 30,
+"곳": {
+"자연": 2
+},
+"블록": {
+"jungle_leaves": 3,
+"jungle_log": 1,
+"cocoa": 1
+},
+"큰무리": {
+"x": 3878,
+"y": 11,
+"z": 4468,
+"n": 26,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+384,
+2624
+],
+"무리": 16,
+"칸": 29,
+"곳": {
+"인공 3칸 안": 16
+},
+"블록": {
+"black_stained_glass": 14,
+"oak_leaves": 3,
+"red_stained_glass": 2
+},
+"큰무리": {
+"x": 421,
+"y": 7,
+"z": 2686,
+"n": 6,
+"blk": [
+"black_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+384,
+3392
+],
+"무리": 19,
+"칸": 28,
+"곳": {
+"인공 3칸 안": 19
+},
+"블록": {
+"black_stained_glass": 12,
+"oak_leaves": 5,
+"green_stained_glass": 4,
+"light_gray_stained_glass": 1
+},
+"큰무리": {
+"x": 442,
+"y": 9,
+"z": 3448,
+"n": 3,
+"blk": [
+"oak_leaves",
+"black_stained_glass"
+]
+}
+},
+{
+"동네": [
+128,
+1280
+],
+"무리": 6,
+"칸": 27,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"spruce_fence": 9,
+"oak_wood": 6
+},
+"큰무리": {
+"x": 169,
+"y": -6,
+"z": 1312,
+"n": 9,
+"blk": [
+"oak_wood",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+192,
+1280
+],
+"무리": 6,
+"칸": 27,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"spruce_fence": 9,
+"oak_wood": 6
+},
+"큰무리": {
+"x": 204,
+"y": -5,
+"z": 1318,
+"n": 9,
+"blk": [
+"oak_wood",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1664,
+1088
+],
+"무리": 6,
+"칸": 27,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"spruce_fence": 9,
+"oak_wood": 6
+},
+"큰무리": {
+"x": 1723,
+"y": -11,
+"z": 1144,
+"n": 9,
+"blk": [
+"oak_wood",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+320,
+1088
+],
+"무리": 6,
+"칸": 27,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"spruce_fence": 9,
+"oak_wood": 6
+},
+"큰무리": {
+"x": 364,
+"y": -11,
+"z": 1126,
+"n": 9,
+"blk": [
+"oak_wood",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+256,
+960
+],
+"무리": 6,
+"칸": 27,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"spruce_fence": 9,
+"oak_wood": 6
+},
+"큰무리": {
+"x": 281,
+"y": -11,
+"z": 1012,
+"n": 9,
+"blk": [
+"oak_wood",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+2880,
+4992
+],
+"무리": 6,
+"칸": 27,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"spruce_fence": 9,
+"oak_wood": 6
+},
+"큰무리": {
+"x": 2916,
+"y": -7,
+"z": 5014,
+"n": 9,
+"blk": [
+"oak_wood",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+3264,
+2944
+],
+"무리": 1,
+"칸": 27,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_leaves": 1,
+"jungle_leaves": 1,
+"oak_log": 1
+},
+"큰무리": {
+"x": 3320,
+"y": 98,
+"z": 3002,
+"n": 27,
+"blk": [
+"oak_leaves",
+"jungle_leaves",
+"oak_log"
+]
+}
+},
+{
+"동네": [
+3648,
+4224
+],
+"무리": 1,
+"칸": 26,
+"곳": {
+"자연": 1
+},
+"블록": {
+"jungle_leaves": 3
+},
+"큰무리": {
+"x": 3657,
+"y": -7,
+"z": 4231,
+"n": 26,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3840,
+4288
+],
+"무리": 1,
+"칸": 26,
+"곳": {
+"자연": 1
+},
+"블록": {
+"jungle_leaves": 3
+},
+"큰무리": {
+"x": 3865,
+"y": -2,
+"z": 4313,
+"n": 26,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+3840,
+4544
+],
+"무리": 1,
+"칸": 26,
+"곳": {
+"자연": 1
+},
+"블록": {
+"jungle_leaves": 3
+},
+"큰무리": {
+"x": 3870,
+"y": 4,
+"z": 4566,
+"n": 26,
+"blk": [
+"jungle_leaves",
+"jungle_leaves",
+"jungle_leaves"
+]
+}
+},
+{
+"동네": [
+5248,
+3136
+],
+"무리": 9,
+"칸": 26,
+"곳": {
+"인공 3칸 안": 9
+},
+"블록": {
+"bone_block": 9
+},
+"큰무리": {
+"x": 5306,
+"y": -5,
+"z": 3161,
+"n": 4,
+"blk": [
+"bone_block"
+]
+}
+},
+{
+"동네": [
+448,
+1536
+],
+"무리": 5,
+"칸": 25,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"spruce_fence": 8,
+"oak_wood": 5
+},
+"큰무리": {
+"x": 492,
+"y": -10,
+"z": 1539,
+"n": 9,
+"blk": [
+"oak_wood",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+3456,
+4736
+],
+"무리": 6,
+"칸": 25,
+"곳": {
+"건물·설치 상자 안": 6
+},
+"블록": {
+"waxed_exposed_cut_copper": 6
+},
+"큰무리": {
+"x": 3466,
+"y": -6,
+"z": 4747,
+"n": 10,
+"blk": [
+"waxed_exposed_cut_copper"
+]
+}
+},
+{
+"동네": [
+2752,
+2880
+],
+"무리": 6,
+"칸": 24,
+"곳": {
+"건물·설치 상자 안": 6
+},
+"블록": {
+"white_wool": 6,
+"brown_wool": 6,
+"spruce_fence": 2
+},
+"큰무리": {
+"x": 2796,
+"y": 90,
+"z": 2884,
+"n": 6,
+"blk": [
+"white_wool",
+"brown_wool",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+448,
+3456
+],
+"무리": 16,
+"칸": 24,
+"곳": {
+"인공 3칸 안": 16
+},
+"블록": {
+"black_stained_glass": 16,
+"oak_leaves": 4
+},
+"큰무리": {
+"x": 449,
+"y": -1,
+"z": 3456,
+"n": 4,
+"blk": [
+"black_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+5248,
+3072
+],
+"무리": 1,
+"칸": 24,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"orange_wool": 1,
+"white_wool": 1
+},
+"큰무리": {
+"x": 5306,
+"y": -4,
+"z": 3093,
+"n": 24,
+"blk": [
+"orange_wool",
+"white_wool"
+]
+}
+},
+{
+"동네": [
+3264,
+3456
+],
+"무리": 1,
+"칸": 23,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"jungle_leaves": 1,
+"oak_log": 1,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 3272,
+"y": 97,
+"z": 3519,
+"n": 23,
+"blk": [
+"jungle_leaves",
+"oak_log",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3200,
+3520
+],
+"무리": 1,
+"칸": 23,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"jungle_leaves": 1,
+"oak_log": 1,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 3206,
+"y": 97,
+"z": 3577,
+"n": 23,
+"blk": [
+"jungle_leaves",
+"oak_log",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3456,
+3392
+],
+"무리": 1,
+"칸": 23,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"jungle_leaves": 1,
+"oak_log": 1,
+"spruce_leaves": 1
+},
+"큰무리": {
+"x": 3487,
+"y": 111,
+"z": 3395,
+"n": 23,
+"blk": [
+"jungle_leaves",
+"oak_log",
+"spruce_leaves"
+]
+}
+},
+{
+"동네": [
+192,
+1856
+],
+"무리": 6,
+"칸": 22,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"spruce_fence": 10,
+"oak_wood": 6
+},
+"큰무리": {
+"x": 228,
+"y": -9,
+"z": 1872,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+256,
+1728
+],
+"무리": 6,
+"칸": 22,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"spruce_fence": 10,
+"oak_wood": 6
+},
+"큰무리": {
+"x": 265,
+"y": -8,
+"z": 1759,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+512,
+1024
+],
+"무리": 6,
+"칸": 22,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"spruce_fence": 10,
+"oak_wood": 6
+},
+"큰무리": {
+"x": 573,
+"y": -12,
+"z": 1073,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+768,
+1920
+],
+"무리": 6,
+"칸": 22,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"spruce_fence": 9,
+"oak_wood": 6
+},
+"큰무리": {
+"x": 800,
+"y": -7,
+"z": 1951,
+"n": 9,
+"blk": [
+"oak_wood",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+192,
+2496
+],
+"무리": 9,
+"칸": 21,
+"곳": {
+"인공 3칸 안": 9
+},
+"블록": {
+"black_stained_glass": 9,
+"oak_leaves": 5
+},
+"큰무리": {
+"x": 238,
+"y": -5,
+"z": 2558,
+"n": 6,
+"blk": [
+"black_stained_glass"
+]
+}
+},
+{
+"동네": [
+896,
+2752
+],
+"무리": 17,
+"칸": 21,
+"곳": {
+"인공 3칸 안": 17
+},
+"블록": {
+"black_stained_glass": 7,
+"yellow_stained_glass": 5,
+"red_stained_glass": 4,
+"pink_stained_glass": 1
+},
+"큰무리": {
+"x": 940,
+"y": -8,
+"z": 2799,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+960,
+2688
+],
+"무리": 17,
+"칸": 20,
+"곳": {
+"인공 3칸 안": 17
+},
+"블록": {
+"green_stained_glass": 6,
+"yellow_stained_glass": 5,
+"cyan_stained_glass": 3,
+"blue_stained_glass": 3
+},
+"큰무리": {
+"x": 1021,
+"y": -2,
+"z": 2691,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1088,
+2752
+],
+"무리": 17,
+"칸": 19,
+"곳": {
+"인공 3칸 안": 17
+},
+"블록": {
+"green_stained_glass": 7,
+"purple_stained_glass": 5,
+"red_stained_glass": 2,
+"cyan_stained_glass": 2
+},
+"큰무리": {
+"x": 1088,
+"y": -3,
+"z": 2780,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1024,
+2688
+],
+"무리": 19,
+"칸": 19,
+"곳": {
+"인공 3칸 안": 19
+},
+"블록": {
+"light_gray_stained_glass": 7,
+"cyan_stained_glass": 5,
+"purple_stained_glass": 4,
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 1056,
+"y": -2,
+"z": 2693,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+1664,
+256
+],
+"무리": 5,
+"칸": 19,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"spruce_fence": 8,
+"oak_wood": 5
+},
+"큰무리": {
+"x": 1705,
+"y": -7,
+"z": 304,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+3456,
+4672
+],
+"무리": 4,
+"칸": 19,
+"곳": {
+"건물·설치 상자 안": 4
+},
+"블록": {
+"waxed_exposed_cut_copper": 4
+},
+"큰무리": {
+"x": 3464,
+"y": -6,
+"z": 4733,
+"n": 10,
+"blk": [
+"waxed_exposed_cut_copper"
+]
+}
+},
+{
+"동네": [
+960,
+2944
+],
+"무리": 19,
+"칸": 19,
+"곳": {
+"인공 3칸 안": 11,
+"건물·설치 상자 안": 8
+},
+"블록": {
+"spruce_fence": 8,
+"magenta_stained_glass": 4,
+"light_gray_stained_glass": 3,
+"cyan_stained_glass": 2
+},
+"큰무리": {
+"x": 1015,
+"y": -6,
+"z": 2996,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+768,
+3072
+],
+"무리": 14,
+"칸": 19,
+"곳": {
+"인공 3칸 안": 14
+},
+"블록": {
+"yellow_stained_glass": 5,
+"red_stained_glass": 4,
+"light_gray_stained_glass": 3,
+"oak_leaves": 2
+},
+"큰무리": {
+"x": 828,
+"y": 70,
+"z": 3088,
+"n": 4,
+"blk": [
+"oak_leaves",
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+4160,
+896
+],
+"무리": 17,
+"칸": 18,
+"곳": {
+"인공 3칸 안": 2,
+"자연": 15
+},
+"블록": {
+"packed_ice": 12,
+"ice": 4,
+"cracked_stone_bricks": 1,
+"stone_bricks": 1
+},
+"큰무리": {
+"x": 4173,
+"y": 45,
+"z": 955,
+"n": 2,
+"blk": [
+"cracked_stone_bricks",
+"stone_bricks"
+]
+}
+},
+{
+"동네": [
+1152,
+2752
+],
+"무리": 14,
+"칸": 17,
+"곳": {
+"인공 3칸 안": 14
+},
+"블록": {
+"yellow_stained_glass": 5,
+"green_stained_glass": 3,
+"red_stained_glass": 2,
+"magenta_stained_glass": 2
+},
+"큰무리": {
+"x": 1153,
+"y": -5,
+"z": 2775,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+3968,
+576
+],
+"무리": 8,
+"칸": 17,
+"곳": {
+"자연": 8
+},
+"블록": {
+"snow_block": 8
+},
+"큰무리": {
+"x": 4001,
+"y": -9,
+"z": 594,
+"n": 4,
+"blk": [
+"snow_block"
+]
+}
+},
+{
+"동네": [
+1216,
+2560
+],
+"무리": 4,
+"칸": 16,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"cyan_stained_glass": 4
+},
+"큰무리": {
+"x": 1227,
+"y": 25,
+"z": 2580,
+"n": 8,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+4672,
+1408
+],
+"무리": 2,
+"칸": 16,
+"곳": {
+"건물·설치 상자 안": 2
+},
+"블록": {
+"spruce_fence": 2,
+"red_wool": 2
+},
+"큰무리": {
+"x": 4691,
+"y": 161,
+"z": 1446,
+"n": 8,
+"blk": [
+"spruce_fence",
+"red_wool"
+]
+}
+},
+{
+"동네": [
+960,
+2752
+],
+"무리": 14,
+"칸": 16,
+"곳": {
+"인공 3칸 안": 14
+},
+"블록": {
+"yellow_stained_glass": 5,
+"cyan_stained_glass": 3,
+"blue_stained_glass": 3,
+"green_stained_glass": 2
+},
+"큰무리": {
+"x": 1001,
+"y": -2,
+"z": 2803,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1088,
+2816
+],
+"무리": 15,
+"칸": 15,
+"곳": {
+"인공 3칸 안": 15
+},
+"블록": {
+"purple_stained_glass": 7,
+"blue_stained_glass": 5,
+"cyan_stained_glass": 3
+},
+"큰무리": {
+"x": 1132,
+"y": -4,
+"z": 2823,
+"n": 1,
+"blk": [
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+2816
+],
+"무리": 13,
+"칸": 14,
+"곳": {
+"자연": 13
+},
+"블록": {
+"stone": 7,
+"andesite": 6
+},
+"큰무리": {
+"x": 1300,
+"y": 20,
+"z": 2843,
+"n": 2,
+"blk": [
+"stone"
+]
+}
+},
+{
+"동네": [
+1600,
+704
+],
+"무리": 4,
+"칸": 14,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"spruce_fence": 7,
+"oak_wood": 4
+},
+"큰무리": {
+"x": 1645,
+"y": -13,
+"z": 758,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1792,
+4608
+],
+"무리": 14,
+"칸": 14,
+"곳": {
+"건물·설치 상자 안": 14
+},
+"블록": {
+"deepslate_bricks": 14
+},
+"큰무리": {
+"x": 1800,
+"y": -4,
+"z": 4661,
+"n": 1,
+"blk": [
+"deepslate_bricks"
+]
+}
+},
+{
+"동네": [
+3136,
+4928
+],
+"무리": 4,
+"칸": 14,
+"곳": {
+"인공 3칸 안": 3,
+"건물·설치 상자 안": 1
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3,
+"waxed_exposed_cut_copper": 1
+},
+"큰무리": {
+"x": 3195,
+"y": -10,
+"z": 4947,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+896,
+3008
+],
+"무리": 13,
+"칸": 14,
+"곳": {
+"인공 3칸 안": 13
+},
+"블록": {
+"pink_stained_glass": 5,
+"green_stained_glass": 4,
+"magenta_stained_glass": 2,
+"red_stained_glass": 2
+},
+"큰무리": {
+"x": 912,
+"y": -3,
+"z": 3029,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1088,
+2688
+],
+"무리": 13,
+"칸": 13,
+"곳": {
+"인공 3칸 안": 13
+},
+"블록": {
+"magenta_stained_glass": 4,
+"purple_stained_glass": 4,
+"cyan_stained_glass": 4,
+"light_gray_stained_glass": 1
+},
+"큰무리": {
+"x": 1141,
+"y": -4,
+"z": 2719,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1664,
+4864
+],
+"무리": 11,
+"칸": 13,
+"곳": {
+"건물·설치 상자 안": 11
+},
+"블록": {
+"stone_bricks": 6,
+"cyan_stained_glass_pane": 4,
+"cobblestone": 1,
+"light_blue_stained_glass_pane": 1
+},
+"큰무리": {
+"x": 1693,
+"y": -10,
+"z": 4865,
+"n": 2,
+"blk": [
+"stone_bricks"
+]
+}
+},
+{
+"동네": [
+576,
+2496
+],
+"무리": 10,
+"칸": 13,
+"곳": {
+"인공 3칸 안": 10
+},
+"블록": {
+"black_stained_glass": 10,
+"oak_leaves": 2
+},
+"큰무리": {
+"x": 593,
+"y": 8,
+"z": 2496,
+"n": 2,
+"blk": [
+"black_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+896,
+2880
+],
+"무리": 13,
+"칸": 13,
+"곳": {
+"건물·설치 상자 안": 4,
+"인공 3칸 안": 9
+},
+"블록": {
+"spruce_stairs": 4,
+"purple_stained_glass": 4,
+"light_gray_stained_glass": 3,
+"cyan_stained_glass": 2
+},
+"큰무리": {
+"x": 942,
+"y": -5,
+"z": 2901,
+"n": 1,
+"blk": [
+"spruce_stairs"
+]
+}
+},
+{
+"동네": [
+1152,
+2880
+],
+"무리": 11,
+"칸": 12,
+"곳": {
+"인공 3칸 안": 11
+},
+"블록": {
+"red_stained_glass": 4,
+"purple_stained_glass": 4,
+"cyan_stained_glass": 2,
+"blue_stained_glass": 1
+},
+"큰무리": {
+"x": 1187,
+"y": -2,
+"z": 2907,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+1664,
+3712
+],
+"무리": 6,
+"칸": 12,
+"곳": {
+"자연": 6
+},
+"블록": {
+"tuff": 5,
+"stone": 3
+},
+"큰무리": {
+"x": 1683,
+"y": 114,
+"z": 3746,
+"n": 4,
+"blk": [
+"tuff",
+"stone"
+]
+}
+},
+{
+"동네": [
+1728,
+4480
+],
+"무리": 12,
+"칸": 12,
+"곳": {
+"건물·설치 상자 안": 12
+},
+"블록": {
+"stone": 7,
+"stone_slab": 3,
+"stone_bricks": 1,
+"cobblestone": 1
+},
+"큰무리": {
+"x": 1777,
+"y": -11,
+"z": 4531,
+"n": 1,
+"blk": [
+"stone"
+]
+}
+},
+{
+"동네": [
+256,
+2496
+],
+"무리": 11,
+"칸": 12,
+"곳": {
+"인공 3칸 안": 11
+},
+"블록": {
+"yellow_stained_glass": 5,
+"magenta_stained_glass": 4,
+"cyan_stained_glass": 2,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 296,
+"y": 6,
+"z": 2529,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+320,
+2880
+],
+"무리": 11,
+"칸": 12,
+"곳": {
+"인공 3칸 안": 11
+},
+"블록": {
+"magenta_stained_glass": 4,
+"purple_stained_glass": 4,
+"red_stained_glass": 3
+},
+"큰무리": {
+"x": 383,
+"y": -7,
+"z": 2929,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+3008,
+4992
+],
+"무리": 4,
+"칸": 12,
+"곳": {
+"건물·설치 상자 안": 4
+},
+"블록": {
+"waxed_exposed_cut_copper": 4
+},
+"큰무리": {
+"x": 3009,
+"y": 31,
+"z": 5025,
+"n": 3,
+"blk": [
+"waxed_exposed_cut_copper"
+]
+}
+},
+{
+"동네": [
+704,
+2944
+],
+"무리": 3,
+"칸": 12,
+"곳": {
+"건물·설치 상자 안": 3
+},
+"블록": {
+"brown_wool": 3,
+"white_wool": 3,
+"spruce_fence": 1
+},
+"큰무리": {
+"x": 710,
+"y": 109,
+"z": 3000,
+"n": 6,
+"blk": [
+"brown_wool",
+"white_wool",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+704,
+3008
+],
+"무리": 3,
+"칸": 12,
+"곳": {
+"건물·설치 상자 안": 3
+},
+"블록": {
+"white_wool": 3,
+"brown_wool": 3,
+"spruce_fence": 1
+},
+"큰무리": {
+"x": 710,
+"y": 109,
+"z": 3009,
+"n": 6,
+"blk": [
+"white_wool",
+"brown_wool",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+896,
+2816
+],
+"무리": 11,
+"칸": 12,
+"곳": {
+"인공 3칸 안": 11
+},
+"블록": {
+"green_stained_glass": 4,
+"pink_stained_glass": 3,
+"blue_stained_glass": 3,
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 922,
+"y": -2,
+"z": 2877,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+768,
+2944
+],
+"무리": 11,
+"칸": 12,
+"곳": {
+"인공 3칸 안": 11
+},
+"블록": {
+"yellow_stained_glass": 4,
+"magenta_stained_glass": 4,
+"light_gray_stained_glass": 3,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 829,
+"y": 2,
+"z": 2967,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+128,
+1472
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 185,
+"y": -9,
+"z": 1510,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1024,
+2304
+],
+"무리": 11,
+"칸": 11,
+"곳": {
+"자연": 9,
+"인공 3칸 안": 2
+},
+"블록": {
+"grass_block": 9,
+"pink_stained_glass": 2
+},
+"큰무리": {
+"x": 1027,
+"y": -11,
+"z": 2339,
+"n": 1,
+"blk": [
+"grass_block"
+]
+}
+},
+{
+"동네": [
+1728,
+1152
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 1762,
+"y": -12,
+"z": 1162,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1536,
+2368
+],
+"무리": 10,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 10
+},
+"블록": {
+"red_stained_glass": 4,
+"purple_stained_glass": 4,
+"magenta_stained_glass": 2
+},
+"큰무리": {
+"x": 1593,
+"y": 9,
+"z": 2386,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+1536,
+768
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 1552,
+"y": -12,
+"z": 777,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1664,
+832
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 1678,
+"y": -12,
+"z": 875,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1536,
+896
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 1550,
+"y": -12,
+"z": 951,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1920,
+576
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 1982,
+"y": -12,
+"z": 618,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+448,
+1472
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 487,
+"y": -12,
+"z": 1532,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+384,
+1536
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 393,
+"y": -14,
+"z": 1549,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+448,
+1856
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 465,
+"y": 11,
+"z": 1902,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+3008,
+4928
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 3041,
+"y": -8,
+"z": 4973,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+2944,
+5248
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 2986,
+"y": -8,
+"z": 5296,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+2944,
+5184
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 2960,
+"y": 21,
+"z": 5214,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+3008,
+5120
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 3023,
+"y": 22,
+"z": 5124,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+2944,
+5120
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 2993,
+"y": 23,
+"z": 5169,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+3136,
+5056
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 3173,
+"y": 21,
+"z": 5066,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+3200,
+5120
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 3250,
+"y": 18,
+"z": 5121,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+3328,
+5120
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 3338,
+"y": 18,
+"z": 5128,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+704,
+1920
+],
+"무리": 3,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"spruce_fence": 5,
+"oak_wood": 3
+},
+"큰무리": {
+"x": 715,
+"y": -11,
+"z": 1974,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+704,
+2496
+],
+"무리": 9,
+"칸": 11,
+"곳": {
+"인공 3칸 안": 9
+},
+"블록": {
+"magenta_stained_glass": 4,
+"green_stained_glass": 3,
+"red_stained_glass": 2
+},
+"큰무리": {
+"x": 761,
+"y": -4,
+"z": 2497,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1024,
+2816
+],
+"무리": 9,
+"칸": 10,
+"곳": {
+"인공 3칸 안": 9
+},
+"블록": {
+"yellow_stained_glass": 5,
+"pink_stained_glass": 2,
+"blue_stained_glass": 2,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 1050,
+"y": 2,
+"z": 2825,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+2496,
+1408
+],
+"무리": 4,
+"칸": 10,
+"곳": {
+"건물·설치 상자 안": 4
+},
+"블록": {
+"oak_fence": 5,
+"oak_wood": 4
+},
+"큰무리": {
+"x": 2516,
+"y": 15,
+"z": 1430,
+"n": 4,
+"blk": [
+"oak_wood",
+"oak_fence",
+"oak_fence"
+]
+}
+},
+{
+"동네": [
+512,
+2240
+],
+"무리": 8,
+"칸": 10,
+"곳": {
+"인공 3칸 안": 8
+},
+"블록": {
+"yellow_stained_glass": 5,
+"light_gray_stained_glass": 3,
+"oak_leaves": 2
+},
+"큰무리": {
+"x": 526,
+"y": 4,
+"z": 2263,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+768,
+2368
+],
+"무리": 8,
+"칸": 10,
+"곳": {
+"인공 3칸 안": 8
+},
+"블록": {
+"black_stained_glass": 8
+},
+"큰무리": {
+"x": 773,
+"y": -2,
+"z": 2369,
+"n": 2,
+"blk": [
+"black_stained_glass"
+]
+}
+},
+{
+"동네": [
+832,
+3072
+],
+"무리": 9,
+"칸": 10,
+"곳": {
+"인공 3칸 안": 9
+},
+"블록": {
+"magenta_stained_glass": 4,
+"blue_stained_glass": 3,
+"oak_fence": 1,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 873,
+"y": 45,
+"z": 3078,
+"n": 2,
+"blk": [
+"blue_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+832,
+960
+],
+"무리": 6,
+"칸": 10,
+"곳": {
+"건물·설치 상자 안": 6
+},
+"블록": {
+"cobbled_deepslate_slab": 3,
+"cobbled_deepslate": 2,
+"tuff": 2,
+"blackstone": 1
+},
+"큰무리": {
+"x": 846,
+"y": 54,
+"z": 966,
+"n": 4,
+"blk": [
+"cobbled_deepslate_slab",
+"stone_brick_slab",
+"tuff"
+]
+}
+},
+{
+"동네": [
+1408,
+2112
+],
+"무리": 9,
+"칸": 9,
+"곳": {
+"인공 3칸 안": 9
+},
+"블록": {
+"magenta_stained_glass": 7,
+"blue_stained_glass": 2
+},
+"큰무리": {
+"x": 1435,
+"y": -1,
+"z": 2162,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1344,
+2240
+],
+"무리": 8,
+"칸": 9,
+"곳": {
+"인공 3칸 안": 8
+},
+"블록": {
+"green_stained_glass": 4,
+"magenta_stained_glass": 4
+},
+"큰무리": {
+"x": 1404,
+"y": 9,
+"z": 2299,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1472,
+2368
+],
+"무리": 8,
+"칸": 9,
+"곳": {
+"인공 3칸 안": 8
+},
+"블록": {
+"green_stained_glass": 3,
+"purple_stained_glass": 2,
+"magenta_stained_glass": 2,
+"red_stained_glass": 1
+},
+"큰무리": {
+"x": 1487,
+"y": 9,
+"z": 2385,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1472,
+256
+],
+"무리": 1,
+"칸": 9,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"spruce_fence": 2,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 1472,
+"y": -8,
+"z": 257,
+"n": 9,
+"blk": [
+"oak_leaves",
+"spruce_fence",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1344,
+2624
+],
+"무리": 8,
+"칸": 9,
+"곳": {
+"건물·설치 상자 안": 4,
+"인공 3칸 안": 4
+},
+"블록": {
+"magenta_stained_glass": 4,
+"red_stained_glass": 4
+},
+"큰무리": {
+"x": 1402,
+"y": 1,
+"z": 2684,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+1664,
+1152
+],
+"무리": 2,
+"칸": 9,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"spruce_fence": 4,
+"oak_wood": 2
+},
+"큰무리": {
+"x": 1724,
+"y": -12,
+"z": 1163,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1728,
+3904
+],
+"무리": 6,
+"칸": 9,
+"곳": {
+"자연": 5,
+"인공 3칸 안": 1
+},
+"블록": {
+"cobblestone": 4,
+"stone": 2,
+"grass_block": 1
+},
+"큰무리": {
+"x": 1765,
+"y": 43,
+"z": 3912,
+"n": 3,
+"blk": [
+"cobblestone"
+]
+}
+},
+{
+"동네": [
+1600,
+960
+],
+"무리": 2,
+"칸": 9,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"spruce_fence": 4,
+"oak_wood": 2
+},
+"큰무리": {
+"x": 1639,
+"y": -11,
+"z": 961,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+3008,
+5248
+],
+"무리": 9,
+"칸": 9,
+"곳": {
+"건물·설치 상자 안": 9
+},
+"블록": {
+"waxed_copper_block": 6,
+"waxed_chiseled_copper": 2,
+"stone_bricks": 1
+},
+"큰무리": {
+"x": 3014,
+"y": 23,
+"z": 5262,
+"n": 1,
+"blk": [
+"waxed_copper_block"
+]
+}
+},
+{
+"동네": [
+576,
+2048
+],
+"무리": 8,
+"칸": 9,
+"곳": {
+"인공 3칸 안": 8
+},
+"블록": {
+"yellow_stained_glass": 5,
+"purple_stained_glass": 2,
+"oak_leaves": 1,
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 613,
+"y": -1,
+"z": 2073,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+512,
+2048
+],
+"무리": 8,
+"칸": 9,
+"곳": {
+"인공 3칸 안": 8
+},
+"블록": {
+"magenta_stained_glass": 4,
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 526,
+"y": -2,
+"z": 2050,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+640,
+2496
+],
+"무리": 8,
+"칸": 9,
+"곳": {
+"인공 3칸 안": 8
+},
+"블록": {
+"purple_stained_glass": 4,
+"green_stained_glass": 3,
+"red_stained_glass": 1
+},
+"큰무리": {
+"x": 667,
+"y": 2,
+"z": 2555,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+640,
+2560
+],
+"무리": 3,
+"칸": 9,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"oak_leaves": 2,
+"green_stained_glass": 1,
+"spruce_planks": 1,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 678,
+"y": 80,
+"z": 2617,
+"n": 5,
+"blk": [
+"jungle_fence",
+"jungle_wood",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+576,
+2816
+],
+"무리": 8,
+"칸": 9,
+"곳": {
+"인공 3칸 안": 8
+},
+"블록": {
+"yellow_stained_glass": 5,
+"blue_stained_glass": 3,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 636,
+"y": -6,
+"z": 2853,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+768,
+2176
+],
+"무리": 8,
+"칸": 9,
+"곳": {
+"인공 3칸 안": 8
+},
+"블록": {
+"green_stained_glass": 4,
+"purple_stained_glass": 4
+},
+"큰무리": {
+"x": 804,
+"y": -10,
+"z": 2227,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+832,
+2944
+],
+"무리": 9,
+"칸": 9,
+"곳": {
+"인공 3칸 안": 9
+},
+"블록": {
+"light_gray_stained_glass": 5,
+"cyan_stained_glass": 4
+},
+"큰무리": {
+"x": 880,
+"y": -2,
+"z": 2946,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+1152,
+2176
+],
+"무리": 7,
+"칸": 8,
+"곳": {
+"인공 3칸 안": 7
+},
+"블록": {
+"yellow_stained_glass": 5,
+"cyan_stained_glass": 2,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 1194,
+"y": 2,
+"z": 2215,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1472,
+2240
+],
+"무리": 7,
+"칸": 8,
+"곳": {
+"인공 3칸 안": 7
+},
+"블록": {
+"green_stained_glass": 4,
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 1478,
+"y": 8,
+"z": 2253,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1344,
+2432
+],
+"무리": 6,
+"칸": 8,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"green_stained_glass": 6
+},
+"큰무리": {
+"x": 1405,
+"y": 0,
+"z": 2485,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+3136
+],
+"무리": 7,
+"칸": 8,
+"곳": {
+"인공 3칸 안": 7
+},
+"블록": {
+"magenta_stained_glass": 4,
+"green_stained_glass": 3
+},
+"큰무리": {
+"x": 1293,
+"y": 31,
+"z": 3182,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1664,
+704
+],
+"무리": 2,
+"칸": 8,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"spruce_fence": 3,
+"oak_wood": 2
+},
+"큰무리": {
+"x": 1666,
+"y": -14,
+"z": 727,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+448,
+2432
+],
+"무리": 7,
+"칸": 8,
+"곳": {
+"인공 3칸 안": 7
+},
+"블록": {
+"green_stained_glass": 4,
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 469,
+"y": 7,
+"z": 2444,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+384,
+2944
+],
+"무리": 7,
+"칸": 8,
+"곳": {
+"인공 3칸 안": 7
+},
+"블록": {
+"magenta_stained_glass": 4,
+"green_stained_glass": 3
+},
+"큰무리": {
+"x": 439,
+"y": -8,
+"z": 2948,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+2880,
+4480
+],
+"무리": 2,
+"칸": 8,
+"곳": {
+"건물·설치 상자 안": 2
+},
+"블록": {
+"stone_brick_stairs": 2
+},
+"큰무리": {
+"x": 2927,
+"y": -10,
+"z": 4502,
+"n": 4,
+"blk": [
+"stone_brick_stairs"
+]
+}
+},
+{
+"동네": [
+4416,
+1984
+],
+"무리": 1,
+"칸": 8,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"stone": 1
+},
+"큰무리": {
+"x": 4440,
+"y": 21,
+"z": 1986,
+"n": 8,
+"blk": [
+"stone"
+]
+}
+},
+{
+"동네": [
+512,
+1152
+],
+"무리": 2,
+"칸": 8,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"spruce_fence": 3,
+"oak_wood": 2
+},
+"큰무리": {
+"x": 559,
+"y": -12,
+"z": 1214,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+576,
+3264
+],
+"무리": 7,
+"칸": 8,
+"곳": {
+"인공 3칸 안": 7
+},
+"블록": {
+"yellow_stained_glass": 5,
+"blue_stained_glass": 2,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 623,
+"y": 14,
+"z": 3283,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+512,
+3328
+],
+"무리": 6,
+"칸": 8,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"green_stained_glass": 3,
+"red_stained_glass": 3
+},
+"큰무리": {
+"x": 534,
+"y": 10,
+"z": 3347,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+896,
+2304
+],
+"무리": 7,
+"칸": 8,
+"곳": {
+"자연": 3,
+"인공 3칸 안": 4
+},
+"블록": {
+"green_stained_glass": 4,
+"moss_block": 2,
+"grass_block": 1
+},
+"큰무리": {
+"x": 934,
+"y": 11,
+"z": 2315,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1088,
+1472
+],
+"무리": 6,
+"칸": 7,
+"곳": {
+"건물·설치 상자 안": 6
+},
+"블록": {
+"tuff": 6
+},
+"큰무리": {
+"x": 1089,
+"y": -11,
+"z": 1506,
+"n": 2,
+"blk": [
+"tuff"
+]
+}
+},
+{
+"동네": [
+1024,
+2176
+],
+"무리": 6,
+"칸": 7,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"green_stained_glass": 3,
+"blue_stained_glass": 3
+},
+"큰무리": {
+"x": 1084,
+"y": -10,
+"z": 2181,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1024,
+2368
+],
+"무리": 7,
+"칸": 7,
+"곳": {
+"인공 3칸 안": 7
+},
+"블록": {
+"magenta_stained_glass": 4,
+"purple_stained_glass": 2,
+"pink_stained_glass": 1
+},
+"큰무리": {
+"x": 1037,
+"y": -12,
+"z": 2423,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1216,
+2816
+],
+"무리": 5,
+"칸": 7,
+"곳": {
+"자연": 5
+},
+"블록": {
+"grass_block": 5
+},
+"큰무리": {
+"x": 1265,
+"y": 5,
+"z": 2856,
+"n": 3,
+"blk": [
+"grass_block"
+]
+}
+},
+{
+"동네": [
+1024,
+3264
+],
+"무리": 7,
+"칸": 7,
+"곳": {
+"인공 3칸 안": 7
+},
+"블록": {
+"magenta_stained_glass": 4,
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 1037,
+"y": -11,
+"z": 3290,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1216,
+3264
+],
+"무리": 6,
+"칸": 7,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"green_stained_glass": 3,
+"yellow_stained_glass": 3
+},
+"큰무리": {
+"x": 1274,
+"y": -5,
+"z": 3283,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1152,
+3456
+],
+"무리": 7,
+"칸": 7,
+"곳": {
+"인공 3칸 안": 7
+},
+"블록": {
+"black_stained_glass": 5,
+"lime_stained_glass": 2
+},
+"큰무리": {
+"x": 1152,
+"y": -2,
+"z": 3456,
+"n": 1,
+"blk": [
+"lime_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+2112
+],
+"무리": 6,
+"칸": 7,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"red_stained_glass": 2,
+"light_gray_stained_glass": 2,
+"pink_stained_glass": 1,
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 1343,
+"y": -2,
+"z": 2152,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+2624
+],
+"무리": 7,
+"칸": 7,
+"곳": {
+"인공 3칸 안": 7
+},
+"블록": {
+"magenta_stained_glass": 4,
+"light_gray_stained_glass": 3
+},
+"큰무리": {
+"x": 1304,
+"y": -1,
+"z": 2634,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+320,
+2368
+],
+"무리": 6,
+"칸": 7,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"yellow_stained_glass": 5,
+"blue_stained_glass": 1,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 340,
+"y": 7,
+"z": 2402,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3200,
+3264
+],
+"무리": 6,
+"칸": 7,
+"곳": {
+"자연": 6
+},
+"블록": {
+"grass_block": 4,
+"stone": 2
+},
+"큰무리": {
+"x": 3235,
+"y": 94,
+"z": 3307,
+"n": 2,
+"blk": [
+"grass_block"
+]
+}
+},
+{
+"동네": [
+512,
+2688
+],
+"무리": 7,
+"칸": 7,
+"곳": {
+"건물·설치 상자 안": 7
+},
+"블록": {
+"spruce_fence": 7
+},
+"큰무리": {
+"x": 550,
+"y": -24,
+"z": 2751,
+"n": 1,
+"blk": [
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+896,
+2176
+],
+"무리": 6,
+"칸": 7,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"red_stained_glass": 3,
+"cyan_stained_glass": 2,
+"oak_fence": 1
+},
+"큰무리": {
+"x": 903,
+"y": -13,
+"z": 2214,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+832,
+2624
+],
+"무리": 6,
+"칸": 7,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"green_stained_glass": 4,
+"red_stained_glass": 2
+},
+"큰무리": {
+"x": 874,
+"y": -3,
+"z": 2670,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+832,
+2560
+],
+"무리": 7,
+"칸": 7,
+"곳": {
+"인공 3칸 안": 7
+},
+"블록": {
+"magenta_stained_glass": 4,
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 880,
+"y": 97,
+"z": 2607,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+768,
+3264
+],
+"무리": 7,
+"칸": 7,
+"곳": {
+"인공 3칸 안": 7
+},
+"블록": {
+"yellow_stained_glass": 3,
+"magenta_stained_glass": 2,
+"blue_stained_glass": 2
+},
+"큰무리": {
+"x": 819,
+"y": -3,
+"z": 3303,
+"n": 1,
+"blk": [
+"yellow_stained_glass"
+]
+}
+},
+{
+"동네": [
+832,
+3328
+],
+"무리": 7,
+"칸": 7,
+"곳": {
+"인공 3칸 안": 7
+},
+"블록": {
+"magenta_stained_glass": 4,
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 868,
+"y": -8,
+"z": 3378,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1088,
+2048
+],
+"무리": 6,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"magenta_stained_glass": 4,
+"cyan_stained_glass": 2
+},
+"큰무리": {
+"x": 1139,
+"y": -10,
+"z": 2090,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1152,
+2112
+],
+"무리": 5,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"yellow_stained_glass": 5,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 1182,
+"y": -2,
+"z": 2133,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1216,
+2048
+],
+"무리": 5,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"magenta_stained_glass": 4,
+"green_stained_glass": 1
+},
+"큰무리": {
+"x": 1234,
+"y": -3,
+"z": 2108,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1216,
+2688
+],
+"무리": 6,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"magenta_stained_glass": 3,
+"purple_stained_glass": 3
+},
+"큰무리": {
+"x": 1238,
+"y": 68,
+"z": 2692,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1152,
+2816
+],
+"무리": 6,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"pink_stained_glass": 3,
+"magenta_stained_glass": 2,
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 1202,
+"y": -3,
+"z": 2816,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1216,
+2880
+],
+"무리": 5,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"yellow_stained_glass": 5,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 1222,
+"y": 7,
+"z": 2932,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1408,
+192
+],
+"무리": 1,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"spruce_fence": 2,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 1469,
+"y": -8,
+"z": 255,
+"n": 6,
+"blk": [
+"spruce_fence",
+"oak_wood",
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+1344,
+2368
+],
+"무리": 5,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"yellow_stained_glass": 5,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 1395,
+"y": 17,
+"z": 2410,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1472,
+2432
+],
+"무리": 6,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"light_gray_stained_glass": 3,
+"purple_stained_glass": 2,
+"pink_stained_glass": 1
+},
+"큰무리": {
+"x": 1486,
+"y": 13,
+"z": 2439,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+1408,
+3072
+],
+"무리": 5,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"yellow_stained_glass": 5,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 1431,
+"y": -5,
+"z": 3129,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1728,
+256
+],
+"무리": 2,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"spruce_fence": 4,
+"oak_wood": 2
+},
+"큰무리": {
+"x": 1734,
+"y": -4,
+"z": 313,
+"n": 3,
+"blk": [
+"spruce_fence",
+"spruce_fence",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+2432,
+1408
+],
+"무리": 2,
+"칸": 6,
+"곳": {
+"건물·설치 상자 안": 2
+},
+"블록": {
+"oak_fence": 3,
+"oak_log": 2
+},
+"큰무리": {
+"x": 2471,
+"y": 9,
+"z": 1428,
+"n": 3,
+"blk": [
+"oak_log",
+"oak_fence"
+]
+}
+},
+{
+"동네": [
+448,
+2176
+],
+"무리": 6,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"black_stained_glass": 6
+},
+"큰무리": {
+"x": 503,
+"y": 2,
+"z": 2177,
+"n": 1,
+"blk": [
+"black_stained_glass"
+]
+}
+},
+{
+"동네": [
+448,
+2624
+],
+"무리": 6,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"magenta_stained_glass": 4,
+"cyan_stained_glass": 2
+},
+"큰무리": {
+"x": 509,
+"y": 0,
+"z": 2679,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+448,
+2944
+],
+"무리": 5,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"yellow_stained_glass": 5,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 483,
+"y": -3,
+"z": 2959,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+384,
+3200
+],
+"무리": 6,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 6
+},
+"블록": {
+"magenta_stained_glass": 4,
+"cyan_stained_glass": 2
+},
+"큰무리": {
+"x": 426,
+"y": -1,
+"z": 3237,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+3008,
+3072
+],
+"무리": 5,
+"칸": 6,
+"곳": {
+"자연": 5
+},
+"블록": {
+"grass_block": 5,
+"dirt": 1
+},
+"큰무리": {
+"x": 3035,
+"y": 91,
+"z": 3091,
+"n": 2,
+"blk": [
+"grass_block",
+"dirt"
+]
+}
+},
+{
+"동네": [
+2816,
+3520
+],
+"무리": 5,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 1,
+"자연": 4
+},
+"블록": {
+"andesite": 2,
+"tuff": 2,
+"cobblestone": 1
+},
+"큰무리": {
+"x": 2864,
+"y": 90,
+"z": 3565,
+"n": 2,
+"blk": [
+"andesite"
+]
+}
+},
+{
+"동네": [
+3200,
+3072
+],
+"무리": 3,
+"칸": 6,
+"곳": {
+"자연": 3
+},
+"블록": {
+"grass_block": 3,
+"dirt": 1,
+"short_grass": 1
+},
+"큰무리": {
+"x": 3244,
+"y": 106,
+"z": 3123,
+"n": 3,
+"blk": [
+"grass_block",
+"short_grass"
+]
+}
+},
+{
+"동네": [
+3072,
+3200
+],
+"무리": 3,
+"칸": 6,
+"곳": {
+"건물·설치 상자 안": 3
+},
+"블록": {
+"stone_bricks": 3
+},
+"큰무리": {
+"x": 3113,
+"y": 102,
+"z": 3215,
+"n": 2,
+"blk": [
+"stone_bricks"
+]
+}
+},
+{
+"동네": [
+5248,
+3200
+],
+"무리": 3,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"bone_block": 3
+},
+"큰무리": {
+"x": 5270,
+"y": -5,
+"z": 3202,
+"n": 2,
+"blk": [
+"bone_block"
+]
+}
+},
+{
+"동네": [
+576,
+2176
+],
+"무리": 5,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"green_stained_glass": 3,
+"pink_stained_glass": 2
+},
+"큰무리": {
+"x": 584,
+"y": -1,
+"z": 2214,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+576,
+3328
+],
+"무리": 5,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"yellow_stained_glass": 5,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 583,
+"y": 15,
+"z": 3380,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+960,
+1536
+],
+"무리": 6,
+"칸": 6,
+"곳": {
+"건물·설치 상자 안": 6
+},
+"블록": {
+"water_cauldron": 3,
+"cauldron": 3
+},
+"큰무리": {
+"x": 987,
+"y": -14,
+"z": 1584,
+"n": 1,
+"blk": [
+"water_cauldron"
+]
+}
+},
+{
+"동네": [
+960,
+1984
+],
+"무리": 5,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"yellow_stained_glass": 5,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 1013,
+"y": -5,
+"z": 2043,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+832,
+2304
+],
+"무리": 5,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"green_stained_glass": 4,
+"light_gray_stained_glass": 1
+},
+"큰무리": {
+"x": 872,
+"y": -6,
+"z": 2339,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+768,
+2496
+],
+"무리": 5,
+"칸": 6,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"yellow_stained_glass": 5,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 796,
+"y": 2,
+"z": 2505,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+1216,
+1216
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"건물·설치 상자 안": 4
+},
+"블록": {
+"tuff": 1,
+"cobbled_deepslate": 1,
+"stone_brick_stairs": 1,
+"cobbled_deepslate_slab": 1
+},
+"큰무리": {
+"x": 1217,
+"y": 116,
+"z": 1272,
+"n": 2,
+"blk": [
+"stone_brick_stairs",
+"cobbled_deepslate_slab"
+]
+}
+},
+{
+"동네": [
+1088,
+2112
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 1092,
+"y": -10,
+"z": 2151,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1216,
+2368
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 1250,
+"y": 1,
+"z": 2422,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1152,
+2688
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"red_stained_glass": 4
+},
+"큰무리": {
+"x": 1169,
+"y": -2,
+"z": 2738,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+1472,
+2496
+],
+"무리": 5,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"magenta_stained_glass": 4,
+"black_stained_glass": 1
+},
+"큰무리": {
+"x": 1498,
+"y": -3,
+"z": 2536,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1408,
+2304
+],
+"무리": 5,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"magenta_stained_glass": 4,
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 1423,
+"y": 12,
+"z": 2339,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1344,
+2752
+],
+"무리": 5,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"pink_stained_glass": 3,
+"cyan_stained_glass": 2
+},
+"큰무리": {
+"x": 1348,
+"y": -2,
+"z": 2755,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+1472,
+3072
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"red_stained_glass": 4
+},
+"큰무리": {
+"x": 1474,
+"y": -12,
+"z": 3121,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+1408,
+3136
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 1436,
+"y": -10,
+"z": 3149,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1344,
+3072
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 1344,
+"y": -9,
+"z": 3104,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1536,
+2112
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 1592,
+"y": 22,
+"z": 2154,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1792,
+4864
+],
+"무리": 5,
+"칸": 5,
+"곳": {
+"건물·설치 상자 안": 5
+},
+"블록": {
+"grass_block": 5
+},
+"큰무리": {
+"x": 1807,
+"y": 12,
+"z": 4870,
+"n": 1,
+"blk": [
+"grass_block"
+]
+}
+},
+{
+"동네": [
+2048,
+704
+],
+"무리": 2,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"spruce_fence": 3,
+"oak_wood": 2
+},
+"큰무리": {
+"x": 2084,
+"y": -8,
+"z": 728,
+"n": 3,
+"blk": [
+"spruce_fence",
+"spruce_fence",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+320,
+2240
+],
+"무리": 5,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"purple_stained_glass": 4,
+"yellow_stained_glass": 1
+},
+"큰무리": {
+"x": 371,
+"y": -1,
+"z": 2294,
+"n": 1,
+"blk": [
+"yellow_stained_glass"
+]
+}
+},
+{
+"동네": [
+320,
+2432
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 334,
+"y": -1,
+"z": 2478,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+256,
+2304
+],
+"무리": 5,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"pink_stained_glass": 3,
+"magenta_stained_glass": 2
+},
+"큰무리": {
+"x": 318,
+"y": -2,
+"z": 2323,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+256,
+2688
+],
+"무리": 5,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"cyan_stained_glass": 2,
+"magenta_stained_glass": 2,
+"light_gray_stained_glass": 1
+},
+"큰무리": {
+"x": 271,
+"y": -7,
+"z": 2718,
+"n": 1,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+320,
+2752
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"yellow_stained_glass": 4,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 324,
+"y": 0,
+"z": 2754,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+3136,
+3328
+],
+"무리": 1,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_log": 1,
+"oak_fence": 1
+},
+"큰무리": {
+"x": 3188,
+"y": 98,
+"z": 3386,
+"n": 5,
+"blk": [
+"oak_log",
+"oak_fence"
+]
+}
+},
+{
+"동네": [
+3520,
+3008
+],
+"무리": 1,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_log": 1,
+"oak_fence": 1
+},
+"큰무리": {
+"x": 3531,
+"y": 96,
+"z": 3020,
+"n": 5,
+"blk": [
+"oak_log",
+"oak_fence"
+]
+}
+},
+{
+"동네": [
+3648,
+3136
+],
+"무리": 1,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_log": 1,
+"oak_fence": 1
+},
+"큰무리": {
+"x": 3710,
+"y": 98,
+"z": 3195,
+"n": 5,
+"blk": [
+"oak_log",
+"oak_fence"
+]
+}
+},
+{
+"동네": [
+3904,
+4736
+],
+"무리": 5,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"bedrock": 5
+},
+"큰무리": {
+"x": 3938,
+"y": -60,
+"z": 4794,
+"n": 1,
+"blk": [
+"bedrock"
+]
+}
+},
+{
+"동네": [
+640,
+1984
+],
+"무리": 5,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"magenta_stained_glass": 4,
+"green_stained_glass": 1
+},
+"큰무리": {
+"x": 654,
+"y": -8,
+"z": 2038,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+640,
+2176
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 665,
+"y": -6,
+"z": 2184,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+512,
+2176
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"red_stained_glass": 4
+},
+"큰무리": {
+"x": 524,
+"y": -2,
+"z": 2231,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+576,
+2240
+],
+"무리": 5,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"magenta_stained_glass": 4,
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 584,
+"y": 0,
+"z": 2287,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+576,
+2368
+],
+"무리": 5,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"magenta_stained_glass": 4,
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 594,
+"y": 3,
+"z": 2394,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+512,
+3008
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 530,
+"y": -6,
+"z": 3056,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+576,
+3136
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"red_stained_glass": 4
+},
+"큰무리": {
+"x": 587,
+"y": 1,
+"z": 3198,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+576,
+3392
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 628,
+"y": 6,
+"z": 3405,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+832,
+2048
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 837,
+"y": -11,
+"z": 2068,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+960,
+2240
+],
+"무리": 5,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"light_gray_stained_glass": 3,
+"magenta_stained_glass": 2
+},
+"큰무리": {
+"x": 963,
+"y": 11,
+"z": 2267,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+960,
+2368
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"red_stained_glass": 3,
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 996,
+"y": -3,
+"z": 2368,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+832,
+2688
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 869,
+"y": -4,
+"z": 2720,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+768,
+2560
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"yellow_stained_glass": 4,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 797,
+"y": 148,
+"z": 2620,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+896,
+2944
+],
+"무리": 5,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"cyan_stained_glass": 3,
+"magenta_stained_glass": 2
+},
+"큰무리": {
+"x": 957,
+"y": -4,
+"z": 2988,
+"n": 1,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+896,
+3072
+],
+"무리": 5,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 5
+},
+"블록": {
+"magenta_stained_glass": 4,
+"pink_stained_glass": 1
+},
+"큰무리": {
+"x": 934,
+"y": 2,
+"z": 3080,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+896,
+3392
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 940,
+"y": -12,
+"z": 3447,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+768,
+3456
+],
+"무리": 4,
+"칸": 5,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"green_stained_glass": 4
+},
+"큰무리": {
+"x": 779,
+"y": -6,
+"z": 3473,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1216,
+2240
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"magenta_stained_glass": 4
+},
+"큰무리": {
+"x": 1251,
+"y": 0,
+"z": 2279,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1088,
+2432
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"pink_stained_glass": 3,
+"blue_stained_glass": 1
+},
+"큰무리": {
+"x": 1138,
+"y": -1,
+"z": 2470,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+1152,
+2496
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"magenta_stained_glass": 4
+},
+"큰무리": {
+"x": 1189,
+"y": 25,
+"z": 2510,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1216,
+2624
+],
+"무리": 3,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"green_stained_glass": 3
+},
+"큰무리": {
+"x": 1258,
+"y": -2,
+"z": 2631,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1216,
+2752
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"blue_stained_glass": 3,
+"light_gray_stained_glass": 1
+},
+"큰무리": {
+"x": 1265,
+"y": 78,
+"z": 2777,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+1088,
+2880
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"cyan_stained_glass": 3,
+"blue_stained_glass": 1
+},
+"큰무리": {
+"x": 1122,
+"y": -2,
+"z": 2934,
+"n": 1,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+2048
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"purple_stained_glass": 4
+},
+"큰무리": {
+"x": 1339,
+"y": 19,
+"z": 2060,
+"n": 1,
+"blk": [
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+1408,
+2496
+],
+"무리": 3,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"red_stained_glass": 3
+},
+"큰무리": {
+"x": 1421,
+"y": -4,
+"z": 2538,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+1408,
+2560
+],
+"무리": 1,
+"칸": 4,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"vine": 2,
+"weathered_copper": 1
+},
+"큰무리": {
+"x": 1427,
+"y": 8,
+"z": 2623,
+"n": 4,
+"blk": [
+"weathered_copper",
+"vine",
+"vine"
+]
+}
+},
+{
+"동네": [
+1280,
+2944
+],
+"무리": 3,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"green_stained_glass": 2,
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 1325,
+"y": 74,
+"z": 2988,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1472,
+3328
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"magenta_stained_glass": 4
+},
+"큰무리": {
+"x": 1493,
+"y": 11,
+"z": 3378,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1984,
+4160
+],
+"무리": 1,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"spruce_slab": 1,
+"spruce_planks": 1
+},
+"큰무리": {
+"x": 2001,
+"y": -5,
+"z": 4183,
+"n": 4,
+"blk": [
+"spruce_slab",
+"spruce_planks"
+]
+}
+},
+{
+"동네": [
+2240,
+2112
+],
+"무리": 1,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"stone_bricks": 1
+},
+"큰무리": {
+"x": 2286,
+"y": 16,
+"z": 2156,
+"n": 4,
+"blk": [
+"stone_bricks"
+]
+}
+},
+{
+"동네": [
+2560,
+3264
+],
+"무리": 2,
+"칸": 4,
+"곳": {
+"건물·설치 상자 안": 2
+},
+"블록": {
+"spruce_trapdoor": 2
+},
+"큰무리": {
+"x": 2583,
+"y": 84,
+"z": 3310,
+"n": 2,
+"blk": [
+"spruce_trapdoor"
+]
+}
+},
+{
+"동네": [
+256,
+2176
+],
+"무리": 3,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"red_stained_glass": 3
+},
+"큰무리": {
+"x": 283,
+"y": -7,
+"z": 2223,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+256,
+2112
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"cyan_stained_glass": 2,
+"purple_stained_glass": 2
+},
+"큰무리": {
+"x": 291,
+"y": 0,
+"z": 2169,
+"n": 1,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+384,
+2368
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"purple_stained_glass": 4
+},
+"큰무리": {
+"x": 439,
+"y": 5,
+"z": 2380,
+"n": 1,
+"blk": [
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+384,
+2560
+],
+"무리": 3,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"green_stained_glass": 3
+},
+"큰무리": {
+"x": 442,
+"y": 0,
+"z": 2618,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+320,
+2560
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"magenta_stained_glass": 4
+},
+"큰무리": {
+"x": 340,
+"y": 0,
+"z": 2569,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+320,
+2624
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"purple_stained_glass": 4
+},
+"큰무리": {
+"x": 332,
+"y": 3,
+"z": 2648,
+"n": 1,
+"blk": [
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+448,
+2816
+],
+"무리": 3,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"green_stained_glass": 3
+},
+"큰무리": {
+"x": 484,
+"y": -9,
+"z": 2835,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+256,
+2816
+],
+"무리": 3,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"green_stained_glass": 3
+},
+"큰무리": {
+"x": 301,
+"y": -7,
+"z": 2825,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+448,
+3008
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"magenta_stained_glass": 4
+},
+"큰무리": {
+"x": 495,
+"y": -7,
+"z": 3019,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+320,
+3136
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"magenta_stained_glass": 4
+},
+"큰무리": {
+"x": 367,
+"y": -8,
+"z": 3190,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+448,
+3328
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"blue_stained_glass": 2,
+"purple_stained_glass": 2
+},
+"큰무리": {
+"x": 480,
+"y": 17,
+"z": 3381,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+3008,
+4288
+],
+"무리": 1,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"iron_trapdoor": 2
+},
+"큰무리": {
+"x": 3013,
+"y": -34,
+"z": 4297,
+"n": 4,
+"blk": [
+"iron_trapdoor",
+"iron_trapdoor"
+]
+}
+},
+{
+"동네": [
+3648,
+4160
+],
+"무리": 1,
+"칸": 4,
+"곳": {
+"자연": 1
+},
+"블록": {
+"jungle_log": 1,
+"cocoa": 1
+},
+"큰무리": {
+"x": 3649,
+"y": -6,
+"z": 4222,
+"n": 4,
+"blk": [
+"jungle_log",
+"cocoa"
+]
+}
+},
+{
+"동네": [
+5312,
+3136
+],
+"무리": 2,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"bone_block": 2
+},
+"큰무리": {
+"x": 5312,
+"y": -5,
+"z": 3145,
+"n": 2,
+"blk": [
+"bone_block"
+]
+}
+},
+{
+"동네": [
+704,
+1984
+],
+"무리": 3,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"green_stained_glass": 2,
+"red_stained_glass": 1
+},
+"큰무리": {
+"x": 704,
+"y": -8,
+"z": 2041,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+576,
+2112
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"light_gray_stained_glass": 3,
+"blue_stained_glass": 1
+},
+"큰무리": {
+"x": 637,
+"y": -8,
+"z": 2114,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+704,
+2048
+],
+"무리": 3,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"red_stained_glass": 3
+},
+"큰무리": {
+"x": 721,
+"y": -7,
+"z": 2059,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+640,
+2240
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"magenta_stained_glass": 4
+},
+"큰무리": {
+"x": 681,
+"y": -1,
+"z": 2264,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+512,
+2368
+],
+"무리": 3,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"red_stained_glass": 3
+},
+"큰무리": {
+"x": 517,
+"y": 7,
+"z": 2407,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+576,
+2752
+],
+"무리": 3,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"cyan_stained_glass": 2,
+"green_stained_glass": 1
+},
+"큰무리": {
+"x": 587,
+"y": 7,
+"z": 2754,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+640,
+3200
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"purple_stained_glass": 4
+},
+"큰무리": {
+"x": 694,
+"y": 2,
+"z": 3238,
+"n": 1,
+"blk": [
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+704,
+3328
+],
+"무리": 3,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"red_stained_glass": 3
+},
+"큰무리": {
+"x": 735,
+"y": -2,
+"z": 3338,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+768,
+2432
+],
+"무리": 4,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 4
+},
+"블록": {
+"magenta_stained_glass": 4
+},
+"큰무리": {
+"x": 822,
+"y": -4,
+"z": 2459,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+768,
+3136
+],
+"무리": 3,
+"칸": 4,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"green_stained_glass": 3
+},
+"큰무리": {
+"x": 784,
+"y": -5,
+"z": 3177,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+192,
+2048
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"red_stained_glass": 3
+},
+"큰무리": {
+"x": 236,
+"y": -4,
+"z": 2066,
+"n": 1,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+192,
+2368
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"blue_stained_glass": 3
+},
+"큰무리": {
+"x": 224,
+"y": -7,
+"z": 2394,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+1152,
+2240
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 1200,
+"y": 0,
+"z": 2248,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+1152,
+2368
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 1170,
+"y": -2,
+"z": 2411,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+1152,
+2432
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"blue_stained_glass": 2,
+"spruce_fence": 1
+},
+"큰무리": {
+"x": 1160,
+"y": 3,
+"z": 2458,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+1088,
+3200
+],
+"무리": 2,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"red_stained_glass": 2
+},
+"큰무리": {
+"x": 1098,
+"y": 117,
+"z": 3216,
+"n": 2,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+1152,
+960
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"자연": 3
+},
+"블록": {
+"stone": 2,
+"smooth_basalt": 1
+},
+"큰무리": {
+"x": 1214,
+"y": 149,
+"z": 1008,
+"n": 1,
+"blk": [
+"stone"
+]
+}
+},
+{
+"동네": [
+1472,
+1984
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"light_gray_stained_glass": 3
+},
+"큰무리": {
+"x": 1504,
+"y": 29,
+"z": 2046,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+2240
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"purple_stained_glass": 2,
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 1325,
+"y": 8,
+"z": 2242,
+"n": 1,
+"blk": [
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+1344,
+2048
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 1381,
+"y": 18,
+"z": 2089,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+2496
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"yellow_stained_glass": 3
+},
+"큰무리": {
+"x": 1298,
+"y": 8,
+"z": 2505,
+"n": 1,
+"blk": [
+"yellow_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+2432
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"light_gray_stained_glass": 3
+},
+"큰무리": {
+"x": 1301,
+"y": 9,
+"z": 2457,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+2560
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"cyan_stained_glass": 2,
+"blue_stained_glass": 1
+},
+"큰무리": {
+"x": 1323,
+"y": -1,
+"z": 2611,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+1344,
+2688
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"light_gray_stained_glass": 3
+},
+"큰무리": {
+"x": 1364,
+"y": -1,
+"z": 2703,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+3008
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"purple_stained_glass": 3
+},
+"큰무리": {
+"x": 1298,
+"y": 85,
+"z": 3067,
+"n": 1,
+"blk": [
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+3392
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"blue_stained_glass": 3
+},
+"큰무리": {
+"x": 1300,
+"y": -2,
+"z": 3433,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+1408,
+3328
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 1434,
+"y": 4,
+"z": 3366,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+1792,
+2304
+],
+"무리": 2,
+"칸": 3,
+"곳": {
+"건물·설치 상자 안": 2
+},
+"블록": {
+"basalt": 1,
+"dark_oak_wood": 1,
+"dirt": 1
+},
+"큰무리": {
+"x": 1824,
+"y": 8,
+"z": 2363,
+"n": 2,
+"blk": [
+"dark_oak_wood",
+"dirt"
+]
+}
+},
+{
+"동네": [
+2624,
+3520
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"andesite": 1,
+"grass_block": 1,
+"stone": 1
+},
+"큰무리": {
+"x": 2637,
+"y": 80,
+"z": 3537,
+"n": 1,
+"blk": [
+"andesite"
+]
+}
+},
+{
+"동네": [
+2752,
+3520
+],
+"무리": 1,
+"칸": 3,
+"곳": {
+"자연": 1
+},
+"블록": {
+"andesite": 1
+},
+"큰무리": {
+"x": 2793,
+"y": 84,
+"z": 3564,
+"n": 3,
+"blk": [
+"andesite"
+]
+}
+},
+{
+"동네": [
+320,
+2048
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 330,
+"y": 7,
+"z": 2053,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+384,
+2752
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 429,
+"y": -3,
+"z": 2787,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+448,
+2688
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"blue_stained_glass": 3
+},
+"큰무리": {
+"x": 501,
+"y": 5,
+"z": 2689,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+256,
+2944
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"light_gray_stained_glass": 3
+},
+"큰무리": {
+"x": 312,
+"y": -7,
+"z": 2957,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+384,
+3072
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"pink_stained_glass": 3
+},
+"큰무리": {
+"x": 446,
+"y": 0,
+"z": 3104,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+448,
+3136
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"red_stained_glass": 3
+},
+"큰무리": {
+"x": 488,
+"y": 0,
+"z": 3170,
+"n": 1,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+384,
+3456
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"light_gray_stained_glass": 2,
+"black_stained_glass": 1
+},
+"큰무리": {
+"x": 419,
+"y": -8,
+"z": 3456,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+2880,
+1600
+],
+"무리": 1,
+"칸": 3,
+"곳": {
+"자연": 1
+},
+"블록": {
+"deepslate": 1,
+"blackstone": 1
+},
+"큰무리": {
+"x": 2889,
+"y": -19,
+"z": 1620,
+"n": 3,
+"blk": [
+"deepslate",
+"blackstone"
+]
+}
+},
+{
+"동네": [
+3200,
+2304
+],
+"무리": 2,
+"칸": 3,
+"곳": {
+"건물·설치 상자 안": 2
+},
+"블록": {
+"stone_bricks": 1,
+"cobblestone_wall": 1
+},
+"큰무리": {
+"x": 3242,
+"y": -2,
+"z": 2337,
+"n": 2,
+"blk": [
+"stone_bricks"
+]
+}
+},
+{
+"동네": [
+3200,
+3136
+],
+"무리": 2,
+"칸": 3,
+"곳": {
+"자연": 1,
+"인공 3칸 안": 1
+},
+"블록": {
+"dirt": 2,
+"grass_block": 1
+},
+"큰무리": {
+"x": 3201,
+"y": 92,
+"z": 3148,
+"n": 2,
+"blk": [
+"grass_block",
+"dirt"
+]
+}
+},
+{
+"동네": [
+3648,
+4416
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"건물·설치 상자 안": 3
+},
+"블록": {
+"mangrove_fence": 3
+},
+"큰무리": {
+"x": 3661,
+"y": -7,
+"z": 4460,
+"n": 1,
+"blk": [
+"mangrove_fence"
+]
+}
+},
+{
+"동네": [
+512,
+1216
+],
+"무리": 1,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"spruce_fence": 2,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 562,
+"y": -12,
+"z": 1216,
+"n": 3,
+"blk": [
+"spruce_fence",
+"spruce_fence",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+704,
+2432
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"light_gray_stained_glass": 3
+},
+"큰무리": {
+"x": 738,
+"y": -4,
+"z": 2456,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+640,
+2368
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"light_gray_stained_glass": 3
+},
+"큰무리": {
+"x": 674,
+"y": 2,
+"z": 2415,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+512,
+2624
+],
+"무리": 2,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"green_stained_glass": 2
+},
+"큰무리": {
+"x": 574,
+"y": 0,
+"z": 2642,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+576,
+2560
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"purple_stained_glass": 2,
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 580,
+"y": 35,
+"z": 2608,
+"n": 1,
+"blk": [
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+640,
+2688
+],
+"무리": 2,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"yellow_stained_glass": 2,
+"oak_leaves": 1
+},
+"큰무리": {
+"x": 643,
+"y": 63,
+"z": 2710,
+"n": 2,
+"blk": [
+"yellow_stained_glass",
+"oak_leaves"
+]
+}
+},
+{
+"동네": [
+512,
+3072
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"magenta_stained_glass": 3
+},
+"큰무리": {
+"x": 545,
+"y": -3,
+"z": 3129,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+5504,
+3392
+],
+"무리": 1,
+"칸": 3,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"chest": 1,
+"barrel": 1
+},
+"큰무리": {
+"x": 5517,
+"y": -10,
+"z": 3448,
+"n": 3,
+"blk": [
+"chest",
+"barrel"
+]
+}
+},
+{
+"동네": [
+832,
+3008
+],
+"무리": 2,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"green_stained_glass": 2
+},
+"큰무리": {
+"x": 855,
+"y": 63,
+"z": 3063,
+"n": 2,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+832,
+3264
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"light_gray_stained_glass": 3
+},
+"큰무리": {
+"x": 841,
+"y": -6,
+"z": 3325,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+960,
+3328
+],
+"무리": 3,
+"칸": 3,
+"곳": {
+"인공 3칸 안": 3
+},
+"블록": {
+"blue_stained_glass": 3
+},
+"큰무리": {
+"x": 969,
+"y": -4,
+"z": 3348,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+1216,
+1984
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"blue_stained_glass": 2
+},
+"큰무리": {
+"x": 1276,
+"y": 12,
+"z": 2038,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+1024,
+3200
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"cyan_stained_glass": 1,
+"red_stained_glass": 1
+},
+"큰무리": {
+"x": 1083,
+"y": -6,
+"z": 3263,
+"n": 1,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+1024,
+3072
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"blue_stained_glass": 2
+},
+"큰무리": {
+"x": 1034,
+"y": 3,
+"z": 3081,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+1152,
+3072
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"pink_stained_glass": 2
+},
+"큰무리": {
+"x": 1207,
+"y": 97,
+"z": 3108,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+1152,
+3136
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"purple_stained_glass": 2
+},
+"큰무리": {
+"x": 1191,
+"y": 110,
+"z": 3159,
+"n": 1,
+"blk": [
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+1088,
+3072
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"cyan_stained_glass": 2
+},
+"큰무리": {
+"x": 1128,
+"y": 117,
+"z": 3115,
+"n": 1,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+1472,
+192
+],
+"무리": 1,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"spruce_fence": 1,
+"oak_wood": 1
+},
+"큰무리": {
+"x": 1474,
+"y": -7,
+"z": 255,
+"n": 2,
+"blk": [
+"spruce_fence",
+"oak_wood"
+]
+}
+},
+{
+"동네": [
+1280,
+2176
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"purple_stained_glass": 2
+},
+"큰무리": {
+"x": 1318,
+"y": 15,
+"z": 2235,
+"n": 1,
+"blk": [
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+1408,
+2368
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"red_stained_glass": 2
+},
+"큰무리": {
+"x": 1470,
+"y": 7,
+"z": 2419,
+"n": 1,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+2368
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"blue_stained_glass": 2
+},
+"큰무리": {
+"x": 1291,
+"y": 14,
+"z": 2376,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+1408,
+3008
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"blue_stained_glass": 2
+},
+"큰무리": {
+"x": 1462,
+"y": -5,
+"z": 3039,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+1408,
+3200
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"magenta_stained_glass": 2
+},
+"큰무리": {
+"x": 1431,
+"y": -3,
+"z": 3259,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1408,
+3264
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"magenta_stained_glass": 2
+},
+"큰무리": {
+"x": 1436,
+"y": -3,
+"z": 3265,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+3072
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"purple_stained_glass": 2
+},
+"큰무리": {
+"x": 1292,
+"y": 81,
+"z": 3072,
+"n": 1,
+"blk": [
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+1536,
+2624
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"purple_stained_glass": 2
+},
+"큰무리": {
+"x": 1538,
+"y": 2,
+"z": 2677,
+"n": 1,
+"blk": [
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+1536,
+3136
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"light_gray_stained_glass": 2
+},
+"큰무리": {
+"x": 1539,
+"y": -5,
+"z": 3136,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+1792,
+2368
+],
+"무리": 1,
+"칸": 2,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"dark_oak_wood": 1,
+"dirt": 1
+},
+"큰무리": {
+"x": 1813,
+"y": 10,
+"z": 2368,
+"n": 2,
+"blk": [
+"dark_oak_wood",
+"dirt"
+]
+}
+},
+{
+"동네": [
+1792,
+3840
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 1,
+"자연": 1
+},
+"블록": {
+"tuff": 1,
+"andesite": 1
+},
+"큰무리": {
+"x": 1815,
+"y": 66,
+"z": 3889,
+"n": 1,
+"blk": [
+"tuff"
+]
+}
+},
+{
+"동네": [
+320,
+2304
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"magenta_stained_glass": 2
+},
+"큰무리": {
+"x": 323,
+"y": -2,
+"z": 2329,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+256,
+2752
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"magenta_stained_glass": 2
+},
+"큰무리": {
+"x": 316,
+"y": -7,
+"z": 2754,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+256,
+2624
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"light_gray_stained_glass": 2
+},
+"큰무리": {
+"x": 266,
+"y": -6,
+"z": 2682,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+384,
+3008
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"cyan_stained_glass": 2
+},
+"큰무리": {
+"x": 414,
+"y": -3,
+"z": 3036,
+"n": 1,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+320,
+2944
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"purple_stained_glass": 2
+},
+"큰무리": {
+"x": 367,
+"y": 3,
+"z": 2996,
+"n": 1,
+"blk": [
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+2816,
+1280
+],
+"무리": 1,
+"칸": 2,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"dark_oak_fence": 1,
+"dark_oak_wood": 1
+},
+"큰무리": {
+"x": 2874,
+"y": 9,
+"z": 1285,
+"n": 2,
+"blk": [
+"dark_oak_fence",
+"dark_oak_wood"
+]
+}
+},
+{
+"동네": [
+2880,
+3520
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"andesite": 2
+},
+"큰무리": {
+"x": 2895,
+"y": 83,
+"z": 3574,
+"n": 1,
+"blk": [
+"andesite"
+]
+}
+},
+{
+"동네": [
+3008,
+4480
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"dark_oak_fence": 2
+},
+"큰무리": {
+"x": 3053,
+"y": 4,
+"z": 4543,
+"n": 1,
+"blk": [
+"dark_oak_fence"
+]
+}
+},
+{
+"동네": [
+3200,
+3008
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"자연": 2
+},
+"블록": {
+"grass_block": 2
+},
+"큰무리": {
+"x": 3261,
+"y": 94,
+"z": 3025,
+"n": 1,
+"blk": [
+"grass_block"
+]
+}
+},
+{
+"동네": [
+3520,
+2880
+],
+"무리": 1,
+"칸": 2,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"spruce_trapdoor": 1
+},
+"큰무리": {
+"x": 3574,
+"y": 75,
+"z": 2880,
+"n": 2,
+"blk": [
+"spruce_trapdoor"
+]
+}
+},
+{
+"동네": [
+3584,
+2816
+],
+"무리": 1,
+"칸": 2,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"spruce_trapdoor": 1
+},
+"큰무리": {
+"x": 3585,
+"y": 75,
+"z": 2869,
+"n": 2,
+"blk": [
+"spruce_trapdoor"
+]
+}
+},
+{
+"동네": [
+3840,
+4992
+],
+"무리": 1,
+"칸": 2,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"oak_trapdoor": 1
+},
+"큰무리": {
+"x": 3859,
+"y": 10,
+"z": 5001,
+"n": 2,
+"blk": [
+"oak_trapdoor"
+]
+}
+},
+{
+"동네": [
+4032,
+576
+],
+"무리": 1,
+"칸": 2,
+"곳": {
+"자연": 1
+},
+"블록": {
+"packed_ice": 1,
+"snow": 1
+},
+"큰무리": {
+"x": 4081,
+"y": 55,
+"z": 616,
+"n": 2,
+"blk": [
+"packed_ice",
+"snow"
+]
+}
+},
+{
+"동네": [
+3840,
+5120
+],
+"무리": 1,
+"칸": 2,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"oak_trapdoor": 1
+},
+"큰무리": {
+"x": 3900,
+"y": 12,
+"z": 5171,
+"n": 2,
+"blk": [
+"oak_trapdoor"
+]
+}
+},
+{
+"동네": [
+4096,
+1024
+],
+"무리": 1,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"cracked_stone_bricks": 1,
+"stone_bricks": 1
+},
+"큰무리": {
+"x": 4104,
+"y": 34,
+"z": 1043,
+"n": 2,
+"blk": [
+"cracked_stone_bricks",
+"stone_bricks"
+]
+}
+},
+{
+"동네": [
+4288,
+320
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"자연": 2
+},
+"블록": {
+"packed_ice": 1,
+"ice": 1
+},
+"큰무리": {
+"x": 4314,
+"y": 112,
+"z": 353,
+"n": 1,
+"blk": [
+"packed_ice"
+]
+}
+},
+{
+"동네": [
+4288,
+960
+],
+"무리": 1,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"stone_bricks": 1
+},
+"큰무리": {
+"x": 4292,
+"y": 33,
+"z": 983,
+"n": 2,
+"blk": [
+"stone_bricks"
+]
+}
+},
+{
+"동네": [
+4480,
+3008
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"건물·설치 상자 안": 2
+},
+"블록": {
+"black_wall_banner": 1,
+"dark_oak_fence": 1
+},
+"큰무리": {
+"x": 4497,
+"y": -6,
+"z": 3016,
+"n": 1,
+"blk": [
+"black_wall_banner"
+]
+}
+},
+{
+"동네": [
+4544,
+704
+],
+"무리": 1,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"stone_bricks": 1
+},
+"큰무리": {
+"x": 4580,
+"y": 34,
+"z": 712,
+"n": 2,
+"blk": [
+"stone_bricks"
+]
+}
+},
+{
+"동네": [
+4352,
+576
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"건물·설치 상자 안": 2
+},
+"블록": {
+"deepslate_tile_wall": 2
+},
+"큰무리": {
+"x": 4388,
+"y": 105,
+"z": 624,
+"n": 1,
+"blk": [
+"deepslate_tile_wall"
+]
+}
+},
+{
+"동네": [
+5312,
+2240
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 1,
+"자연": 1
+},
+"블록": {
+"stone": 1,
+"tuff": 1
+},
+"큰무리": {
+"x": 5341,
+"y": 7,
+"z": 2251,
+"n": 1,
+"blk": [
+"stone"
+]
+}
+},
+{
+"동네": [
+512,
+2496
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"cyan_stained_glass": 2
+},
+"큰무리": {
+"x": 536,
+"y": 10,
+"z": 2523,
+"n": 1,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+512,
+2752
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"건물·설치 상자 안": 2
+},
+"블록": {
+"spruce_fence": 2
+},
+"큰무리": {
+"x": 550,
+"y": -26,
+"z": 2753,
+"n": 1,
+"blk": [
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+576,
+2624
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"spruce_fence": 1,
+"green_stained_glass": 1
+},
+"큰무리": {
+"x": 594,
+"y": 3,
+"z": 2660,
+"n": 1,
+"blk": [
+"spruce_fence"
+]
+}
+},
+{
+"동네": [
+704,
+3264
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"magenta_stained_glass": 2
+},
+"큰무리": {
+"x": 764,
+"y": -3,
+"z": 3325,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+704,
+3200
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"purple_stained_glass": 2
+},
+"큰무리": {
+"x": 730,
+"y": 0,
+"z": 3251,
+"n": 1,
+"blk": [
+"purple_stained_glass"
+]
+}
+},
+{
+"동네": [
+576,
+3200
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"pink_stained_glass": 2
+},
+"큰무리": {
+"x": 598,
+"y": 11,
+"z": 3244,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+896,
+2048
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"light_gray_stained_glass": 2
+},
+"큰무리": {
+"x": 951,
+"y": -10,
+"z": 2110,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+896,
+2240
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"magenta_stained_glass": 2
+},
+"큰무리": {
+"x": 958,
+"y": 11,
+"z": 2261,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+896,
+2432
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"blue_stained_glass": 2
+},
+"큰무리": {
+"x": 910,
+"y": -3,
+"z": 2477,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+768,
+2816
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"blue_stained_glass": 2
+},
+"큰무리": {
+"x": 771,
+"y": 10,
+"z": 2828,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+960,
+3136
+],
+"무리": 2,
+"칸": 2,
+"곳": {
+"인공 3칸 안": 2
+},
+"블록": {
+"light_gray_stained_glass": 2
+},
+"큰무리": {
+"x": 975,
+"y": 77,
+"z": 3143,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+1216,
+1024
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"자연": 1
+},
+"블록": {
+"blackstone": 1
+},
+"큰무리": {
+"x": 1274,
+"y": 115,
+"z": 1045,
+"n": 1,
+"blk": [
+"blackstone"
+]
+}
+},
+{
+"동네": [
+1152,
+1152
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"자연": 1
+},
+"블록": {
+"stone": 1
+},
+"큰무리": {
+"x": 1160,
+"y": 188,
+"z": 1189,
+"n": 1,
+"blk": [
+"stone"
+]
+}
+},
+{
+"동네": [
+1024,
+1472
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"tuff": 1
+},
+"큰무리": {
+"x": 1077,
+"y": -11,
+"z": 1506,
+"n": 1,
+"blk": [
+"tuff"
+]
+}
+},
+{
+"동네": [
+1216,
+1280
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"stone_brick_stairs": 1
+},
+"큰무리": {
+"x": 1225,
+"y": 116,
+"z": 1282,
+"n": 1,
+"blk": [
+"stone_brick_stairs"
+]
+}
+},
+{
+"동네": [
+1024,
+1600
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"tuff": 1
+},
+"큰무리": {
+"x": 1076,
+"y": -14,
+"z": 1609,
+"n": 1,
+"blk": [
+"tuff"
+]
+}
+},
+{
+"동네": [
+1216,
+2112
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"green_stained_glass": 1
+},
+"큰무리": {
+"x": 1233,
+"y": 2,
+"z": 2113,
+"n": 1,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1152,
+2048
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"blue_stained_glass": 1
+},
+"큰무리": {
+"x": 1203,
+"y": 3,
+"z": 2081,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+1216,
+2944
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"yellow_stained_glass": 1
+},
+"큰무리": {
+"x": 1216,
+"y": -1,
+"z": 2962,
+"n": 1,
+"blk": [
+"yellow_stained_glass"
+]
+}
+},
+{
+"동네": [
+1216,
+3072
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"pink_stained_glass": 1
+},
+"큰무리": {
+"x": 1216,
+"y": 94,
+"z": 3108,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+1984
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"blue_stained_glass": 1
+},
+"큰무리": {
+"x": 1285,
+"y": 9,
+"z": 2028,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+1408,
+2176
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"blue_stained_glass": 1
+},
+"큰무리": {
+"x": 1429,
+"y": 10,
+"z": 2176,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+1408,
+2432
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"green_stained_glass": 1
+},
+"큰무리": {
+"x": 1410,
+"y": 5,
+"z": 2487,
+"n": 1,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1280,
+2304
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"blue_stained_glass": 1
+},
+"큰무리": {
+"x": 1281,
+"y": 11,
+"z": 2367,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+1344,
+2496
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 1356,
+"y": 11,
+"z": 2517,
+"n": 1,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+1472,
+2560
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"green_stained_glass": 1
+},
+"큰무리": {
+"x": 1497,
+"y": 5,
+"z": 2622,
+"n": 1,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+1344,
+2944
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"spruce_planks": 1
+},
+"큰무리": {
+"x": 1380,
+"y": -3,
+"z": 2951,
+"n": 1,
+"blk": [
+"spruce_planks"
+]
+}
+},
+{
+"동네": [
+1472,
+3264
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"pink_stained_glass": 1
+},
+"큰무리": {
+"x": 1483,
+"y": 4,
+"z": 3266,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+1472,
+3200
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"pink_stained_glass": 1
+},
+"큰무리": {
+"x": 1475,
+"y": 9,
+"z": 3257,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+1472,
+4544
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"glowstone": 1
+},
+"큰무리": {
+"x": 1476,
+"y": -6,
+"z": 4594,
+"n": 1,
+"blk": [
+"glowstone"
+]
+}
+},
+{
+"동네": [
+1472,
+4672
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"dark_oak_fence": 1
+},
+"큰무리": {
+"x": 1521,
+"y": -12,
+"z": 4735,
+"n": 1,
+"blk": [
+"dark_oak_fence"
+]
+}
+},
+{
+"동네": [
+1344,
+4736
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"mossy_cobblestone": 1
+},
+"큰무리": {
+"x": 1379,
+"y": -3,
+"z": 4757,
+"n": 1,
+"blk": [
+"mossy_cobblestone"
+]
+}
+},
+{
+"동네": [
+1536,
+2240
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"yellow_stained_glass": 1
+},
+"큰무리": {
+"x": 1565,
+"y": 22,
+"z": 2296,
+"n": 1,
+"blk": [
+"yellow_stained_glass"
+]
+}
+},
+{
+"동네": [
+1600,
+320
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"polished_blackstone": 1
+},
+"큰무리": {
+"x": 1657,
+"y": -3,
+"z": 350,
+"n": 1,
+"blk": [
+"polished_blackstone"
+]
+}
+},
+{
+"동네": [
+1536,
+2560
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"black_stained_glass": 1
+},
+"큰무리": {
+"x": 1551,
+"y": 19,
+"z": 2560,
+"n": 1,
+"blk": [
+"black_stained_glass"
+]
+}
+},
+{
+"동네": [
+1536,
+3072
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"light_gray_stained_glass": 1
+},
+"큰무리": {
+"x": 1538,
+"y": -6,
+"z": 3135,
+"n": 1,
+"blk": [
+"light_gray_stained_glass"
+]
+}
+},
+{
+"동네": [
+1728,
+3776
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"자연": 1
+},
+"블록": {
+"grass_block": 1
+},
+"큰무리": {
+"x": 1733,
+"y": 152,
+"z": 3803,
+"n": 1,
+"blk": [
+"grass_block"
+]
+}
+},
+{
+"동네": [
+1728,
+3712
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"자연": 1
+},
+"블록": {
+"tuff": 1
+},
+"큰무리": {
+"x": 1753,
+"y": 175,
+"z": 3773,
+"n": 1,
+"blk": [
+"tuff"
+]
+}
+},
+{
+"동네": [
+1664,
+3904
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"자연": 1
+},
+"블록": {
+"grass_block": 1
+},
+"큰무리": {
+"x": 1717,
+"y": 75,
+"z": 3905,
+"n": 1,
+"blk": [
+"grass_block"
+]
+}
+},
+{
+"동네": [
+1792,
+3904
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"자연": 1
+},
+"블록": {
+"cobblestone": 1
+},
+"큰무리": {
+"x": 1815,
+"y": 46,
+"z": 3909,
+"n": 1,
+"blk": [
+"cobblestone"
+]
+}
+},
+{
+"동네": [
+1856,
+4288
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"dark_oak_fence": 1
+},
+"큰무리": {
+"x": 1880,
+"y": -11,
+"z": 4318,
+"n": 1,
+"blk": [
+"dark_oak_fence"
+]
+}
+},
+{
+"동네": [
+1792,
+4416
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"polished_blackstone": 1
+},
+"큰무리": {
+"x": 1827,
+"y": 5,
+"z": 4454,
+"n": 1,
+"blk": [
+"polished_blackstone"
+]
+}
+},
+{
+"동네": [
+2112,
+1280
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_fence": 1
+},
+"큰무리": {
+"x": 2157,
+"y": 15,
+"z": 1286,
+"n": 1,
+"blk": [
+"oak_fence"
+]
+}
+},
+{
+"동네": [
+2048,
+3968
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"dark_oak_fence": 1
+},
+"큰무리": {
+"x": 2102,
+"y": -9,
+"z": 3991,
+"n": 1,
+"blk": [
+"dark_oak_fence"
+]
+}
+},
+{
+"동네": [
+2176,
+4096
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"dark_oak_fence": 1
+},
+"큰무리": {
+"x": 2234,
+"y": -11,
+"z": 4122,
+"n": 1,
+"blk": [
+"dark_oak_fence"
+]
+}
+},
+{
+"동네": [
+2112,
+4544
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"dark_oak_fence": 1
+},
+"큰무리": {
+"x": 2133,
+"y": -10,
+"z": 4599,
+"n": 1,
+"blk": [
+"dark_oak_fence"
+]
+}
+},
+{
+"동네": [
+2112,
+4480
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"glowstone": 1
+},
+"큰무리": {
+"x": 2137,
+"y": -6,
+"z": 4529,
+"n": 1,
+"blk": [
+"glowstone"
+]
+}
+},
+{
+"동네": [
+2304,
+1600
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_fence": 1
+},
+"큰무리": {
+"x": 2339,
+"y": 63,
+"z": 1618,
+"n": 1,
+"blk": [
+"oak_fence"
+]
+}
+},
+{
+"동네": [
+2432,
+2624
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"spruce_planks": 1
+},
+"큰무리": {
+"x": 2485,
+"y": -5,
+"z": 2654,
+"n": 1,
+"blk": [
+"spruce_planks"
+]
+}
+},
+{
+"동네": [
+2688,
+1472
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"lantern": 1
+},
+"큰무리": {
+"x": 2747,
+"y": 1,
+"z": 1509,
+"n": 1,
+"blk": [
+"lantern"
+]
+}
+},
+{
+"동네": [
+448,
+2496
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"blue_stained_glass": 1
+},
+"큰무리": {
+"x": 466,
+"y": 8,
+"z": 2537,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+320,
+2688
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"yellow_stained_glass": 1
+},
+"큰무리": {
+"x": 324,
+"y": -1,
+"z": 2749,
+"n": 1,
+"blk": [
+"yellow_stained_glass"
+]
+}
+},
+{
+"동네": [
+256,
+2560
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"pink_stained_glass": 1
+},
+"큰무리": {
+"x": 289,
+"y": 9,
+"z": 2606,
+"n": 1,
+"blk": [
+"pink_stained_glass"
+]
+}
+},
+{
+"동네": [
+384,
+2880
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"red_stained_glass": 1
+},
+"큰무리": {
+"x": 384,
+"y": 2,
+"z": 2938,
+"n": 1,
+"blk": [
+"red_stained_glass"
+]
+}
+},
+{
+"동네": [
+320,
+3072
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"polished_blackstone": 1
+},
+"큰무리": {
+"x": 361,
+"y": -7,
+"z": 3134,
+"n": 1,
+"blk": [
+"polished_blackstone"
+]
+}
+},
+{
+"동네": [
+2880,
+2368
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"mossy_cobblestone": 1
+},
+"큰무리": {
+"x": 2939,
+"y": 18,
+"z": 2409,
+"n": 1,
+"blk": [
+"mossy_cobblestone"
+]
+}
+},
+{
+"동네": [
+3008,
+3328
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"자연": 1
+},
+"블록": {
+"grass_block": 1
+},
+"큰무리": {
+"x": 3011,
+"y": 103,
+"z": 3379,
+"n": 1,
+"blk": [
+"grass_block"
+]
+}
+},
+{
+"동네": [
+3008,
+3712
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"polished_blackstone": 1
+},
+"큰무리": {
+"x": 3062,
+"y": -5,
+"z": 3747,
+"n": 1,
+"blk": [
+"polished_blackstone"
+]
+}
+},
+{
+"동네": [
+2944,
+4352
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"dark_oak_fence": 1
+},
+"큰무리": {
+"x": 2955,
+"y": 1,
+"z": 4375,
+"n": 1,
+"blk": [
+"dark_oak_fence"
+]
+}
+},
+{
+"동네": [
+3264,
+3264
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_fence": 1
+},
+"큰무리": {
+"x": 3298,
+"y": 96,
+"z": 3295,
+"n": 1,
+"blk": [
+"oak_fence"
+]
+}
+},
+{
+"동네": [
+3264,
+3072
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"자연": 1
+},
+"블록": {
+"grass_block": 1
+},
+"큰무리": {
+"x": 3309,
+"y": 109,
+"z": 3106,
+"n": 1,
+"blk": [
+"grass_block"
+]
+}
+},
+{
+"동네": [
+3072,
+4224
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"dark_oak_fence": 1
+},
+"큰무리": {
+"x": 3080,
+"y": -9,
+"z": 4233,
+"n": 1,
+"blk": [
+"dark_oak_fence"
+]
+}
+},
+{
+"동네": [
+3392,
+1408
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_fence": 1
+},
+"큰무리": {
+"x": 3398,
+"y": 18,
+"z": 1408,
+"n": 1,
+"blk": [
+"oak_fence"
+]
+}
+},
+{
+"동네": [
+3328,
+1408
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_fence": 1
+},
+"큰무리": {
+"x": 3366,
+"y": 33,
+"z": 1471,
+"n": 1,
+"blk": [
+"oak_fence"
+]
+}
+},
+{
+"동네": [
+3648,
+2432
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"chest": 1
+},
+"큰무리": {
+"x": 3706,
+"y": -27,
+"z": 2446,
+"n": 1,
+"blk": [
+"chest"
+]
+}
+},
+{
+"동네": [
+3712,
+4736
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"bedrock": 1
+},
+"큰무리": {
+"x": 3724,
+"y": -60,
+"z": 4795,
+"n": 1,
+"blk": [
+"bedrock"
+]
+}
+},
+{
+"동네": [
+3968,
+4736
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"bedrock": 1
+},
+"큰무리": {
+"x": 3976,
+"y": -60,
+"z": 4793,
+"n": 1,
+"blk": [
+"bedrock"
+]
+}
+},
+{
+"동네": [
+4288,
+384
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"자연": 1
+},
+"블록": {
+"ice": 1
+},
+"큰무리": {
+"x": 4289,
+"y": 86,
+"z": 387,
+"n": 1,
+"blk": [
+"ice"
+]
+}
+},
+{
+"동네": [
+4352,
+1088
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"polished_blackstone": 1
+},
+"큰무리": {
+"x": 4382,
+"y": 11,
+"z": 1107,
+"n": 1,
+"blk": [
+"polished_blackstone"
+]
+}
+},
+{
+"동네": [
+4416,
+3008
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"dark_oak_fence": 1
+},
+"큰무리": {
+"x": 4477,
+"y": -5,
+"z": 3013,
+"n": 1,
+"blk": [
+"dark_oak_fence"
+]
+}
+},
+{
+"동네": [
+4672,
+3136
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"polished_blackstone": 1
+},
+"큰무리": {
+"x": 4731,
+"y": -8,
+"z": 3158,
+"n": 1,
+"blk": [
+"polished_blackstone"
+]
+}
+},
+{
+"동네": [
+4928,
+3904
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"dark_oak_fence": 1
+},
+"큰무리": {
+"x": 4954,
+"y": -8,
+"z": 3909,
+"n": 1,
+"blk": [
+"dark_oak_fence"
+]
+}
+},
+{
+"동네": [
+576,
+1344
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"polished_blackstone": 1
+},
+"큰무리": {
+"x": 579,
+"y": -11,
+"z": 1406,
+"n": 1,
+"blk": [
+"polished_blackstone"
+]
+}
+},
+{
+"동네": [
+640,
+2048
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 641,
+"y": -4,
+"z": 2070,
+"n": 1,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+512,
+2304
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 574,
+"y": 1,
+"z": 2308,
+"n": 1,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+576,
+2304
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 620,
+"y": 4,
+"z": 2367,
+"n": 1,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+512,
+2560
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"blue_stained_glass": 1
+},
+"큰무리": {
+"x": 528,
+"y": 8,
+"z": 2587,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+576,
+2688
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"green_stained_glass": 1
+},
+"큰무리": {
+"x": 589,
+"y": 12,
+"z": 2749,
+"n": 1,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+576,
+3008
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 614,
+"y": -1,
+"z": 3062,
+"n": 1,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+512,
+3136
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"magenta_stained_glass": 1
+},
+"큰무리": {
+"x": 551,
+"y": -3,
+"z": 3136,
+"n": 1,
+"blk": [
+"magenta_stained_glass"
+]
+}
+},
+{
+"동네": [
+576,
+3072
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"cyan_stained_glass": 1
+},
+"큰무리": {
+"x": 624,
+"y": 10,
+"z": 3074,
+"n": 1,
+"blk": [
+"cyan_stained_glass"
+]
+}
+},
+{
+"동네": [
+5568,
+1792
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"polished_blackstone": 1
+},
+"큰무리": {
+"x": 5630,
+"y": 4,
+"z": 1849,
+"n": 1,
+"blk": [
+"polished_blackstone"
+]
+}
+},
+{
+"동네": [
+5376,
+3456
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"dark_oak_fence": 1
+},
+"큰무리": {
+"x": 5397,
+"y": -5,
+"z": 3499,
+"n": 1,
+"blk": [
+"dark_oak_fence"
+]
+}
+},
+{
+"동네": [
+5568,
+4032
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"polished_blackstone": 1
+},
+"큰무리": {
+"x": 5593,
+"y": -3,
+"z": 4070,
+"n": 1,
+"blk": [
+"polished_blackstone"
+]
+}
+},
+{
+"동네": [
+960,
+1472
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"건물·설치 상자 안": 1
+},
+"블록": {
+"tuff": 1
+},
+"큰무리": {
+"x": 978,
+"y": -13,
+"z": 1514,
+"n": 1,
+"blk": [
+"tuff"
+]
+}
+},
+{
+"동네": [
+768,
+2112
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"green_stained_glass": 1
+},
+"큰무리": {
+"x": 828,
+"y": -6,
+"z": 2120,
+"n": 1,
+"blk": [
+"green_stained_glass"
+]
+}
+},
+{
+"동네": [
+832,
+2176
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"blue_stained_glass": 1
+},
+"큰무리": {
+"x": 834,
+"y": -6,
+"z": 2237,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+768,
+2624
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"yellow_stained_glass": 1
+},
+"큰무리": {
+"x": 796,
+"y": 143,
+"z": 2624,
+"n": 1,
+"blk": [
+"yellow_stained_glass"
+]
+}
+},
+{
+"동네": [
+960,
+2816
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"blue_stained_glass": 1
+},
+"큰무리": {
+"x": 1020,
+"y": 1,
+"z": 2821,
+"n": 1,
+"blk": [
+"blue_stained_glass"
+]
+}
+},
+{
+"동네": [
+896,
+3136
+],
+"무리": 1,
+"칸": 1,
+"곳": {
+"인공 3칸 안": 1
+},
+"블록": {
+"oak_fence": 1
+},
+"큰무리": {
+"x": 932,
+"y": 51,
+"z": 3178,
+"n": 1,
+"blk": [
+"oak_fence"
+]
+}
+}
+]
