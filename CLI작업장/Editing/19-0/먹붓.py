@@ -167,18 +167,18 @@ def dune(p, x, y, s):
     p.grad([(x-4*s, y-5*s), (x+6*s, y-6*s), (x+20*s, y+3*s), (x+6*s, y+6*s)], lambda X, Y: .42*np.exp(-((X-x-6*s)/(9*s))**2-((Y-y)/(5*s))**2), True); p.st([(x-18*s, y+2.5*s), (x-8*s, y-2*s), (x, y-6*s), (x+7*s, y-3*s), (x+19*s, y+2*s)], 1.1, .85)
     for i in range(6): a = x+(1+i*2.6)*s; p.st([(a, y-(5.4-i*.8)*s), (a-1.6*s, y+.5*s), (a+1*s, y+(3.4)*s)], .55, .6, 2)
 def water(p, pts, tint=(104, 132, 112), a=.78, rip=12, bank=True, sm=6, deep=True):
-    Q = smooth(pts, sm, True) if sm else pts; xs, ys = [q[0] for q in Q], [q[1] for q in Q]; x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys); r = p.r; t = tuple(v*.80 for v in tint) if deep else tint; p.body(Q, t, a, lambda X, Y: .46*np.clip(1-(Y-y0)/(y1-y0)*2.2, 0, 1)+.16)
+    Q = smooth(pts, sm, True) if sm else pts; xs, ys = [q[0] for q in Q], [q[1] for q in Q]; x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys); r = p.r; t = tuple(v*.80 for v in tint) if deep else tint; p.__dict__.setdefault('wtint', set()).add(tuple(int(v) for v in t)); p.body(Q, t, a, lambda X, Y: .46*np.clip(1-(Y-y0)/(y1-y0)*2.2, 0, 1)+.16)
     for _ in range(int((x1-x0)*(y1-y0)/(7.5 if deep else 40))):
         u, v, l = r.uniform(x0, x1), r.uniform(y0, y1), r.uniform(1.6, 4.4)
         if inside(Q, u-l, v) and inside(Q, u+l, v): p.st([(u-l, v+.4), (u, v-.5), (u+l, v+.4)], r.uniform(.6, 1.0), r.uniform(.45, .85), 1, 2)
     if bank: p.line(Q+[Q[0]], 1.5); up = [q for q in Q if q[1] < y0+(y1-y0)*.45]; up.sort(); p.hatch(up, [(u, v+6) for u, v in up], int((x1-x0)/2.6), .7, .85)
     return Q
-def mesa(p, x, y, rx, h, ry=.34, flare=1.12, dens=1.0, tint=None, a=.4):
+def mesa(p, x, y, rx, h, ry=.34, flare=1.12, dens=1.0, tint=None, a=.4, rk=(150, 120, 92), ra=.34):
     """바위 덩이 벼랑에 얹힌 고원. y = 밑. (가운데 x, 윗면 y) 돌려줌"""
     r = p.r; ty = y-h; n = 48; T = []; am = min(.10, 6/rx+.02); f0 = r.uniform(0, 6)
     for i in range(n): t = 2*math.pi*i/n; k = 1+am*math.sin(3*t+f0)+am*.7*math.sin(7*t+f0*2)+r.uniform(-am, am)*.5; T.append((x+rx*k*math.cos(t), ty+rx*ry*k*math.sin(t)))
     f = T[:n//2+1][::-1]; p.smudge(x+rx*.2, y+rx*ry*.7, rx*1.2, rx*ry*.8, .65); B = [(x+(q[0]-x)*1.02, q[1]+h*.8) for q in f]; p.body(f+B[::-1], (150, 122, 92), .34, .55)
-    crag(p, f, lambda t: h*(.80+.22*math.sin(math.pi*t)), max(9, rx*.22), max(15, rx*.46), lip=False); p.body(T, tint, a*.7, lambda X, Y: .30*np.clip((X-x)/rx, 0, 1)*np.clip((Y-ty)/(rx*ry), 0, 1)); p.st(T+[T[0]], 1.35, 1, 0, 1); p.hatch(f, [(q[0], q[1]+5) for q in f], int(rx/1.7), .65, .85, .3, 1); p.hatch(f, [(q[0], q[1]-4) for q in f], int(rx/2.6), .55, .65)
+    crag(p, f, lambda t: h*(.80+.22*math.sin(math.pi*t)), max(9, rx*.22), max(15, rx*.46), rk, ra, lip=False); p.body(T, tint, a*.7, lambda X, Y: .30*np.clip((X-x)/rx, 0, 1)*np.clip((Y-ty)/(rx*ry), 0, 1)); p.st(T+[T[0]], 1.35, 1, 0, 1); p.hatch(f, [(q[0], q[1]+5) for q in f], int(rx/1.7), .65, .85, .3, 1); p.hatch(f, [(q[0], q[1]-4) for q in f], int(rx/2.6), .55, .65)
     for i in range(int(rx/6)): t = r.uniform(0, 6.28); q = r.uniform(.2, .8); tuft(p, x+rx*q*math.cos(t), ty+rx*ry*q*math.sin(t), .6)
     for i in range(int(rx/9)): t = r.uniform(.1, .9); e = at(f, t); rock(p, e[0], e[1]+h*(.86+.2*math.sin(math.pi*t))+r.uniform(0, 5), r.uniform(.4, .9))
     return x, ty
