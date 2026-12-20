@@ -62,7 +62,7 @@ class Ink:
         return A+B[::-1]
     def st(s, P, w=1.0, v=1.0, taper=1, n=5, jit=0):
         if jit: P = [P[0]]+[s.j(p, jit) for p in P[1:-1]]+[P[-1]]
-        if len(P) > 1: s.di.polygon(s.px(s.rib(P, w, taper, n)), fill=int(255*v))
+        if len(P) > 1: s.di.polygon(s.px(s.rib(P, w*(.86 if w < 3 else 1), taper, n)), fill=int(255*v))
     def tube(s, P, w, tint=None, a=.5, lw=1.0, sh=None, n=6, taper=0):
         """속이 빈 굵은 줄(뼈·강·다리)"""
         s.st(P, w+2*lw, 1, taper, n); s.body(s.rib(P, w, taper, n), tint, a, sh)
@@ -87,32 +87,65 @@ def ridges(p, cx, top, base, w0, w1, n, amp=5, sh=.6, pw=1.15, sc=1.0):
         p.grad(G+E[::-1], lambda X, Y: sh*np.clip(1.15-.75*(Y-y0)/max(8, ym-y0), .15, 1), True); p.st(G, r.uniform(1.1, 1.9)*sc, .95, 2, 5)
         for i in range(int((ym-y0)/3.2)): u = at(G, r.uniform(0, .9)); v = r.uniform(.35, 1.0)*wd(u[1]); p.st([u, (u[0]+v*.5, u[1]+v*.28), (u[0]+v, u[1]+v*.75)], .6*sc, .72, 2)
         if r.random() < .7: u = at(G, r.uniform(.3, .7)); g = r.choice((-1, 1)); p.st([u, p.j((u[0]+g*9, u[1]+7), 1.5), p.j((u[0]+g*15, u[1]+20), 2)], 1.0*sc, .85, 2)
+def crag(p, f, hs, wmin=16, wmax=34, tint=(150, 120, 92), a=.34, feet=True, lip=True):
+    """둥글게 튀어나온 바위 덩이가 겹친 벼랑. f = 윗선(왼→오), hs(t) = 그 자리 깊이"""
+    r = p.r; L = sum(math.dist(u, v) for u, v in zip(f, f[1:])); C = []; s = 0
+    while s < L: d = r.uniform(wmin, wmax); C.append((s/L, min(1, (s+d)/L))); s += d
+    r.shuffle(C); C.sort(key=lambda c: round(hs((c[0]+c[1])/2)/18+r.uniform(-.6, .6)), reverse=True)
+    for t0, t1 in C:
+        h = hs((t0+t1)/2)*r.uniform(.90, 1.10)
+        u, v = at(f, t0), at(f, t1); w = max(6, abs(v[0]-u[0])); h *= max(.30, min(1, 1.25*w/(math.dist(u, v)+.1)))      # 가파른 옆 해안은 얕게
+        if h < 5: continue
+        m = at(f, (t0+t1)/2); k = [r.uniform(-.12, .12) for _ in range(8)]
+        A = [u, (u[0]-w*(.08+k[0]), u[1]+h*.24), (u[0]+w*k[1], u[1]+h*.50), (u[0]-w*(.10+k[2]), u[1]+h*.76), (u[0]+w*(.02+k[3]*.5), u[1]+h*.98)]
+        B = [v, (v[0]+w*(.10+k[4]), v[1]+h*.22), (v[0]+w*k[5], v[1]+h*.46), (v[0]+w*(.12+k[6]), v[1]+h*.72), (v[0]-w*(.04+k[7]*.5), v[1]+h*.94)]; A, B = smooth(A, 5), smooth(B, 5); bot = [A[-1], ((A[-1][0]+B[-1][0])/2, max(A[-1][1], B[-1][1])+min(h*.07, 5)), B[-1]]; P = [u, m, v]+B[1:]+smooth(bot, 6)[::-1]+A[::-1]      # 둥근 밑선까지 칠함
+        p.body(P, tint, a, lambda X, Y: np.clip(.04+.85*np.clip((X-u[0]-w*.35)/(w*.75), 0, 1)**1.3+.42*np.clip(1-(Y-m[1])/(h*.22), 0, 1)+.28*np.clip((Y-m[1]-h*.62)/(h*.4), 0, 1), 0, .92))
+        n = max(3, int(w/4.2))
+        for i in range(n):      # 덩이 굴곡을 따라 휘는 결
+            q = (i+r.uniform(.2, .8))/n; s0 = r.uniform(0, .55); s1 = min(1, s0+r.uniform(.22, .5)); bow = math.sin(math.pi*q)*w*.10; G = [lerp(at(A, z), at(B, z), q+r.uniform(-.03, .03)) for z in (s0, (s0+s1)/2, s1)]; G[1] = (G[1][0]+bow*r.uniform(-.6, 1), G[1][1]); p.st(G, r.uniform(.6, 1.15), .85, 2)
+        for i in range(int(h/15)+1):    # 덩이를 가르는 휜 금
+            z = r.uniform(.15, .9); c, e = at(A, z), at(B, min(1, z+r.uniform(-.06, .12))); g0 = r.uniform(0, .4); g1 = r.uniform(g0+.25, 1); Q = [lerp(c, e, g0), lerp(c, e, (g0+g1)/2), lerp(c, e, g1)]; Q[1] = (Q[1][0], Q[1][1]+h*r.uniform(.02, .07)); p.st(Q, 1.0, .9, 2); p.hatch(smooth(Q, 4), [(x+1.5, y+h*.10+2) for x, y in smooth(Q, 4)], int(w/4)+2, .55, .75)
+        p.st(A, 1.25, .95, 2); p.st(B, 2.0, 1, 1); p.st(bot, 1.1, .8)
+        if feet and r.random() < .6: rock(p, lerp(A[-1], B[-1], r.random())[0], max(A[-1][1], B[-1][1])+3, r.uniform(.4, .85))
+    if lip: p.st(f, 1.5, 1, 0, 1); p.hatch(f, [(x+.6, y+5) for x, y in f], int(L/3.2), .6, .8, .3, 1)
+def crust(p, P, s, base=None, tint=None, a=.3, lw=.95, dens=1.0):
+    """면을 작은 바위 덩이로 채움(위→아래로 겹침)"""
+    r = p.r; xs, ys = [q[0] for q in P], [q[1] for q in P]; y = min(ys)+s*.7; base = base or (lambda X, Y: .15+0*X)
+    while y < max(ys)+s*.3:
+        x = min(xs)+r.uniform(0, s)
+        while x < max(xs):
+            w, h = s*r.uniform(.6, 1.15), s*r.uniform(.6, 1.05); E = smooth([(x-w*.62, y+h*.42), (x-w*.56, y-h*r.uniform(.0, .2)), (x-w*r.uniform(.15, .35), y-h*r.uniform(.42, .6)), (x+w*r.uniform(.1, .3), y-h*r.uniform(.4, .58)), (x+w*.55, y-h*r.uniform(0, .2)), (x+w*.62, y+h*.45)], 4)
+            if r.random() < dens and all(inside(P, *q) for q in E[::3]):
+                p.body(E, tint, a, lambda X, Y: np.clip(base(X, Y)+.50*np.clip((X-x)/(w*.6), 0, 1)+.34*np.clip((Y-y)/(h*.5), 0, 1)-.08, 0, .95)); p.st(E, lw, .92, 0, 1); p.st(E[len(E)//2:], lw*1.5, .95, 1, 1); p.hatch([(x+w*.1, y-h*.3), (x+w*.5, y)], [(x+w*.1, y+h*.3), (x+w*.5, y+h*.4)], max(2, int(w/4)), .55, .75)
+            x += w*r.uniform(.85, 1.15)
+        y += s*.52
 def mtn(p, x, y, w, h, dark=1.0, snow=False, v=1.0):
-    r = p.r; k = [r.uniform(-.05, .05) for _ in range(8)]; px = x+k[0]*w
-    L = [(x-w*1.08, y+h*.03), (x-(.68+k[1])*w, y-h*.30), (x-(.38+k[2])*w, y-h*(.64+k[3])), (px-.15*w, y-h*.93)]; R = [(px-.04*w, y-h), (px+.08*w, y-h*.97), (x+(.34+k[4])*w, y-h*(.66+k[5])), (x+(.64+k[6])*w, y-h*.34), (x+w*1.1, y+h*.04)]
-    P = smooth(L+R, 6); y0 = y-h
+    r = p.r; k = [r.uniform(-.06, .06) for _ in range(8)]; px = x+k[0]*w
+    L = [(x-w*1.12, y+h*.05), (x-(.80+k[1])*w, y-h*.20), (x-(.48+k[2])*w, y-h*(.56+k[3])), (x-(.22+k[1])*w, y-h*.86)]; R = [(px, y-h), (px+.17*w, y-h*.90), (x+(.44+k[4])*w, y-h*(.60+k[5])), (x+(.74+k[6])*w, y-h*.26), (x+w*1.12, y+h*.04)]; P = smooth(L+R, 6); y0 = y-h; big = h > 100
+    rg = [(px, y0), (px-.05*w, y0+.16*h), (px+.05*w, y0+.34*h), (px-.07*w, y0+.52*h), (px+.02*w, y0+.72*h)]     # 가운데 등줄기
     def sh(X, Y):
-        u, q = (X-px)/w, np.clip((Y-y0)/h, 0, 1.1); rise = np.clip((q-.04)/.12, 0, 1); fall = np.clip((1.0-q)/.6, 0, 1)**.8
-        a = np.exp(-((u-.07-.14*q)/(.11+.36*q))**2); return 1.15*dark*a*rise*fall*(.75 if snow else 1)
+        q = np.clip((Y-y0)/h, 0, 1.1); u = (X-px)/w; rise = np.clip((q-.05)/.10, 0, 1); fall = np.clip((.98-q)/.55, 0, 1)**.75; half = .10+.62*q; body = np.clip(1.08-(np.abs(u-.04)/half)**1.7, 0, 1); lit = 1-.85*np.exp(-((u+.10+.20*q)/(.045+.05*q))**2)
+        return .80*dark*body*rise*fall*lit*(.72 if snow else 1)*(.6 if big else 1)
     p.body(P, None, 0, sh)
     if snow:
-        A, B = at(P, .30), at(P, .70); n = 7; Z = [(lerp(A, B, i/n)[0], lerp(A, B, i/n)[1]+(h*.10 if i % 2 else -h*.04)+r.uniform(-2, 2)) for i in range(1, n)]; T = [q for q in P if q[1] < min(A[1], B[1])]; p.tint([A]+T+[B]+Z[::-1], (240, 235, 216), .66)
-    if h > 100: ridges(p, px, y0+5, y, 2, w*.92, 8, 4, .6, 1.0)
-    else:
-        for i in range(int(h*.95)): q = r.uniform(.10, .84)**.95; c = (r.uniform(-.10, .50))*(q+.05)+.02; a = px+c*w; b = y0+q*h; l = w*r.uniform(.07, .18); p.st([(a, b), (a+l*.4, b+l*.3), (a+l*.9, b+l*.9)], .6, .72*(1-.45*q)*v, 2)
-        g = [(px-.01*w, y0+.05*h), (px+.05*w, y0+.22*h), (px-.03*w, y0+.38*h), (px+.06*w, y0+.56*h)]; p.st(g, 1.1, .9*v, 2); p.st([g[1], (px-.14*w, y0+.36*h), (px-.2*w, y0+.5*h)], .75, .75*v, 2)
-    for i in range(int(w/6)): a = x+r.uniform(-.8, .7)*w; b = y-h*r.uniform(.02, .16); p.st([(a, b), (a-w*.04, b+h*.06)], .55, .45*v, 2)
-    p.st(L+[R[0]], 1.25, .9*v, 3); p.st([L[-1]]+R, 2.3, v, 2, 7)
+        A, B = at(P, .30), at(P, .70); n = 7; Z = [(lerp(A, B, i/n)[0], lerp(A, B, i/n)[1]+(h*.10 if i % 2 else -h*.04)+r.uniform(-2, 2)) for i in range(1, n)]; T = [q for q in P if q[1] < min(A[1], B[1])]; p.tint([A]+T+[B]+Z[::-1], (236, 230, 206), .62)
+    if big: ridges(p, px, y0+5, y, 2, w*.92, 10, 4, .7, 1.0)
+    for i in range(int(h*(1.0 if big else 2.1))):       # 비탈을 따라 흐르는 잔 펜선: 왼쪽은 왼쪽 아래로, 오른쪽은 오른쪽 아래로
+        q = r.uniform(.09, .80); c = r.uniform(-.62, .74)*(q+.04); g = 1 if c > -.06 else -1; e = px+c*w; f = y0+q*h; l = w*r.uniform(.06, .17)
+        if inside(P, e+g*l, f+l*.8): p.st([(e, f), (e+g*l*.45, f+l*.30), (e+g*l, f+l*.80)], r.uniform(.55, .85), .82*(1-.55*q)*v, 2)
+    p.st(rg, 1.25, .95*v, 2); p.st([rg[1], (px-.16*w, y0+.34*h), (px-.22*w, y0+.50*h), (px-.36*w, y0+.66*h)], .85, .85*v, 2); p.st([rg[2], (px+.20*w, y0+.46*h), (px+.24*w, y0+.62*h)], .85, .85*v, 2)
+    for i in range(int(w/5)): e = x+r.uniform(-.95, .9)*w; f = y+h*r.uniform(-.10, .05); p.st([(e, f), (e+w*.07, f-h*.015), (e+w*.13, f+h*.01)], .55, .5*v, 2)
+    p.st(L+[R[0]], 1.35, .92*v, 3); p.st([P[len(P)*3//8]]+R, 2.5, v, 2, 7)
 def dome(p, x, y, s, tint=None, a=.3, dark=1.0):
     """우산 꼴 둥근 나무"""
-    r = p.r; w = 9.5*s*r.uniform(.92, 1.08); h = 15*s*r.uniform(.92, 1.1); b = y-4.2*s; p.smudge(x+3*s, y, 9*s, 2.6*s, .55)
-    for q in (-1.4, 1.5): p.st([(x+q*s, y+.5*s), (x+q*.8*s, b-1*s)], .9, 1, 0)
-    p.st([(x+.6*s, y), (x+.4*s, b)], 1.3*s, .75, 0)
-    T = smooth([(x-w, b-.6*s), (x-w*.96, b-h*.36), (x-w*.62, b-h*.74), (x, b-h), (x+w*.62, b-h*.76), (x+w*.97, b-h*.36), (x+w, b-.4*s)], 5); B = [(x+w*(1-2*i/7), b+(.9 if i % 2 else 2.1)*s) for i in range(8)]; P = T+B
-    p.body(P, tint, a, lambda X, Y: dark*np.clip(.10+.95*np.clip((Y-(b-h*.78))/(h*.86), 0, 1)**1.25+.34*np.clip((X-x)/w, 0, 1)-.16*np.clip((x-X)/w, 0, 1), 0, .95))
-    for i in range(int(9*s)): q = r.uniform(-.8, .9); g = b-h*r.uniform(.04, .5); p.st([(x+q*w, g), (x+q*w*.93, g-h*.14)], .6, .7, 2)
-    for i in range(3): q = r.uniform(-.6, .5); g = b-h*r.uniform(.45, .8)*(1-abs(q)*.3); p.st([(x+q*w-2*s, g+.8*s), (x+q*w, g-.6*s), (x+q*w+2*s, g+.9*s)], .55, .55)
-    p.st(T, .95, .92, 0, 1); p.st(B, .85, .9, 0, 1); p.st(T[len(T)//2:], 1.5, 1, 1, 1)
+    r = p.r; s *= r.uniform(.84, 1.2); dark *= .86; w = 10*s; h = 14*s*r.uniform(.9, 1.12); b = y-4.2*s; tl = r.uniform(-.12, .12); p.smudge(x+3*s, y+.4*s, 10*s, 2.8*s, .7); warm = tint and tint[0] > tint[1]+30
+    for q in (-1.3, 1.4): p.st([(x+q*1.7*s, y+.8*s), (x+q*.8*s, b-1*s)], .9, 1, 0)
+    p.st([(x+.6*s, y), (x+.4*s, b)], 1.5*s, .85, 0)
+    T = smooth([(x-w*.94, b+.4*s), (x-w*1.02, b-h*.26), (x-w*.70, b-h*.66), (x+w*tl, b-h), (x+w*.64, b-h*.72), (x+w*1.0, b-h*.30), (x+w*.96, b+.2*s)], 5); B = [(x+w*(.96-1.9*i/8), b+(.4 if i % 2 else 2.3)*s) for i in range(9)]; P = T+B
+    p.body(P, tint, a*(.72 if warm else .42), lambda X, Y: dark*np.clip(.02+1.05*np.clip((Y-(b-h*.74))/(h*.80), 0, 1)**1.1+.46*np.clip((X-x+w*.1)/w, 0, 1)**1.4-.26*np.clip((x-X)/w, 0, 1), 0, .97))
+    for i in range(int(20*s)): q = r.uniform(-.86, .92); g = b-h*r.uniform(.0, .52)*(1-abs(q)*.3); p.st([(x+q*w, g), (x+q*w*.95, g-h*.08), (x+q*w*.84, g-h*.17)], .62, .85, 2)
+    for i in range(5): q = r.uniform(-.5, .6); g = b-h*r.uniform(.5, .82)*(1-abs(q)*.3); p.st([(x+q*w-1.5*s, g+.8*s), (x+q*w, g-.3*s), (x+q*w+1.6*s, g+.9*s)], .5, .5)
+    p.st(T, .95, .95, 0, 1); p.st(B, 1.15, .95, 0, 1); p.st(T[len(T)//2:], 1.7, 1, 1, 1)
 def cyp(p, x, y, s, tint=None, a=.3, snow=False):
     """잎 꼴 뾰족 나무"""
     w, h = 4.6*s, 19*s; p.smudge(x+2*s, y, 5*s, 1.6*s, .5); P = smooth([(x-w*.5, y-1), (x-w, y-h*.34), (x-w*.5, y-h*.74), (x, y-h), (x+w*.5, y-h*.74), (x+w, y-h*.34), (x+w*.5, y-1)], 4)
@@ -133,30 +166,21 @@ def tuft(p, x, y, s=1, v=.6):
 def dune(p, x, y, s):
     p.grad([(x-4*s, y-5*s), (x+6*s, y-6*s), (x+20*s, y+3*s), (x+6*s, y+6*s)], lambda X, Y: .42*np.exp(-((X-x-6*s)/(9*s))**2-((Y-y)/(5*s))**2), True); p.st([(x-18*s, y+2.5*s), (x-8*s, y-2*s), (x, y-6*s), (x+7*s, y-3*s), (x+19*s, y+2*s)], 1.1, .85)
     for i in range(6): a = x+(1+i*2.6)*s; p.st([(a, y-(5.4-i*.8)*s), (a-1.6*s, y+.5*s), (a+1*s, y+(3.4)*s)], .55, .6, 2)
-def water(p, pts, tint=(104, 132, 112), a=.78, rip=12, bank=True, sm=6):
-    Q = smooth(pts, sm, True) if sm else pts; xs, ys = [q[0] for q in Q], [q[1] for q in Q]; x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys); p.body(Q, tint, a, lambda X, Y: .38*np.clip(1-(Y-y0)/(y1-y0)*2.4, 0, 1)+.10)
-    for _ in range(rip*3):
-        u, v, l = p.r.uniform(x0, x1), p.r.uniform(y0, y1), p.r.uniform(4, 12)
-        if inside(Q, u-l, v) and inside(Q, u+l, v): p.rippl(u, v, l, .5)
-    if bank: p.line(Q+[Q[0]], 1.25); up = [q for q in Q if q[1] < y0+(y1-y0)*.45]; up.sort(); p.hatch(up, [(u, v+5) for u, v in up], int((x1-x0)/4), .6, .7)
+def water(p, pts, tint=(104, 132, 112), a=.78, rip=12, bank=True, sm=6, deep=True):
+    Q = smooth(pts, sm, True) if sm else pts; xs, ys = [q[0] for q in Q], [q[1] for q in Q]; x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys); r = p.r; t = tuple(v*.80 for v in tint) if deep else tint; p.body(Q, t, a, lambda X, Y: .46*np.clip(1-(Y-y0)/(y1-y0)*2.2, 0, 1)+.16)
+    for _ in range(int((x1-x0)*(y1-y0)/(7.5 if deep else 40))):
+        u, v, l = r.uniform(x0, x1), r.uniform(y0, y1), r.uniform(1.6, 4.4)
+        if inside(Q, u-l, v) and inside(Q, u+l, v): p.st([(u-l, v+.4), (u, v-.5), (u+l, v+.4)], r.uniform(.6, 1.0), r.uniform(.45, .85), 1, 2)
+    if bank: p.line(Q+[Q[0]], 1.5); up = [q for q in Q if q[1] < y0+(y1-y0)*.45]; up.sort(); p.hatch(up, [(u, v+6) for u, v in up], int((x1-x0)/2.6), .7, .85)
     return Q
 def mesa(p, x, y, rx, h, ry=.34, flare=1.12, dens=1.0, tint=None, a=.4):
-    """모난 바위 기둥이 모인 고원. y = 밑. (가운데 x, 윗면 y) 돌려줌"""
-    r = p.r; ty = y-h; n = 44; T = []; am = min(.085, 5/rx+.015); f0 = r.uniform(0, 6)
-    for i in range(n): t = 2*math.pi*i/n; k = 1+am*math.sin(3*t+f0)+am*.8*math.sin(7*t+f0*2)+r.uniform(-am, am)*.5; T.append((x+rx*k*math.cos(t), ty+rx*ry*k*math.sin(t)))
-    f = T[:n//2+1]; B = [(x+(q[0]-x)*flare, q[1]+h+r.uniform(-2.5, 4)) for q in f]; p.smudge(x+rx*.25, y+rx*ry*.8, rx*1.15, rx*ry*.7, .5); p.body(f+B[::-1], (158, 130, 96), .34, .1)
-    c = max(5, int(rx/7)); E = [0]+sorted((i+r.uniform(-.3, .3))/c for i in range(1, c))+[1]
-    for i in range(c):       # 기둥마다 왼쪽은 밝고 오른쪽은 그늘
-        u, w = at(f, E[i]), at(f, E[i+1]); u2, w2 = at(B, E[i]), at(B, E[i+1]); m = 1-(E[i]+E[i+1])/2; o = [r.uniform(-.05, .05)*rx*.6 for _ in range(3)]; ed = lambda A, A2: [(A[0], A[1])]+[(lerp(A, A2, q)[0]+o[j], lerp(A, A2, q)[1]) for j, q in enumerate((.28, .55, .8))]+[A2]
-        S0, W0 = ed(u, u2), ed(w, w2); wl = u[0]-w[0] or 1; lx = min(w[0], w2[0]); p.grad(S0+W0[::-1], lambda X, Y: np.clip(.08+.50*(1-m)*0+.62*np.clip((X-lx)/abs(wl), 0, 1)**1.6+.34*np.clip((X-x)/rx, 0, 1)+.30*np.clip(1-(Y-ty)/(h*.55), 0, 1)*.5, 0, .9)*np.clip(1.2-(Y-ty)/(h*1.7), .5, 1))
-        p.st(S0, r.uniform(1.0, 1.7), .95, 1, 5)
-        for k in range(int(3*dens)): t = r.uniform(.02, .5); q0 = r.uniform(0, .5); q1 = min(1, q0+r.uniform(.15, .4)); p.st([lerp(at(S0, q), at(W0, q), t) for q in (q0, (q0+q1)/2, q1)], .65, .75, 2)
-        for k in range(int(h/34)+1):
-            if r.random() < .75: q = r.uniform(.15, .9); A1, A2 = at(S0, q), at(W0, min(1, q+r.uniform(-.04, .08))); e = r.uniform(.4, 1); p.st([A1, p.j(lerp(A1, A2, e*.5), 1.2), lerp(A1, A2, e)], .85, .85, 2); p.hatch([A1, lerp(A1, A2, e)], [(A1[0], A1[1]+6), (lerp(A1, A2, e)[0], A2[1]+6)], 5, .55, .65)
-        p.st([u2, p.j(((u2[0]+w2[0])/2, max(u2[1], w2[1])+2.4), .8), w2], 1.0, .85)
-    p.st([f[0], B[0]], 1.9); p.st([f[-1], B[-1]], 1.2); p.body(T, tint, a); p.line(T+[T[0]], 1.2); p.hatch([(q[0], q[1]-1) for q in f], [(q[0], q[1]-5) for q in f], int(rx/3), .55, .6)
-    for i in range(int(rx/9)): t = r.uniform(0, 6.28); q = r.uniform(.2, .8); tuft(p, x+rx*q*math.cos(t), ty+rx*ry*q*math.sin(t), .6)
-    for i in range(int(rx/16)): rock(p, r.choice(B)[0]+r.uniform(-4, 4), y+rx*ry*.75+r.uniform(0, 4), r.uniform(.4, .8))
+    """바위 덩이 벼랑에 얹힌 고원. y = 밑. (가운데 x, 윗면 y) 돌려줌"""
+    r = p.r; ty = y-h; n = 48; T = []; am = min(.10, 6/rx+.02); f0 = r.uniform(0, 6)
+    for i in range(n): t = 2*math.pi*i/n; k = 1+am*math.sin(3*t+f0)+am*.7*math.sin(7*t+f0*2)+r.uniform(-am, am)*.5; T.append((x+rx*k*math.cos(t), ty+rx*ry*k*math.sin(t)))
+    f = T[:n//2+1][::-1]; p.smudge(x+rx*.2, y+rx*ry*.7, rx*1.2, rx*ry*.8, .65); B = [(x+(q[0]-x)*1.02, q[1]+h*.8) for q in f]; p.body(f+B[::-1], (150, 122, 92), .34, .55)
+    crag(p, f, lambda t: h*(.80+.22*math.sin(math.pi*t)), max(9, rx*.22), max(15, rx*.46), lip=False); p.body(T, tint, a*.7, lambda X, Y: .30*np.clip((X-x)/rx, 0, 1)*np.clip((Y-ty)/(rx*ry), 0, 1)); p.st(T+[T[0]], 1.35, 1, 0, 1); p.hatch(f, [(q[0], q[1]+5) for q in f], int(rx/1.7), .65, .85, .3, 1); p.hatch(f, [(q[0], q[1]-4) for q in f], int(rx/2.6), .55, .65)
+    for i in range(int(rx/6)): t = r.uniform(0, 6.28); q = r.uniform(.2, .8); tuft(p, x+rx*q*math.cos(t), ty+rx*ry*q*math.sin(t), .6)
+    for i in range(int(rx/9)): t = r.uniform(.1, .9); e = at(f, t); rock(p, e[0], e[1]+h*(.86+.2*math.sin(math.pi*t))+r.uniform(0, 5), r.uniform(.4, .9))
     return x, ty
 def cloud(p, x, y, s, n=5, v=.8):
     L = [(x+(i-(n-1)/2)*8*s, y-math.sin(math.pi*(i+.5)/n)*7*s, (5+4*math.sin(math.pi*(i+.5)/n))*s) for i in range(n)]
