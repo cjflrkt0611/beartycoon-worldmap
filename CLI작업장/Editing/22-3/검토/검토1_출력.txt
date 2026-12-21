@@ -1,0 +1,119 @@
+변형 칸 19921
+
+[1] 바뀐 재료 쌍 72
+  cobblestone -> stone_bricks: 3648
+  bricks -> mud_bricks: 981
+  bricks -> deepslate_bricks: 981
+  dark_oak_planks -> spruce_planks: 938
+  waxed_cut_copper -> waxed_weathered_cut_copper: 902
+  waxed_cut_copper -> waxed_exposed_cut_copper: 902
+  waxed_cut_copper -> waxed_oxidized_cut_copper: 840
+  dark_oak_planks -> mangrove_planks: 766
+  waxed_copper_block -> waxed_weathered_copper: 720
+  waxed_copper_block -> waxed_exposed_copper: 720
+  waxed_copper_block -> waxed_oxidized_copper: 717
+  waxed_exposed_cut_copper -> waxed_oxidized_cut_copper: 664
+  dark_oak_log -> acacia_log: 617
+  waxed_weathered_cut_copper -> waxed_oxidized_cut_copper: 552
+  dark_oak_log -> spruce_log: 503
+  waxed_exposed_cut_copper -> waxed_weathered_cut_copper: 332
+  waxed_cut_copper_stairs -> waxed_exposed_cut_copper_stairs: 298
+  waxed_cut_copper_stairs -> waxed_weathered_cut_copper_stairs: 298
+  waxed_cut_copper_stairs -> waxed_oxidized_cut_copper_stairs: 298
+  dark_oak_planks -> acacia_planks: 264
+  deepslate_tile_stairs -> brick_stairs: 254
+  black_wool -> brown_wool: 239
+  waxed_lightning_rod -> waxed_weathered_lightning_rod: 236
+  waxed_lightning_rod -> waxed_exposed_lightning_rod: 236
+  dark_oak_fence -> acacia_fence: 235
+  waxed_lightning_rod -> waxed_oxidized_lightning_rod: 232
+  dark_oak_fence -> spruce_fence: 189
+  brick_stairs -> mud_brick_stairs: 150
+  brick_stairs -> deepslate_brick_stairs: 150
+  waxed_copper_grate -> waxed_weathered_copper_grate: 148
+  waxed_copper_grate -> waxed_exposed_copper_grate: 148
+  red_wool -> blue_wool: 146
+  red_wool -> green_wool: 146
+  waxed_copper_grate -> waxed_oxidized_copper_grate: 144
+  waxed_cut_copper_slab -> waxed_weathered_cut_copper_slab: 141
+  waxed_cut_copper_slab -> waxed_exposed_cut_copper_slab: 141
+  waxed_cut_copper_slab -> waxed_oxidized_cut_copper_slab: 135
+  waxed_copper_bars -> waxed_weathered_copper_bars: 119
+  waxed_copper_bars -> waxed_exposed_copper_bars: 119
+  waxed_copper_bars -> waxed_oxidized_copper_bars: 118
+  red_carpet -> blue_carpet: 65
+  red_carpet -> green_carpet: 65
+  black_wool -> green_wool: 45
+  waxed_chiseled_copper -> waxed_weathered_chiseled_copper: 39
+  waxed_chiseled_copper -> waxed_exposed_chiseled_copper: 39
+  waxed_weathered_copper -> waxed_oxidized_copper: 36
+  red_wool -> brown_wool: 36
+  dark_oak_slab -> spruce_slab: 29
+  dark_oak_log -> mangrove_log: 28
+  dark_oak_slab -> mangrove_slab: 28
+  waxed_chiseled_copper -> waxed_oxidized_chiseled_copper: 27
+  waxed_exposed_copper -> waxed_oxidized_copper: 18
+  copper_lantern -> weathered_copper_lantern: 9
+  copper_lantern -> oxidized_copper_lantern: 9
+  waxed_exposed_copper -> waxed_weathered_copper: 9
+  waxed_copper_door -> waxed_weathered_copper_door: 8
+  waxed_copper_door -> waxed_oxidized_copper_door: 8
+  waxed_copper_door -> waxed_exposed_copper_door: 8
+  copper_lantern -> exposed_copper_lantern: 8
+  dark_oak_fence -> mangrove_fence: 7
+  dark_oak_door -> spruce_door: 6
+  dark_oak_door -> mangrove_door: 6
+  dark_oak_stairs -> spruce_stairs: 6
+  dark_oak_stairs -> mangrove_stairs: 5
+  black_banner -> brown_banner: 3
+  red_wall_banner -> blue_wall_banner: 1
+  red_banner -> blue_banner: 1
+  black_wall_banner -> brown_wall_banner: 1
+  dark_oak_slab -> acacia_slab: 1
+  dark_oak_stairs -> acacia_stairs: 1
+  red_wall_banner -> green_wall_banner: 1
+  red_banner -> green_banner: 1
+[1] 이름·속성 문제 {('값', 'spruce_fence', 'east', 'false'): 143, ('값', 'spruce_fence', 'north', 'false'): 143, ('값', 'spruce_fence', 'south', 'false'): 135, ('값', 'spruce_fence', 'west', 'false'): 142, ('값', 'mangrove_fence', 'east', 'false'): 5, ('값', 'mangrove_fence', 'north', 'false'): 7, ('값', 'mangrove_fence', 'south', 'false'): 7, ('값', 'mangrove_fence', 'west', 'false'): 7, ('속성', 'blue_wall_banner', 'facing'): 1, ('속성', 'blue_banner', 'rotation'): 1, ('값', 'acacia_fence', 'east', 'false'): 161, ('값', 'acacia_fence', 'north', 'false'): 171, ('값', 'acacia_fence', 'west', 'false'): 159, ('값', 'acacia_fence', 'south', 'false'): 161, ('속성', 'brown_wall_banner', 'facing'): 1, ('속성', 'brown_banner', 'rotation'): 3, ('속성', 'green_wall_banner', 'facing'): 1, ('속성', 'green_banner', 'rotation'): 1}
+
+[2] 목록 칸 중 실제 바뀐 칸 19921 / 19921
+[2] 목록에 있는데 세계가 그대로인 칸 0 []
+[2] 목록과 전·후가 다른 칸 0 []
+[2] 목록 밖 변경 0
+[2] 블록 엔티티 사라짐 0 []
+[2] 블록 엔티티 새로 생김 0 []
+[2] 블록 엔티티 내용 바뀜 0
+[2] 색 바뀐 깃발 칸 8
+
+[3] 떨어지는 블록으로 바뀐 칸 0
+[3] 빛 관련 블록 바뀜 {('waxed_lightning_rod', 'waxed_weathered_lightning_rod'): 236, ('copper_lantern', 'weathered_copper_lantern'): 9, ('waxed_lightning_rod', 'waxed_oxidized_lightning_rod'): 232, ('copper_lantern', 'oxidized_copper_lantern'): 9, ('waxed_lightning_rod', 'waxed_exposed_lightning_rod'): 236, ('copper_lantern', 'exposed_copper_lantern'): 8}
+[3] 안 타던 재료가 타는 재료로 {}
+[3] 타는 재료(바뀐 칸) 3칸 안에 불·용암·모닥불 {'campfire': 28} 28
+    ((5005, -13, 3928), 'spruce_fence', ['campfire'])
+    ((5005, -13, 3927), 'spruce_fence', ['campfire'])
+    ((5005, -13, 3926), 'spruce_fence', ['campfire'])
+    ((5005, -12, 3928), 'spruce_fence', ['campfire'])
+    ((5005, -12, 3926), 'spruce_fence', ['campfire'])
+    ((5008, -13, 3929), 'spruce_log', ['campfire'])
+    ((5011, -13, 3928), 'spruce_fence', ['campfire'])
+    ((5011, -13, 3927), 'spruce_fence', ['campfire'])
+    ((5011, -13, 3926), 'spruce_fence', ['campfire'])
+    ((5008, -12, 3929), 'spruce_log', ['campfire'])
+    ((5011, -12, 3928), 'spruce_fence', ['campfire'])
+    ((5011, -12, 3926), 'spruce_fence', ['campfire'])
+    ((5008, -11, 3929), 'spruce_log', ['campfire'])
+    ((5001, -13, 3961), 'spruce_fence', ['campfire'])
+    ((4585, -14, 3035), 'acacia_fence', ['campfire'])
+    ((4563, -10, 3082), 'acacia_fence', ['campfire'])
+    ((4562, -10, 3082), 'acacia_fence', ['campfire'])
+    ((4561, -10, 3082), 'acacia_fence', ['campfire'])
+    ((4564, -10, 3079), 'acacia_log', ['campfire'])
+    ((4563, -10, 3076), 'acacia_fence', ['campfire'])
+    ((4562, -10, 3076), 'acacia_fence', ['campfire'])
+    ((4561, -10, 3076), 'acacia_fence', ['campfire'])
+    ((4563, -9, 3082), 'acacia_fence', ['campfire'])
+    ((4561, -9, 3082), 'acacia_fence', ['campfire'])
+    ((4564, -9, 3079), 'acacia_log', ['campfire'])
+    ((4563, -9, 3076), 'acacia_fence', ['campfire'])
+    ((4561, -9, 3076), 'acacia_fence', ['campfire'])
+    ((4564, -8, 3079), 'acacia_log', ['campfire'])
+[3] 바뀐 구리 칸 밀랍 여부 {'밀랍': 9352, '안칠함': 26}

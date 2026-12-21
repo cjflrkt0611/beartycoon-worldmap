@@ -1,0 +1,16 @@
+61 도적 목책 관문 (5402, -4, 3467) minecraft:black_banner 무늬 None
+61 도적 목책 관문 (5402, -4, 3491) minecraft:black_banner 무늬 None
+62 도적 목책 관문 (4999, -7, 3906) minecraft:black_banner 무늬 None
+62 도적 목책 관문 (4975, -7, 3906) minecraft:black_banner 무늬 None
+156 도적 목책 관문 (4497, -6, 3016) minecraft:brown_wall_banner 무늬 None
+156 도적 목책 관문 (4509, -5, 3016) minecraft:brown_banner 무늬 None
+156 도적 목책 관문 (4485, -5, 3016) minecraft:brown_banner 무늬 None
+64 도적 두목 천막 (5008, -12, 3945) minecraft:blue_wall_banner 무늬 None
+64 도적 두목 천막 (5002, -6, 3926) minecraft:black_banner 무늬 None
+64 도적 두목 천막 (5015, -6, 3926) minecraft:blue_banner 무늬 None
+161 도적 두목 천막 (4580, -9, 3079) minecraft:green_wall_banner 무늬 None
+161 도적 두목 천막 (4561, -3, 3085) minecraft:brown_banner 무늬 None
+161 도적 두목 천막 (4561, -3, 3072) minecraft:green_banner 무늬 None
+56 {('black_wool', 'black_wool'): 65, ('brown_wool', 'brown_wool'): 117}
+159 {('black_wool', 'brown_wool'): 65, ('brown_wool', 'brown_wool'): 117}
+66 {('black_wool', 'black_wool'): 65, ('brown_wool', 'brown_wool'): 117}

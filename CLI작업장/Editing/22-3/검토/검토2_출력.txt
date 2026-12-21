@@ -1,0 +1,117 @@
+변형 칸 중 건물칸에 없거나 둘 이상 건물에 속함 0 []
+
+[4] 건물별 남은 옛 재료(바꾼 계열인데 안 바뀐 것)
+  22 발전소 (녹 2단계 + 흙벽돌) @[3152, 15, 4984]: {'copper_안바뀜': {'waxed_copper_bulb': 4}}
+  26 발전소 (푸른 녹 + 석재 벽돌) @[3087, 16, 5033]: {'copper_안바뀜': {'waxed_copper_bulb': 4}}
+  128 발전소 (녹 1단계 + 심층암 벽돌) @[3016, 20, 4891]: {'copper_안바뀜': {'waxed_copper_bulb': 4}}
+  120 무선 전신탑 (녹 1 + 흙벽돌) @[2955, 16, 5079]: {'copper_안바뀜': {'waxed_copper_bulb': 2}}
+  121 무선 전신탑 (녹 2) @[3110, 19, 4898]: {'copper_안바뀜': {'waxed_copper_bulb': 2}}
+  122 무선 전신탑 (푸른 녹) @[3113, 16, 4995]: {'copper_안바뀜': {'waxed_copper_bulb': 2}}
+  123 무선 전신탑 (녹 1 + 가문비 널) @[3138, 6, 5221]: {'copper_안바뀜': {'waxed_copper_bulb': 2}}
+  134 무선 전신탑 (녹 2 + 심층암 벽돌) @[2999, 7, 4342]: {'copper_안바뀜': {'waxed_copper_bulb': 2}}
+  135 무선 전신탑 (푸른 녹 + 맹그로브 널) @[3082, 16, 4511]: {'copper_안바뀜': {'waxed_copper_bulb': 2}}
+  138 기술자의 집 (가문비 + 녹 1) @[3150, -8, 4418]: 없음
+  139 기술자의 집 (맹그로브 + 붉은 벽돌 지붕 + 녹 2) @[3013, -8, 4488]: 없음
+  62 도적 목책 관문 (남쪽 캠프: 가문비·파랑) @[4974, -15, 3902]: 없음
+  63 도적 망루 (남쪽 캠프: 가문비·파랑) @[4947, -15, 3906]: 없음
+  64 도적 두목 천막 (남쪽 캠프: 가문비·파랑) @[5000, -15, 3925]: 없음
+  65 도적 천막 숙소 (남쪽 캠프: 가문비·파랑) @[4991, -15, 3956]: 없음
+  66 도적 약탈품 창고 (남쪽 캠프: 가문비·파랑) @[4964, -15, 3935]: 없음
+  156 도적 목책 관문 (서쪽 캠프: 아카시아·초록) @[4484, -13, 3012]: 없음
+  157 도적 망루 (서쪽 캠프: 아카시아·초록) @[4470, -12, 3010]: 없음
+  159 도적 약탈품 창고 (서쪽 캠프: 아카시아·초록) @[4540, -14, 3045]: 없음
+  160 도적 천막 숙소 (서쪽 캠프: 아카시아·초록) @[4575, -16, 3030]: 없음
+  161 도적 두목 천막 (서쪽 캠프: 아카시아·초록) @[4560, -12, 3070]: 없음
+  158 도적 망루 (서쪽 캠프 둘째 망루: 아카시아·갈색 천·초록 띠) @[4512, -11, 3010]: 없음
+
+[4] 건물별 재료 상위(지금)
+  21 발전소 원래: [('cobblestone', 3648), ('polished_deepslate', 3019), ('bricks', 858), ('deepslate_tile_stairs', 839), ('waxed_cut_copper', 788), ('deepslate_tiles', 666), ('glass_pane', 529), ('waxed_exposed_cut_copper', 332), ('waxed_copper_block', 323), ('polished_blackstone_bricks', 274), ('waxed_lightning_rod', 224), ('polished_blackstone_brick_stairs', 201)]
+  22 발전소 녹 2단계 + 흙벽돌: [('cobblestone', 3648), ('polished_deepslate', 3019), ('mud_bricks', 860), ('deepslate_tile_stairs', 839), ('waxed_weathered_cut_copper', 788), ('deepslate_tiles', 666), ('glass_pane', 529), ('waxed_oxidized_cut_copper', 484), ('waxed_weathered_copper', 323), ('polished_blackstone_bricks', 274), ('waxed_weathered_lightning_rod', 224), ('polished_blackstone_brick_stairs', 201)]
+  24 무선 전신탑 원래(작은 것): [('waxed_copper_block', 197), ('waxed_cut_copper_stairs', 149), ('cobblestone', 126), ('dark_oak_planks', 126), ('bricks', 121), ('polished_deepslate', 104), ('polished_blackstone_bricks', 69), ('waxed_copper_grate', 66), ('brick_stairs', 38), ('waxed_copper_bars', 32), ('waxed_cut_copper', 26), ('glass_pane', 20)]
+  26 발전소 푸른 녹 + 석재 벽돌: [('stone_bricks', 3648), ('polished_deepslate', 3019), ('waxed_oxidized_cut_copper', 1272), ('bricks', 860), ('deepslate_tile_stairs', 839), ('deepslate_tiles', 666), ('glass_pane', 529), ('waxed_oxidized_copper', 344), ('polished_blackstone_bricks', 274), ('waxed_oxidized_lightning_rod', 224), ('polished_blackstone_brick_stairs', 201), ('iron_block', 176)]
+  56 도적 약탈품 창고 동쪽 캠프: 원래(검정·빨강·짙은 참나무): [('sandstone', 352), ('dark_oak_log', 130), ('brown_wool', 117), ('iron_bars', 80), ('black_wool', 65), ('dark_oak_planks', 64), ('barrel', 4), ('iron_door', 4), ('chest', 3), ('gold_block', 3), ('hay_block', 2), ('dark_oak_fence', 2)]
+  57 도적 약탈품 창고 동쪽 캠프: 원래(검정·빨강·짙은 참나무): [('sandstone', 352), ('dark_oak_log', 130), ('brown_wool', 117), ('iron_bars', 80), ('black_wool', 65), ('dark_oak_planks', 64), ('iron_door', 4), ('gold_block', 3), ('hay_block', 2), ('chest', 2), ('barrel', 2), ('dark_oak_fence', 2)]
+  58 도적 천막 숙소 동쪽 캠프: 원래(검정·빨강·짙은 참나무): [('sandstone', 364), ('white_wool', 72), ('brown_wool', 47), ('dark_oak_log', 24), ('orange_wool', 22), ('dark_oak_fence', 20), ('iron_chain', 15), ('cobblestone', 9), ('brown_bed', 6), ('white_bed', 6), ('cobblestone_slab', 4), ('stripped_spruce_log', 4)]
+  59 도적 천막 숙소 동쪽 캠프: 원래(검정·빨강·짙은 참나무): [('sandstone', 364), ('white_wool', 72), ('brown_wool', 47), ('dark_oak_log', 24), ('orange_wool', 22), ('dark_oak_fence', 20), ('iron_chain', 15), ('cobblestone', 9), ('brown_bed', 6), ('white_bed', 6), ('cobblestone_slab', 4), ('stripped_spruce_log', 4)]
+  60 도적 망루 동쪽 캠프: 원래(검정·빨강·짙은 참나무): [('sandstone', 169), ('dark_oak_log', 142), ('dark_oak_planks', 92), ('dark_oak_fence', 53), ('black_wool', 45), ('red_wool', 36), ('ladder', 17), ('barrel', 4), ('chest', 1), ('hay_block', 1), ('lantern', 1), ('bell', 1)]
+  61 도적 목책 관문 동쪽 캠프: 원래(검정·빨강·짙은 참나무): [('sandstone', 297), ('dark_oak_log', 165), ('dark_oak_fence', 79), ('ladder', 16), ('dark_oak_planks', 16), ('black_wool', 10), ('red_wool', 8), ('black_banner', 2)]
+  62 도적 목책 관문 남쪽 캠프: 가문비·파랑: [('sandstone', 297), ('spruce_log', 165), ('spruce_fence', 79), ('ladder', 16), ('spruce_planks', 16), ('black_wool', 10), ('blue_wool', 8), ('black_banner', 2)]
+  63 도적 망루 남쪽 캠프: 가문비·파랑: [('sandstone', 169), ('spruce_log', 142), ('spruce_planks', 92), ('spruce_fence', 53), ('black_wool', 45), ('blue_wool', 36), ('ladder', 17), ('barrel', 4), ('chest', 1), ('hay_block', 1), ('lantern', 1), ('bell', 1)]
+  64 도적 두목 천막 남쪽 캠프: 가문비·파랑: [('sandstone', 432), ('black_wool', 119), ('blue_wool', 99), ('blue_carpet', 65), ('spruce_fence', 28), ('orange_carpet', 28), ('spruce_log', 14), ('cobblestone', 9), ('glass_pane', 8), ('cobblestone_slab', 4), ('lantern', 3), ('chest', 2)]
+  65 도적 천막 숙소 남쪽 캠프: 가문비·파랑: [('sandstone', 364), ('white_wool', 72), ('brown_wool', 47), ('spruce_log', 24), ('orange_wool', 22), ('spruce_fence', 20), ('iron_chain', 15), ('cobblestone', 9), ('brown_bed', 6), ('white_bed', 6), ('cobblestone_slab', 4), ('stripped_spruce_log', 4)]
+  66 도적 약탈품 창고 남쪽 캠프: 가문비·파랑: [('sandstone', 352), ('spruce_log', 130), ('brown_wool', 117), ('iron_bars', 80), ('black_wool', 65), ('spruce_planks', 64), ('barrel', 4), ('iron_door', 4), ('chest', 3), ('gold_block', 3), ('hay_block', 2), ('spruce_fence', 2)]
+  120 무선 전신탑 녹 1 + 흙벽돌: [('waxed_exposed_copper', 197), ('waxed_exposed_cut_copper_stairs', 149), ('cobblestone', 126), ('dark_oak_planks', 126), ('mud_bricks', 121), ('polished_deepslate', 104), ('polished_blackstone_bricks', 69), ('waxed_exposed_copper_grate', 66), ('mud_brick_stairs', 38), ('waxed_exposed_copper_bars', 32), ('waxed_exposed_cut_copper', 26), ('glass_pane', 20)]
+  121 무선 전신탑 녹 2: [('waxed_weathered_copper', 197), ('waxed_weathered_cut_copper_stairs', 149), ('cobblestone', 126), ('dark_oak_planks', 126), ('bricks', 121), ('polished_deepslate', 104), ('polished_blackstone_bricks', 69), ('waxed_weathered_copper_grate', 66), ('brick_stairs', 38), ('waxed_weathered_copper_bars', 32), ('waxed_weathered_cut_copper', 26), ('glass_pane', 20)]
+  122 무선 전신탑 푸른 녹: [('waxed_oxidized_copper', 197), ('waxed_oxidized_cut_copper_stairs', 149), ('cobblestone', 126), ('dark_oak_planks', 126), ('bricks', 121), ('polished_deepslate', 104), ('polished_blackstone_bricks', 69), ('waxed_oxidized_copper_grate', 66), ('brick_stairs', 38), ('waxed_oxidized_copper_bars', 32), ('waxed_oxidized_cut_copper', 26), ('glass_pane', 20)]
+  123 무선 전신탑 녹 1 + 가문비 널: [('waxed_exposed_copper', 197), ('waxed_exposed_cut_copper_stairs', 149), ('cobblestone', 126), ('spruce_planks', 126), ('bricks', 121), ('polished_deepslate', 104), ('polished_blackstone_bricks', 69), ('waxed_exposed_copper_grate', 66), ('brick_stairs', 38), ('waxed_exposed_copper_bars', 32), ('waxed_exposed_cut_copper', 26), ('glass_pane', 20)]
+  128 발전소 녹 1단계 + 심층암 벽돌: [('cobblestone', 3648), ('polished_deepslate', 3019), ('deepslate_bricks', 931), ('deepslate_tile_stairs', 839), ('waxed_exposed_cut_copper', 788), ('deepslate_tiles', 666), ('glass_pane', 529), ('waxed_weathered_cut_copper', 332), ('waxed_exposed_copper', 323), ('polished_blackstone_bricks', 274), ('waxed_exposed_lightning_rod', 224), ('polished_blackstone_brick_stairs', 201)]
+  134 무선 전신탑 녹 2 + 심층암 벽돌: [('waxed_weathered_copper', 197), ('waxed_weathered_cut_copper_stairs', 149), ('deepslate_bricks', 135), ('cobblestone', 126), ('dark_oak_planks', 126), ('polished_deepslate', 104), ('polished_blackstone_bricks', 69), ('waxed_weathered_copper_grate', 66), ('deepslate_brick_stairs', 38), ('waxed_weathered_copper_bars', 32), ('waxed_weathered_cut_copper', 26), ('glass_pane', 20)]
+  135 무선 전신탑 푸른 녹 + 맹그로브 널: [('waxed_oxidized_copper', 197), ('waxed_oxidized_cut_copper_stairs', 149), ('cobblestone', 126), ('mangrove_planks', 126), ('bricks', 121), ('polished_deepslate', 104), ('polished_blackstone_bricks', 69), ('waxed_oxidized_copper_grate', 66), ('brick_stairs', 38), ('waxed_oxidized_copper_bars', 32), ('waxed_oxidized_cut_copper', 26), ('glass_pane', 20)]
+  137 기술자의 집 원래: [('dark_oak_planks', 640), ('deepslate_tile_stairs', 254), ('cobblestone', 238), ('bricks', 155), ('glass_pane', 92), ('waxed_cut_copper', 62), ('waxed_weathered_cut_copper', 48), ('polished_blackstone_bricks', 45), ('dark_oak_log', 28), ('dark_oak_slab', 28), ('polished_deepslate', 24), ('polished_deepslate_slab', 12)]
+  138 기술자의 집 가문비 + 녹 1: [('spruce_planks', 640), ('deepslate_tile_stairs', 254), ('cobblestone', 238), ('bricks', 155), ('glass_pane', 92), ('waxed_exposed_cut_copper', 62), ('waxed_oxidized_cut_copper', 48), ('polished_blackstone_bricks', 45), ('spruce_log', 28), ('spruce_slab', 28), ('polished_deepslate', 24), ('polished_deepslate_slab', 12)]
+  139 기술자의 집 맹그로브 + 붉은 벽돌 지붕 + 녹 2: [('mangrove_planks', 640), ('brick_stairs', 261), ('cobblestone', 238), ('bricks', 155), ('glass_pane', 92), ('waxed_weathered_cut_copper', 62), ('waxed_oxidized_cut_copper', 48), ('polished_blackstone_bricks', 45), ('mangrove_log', 28), ('mangrove_slab', 28), ('polished_deepslate', 24), ('polished_deepslate_slab', 12)]
+  156 도적 목책 관문 서쪽 캠프: 아카시아·초록: [('sandstone', 297), ('acacia_log', 165), ('acacia_fence', 79), ('ladder', 16), ('acacia_planks', 16), ('brown_wool', 10), ('green_wool', 8), ('brown_banner', 2), ('brown_wall_banner', 1)]
+  157 도적 망루 서쪽 캠프: 아카시아·초록: [('sandstone', 169), ('acacia_log', 142), ('acacia_planks', 92), ('acacia_fence', 53), ('brown_wool', 45), ('green_wool', 36), ('ladder', 17), ('barrel', 4), ('chest', 1), ('hay_block', 1), ('lantern', 1), ('bell', 1)]
+  158 도적 망루 서쪽 캠프 둘째 망루: 아카시아·갈색 천·초록 띠: [('sandstone', 169), ('acacia_log', 142), ('acacia_planks', 92), ('acacia_fence', 53), ('green_wool', 45), ('brown_wool', 36), ('ladder', 17), ('barrel', 4), ('chest', 1), ('hay_block', 1), ('lantern', 1), ('bell', 1)]
+  159 도적 약탈품 창고 서쪽 캠프: 아카시아·초록: [('sandstone', 352), ('brown_wool', 182), ('acacia_log', 130), ('iron_bars', 80), ('acacia_planks', 64), ('barrel', 4), ('iron_door', 4), ('chest', 3), ('gold_block', 3), ('hay_block', 2), ('acacia_fence', 2), ('decorated_pot', 1)]
+  160 도적 천막 숙소 서쪽 캠프: 아카시아·초록: [('sandstone', 364), ('white_wool', 72), ('brown_wool', 47), ('acacia_log', 24), ('orange_wool', 22), ('acacia_fence', 20), ('iron_chain', 15), ('cobblestone', 9), ('brown_bed', 6), ('white_bed', 6), ('cobblestone_slab', 4), ('stripped_spruce_log', 4)]
+  161 도적 두목 천막 서쪽 캠프: 아카시아·초록: [('sandstone', 432), ('brown_wool', 119), ('green_wool', 99), ('green_carpet', 65), ('acacia_fence', 28), ('orange_carpet', 28), ('acacia_log', 14), ('cobblestone', 9), ('glass_pane', 8), ('cobblestone_slab', 4), ('lantern', 3), ('chest', 2)]
+
+[4] 남은 옛 재료 칸 예시
+
+[5] 같은 이름 건물 쌍: 거리, 같은 상대 자리 칸 중 재료 다른 비율
+  발전소 21-22 거리 188 공통칸 12684 재료다름 24%
+  발전소 21-26 거리 121 돌림 0/1 분포겹침 55%
+  발전소 21-128 거리 135 공통칸 12683 재료다름 24%
+  발전소 22-26 거리 81 돌림 0/1 분포겹침 51%
+  발전소 22-128 거리 165 공통칸 12698 재료다름 23%
+  발전소 26-128 거리 159 돌림 1/0 분포겹침 49%
+  무선 전신탑 24-120 거리 347 돌림 2/3 분포겹침 45%
+  무선 전신탑 24-121 거리 340 돌림 2/0 분포겹침 58%
+  무선 전신탑 24-122 거리 259 돌림 2/0 분포겹침 58%
+  무선 전신탑 24-123 거리 149 공통칸 1155 재료다름 53%
+  무선 전신탑 24-134 거리 895 돌림 2/3 분포겹침 45%
+  무선 전신탑 24-135 거리 708 공통칸 1155 재료다름 53%
+  무선 전신탑 120-121 거리 238 돌림 3/0 분포겹침 45%
+  무선 전신탑 120-122 거리 179 돌림 3/0 분포겹침 45%
+  무선 전신탑 120-123 거리 232 돌림 3/2 분포겹침 75%
+  무선 전신탑 120-134 거리 738 공통칸 1155 재료다름 55%
+  무선 전신탑 120-135 거리 582 돌림 3/2 분포겹침 34%
+  무선 전신탑 121-122 거리 97 공통칸 1155 재료다름 42%
+  무선 전신탑 121-123 거리 324 돌림 0/2 분포겹침 47%
+  무선 전신탑 121-134 거리 567 돌림 0/3 분포겹침 86%
+  무선 전신탑 121-135 거리 388 돌림 0/2 분포겹침 47%
+  무선 전신탑 122-123 거리 227 돌림 0/2 분포겹침 47%
+  무선 전신탑 122-134 거리 663 돌림 0/3 분포겹침 45%
+  무선 전신탑 122-135 거리 485 돌림 0/2 분포겹침 89%
+  무선 전신탑 123-134 거리 890 돌림 2/3 분포겹침 34%
+  무선 전신탑 123-135 거리 712 공통칸 1155 재료다름 53%
+  무선 전신탑 134-135 거리 188 돌림 3/2 분포겹침 34%
+  도적 약탈품 창고 56-57 거리 23 공통칸 828 재료다름 0%
+  도적 약탈품 창고 56-66 거리 720 돌림 1/3 분포겹침 76%
+  도적 약탈품 창고 56-159 거리 1055 돌림 1/2 분포겹침 68%
+  도적 약탈품 창고 57-66 거리 735 돌림 1/3 분포겹침 76%
+  도적 약탈품 창고 57-159 거리 1046 돌림 1/2 분포겹침 68%
+  도적 약탈품 창고 66-159 거리 986 돌림 3/2 분포겹침 68%
+  도적 천막 숙소 58-59 거리 71 공통칸 604 재료다름 0%
+  도적 천막 숙소 58-65 거리 702 돌림 0/2 분포겹침 92%
+  도적 천막 숙소 58-160 거리 968 돌림 0/2 분포겹침 92%
+  도적 천막 숙소 59-65 거리 677 돌림 0/2 분포겹침 92%
+  도적 천막 숙소 59-160 거리 897 돌림 0/2 분포겹침 92%
+  도적 천막 숙소 65-160 거리 1015 공통칸 604 재료다름 8%
+  도적 망루 60-63 거리 608 돌림 1/2 분포겹침 43%
+  도적 망루 60-157 거리 1043 돌림 1/2 분포겹침 35%
+  도적 망루 60-158 거리 1006 돌림 1/2 분포겹침 35%
+  도적 망루 63-157 거리 1015 공통칸 562 재료다름 65%
+  도적 망루 63-158 거리 996 공통칸 562 재료다름 65%
+  도적 망루 157-158 거리 42 공통칸 562 재료다름 14%
+  도적 목책 관문 61-62 거리 608 돌림 1/2 분포겹침 55%
+  도적 목책 관문 61-156 거리 1021 돌림 1/2 분포겹침 53%
+  도적 목책 관문 62-156 거리 1016 공통칸 593 재료다름 47%
+  도적 두목 천막 64-161 거리 962 돌림 3/2 분포겹침 60%
+  기술자의 집 137-138 거리 109 돌림 2/0 분포겹침 50%
+  기술자의 집 137-139 거리 154 돌림 2/1 분포겹침 39%
+  기술자의 집 138-139 거리 154 돌림 0/1 분포겹침 39%
+
+[6] 변형 칸이 다른 설치 기록 상자 안에 있는지
+  없음
