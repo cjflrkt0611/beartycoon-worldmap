@@ -11,7 +11,9 @@ def walk(o):
     elif isinstance(o, list):
         if len(o) >= 3 and all(isinstance(v, int) for v in o[:3]): ch.add((o[0] >> 4, o[2] >> 4))
         else: [walk(v) for v in o]
-for n in ('떠있음', '샘', '요철', '고목뿌리'): walk(json.load(open(WS/f'QA/18-0/고칠_{n}.json', encoding='utf8')))
+LST = sys.argv.pop(sys.argv.index('--목록')+1) if '--목록' in sys.argv else None
+if LST: sys.argv.remove('--목록'); walk(json.load(open(LST, encoding='utf8')))
+for n in ([] if LST else ('떠있음', '샘', '요철', '고목뿌리')): walk(json.load(open(WS/f'QA/18-0/고칠_{n}.json', encoding='utf8')))
 T = sorted({(a >> 2, c >> 2) for a, c in ch if 0 <= a < 376 and 0 <= c < 376}); print('고친 청크', len(ch), '여는 묶음(4×4청크)', len(T), flush=True)
 pre = set(re.findall(r'다열림_(\d+)_(\d+)', open(sys.argv[2], encoding='utf8', errors='replace').read())) if len(sys.argv) > 2 else set(); T = [q for q in T if (str(q[0]), str(q[1])) not in pre]; print('앞 시험에서 열린 묶음', len(pre), '남은', len(T), flush=True)
 (BASE/'w').exists() or shutil.copytree(W, BASE/'w', ignore=shutil.ignore_patterns('session.lock')); (BASE/'eula.txt').write_text('eula=true\n')
