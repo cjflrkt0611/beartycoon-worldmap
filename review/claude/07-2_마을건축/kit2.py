@@ -219,3 +219,13 @@ def no_brick(b, label):
     red = {'bricks', 'brick_stairs', 'brick_slab', 'brick_wall'}
     bad = sorted({name_of(s) for s in b.b.values() if name_of(s) in red})
     assert not bad, f'{label}: 붉은 벽돌이 남음 {bad}'
+
+
+# 22-0(12/21) 설원 산장 그림 색(눈·가문비·짙은 참나무 지붕)
+schemlib.COL.update({'snow': (240, 246, 248), 'snow_block': (240, 246, 248), 'packed_ice': (150, 180, 230), 'bee_nest': (200, 160, 60),
+                     'spruce_planks': (114, 84, 48), 'spruce_stairs': (114, 84, 48), 'spruce_slab': (114, 84, 48), 'spruce_fence': (100, 74, 42),
+                     'spruce_trapdoor': (100, 74, 42), 'stripped_spruce_log': (115, 89, 52), 'dark_oak_stairs': (66, 44, 26), 'dark_oak_slab': (66, 44, 26),
+                     'brown_terracotta': (77, 51, 36), 'bell': (220, 180, 60), 'brown_carpet': (114, 72, 40), 'moss_carpet': (90, 120, 50),
+                     'bone_block': (226, 222, 200), 'andesite': (136, 136, 136), 'tuff': (108, 108, 100), 'packed_mud': (142, 106, 79),
+                     'black_concrete': (8, 10, 15), 'andesite_slab': (136, 136, 136), 'cobblestone_slab': (120, 120, 120)})
+schemlib.COL.update({'grass_block': (120, 160, 80), 'dirt': (134, 96, 67), 'coarse_dirt': (119, 85, 59), 'gravel': (130, 124, 122), 'short_grass': (110, 150, 70)})   # 22-0 세계 그림(잔디 자홍 없앰)

@@ -21,6 +21,7 @@ def groups():
     import wind_village2
     import wind_nomad
     import central
+    import snow_lodge
     G = [
         ('경유 구조물', [(k, t, f) for k, t, f in waymake.DESIGNS] + list(waystone2.DESIGNS) + list(way3.DESIGNS)),   # 15-0(12/07): 무너진 봉화탑
         ('화산', list(volcano2.DESIGNS)),
@@ -38,6 +39,7 @@ def groups():
         ('바람(마야)', [d for d in maya.DESIGNS if d[0] != 'maya_great_temple'] + list(wind_sky.DESIGNS) + list(wind_village.DESIGNS) + list(wind_village2.DESIGNS) + list(wind_nomad.DESIGNS)),   # 14-2: 유목 천막 셋   # 14-1: 대신전 → 하늘 신전
         ('설원', list(wind_sky.SNOW_DESIGNS)),
         ('가운데 들', list(central.DESIGNS)),   # 15-0(12/07): 가운데 들 소재 8종(+샘 색 셋)
+        ('설원 산장', list(snow_lodge.DESIGNS)),   # 22-0(12/21): 겨울잠 설원 설산 다섯 채
     ]
     # 14-3(12/05 사용자 "바람마을 건축물들을 유목민 천막 스타일로 교체해줘"): 바람 마을 23종을 같은 키의 천막 양식으로(메뉴 번호 그대로). 석상(maya_condor)은 시안 고른 뒤
     import wind_tents

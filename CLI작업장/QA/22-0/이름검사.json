@@ -1,0 +1,142 @@
+{
+ "리전": 167,
+ "블록이름": 581,
+ "게임목록": 1198,
+ "모르는블록": {},
+ "블록엔티티": {
+  "minecraft:chiseled_bookshelf": 846,
+  "minecraft:barrel": 329,
+  "minecraft:chest": 290,
+  "minecraft:sign": 260,
+  "minecraft:campfire": 127,
+  "minecraft:beehive": 102,
+  "minecraft:decorated_pot": 100,
+  "minecraft:skull": 91,
+  "minecraft:lectern": 65,
+  "minecraft:banner": 60,
+  "minecraft:mob_spawner": 59,
+  "minecraft:brewing_stand": 39,
+  "minecraft:smoker": 36,
+  "minecraft:furnace": 22,
+  "minecraft:brushable_block": 20,
+  "minecraft:blast_furnace": 13,
+  "minecraft:sculk_sensor": 8,
+  "minecraft:hanging_sign": 7,
+  "minecraft:dispenser": 7,
+  "minecraft:bell": 6,
+  "minecraft:enchanting_table": 1,
+  "minecraft:jukebox": 1
+ },
+ "블록엔티티_예": {
+  "minecraft:beehive": [
+   -33,
+   2,
+   940
+  ],
+  "minecraft:mob_spawner": [
+   -64,
+   -57,
+   1157
+  ],
+  "minecraft:chest": [
+   -3,
+   -58,
+   1207
+  ],
+  "minecraft:campfire": [
+   340,
+   3,
+   1388
+  ],
+  "minecraft:sign": [
+   508,
+   -4,
+   2744
+  ],
+  "minecraft:chiseled_bookshelf": [
+   858,
+   63,
+   975
+  ],
+  "minecraft:brewing_stand": [
+   857,
+   54,
+   975
+  ],
+  "minecraft:lectern": [
+   853,
+   62,
+   984
+  ],
+  "minecraft:decorated_pot": [
+   857,
+   54,
+   979
+  ],
+  "minecraft:barrel": [
+   1011,
+   -11,
+   1494
+  ],
+  "minecraft:smoker": [
+   977,
+   -15,
+   1582
+  ],
+  "minecraft:furnace": [
+   977,
+   -15,
+   1579
+  ],
+  "minecraft:blast_furnace": [
+   901,
+   -12,
+   1646
+  ],
+  "minecraft:banner": [
+   5279,
+   -6,
+   3097
+  ],
+  "minecraft:hanging_sign": [
+   5143,
+   -8,
+   3122
+  ],
+  "minecraft:bell": [
+   5400,
+   9,
+   3500
+  ],
+  "minecraft:brushable_block": [
+   6099,
+   -31,
+   1971
+  ],
+  "minecraft:skull": [
+   1841,
+   4,
+   4616
+  ],
+  "minecraft:dispenser": [
+   1837,
+   10,
+   4691
+  ],
+  "minecraft:enchanting_table": [
+   1840,
+   36,
+   4775
+  ],
+  "minecraft:sculk_sensor": [
+   2892,
+   -17,
+   1325
+  ],
+  "minecraft:jukebox": [
+   4402,
+   -32,
+   3680
+  ]
+ }
+}

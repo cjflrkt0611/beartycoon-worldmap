@@ -1,0 +1,182 @@
+{
+ "바뀐칸_실측": 9588,
+ "목록칸": 9588,
+ "목록밖변경": 0,
+ "목록밖_예": [],
+ "목록후와다름": 0,
+ "목록후와다름_예": [],
+ "목록전과백업다름": 0,
+ "전다름_예": [],
+ "목록중_무변경": 0,
+ "새이름_종류": {
+  "stone": 1807,
+  "snow_block": 1506,
+  "andesite": 1273,
+  "air": 1199,
+  "cobblestone": 1105,
+  "dark_oak_slab": 513,
+  "spruce_log": 377,
+  "tuff": 373,
+  "spruce_planks": 372,
+  "snow": 258,
+  "mossy_cobblestone": 105,
+  "stripped_spruce_log": 81,
+  "dirt": 74,
+  "coarse_dirt": 72,
+  "spruce_fence": 40,
+  "spruce_trapdoor": 38,
+  "stone_bricks": 35,
+  "dark_oak_planks": 34,
+  "dark_oak_stairs": 34,
+  "brown_terracotta": 29,
+  "brown_carpet": 25,
+  "glass_pane": 22,
+  "oak_log": 21,
+  "podzol": 20,
+  "iron_chain": 17,
+  "cobblestone_slab": 16,
+  "packed_mud": 13,
+  "andesite_slab": 12,
+  "hay_block": 11,
+  "moss_carpet": 9,
+  "barrel": 9,
+  "spruce_stairs": 9,
+  "brown_wool": 9,
+  "lantern": 7,
+  "rooted_dirt": 6,
+  "spruce_slab": 6,
+  "ladder": 6,
+  "stone_brick_stairs": 4,
+  "campfire": 4,
+  "spruce_door": 4,
+  "red_bed": 4,
+  "black_concrete": 3,
+  "smoker": 3,
+  "chest": 3,
+  "white_wool": 3,
+  "bone_block": 2,
+  "cobblestone_wall": 2,
+  "bookshelf": 2,
+  "spruce_pressure_plate": 2,
+  "white_carpet": 2,
+  "bee_nest": 1,
+  "composter": 1,
+  "dried_kelp_block": 1,
+  "bell": 1,
+  "crafting_table": 1,
+  "furnace": 1,
+  "lectern": 1
+ },
+ "26.2에없는이름": [],
+ "덮어쓴_나무인공": {},
+ "덮어쓴_예": [],
+ "블록엔티티_있음": {
+  "barrel": 9,
+  "bee_nest": 1,
+  "smoker": 3,
+  "campfire": 4,
+  "chest": 3,
+  "bell": 1,
+  "furnace": 1,
+  "lectern": 1
+ },
+ "블록엔티티_없음": [
+  [
+   [
+    3740,
+    160,
+    395
+   ],
+   "red_bed"
+  ],
+  [
+   [
+    3741,
+    160,
+    395
+   ],
+   "red_bed"
+  ],
+  [
+   [
+    3740,
+    160,
+    396
+   ],
+   "red_bed"
+  ],
+  [
+   [
+    3741,
+    160,
+    396
+   ],
+   "red_bed"
+  ],
+  [
+   [
+    3739,
+    160,
+    402
+   ],
+   "bookshelf"
+  ],
+  [
+   [
+    3739,
+    161,
+    402
+   ],
+   "bookshelf"
+  ]
+ ],
+ "블록엔티티_블록불일치": [
+  [
+   [
+    3788,
+    137,
+    356
+   ],
+   "minecraft:beehive",
+   "bee_nest"
+  ]
+ ],
+ "침대": [
+  [
+   [
+    3740,
+    160,
+    395
+   ],
+   "minecraft:red_bed[facing=south,occupied=false,part=head]",
+   "minecraft:spruce_log[axis=x]"
+  ],
+  [
+   [
+    3740,
+    160,
+    396
+   ],
+   "minecraft:red_bed[facing=south,occupied=false,part=foot]",
+   "minecraft:air"
+  ],
+  [
+   [
+    3741,
+    160,
+    395
+   ],
+   "minecraft:red_bed[facing=south,occupied=false,part=head]",
+   "minecraft:spruce_log[axis=x]"
+  ],
+  [
+   [
+    3741,
+    160,
+    396
+   ],
+   "minecraft:red_bed[facing=south,occupied=false,part=foot]",
+   "minecraft:air"
+  ]
+ ]
+}

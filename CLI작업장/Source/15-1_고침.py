@@ -38,6 +38,23 @@ def lock(tag, on):
     else:
         LOCK.write_text('\n'.join(l for l in txt.splitlines() if f'| {tag} |' not in l or 'Max 15-1' not in l)+'\n', encoding='utf8')
 
+BEID = {'chest': 'chest', 'trapped_chest': 'trapped_chest', 'barrel': 'barrel', 'furnace': 'furnace', 'smoker': 'smoker', 'blast_furnace': 'blast_furnace',
+        'campfire': 'campfire', 'soul_campfire': 'campfire', 'bell': 'bell', 'lectern': 'lectern', 'bee_nest': 'beehive', 'beehive': 'beehive',
+        'brewing_stand': 'brewing_stand', 'decorated_pot': 'decorated_pot', 'chiseled_bookshelf': 'chiseled_bookshelf', 'skeleton_skull': 'skull'}
+
+
+def be_new(x):
+    """후 블록이 블록 엔티티를 가지면 빈 블록 엔티티(게임이 나머지를 채움). 침대·현수막·표지판은 이름 끝으로."""
+    import struct
+    nm = x['후'].split('[')[0].split(':')[-1]
+    bid = BEID.get(nm)          # 26.2: 침대는 블록 엔티티 이름 'bed'가 없음(서버 시험 오류) → 만들지 않음
+    if not bid: return None
+    I4 = lambda n: (3, struct.pack('>i', int(n)))
+    e = {'id': (8, 'minecraft:' + bid), 'x': I4(x['x']), 'y': I4(x['y']), 'z': I4(x['z']), 'keepPacked': (1, b'\x00')}
+    if bid in ('chest', 'barrel', 'trapped_chest'): e['Items'] = (9, (10, []))
+    return e
+
+
 def apply(fixes, tag, mode, log=print):
     air = None
     by = collections.defaultdict(list)
@@ -77,6 +94,10 @@ def apply(fixes, tag, mode, log=print):
                         et, arr = root[t][1]; root[t] = (9, (et, [e for e in arr if not d_[io.gint(e, 'y')+64, io.gint(e, 'z') % 16, io.gint(e, 'x') % 16]]))
                 if 'block_entities' in root:
                     et, arr = root['block_entities'][1]; root['block_entities'] = (9, (et, [e for e in arr if not d_[io.gint(e, 'y')+64, io.gint(e, 'z') % 16, io.gint(e, 'x') % 16]]))
+                nbe = [be_new(x) for x in cl if d_[x['y']+64, x['z'] & 15, x['x'] & 15] and be_new(x)]     # 22-0: 새로 놓는 상자·통·침대 등은 빈 블록 엔티티를 함께
+                if nbe:
+                    et, arr = root['block_entities'][1] if 'block_entities' in root else (10, [])
+                    root['block_entities'] = (9, (10, list(arr) + nbe)); res['블록엔티티_새로'] = res.get('블록엔티티_새로', 0) + len(nbe)
                 io.store_volume(root, new, v)
                 air = L.lut(lambda i_, n: n in ('air', 'cave_air', 'void_air'))
                 na = ~air[new]; t_ = 384-np.argmax(na[::-1], axis=0); t_[~na.any(0)] = 0
