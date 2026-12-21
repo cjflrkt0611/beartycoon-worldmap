@@ -1,0 +1,5396 @@
+{
+"0": {
+"이름": "광장 분수",
+"돌림": 1,
+"다른칸": [
+{
+"x": 3144,
+"y": 90,
+"z": 3203,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 90,
+"z": 3202,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 90,
+"z": 3203,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 90,
+"z": 3202,
+"지금": "minecraft:air",
+"설계": "minecraft:flowering_azalea",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 90,
+"z": 3197,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 90,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:azalea",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 90,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:flowering_azalea",
+"돌림": 1
+},
+{
+"x": 3134,
+"y": 90,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3133,
+"y": 90,
+"z": 3192,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3133,
+"y": 90,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3118,
+"y": 90,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:azalea",
+"돌림": 1
+},
+{
+"x": 3118,
+"y": 90,
+"z": 3225,
+"지금": "minecraft:water[level=8]",
+"설계": "minecraft:azalea",
+"돌림": 1
+},
+{
+"x": 3116,
+"y": 90,
+"z": 3225,
+"지금": "minecraft:water[level=8]",
+"설계": "minecraft:moss_carpet",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 91,
+"z": 3197,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3111,
+"y": 91,
+"z": 3218,
+"지금": "minecraft:water[level=8]",
+"설계": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]",
+"돌림": 1
+},
+{
+"x": 3111,
+"y": 91,
+"z": 3220,
+"지금": "minecraft:water[level=8]",
+"설계": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 92,
+"z": 3197,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3111,
+"y": 92,
+"z": 3218,
+"지금": "minecraft:water[level=8]",
+"설계": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]",
+"돌림": 1
+},
+{
+"x": 3111,
+"y": 92,
+"z": 3220,
+"지금": "minecraft:water[level=8]",
+"설계": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 93,
+"z": 3197,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3111,
+"y": 93,
+"z": 3218,
+"지금": "minecraft:water[level=8]",
+"설계": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 94,
+"z": 3197,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3111,
+"y": 94,
+"z": 3218,
+"지금": "minecraft:water[level=1]",
+"설계": "minecraft:vine[east=false,north=true,south=false,up=false,west=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 95,
+"z": 3197,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 96,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 96,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 96,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 96,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 96,
+"z": 3199,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 96,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 96,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 96,
+"z": 3199,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 96,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 96,
+"z": 3196,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 96,
+"z": 3197,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 96,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 96,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 96,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 96,
+"z": 3197,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 96,
+"z": 3198,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 96,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 96,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 96,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 96,
+"z": 3194,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 96,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 96,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 96,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 96,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 96,
+"z": 3199,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 96,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 97,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 97,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 97,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 97,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 97,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 97,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 97,
+"z": 3196,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 97,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 97,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 97,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 97,
+"z": 3197,
+"지금": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 97,
+"z": 3198,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 97,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 97,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 97,
+"z": 3194,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 97,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 97,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 97,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 97,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 97,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 98,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 98,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 98,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 98,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 98,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 98,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 98,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 98,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 98,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 98,
+"z": 3198,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 98,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 98,
+"z": 3197,
+"지금": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 98,
+"z": 3198,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 98,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 98,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 98,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 98,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 98,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 98,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 98,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 98,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 98,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 98,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 98,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 98,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 98,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 98,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 98,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 99,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 99,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 99,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 99,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 99,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 99,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 99,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 99,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 99,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 99,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 99,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 99,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 99,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 99,
+"z": 3198,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 99,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 99,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 99,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 99,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 99,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 99,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 99,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 99,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 99,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 99,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 99,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 99,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 99,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 99,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 99,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 99,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 99,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 99,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 99,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 99,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 99,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 99,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 99,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 99,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 99,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 99,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 99,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 100,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 100,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 100,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 100,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 100,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 100,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 100,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 100,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 100,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 100,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 100,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 100,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 100,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 100,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 101,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 101,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 101,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 101,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 101,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 101,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 101,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 101,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 101,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 101,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 101,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 101,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 101,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 101,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 101,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 101,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 101,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 101,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 101,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 101,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3119,
+"y": 106,
+"z": 3220,
+"지금": "minecraft:water[level=0]",
+"설계": "minecraft:vine[east=false,north=false,south=true,up=false,west=false]",
+"돌림": 1
+},
+{
+"x": 3118,
+"y": 106,
+"z": 3217,
+"지금": "minecraft:water[level=0]",
+"설계": "minecraft:vine[east=true,north=false,south=false,up=false,west=false]",
+"돌림": 1
+},
+{
+"x": 3117,
+"y": 106,
+"z": 3221,
+"지금": "minecraft:water[level=0]",
+"설계": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]",
+"돌림": 1
+},
+{
+"x": 3116,
+"y": 106,
+"z": 3221,
+"지금": "minecraft:water[level=0]",
+"설계": "minecraft:vine[east=false,north=false,south=false,up=false,west=true]",
+"돌림": 1
+},
+{
+"x": 3144,
+"y": 90,
+"z": 3235,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 90,
+"z": 3235,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 90,
+"z": 3236,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 90,
+"z": 3241,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3134,
+"y": 90,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3133,
+"y": 90,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3133,
+"y": 90,
+"z": 3246,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 91,
+"z": 3241,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 92,
+"z": 3241,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 93,
+"z": 3241,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 94,
+"z": 3241,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 95,
+"z": 3241,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 96,
+"z": 3241,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 97,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 97,
+"z": 3239,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 97,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 97,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 97,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 97,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 97,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 97,
+"z": 3244,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 97,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 97,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 97,
+"z": 3240,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 97,
+"z": 3241,
+"지금": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 97,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 97,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 97,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 97,
+"z": 3242,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 97,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 97,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 97,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 97,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 97,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 98,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 98,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 98,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 98,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 98,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 98,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 98,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 98,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 98,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 98,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 98,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 98,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 98,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 98,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 98,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 98,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 98,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 98,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 98,
+"z": 3240,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 98,
+"z": 3241,
+"지금": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 98,
+"z": 3240,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 98,
+"z": 3242,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 98,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 98,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 98,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 98,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 98,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 98,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 98,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 98,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 98,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 98,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 99,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 99,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 99,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 99,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 99,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 99,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 99,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 99,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 99,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 99,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 99,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 99,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 99,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 99,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 99,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 99,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 99,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 99,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 99,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 99,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 99,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 99,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 99,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 99,
+"z": 3241,
+"지금": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 99,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 99,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 99,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 99,
+"z": 3240,
+"지금": "minecraft:oak_wood[axis=y]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 99,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 99,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 99,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 99,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 99,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 99,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 99,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 99,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 99,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 99,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 99,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 99,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 99,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 100,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3143,
+"y": 100,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 100,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 100,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 100,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 100,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3142,
+"y": 100,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 100,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 100,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 100,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 100,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 100,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 100,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 100,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 100,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 100,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 100,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 100,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 100,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 100,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 100,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 100,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 100,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 100,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 100,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 100,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 100,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 100,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 100,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 100,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 100,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 100,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 100,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 100,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 100,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 100,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 100,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 100,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 100,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 100,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 100,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 100,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3136,
+"y": 100,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 100,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3135,
+"y": 100,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 101,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 101,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 101,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 101,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 101,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 101,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 101,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 101,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 101,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 101,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 101,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 101,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 101,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 101,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 101,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 101,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 101,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 101,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 101,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 101,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 102,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 102,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3141,
+"y": 102,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 102,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 102,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 102,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 102,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3140,
+"y": 102,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 102,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 102,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 102,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 102,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3139,
+"y": 102,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 102,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 102,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 102,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 102,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3138,
+"y": 102,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 102,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 102,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3137,
+"y": 102,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3101,
+"y": 90,
+"z": 3192,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3101,
+"y": 90,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3101,
+"y": 90,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:azalea",
+"돌림": 1
+},
+{
+"x": 3100,
+"y": 90,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 90,
+"z": 3202,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 90,
+"z": 3203,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3090,
+"y": 90,
+"z": 3203,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3090,
+"y": 90,
+"z": 3212,
+"지금": "minecraft:air",
+"설계": "minecraft:flowering_azalea",
+"돌림": 1
+},
+{
+"x": 3089,
+"y": 90,
+"z": 3211,
+"지금": "minecraft:air",
+"설계": "minecraft:azalea",
+"돌림": 1
+},
+{
+"x": 3089,
+"y": 90,
+"z": 3226,
+"지금": "minecraft:air",
+"설계": "minecraft:flowering_azalea",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 97,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 97,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 97,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 97,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 97,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 97,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 97,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 97,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 97,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 97,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 97,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 97,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 97,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 97,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 97,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 98,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 98,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 98,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 98,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 98,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 98,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 98,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 98,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 98,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 98,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 98,
+"z": 3197,
+"지금": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 98,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 98,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 98,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 98,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 98,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 98,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 98,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 98,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 98,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 98,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 98,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 98,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 98,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 98,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 98,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 99,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 99,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 99,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 99,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 99,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 99,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 99,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 99,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 99,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 99,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 99,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 99,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 99,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 99,
+"z": 3197,
+"지금": "minecraft:oak_leaves[distance=2,persistent=true,waterlogged=false]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 99,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 99,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 99,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 99,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 99,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 99,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 99,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 99,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 99,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 99,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 99,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 99,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 99,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 99,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 99,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 99,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 99,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 99,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 99,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 99,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 100,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 100,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 100,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 100,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 100,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 100,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 100,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 100,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 100,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 100,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 100,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 100,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 100,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 100,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 100,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 100,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 100,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 100,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 100,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 100,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 100,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 100,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 100,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 100,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 100,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 100,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 100,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 100,
+"z": 3193,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 100,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 100,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 100,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 100,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 100,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 100,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 100,
+"z": 3201,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 100,
+"z": 3194,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 100,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 100,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 100,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 100,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 100,
+"z": 3200,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 100,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 100,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 100,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 100,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 100,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 100,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 100,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 101,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 101,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 101,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 101,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 101,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 101,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 101,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 101,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 101,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 101,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 101,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 101,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 101,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 101,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 101,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 101,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 101,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 101,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 101,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 101,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 102,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 102,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 102,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 102,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 102,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 102,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 102,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 102,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 102,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 102,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 102,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 102,
+"z": 3195,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 102,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 102,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 102,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 102,
+"z": 3199,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 102,
+"z": 3196,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 102,
+"z": 3197,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 102,
+"z": 3198,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3101,
+"y": 90,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:azalea",
+"돌림": 1
+},
+{
+"x": 3101,
+"y": 90,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3101,
+"y": 90,
+"z": 3246,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3100,
+"y": 90,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 90,
+"z": 3236,
+"지금": "minecraft:air",
+"설계": "minecraft:azalea",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 90,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:flowering_azalea",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 90,
+"z": 3235,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 90,
+"z": 3236,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3090,
+"y": 90,
+"z": 3235,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 96,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 96,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 96,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 96,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 96,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 96,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 96,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 96,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 96,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 96,
+"z": 3240,
+"지금": "minecraft:oak_log[axis=z]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 96,
+"z": 3240,
+"지금": "minecraft:oak_log[axis=x]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 96,
+"z": 3240,
+"지금": "minecraft:oak_log[axis=x]",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 96,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 97,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 97,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 97,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 97,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 97,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 97,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 97,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 97,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 97,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 97,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 97,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 97,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 97,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 98,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 98,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 98,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 98,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 98,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 98,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 98,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 98,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 98,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 98,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 98,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 98,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 98,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 98,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 98,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 98,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 98,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 98,
+"z": 3241,
+"지금": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"설계": "minecraft:oak_log[axis=y]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 98,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 98,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 98,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 98,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 98,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 98,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 99,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 99,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3099,
+"y": 99,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 99,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 99,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 99,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3098,
+"y": 99,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 99,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 99,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 99,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 99,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 99,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 99,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 99,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 99,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 99,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 99,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 99,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 99,
+"z": 3237,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 99,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 99,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 99,
+"z": 3245,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 99,
+"z": 3238,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 99,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 99,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 99,
+"z": 3244,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 99,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3092,
+"y": 99,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 99,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3091,
+"y": 99,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 100,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 100,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 100,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 100,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 100,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 100,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 100,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 100,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 100,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 100,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 100,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 100,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 100,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 100,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 101,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 101,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3097,
+"y": 101,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 101,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 101,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 101,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 101,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3096,
+"y": 101,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 101,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 101,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 101,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 101,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3095,
+"y": 101,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 101,
+"z": 3239,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 101,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 101,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 101,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3094,
+"y": 101,
+"z": 3243,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 101,
+"z": 3240,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 101,
+"z": 3241,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+},
+{
+"x": 3093,
+"y": 101,
+"z": 3242,
+"지금": "minecraft:air",
+"설계": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]",
+"돌림": 1
+}
+]
+},
+"17": {
+"이름": "길가 우물",
+"돌림": 2,
+"다른칸": [
+{
+"x": 3533,
+"y": 87,
+"z": 3086,
+"지금": "minecraft:water[level=0]",
+"설계": "minecraft:stone_bricks",
+"돌림": 2
+},
+{
+"x": 3534,
+"y": 91,
+"z": 3088,
+"지금": "minecraft:air",
+"설계": "minecraft:stone_bricks",
+"돌림": 2
+},
+{
+"x": 3534,
+"y": 91,
+"z": 3084,
+"지금": "minecraft:air",
+"설계": "minecraft:cracked_stone_bricks",
+"돌림": 2
+}
+]
+},
+"19": {
+"이름": "길가 우물",
+"돌림": 1,
+"다른칸": [
+{
+"x": 3228,
+"y": 121,
+"z": 3231,
+"지금": "minecraft:water[level=8]",
+"설계": "minecraft:stone_bricks",
+"돌림": 1
+},
+{
+"x": 3226,
+"y": 125,
+"z": 3230,
+"지금": "minecraft:air",
+"설계": "minecraft:cracked_stone_bricks",
+"돌림": 1
+},
+{
+"x": 3226,
+"y": 125,
+"z": 3231,
+"지금": "minecraft:air",
+"설계": "minecraft:cobblestone",
+"돌림": 1
+}
+]
+}
+}
