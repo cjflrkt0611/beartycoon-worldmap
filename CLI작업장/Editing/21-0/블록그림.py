@@ -15,10 +15,17 @@ def col(n, NM=None):
     if 'dirt' in n or n == 'mud': return (134, 96, 66)
     if n in ('water', 'bubble_column'): return (64, 110, 210)
     if 'snow' in n: return (235, 240, 245)
+    if n == 'bone_block': return (226, 218, 190)
+    if n == 'calcite': return (240, 240, 232)
+    if n == 'dripstone_block': return (150, 118, 96)
+    if n == 'tuff': return (110, 112, 100)
+    if n == 'vine': return (60, 120, 40)
+    if n in ('clay',): return (160, 166, 180)
+    if n == 'gravel': return (140, 132, 128)
     if 'sand' in n: return (220, 205, 150)
     return (128, 128, 128)
 def draw(V, newm):
-    T = scan151.tables(); NM = np.array(io.REG.names).astype(str); hide = T['air'] | T['plant'] | T['leaf']; H = hide[V]; ny, nz, nx = V.shape
+    T = scan151.tables(); NM = np.array(io.REG.names).astype(str); hide = (T['air'] | T['plant'] | T['leaf']) & ~np.char.startswith(NM, 'vine'); H = hide[V]; ny, nz, nx = V.shape
     V = np.rot90(V, rot, (1, 2)); H = np.rot90(H, rot, (1, 2)); NW = np.rot90(newm, rot, (1, 2)); ny, nz, nx = V.shape
     s = 6; W = (nx+nz)*s+20; Hh = (nx+nz)*s//2+ny*s+20; im = Image.new('RGB', (W, Hh), (200, 222, 240)); d = ImageDraw.Draw(im)
     P = np.pad(H, 1, constant_values=True)
