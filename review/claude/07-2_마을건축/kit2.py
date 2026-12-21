@@ -229,3 +229,4 @@ schemlib.COL.update({'snow': (240, 246, 248), 'snow_block': (240, 246, 248), 'pa
                      'bone_block': (226, 222, 200), 'andesite': (136, 136, 136), 'tuff': (108, 108, 100), 'packed_mud': (142, 106, 79),
                      'black_concrete': (8, 10, 15), 'andesite_slab': (136, 136, 136), 'cobblestone_slab': (120, 120, 120)})
 schemlib.COL.update({'grass_block': (120, 160, 80), 'dirt': (134, 96, 67), 'coarse_dirt': (119, 85, 59), 'gravel': (130, 124, 122), 'short_grass': (110, 150, 70)})   # 22-0 세계 그림(잔디 자홍 없앰)
+schemlib.COL.update({'smooth_basalt': (72, 72, 78), 'dead_tube_coral_block': (130, 123, 119), 'light_gray_concrete': (125, 125, 115), 'gray_concrete': (54, 57, 61), 'gray_concrete_powder': (76, 81, 84), 'light_gray_concrete_powder': (154, 154, 148), 'gravel': (130, 124, 122)})   # 22-1 화산 재 그림 색

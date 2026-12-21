@@ -1,0 +1,15 @@
+고친 청크 108 여는 묶음(4×4청크) 21
+앞 시험에서 열린 묶음 0 남은 21
+열림 6초
+다 열린 묶음 21 / 21 안 열린 []
+종료 0
+오류·경고 줄 8
+[23:41:23] [main/ERROR]: Unable to locate English counter names in registry Perflib 009. Counters may need to be rebuilt: 
+com.sun.jna.platform.win32.Win32Exception: 매개 변수가 틀립니다.
+[23:41:23] [main/WARN]: Unable to locate English counter names in registry Perflib 009. Assuming English counters. Error 0x80070057. See https://support.microsoft.com/en-us/help/300956/how-to-manually-rebuild-performance-counter-library-values
+[23:41:26] [main/WARN]: Missing data pack fabric-convention-tags-v2
+[23:41:27] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[23:41:27] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[23:41:27] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[23:41:27] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+['[23:41:26] [main/WARN]: Missing data pack fabric-convention-tags-v2', '[23:41:27] [Server thread/INFO]: There are 6 data pack(s) enabled: [vanilla (built-in)], [file/twilight_autumn (world)], [file/beartycoon_boundary (world)], [file/beartycoon_clouds (world)], [file/bt_tour16 (world)], [file/bt_dungeon (world)]']

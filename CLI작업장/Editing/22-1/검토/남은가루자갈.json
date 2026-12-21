@@ -1,0 +1,1073 @@
+[
+{
+"x": 1202,
+"y": 113,
+"z": 1251,
+"블록": "gray_concrete_powder",
+"건물": "성문",
+"밑": "dirt",
+"위": "gray_concrete"
+},
+{
+"x": 1237,
+"y": 115,
+"z": 1265,
+"블록": "gray_concrete_powder",
+"건물": "무너진 감시탑",
+"밑": "stone",
+"위": "smooth_basalt"
+},
+{
+"x": 1236,
+"y": 115,
+"z": 1268,
+"블록": "gray_concrete_powder",
+"건물": "무너진 감시탑",
+"밑": "stone",
+"위": "smooth_basalt"
+},
+{
+"x": 1222,
+"y": 115,
+"z": 1269,
+"블록": "gray_concrete_powder",
+"건물": "무너진 감시탑",
+"밑": "blackstone",
+"위": "gray_concrete"
+},
+{
+"x": 1235,
+"y": 115,
+"z": 1269,
+"블록": "gray_concrete_powder",
+"건물": "무너진 감시탑",
+"밑": "stone",
+"위": "smooth_basalt"
+},
+{
+"x": 1236,
+"y": 115,
+"z": 1270,
+"블록": "gray_concrete_powder",
+"건물": "무너진 감시탑",
+"밑": "stone",
+"위": "smooth_basalt"
+},
+{
+"x": 1236,
+"y": 115,
+"z": 1278,
+"블록": "gray_concrete_powder",
+"건물": "무너진 감시탑",
+"밑": "stone",
+"위": "gray_concrete"
+},
+{
+"x": 1236,
+"y": 115,
+"z": 1280,
+"블록": "gray_concrete_powder",
+"건물": "무너진 감시탑",
+"밑": "stone",
+"위": "smooth_basalt"
+},
+{
+"x": 1235,
+"y": 115,
+"z": 1271,
+"블록": "light_gray_concrete_powder",
+"건물": "무너진 감시탑",
+"밑": "stone",
+"위": "andesite"
+},
+{
+"x": 1235,
+"y": 115,
+"z": 1275,
+"블록": "light_gray_concrete_powder",
+"건물": "무너진 감시탑",
+"밑": "stone",
+"위": "andesite"
+},
+{
+"x": 1234,
+"y": 115,
+"z": 1276,
+"블록": "light_gray_concrete_powder",
+"건물": "무너진 감시탑",
+"밑": "stone",
+"위": "andesite"
+},
+{
+"x": 1237,
+"y": 115,
+"z": 1276,
+"블록": "light_gray_concrete_powder",
+"건물": "무너진 감시탑",
+"밑": "stone",
+"위": "andesite"
+},
+{
+"x": 1190,
+"y": 114,
+"z": 1286,
+"블록": "gravel",
+"건물": "수도교 잔해",
+"밑": "stone",
+"위": "air"
+},
+{
+"x": 1089,
+"y": -13,
+"z": 1505,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "air"
+},
+{
+"x": 1071,
+"y": -12,
+"z": 1494,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1072,
+"y": -12,
+"z": 1494,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "tuff"
+},
+{
+"x": 1093,
+"y": -12,
+"z": 1496,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "gray_concrete"
+},
+{
+"x": 1089,
+"y": -12,
+"z": 1497,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "tuff"
+},
+{
+"x": 1089,
+"y": -12,
+"z": 1499,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1090,
+"y": -12,
+"z": 1499,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "tuff"
+},
+{
+"x": 1092,
+"y": -12,
+"z": 1499,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1093,
+"y": -12,
+"z": 1499,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1091,
+"y": -12,
+"z": 1501,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1074,
+"y": -12,
+"z": 1502,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "tuff"
+},
+{
+"x": 1080,
+"y": -12,
+"z": 1502,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "tuff"
+},
+{
+"x": 1083,
+"y": -12,
+"z": 1502,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1090,
+"y": -12,
+"z": 1502,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "tuff"
+},
+{
+"x": 1091,
+"y": -12,
+"z": 1502,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "tuff"
+},
+{
+"x": 1074,
+"y": -12,
+"z": 1503,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1075,
+"y": -12,
+"z": 1503,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "gray_concrete"
+},
+{
+"x": 1081,
+"y": -12,
+"z": 1503,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "gray_concrete"
+},
+{
+"x": 1085,
+"y": -12,
+"z": 1503,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1088,
+"y": -12,
+"z": 1503,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1090,
+"y": -12,
+"z": 1503,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "gray_concrete"
+},
+{
+"x": 1092,
+"y": -12,
+"z": 1503,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "gray_concrete"
+},
+{
+"x": 1073,
+"y": -12,
+"z": 1504,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "gray_concrete"
+},
+{
+"x": 1077,
+"y": -12,
+"z": 1504,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1078,
+"y": -12,
+"z": 1504,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "tuff"
+},
+{
+"x": 1080,
+"y": -12,
+"z": 1504,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "tuff"
+},
+{
+"x": 1083,
+"y": -12,
+"z": 1504,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "tuff"
+},
+{
+"x": 1084,
+"y": -12,
+"z": 1504,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1085,
+"y": -12,
+"z": 1504,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "gray_concrete"
+},
+{
+"x": 1086,
+"y": -12,
+"z": 1504,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1087,
+"y": -12,
+"z": 1504,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "gray_concrete"
+},
+{
+"x": 1088,
+"y": -12,
+"z": 1504,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1090,
+"y": -12,
+"z": 1504,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "tuff"
+},
+{
+"x": 1091,
+"y": -12,
+"z": 1504,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1074,
+"y": -12,
+"z": 1505,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1075,
+"y": -12,
+"z": 1505,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "gray_concrete"
+},
+{
+"x": 1076,
+"y": -12,
+"z": 1505,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1077,
+"y": -12,
+"z": 1505,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1079,
+"y": -12,
+"z": 1505,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "tuff"
+},
+{
+"x": 1083,
+"y": -12,
+"z": 1505,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "tuff"
+},
+{
+"x": 1084,
+"y": -12,
+"z": 1505,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1091,
+"y": -12,
+"z": 1505,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1073,
+"y": -12,
+"z": 1506,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "gray_concrete"
+},
+{
+"x": 1076,
+"y": -12,
+"z": 1506,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "tuff"
+},
+{
+"x": 1078,
+"y": -12,
+"z": 1506,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "smooth_basalt"
+},
+{
+"x": 1086,
+"y": -12,
+"z": 1506,
+"블록": "gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "gray_concrete"
+},
+{
+"x": 1071,
+"y": -12,
+"z": 1493,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1090,
+"y": -12,
+"z": 1496,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "dead_tube_coral_block"
+},
+{
+"x": 1092,
+"y": -12,
+"z": 1496,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "light_gray_concrete"
+},
+{
+"x": 1090,
+"y": -12,
+"z": 1497,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "dead_tube_coral_block"
+},
+{
+"x": 1093,
+"y": -12,
+"z": 1497,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "light_gray_concrete"
+},
+{
+"x": 1091,
+"y": -12,
+"z": 1498,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1093,
+"y": -12,
+"z": 1498,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1091,
+"y": -12,
+"z": 1499,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "light_gray_concrete"
+},
+{
+"x": 1089,
+"y": -12,
+"z": 1500,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "dead_tube_coral_block"
+},
+{
+"x": 1092,
+"y": -12,
+"z": 1500,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "dead_tube_coral_block"
+},
+{
+"x": 1072,
+"y": -12,
+"z": 1501,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "light_gray_concrete"
+},
+{
+"x": 1073,
+"y": -12,
+"z": 1502,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "dead_tube_coral_block"
+},
+{
+"x": 1075,
+"y": -12,
+"z": 1502,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1076,
+"y": -12,
+"z": 1502,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1078,
+"y": -12,
+"z": 1502,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "light_gray_concrete"
+},
+{
+"x": 1079,
+"y": -12,
+"z": 1502,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1085,
+"y": -12,
+"z": 1502,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "dead_tube_coral_block"
+},
+{
+"x": 1086,
+"y": -12,
+"z": 1502,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "dead_tube_coral_block"
+},
+{
+"x": 1087,
+"y": -12,
+"z": 1502,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1089,
+"y": -12,
+"z": 1502,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1076,
+"y": -12,
+"z": 1503,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1077,
+"y": -12,
+"z": 1503,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1079,
+"y": -12,
+"z": 1503,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "dead_tube_coral_block"
+},
+{
+"x": 1082,
+"y": -12,
+"z": 1503,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1086,
+"y": -12,
+"z": 1503,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1091,
+"y": -12,
+"z": 1503,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1074,
+"y": -12,
+"z": 1504,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "light_gray_concrete"
+},
+{
+"x": 1075,
+"y": -12,
+"z": 1504,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "light_gray_concrete"
+},
+{
+"x": 1081,
+"y": -12,
+"z": 1504,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "light_gray_concrete"
+},
+{
+"x": 1082,
+"y": -12,
+"z": 1504,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1089,
+"y": -12,
+"z": 1504,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "dead_tube_coral_block"
+},
+{
+"x": 1078,
+"y": -12,
+"z": 1505,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "dead_tube_coral_block"
+},
+{
+"x": 1082,
+"y": -12,
+"z": 1505,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1085,
+"y": -12,
+"z": 1505,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "light_gray_concrete"
+},
+{
+"x": 1087,
+"y": -12,
+"z": 1505,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "dead_tube_coral_block"
+},
+{
+"x": 1088,
+"y": -12,
+"z": 1505,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1082,
+"y": -12,
+"z": 1506,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 1084,
+"y": -12,
+"z": 1506,
+"블록": "light_gray_concrete_powder",
+"건물": "재에 묻힌 집",
+"밑": "dirt",
+"위": "andesite"
+},
+{
+"x": 858,
+"y": -18,
+"z": 1564,
+"블록": "gravel",
+"건물": "목욕탕",
+"밑": "polished_tuff",
+"위": "tuff"
+},
+{
+"x": 859,
+"y": -18,
+"z": 1565,
+"블록": "gravel",
+"건물": "목욕탕",
+"밑": "polished_tuff",
+"위": "tuff"
+},
+{
+"x": 860,
+"y": -18,
+"z": 1565,
+"블록": "gravel",
+"건물": "목욕탕",
+"밑": "polished_tuff",
+"위": "andesite"
+},
+{
+"x": 857,
+"y": -18,
+"z": 1566,
+"블록": "gravel",
+"건물": "목욕탕",
+"밑": "polished_tuff",
+"위": "andesite"
+},
+{
+"x": 859,
+"y": -18,
+"z": 1566,
+"블록": "gravel",
+"건물": "목욕탕",
+"밑": "polished_tuff",
+"위": "tuff"
+},
+{
+"x": 862,
+"y": -18,
+"z": 1567,
+"블록": "gravel",
+"건물": "목욕탕",
+"밑": "polished_tuff",
+"위": "andesite"
+},
+{
+"x": 965,
+"y": -14,
+"z": 1512,
+"블록": "gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "gray_concrete"
+},
+{
+"x": 964,
+"y": -14,
+"z": 1513,
+"블록": "gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "tuff"
+},
+{
+"x": 968,
+"y": -14,
+"z": 1518,
+"블록": "gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "smooth_basalt"
+},
+{
+"x": 972,
+"y": -14,
+"z": 1518,
+"블록": "gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "tuff"
+},
+{
+"x": 964,
+"y": -14,
+"z": 1511,
+"블록": "light_gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "dead_tube_coral_block"
+},
+{
+"x": 966,
+"y": -14,
+"z": 1512,
+"블록": "light_gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "andesite"
+},
+{
+"x": 975,
+"y": -14,
+"z": 1513,
+"블록": "light_gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "light_gray_concrete"
+},
+{
+"x": 979,
+"y": -14,
+"z": 1513,
+"블록": "light_gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "andesite"
+},
+{
+"x": 965,
+"y": -14,
+"z": 1514,
+"블록": "light_gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "light_gray_concrete"
+},
+{
+"x": 965,
+"y": -14,
+"z": 1516,
+"블록": "light_gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "light_gray_concrete"
+},
+{
+"x": 966,
+"y": -14,
+"z": 1516,
+"블록": "light_gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "dead_tube_coral_block"
+},
+{
+"x": 968,
+"y": -14,
+"z": 1517,
+"블록": "light_gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "light_gray_concrete"
+},
+{
+"x": 977,
+"y": -14,
+"z": 1517,
+"블록": "light_gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "andesite"
+},
+{
+"x": 969,
+"y": -14,
+"z": 1519,
+"블록": "light_gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "light_gray_concrete"
+},
+{
+"x": 971,
+"y": -14,
+"z": 1519,
+"블록": "light_gray_concrete_powder",
+"건물": "화산탄 자리",
+"밑": "blackstone",
+"위": "andesite"
+},
+{
+"x": 1002,
+"y": -12,
+"z": 1506,
+"블록": "light_gray_concrete_powder",
+"건물": "곡물 창고",
+"밑": "cobbled_deepslate",
+"위": "andesite"
+}
+]

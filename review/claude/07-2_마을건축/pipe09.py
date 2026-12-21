@@ -34,6 +34,9 @@ def build(entry, scale=True):
     b = fn()
     rr = rules.apply_rules(b, title, key)
     norm(b)
+    if key.startswith('vol_'):                                        # 22-1: 화산 재를 떨어지지 않는 재료로(deash.py)
+        import deash
+        rr = dict(rr or {}, 재바꿈=deash.apply(b.b))
     if scale and key in SCALE:
         import scale17
         b.b = scale17.scale(b.b, SCALE[key])
