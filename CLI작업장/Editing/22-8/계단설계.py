@@ -12,7 +12,8 @@ SPEC={4:('나선',[130,134,138,144],[(3242,3220,130,143),(3241,3217,125,138)],SP
  8:('나선',[111,116,120,124,128],[(3160,3026,111,126)],SPR,(3160,3028)),9:('나선',[97,101,105,109,113],[(3017,3303,97,111)],SPR,(3017,3299)),
  109:('곧은',[92,97,101,105],[(3053,3302,92,104)],SPR,(3050,3299)),23:('벽돌이',[16,44],[(3290,5129,16,43)],COP,(3286,5129)),
  49:('곧은',[-10,-6,-1],[(5191,3176,-10,-2)],SAN,(5190,3178)),54:('곧은',[-10,-5,-1],[(5190,3119,-10,-2)],SAN,(5188,3117)),55:('곧은',[-10,-5,0],[(5165,3127,-10,-1)],SAN,(5163,3125)),
- 133:('곧은',[14,20],[(3186,4365,15,19)],DOK,(3183,4366)),136:('곧은',[0,5],[(3204,4552,0,9)],DOK,(3200,4552)),142:('곧은',[-6,-2,2,6],[(2909,4509,-6,8)],DOK,(2911,4506))}
+ 133:('곧은',[14,20],[(3186,4365,15,19)],DOK,(3183,4366)),136:('곧은',[0,5],[(3204,4552,0,9)],DOK,(3200,4552)),142:('곧은',[-6,-2,2,6],[(2909,4509,-6,8)],DOK,(2911,4506)),
+ 10:('나선',[98,102,106,110,114,118],[(3305,3140,93,116)],SPR,(3305,3144)),141:('벽돌이',[-9,19],[(2977,4534,-9,18)],COP,(2977,4530)),143:('곧은',[-5,-1,3,7],[(2919,4489,-5,9)],DOK,(2921,4486))}
 D={'north':(-1,0),'south':(1,0),'east':(0,1),'west':(0,-1)}; NM={v:k for k,v in D.items()}
 def sid(n,**p):
     if n.endswith('_stairs'): p={'half':'bottom','shape':'straight','waterlogged':'false',**p}
@@ -33,12 +34,13 @@ def run(no):
                 nb=[V[I(x+q,f-1,z+p)] for p,q in D.values()]; nb=[i for i in nb if nm(i).endswith('planks') or nm(i) in('smooth_sandstone','polished_deepslate')]; N0[I(x,f-1,z)]=nb[0] if nb else sid(M['floor'])
     if no==4:                                                        # 1층으로 내려가던 구멍 (130층 바닥)
         for y in(129,): N0[I(3241,y,3217)]=sid('spruce_planks'); N0[I(3241,y,3216)]=N0[I(3241,y,3216)]
+    if no==10: N0[I(3305,97,3140)]=sid('spruce_planks')
     if no==5: N0[I(3076,98,3627)]=sid('spruce_planks')
     if no==133:                                                      # 지붕 점검구 사다리만 남기고 구멍까지 이어 줌
         for y in(24,25): N0[I(3186,y,4365)]=io.REG.get('ladder',facing='west',waterlogged='false')
-    if no==23:                                                       # 시계 방 바닥
-        for x in range(3282,3291):
-            for z in range(5125,5134): N0[I(x,43,z)]=sid(M['floor'])
+    if no in(23,141):                                                       # 시계 방 바닥
+        for x in range(seed[0]-4,seed[0]+5):
+            for z in range(seed[1]-4,seed[1]+5): N0[I(x,FL[1]-1,z)]=sid(M['floor'])
     def tab(A):
         T=W.tables(list(io.REG.keys)); K=io.REG.keys; pas=T['nocol'][A]|np.array([n.endswith('_door') or n.endswith('fence_gate') for n in io.REG.names])[A]; sup=T['support'][A]&~pas; fac=np.array([k.split('facing=')[1].split(',')[0].rstrip(']') if '_stairs' in k and 'half=bottom' in k else '' for k in K])[A]
         low=T['slab'][A]; return pas,sup,fac,low
@@ -112,11 +114,15 @@ def run(no):
                 for z in range(seed[1]-13,seed[1]+14):
                     for f,(dz,dx) in D.items(): yield [(x+dx*k,a+k,z+dz*k,'계단',f) for k in range(b-a)],(x-dx,z-dz),(x+dx*(b-a),z+dz*(b-a))
     else:
-        x0,x1,z0,z1=3282,3290,5125,5133; p=[]; y=16
-        for f,cs,cor in(('south',[(x1,z) for z in range(z0+1,z1)],(x1,z1)),('west',[(x,z1) for x in range(x1-1,x0,-1)],(x0,z1)),('north',[(x0,z) for z in range(z1-1,z0,-1)],(x0,z0)),('east',[(x,z0) for x in range(x0+1,x1)],None)):
-            for x,z in cs: p.append((x,y,z,'계단',f)); y+=1
-            if cor: p.append((cor[0],y-1,cor[1],'참',''))
-        cand=[(p,None,(x1,z0))]
+        # 문 쪽 변을 맨 나중(가장 높게) 지남: 23은 문이 북, 141은 동(시계 방향 90도)
+        rt=(lambda u,w:(u,w)) if no==23 else (lambda u,w:(-w,u)); p=[]; y=FL[0]; u,w=4,-4
+        for a,(du,dw) in enumerate(((0,1),(-1,0),(0,-1),(1,0))):
+            gx,gz=rt(du,dw)
+            for k in range(1,9):
+                u+=du; w+=dw; X,Z=rt(u,w)
+                if k<8: p.append((seed[0]+X,y,seed[1]+Z,'계단',NM[(gz,gx)])); y+=1
+                elif a<3: p.append((seed[0]+X,y-1,seed[1]+Z,'참',''))
+        X,Z=rt(4,-4); cand=[(p,None,(seed[0]+X,seed[1]+Z))]
     door=lambda A,x,y,z:nm(A[I(x,y,z)]).endswith('_door'); solid=lambda A,x,y,z:not door(A,x,y,z) and not air(nm(A[I(x,y,z)])) and not furn(nm(A[I(x,y,z)]))
     seedc=I(seed[0],FL[0],seed[1])
     def total(A): return sum(1 for f in FL)
@@ -203,6 +209,20 @@ def run(no):
         S,_=reach(A,root) if P else (set(),0); per=[sum(1 for c in S if c[0]==f-Y0) for f in FL]; best=((0,0),P,None,A,cut,per)
     if best is None: print(no,'자리 없음'); return
     _,p,nw,A,cut,per=best
+    # 떼어진 매단 등: 같은 높이에서 가장 가까운 천장 밑(계단·난간 위는 피함)에 다시 달기
+    pc={(q[0],q[2]) for q in p}|({nw} if nw else set()); lost=[tuple(c) for c in np.argwhere(np.isin(N0,[i for i,k in enumerate(io.REG.keys) if '_lantern' in k or ':lantern[' in k])&(A!=N0))]; moved=[]
+    for ly,lz,lx in lost:
+        o=None
+        for x in range(lx-5,lx+6):
+            for z in range(lz-5,lz+6):
+                w=(x+X0,z+Z0)
+                if w in pc or not(0<=z<A.shape[1] and 0<=x<A.shape[2]) or not all(nm(A[ly-q,z,x])=='air' for q in(0,1,2)) or not solid(A,w[0],ly+1+Y0,w[1]) or not solid(A,w[0],ly-3+Y0,w[1]): continue
+                g=(x-lx)**2+(z-lz)**2
+                if any(solid(A,x+X0+(lx-x)*t//4,ly+Y0,z+Z0+(lz-z)*t//4) for t in(1,2,3)): continue
+                if o is None or g<o[0]: o=(g,z,x)
+        if o: A[ly,o[1],o[2]]=N0[ly,lz,lx]; moved.append((int(o[2]+X0),int(ly+Y0),int(o[1]+Z0)))
+        else: moved.append('자리 없음')
+    if no==8: A[I(3162,128,3030)]=N0[I(3160,128,3028)]; A[I(3160,128,3028)]=io.AIR   # 바닥이 뚫리는 자리의 등을 구석으로
     # 난간 이음
     rid={sid(M['rail'])}; rn=M['rail']
     for y,z,x in np.argwhere(A!=N0):
@@ -217,7 +237,7 @@ def run(no):
     org=[]
     for f in FL: S,_=reach(V,first(V,f,seed,reach)); org.append(sum(1 for c in S if c[0]==f-Y0 and (mode=='곧은' or abs(c[1]+Z0-seed[1])<9 and abs(c[2]+X0-seed[0])<9)))
     gone=Counter(d['전'].split('[')[0][10:] for d in out if not air(d['전'].split('[')[0][10:]))
-    return f"{no} {mode} 바뀔 칸 {len(out)} 층별 걸어 닿는 칸 {dict(zip(FL,per))} (원래 {org}) | 자리 {'기둥 '+str(nw) if nw else [q[:3]+(q[4],) for q in p if q[1] in FL]} | 없어지는 것 {dict(gone)}"
+    return f"{no} {mode} 바뀔 칸 {len(out)} 층별 걸어 닿는 칸 {dict(zip(FL,per))} (원래 {org}) | 자리 {'기둥 '+str(nw) if nw else [q[:3]+(q[4],) for q in p if q[1] in FL]} | 없어지는 것 {dict(gone)} | 등 {len(lost)}→{moved}"
 if __name__=='__main__':
     sel=[int(a) for a in sys.argv[1:]] or list(SPEC)
     with ProcessPoolExecutor(6) as ex:
