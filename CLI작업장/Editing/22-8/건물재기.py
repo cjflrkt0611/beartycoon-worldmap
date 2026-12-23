@@ -14,7 +14,7 @@ def sh(A, dy, dz, dx):
     a, b = zip(*(s(n, d) for n, d in zip(A.shape, (dy, dz, dx)))); B[b] = A[a]; return B          # B[p] = A[p+d]
 def one(a):
     i, d = a; b = d['box']; x0, x1 = sorted((b['x1'], b['x2'])); z0, z1 = sorted((b['z1'], b['z2'])); y0, y1 = b['y1'], b['y2']
-    V, (ox, oz) = L.read_box(x0-M, z0-M, x1+M, z1+M); lo = max(y0-6, -64); V = V[lo+64:min(y1+8, 319)+65]; K = list(io.REG.keys); T = W.tables(K); N = T['b']
+    V, (ox, oz) = L.read_box(x0-M, z0-M, x1+M, z1+M); lo = max(y0-6, -64); V = V[lo+64:min(y1+8, 319)+65, z0-M-oz:z1+M+1-oz, x0-M-ox:x1+M+1-ox]; K = list(io.REG.keys); T = W.tables(K); N = T['b']
     f = lambda fn: np.array([bool(fn(n, K[j])) for j, n in enumerate(N)])[V]
     door = f(lambda n, k: n.endswith('_door')); low = f(lambda n, k: n.endswith('_door') and 'half=lower' in k)
     pas = T['nocol'][V] | door | f(lambda n, k: n.endswith('fence_gate') or n.endswith('trapdoor') and 'open=true' in k); sup = T['support'][V] & ~pas | f(lambda n, k: n in ('lantern',) and False)
