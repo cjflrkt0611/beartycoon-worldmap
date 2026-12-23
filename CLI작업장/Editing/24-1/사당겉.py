@@ -1,11 +1,9 @@
 """젤다 사당에서 배운 짜임으로 만든 사당 겉모습. 인자: 가|나  상태(주황|파랑) 시각(낮|밤)"""
 from 빛그림 import *
 sm_=lambda a: np.clip(a,0,1)
-PAW=["...XX.XX...","...XX.XX...",".X.XX.XX.X.",".XX.....XX.",".XX.XXX.XX.","...XXXXX...","..XXXXXXX..","..XXXXXXX..","...XX.XX..."]
 def ga(state='주황'):   # 가: 항아리 모양 몸체 + 휘감는 새끼줄 무늬
     m=M(X=30,Z=30,Y1=36); x,y,z=m.x,m.y,m.z; HT=27; zc=-5
     body,rope,seam,frame=R('smooth_basalt'),R('dripstone_block'),R('light_blue_stained_glass'),R('polished_deepslate')
-    fld,emb=(R('resin_bricks'),R('ochre_froglight',axis='y')) if state=='주황' else (R('dark_prismarine'),R('light_blue_stained_glass'))
     t=sm_(y/HT); r=5.0+7.4*(1-t)**1.7-np.clip(y-HT+1.2,0,9)*.7; r=np.where((y>=0)&(y<=HT),r,0.01); px,pz=np.abs(x)/r,np.abs(z-zc)/(r*.93); q=(px**3.4+pz**3.4)**(1/3.4); rad=q*r; dep=r-rad       # dep: 껍질 안쪽 깊이
     ins=(q<=1)&(y>=0)&(y<=HT); m.f(ins,body)
     th=np.arctan2(x,z-zc); uu=th*9.; front=z-zc>0
@@ -34,19 +32,10 @@ def ga(state='주황'):   # 가: 항아리 모양 몸체 + 휘감는 새끼줄 �
         for k in np.arange(0,1.01,.03): cut(0,sd*(3.4*(1-k)),11.4+1.2*np.sin(k*np.pi/2))
         spiral(sd,zc+1,5.,3.6,1.3,-1,np.pi*.5); spiral(sd,zc-6,4.,2.4,1.,1,0)
     # 뒤쪽 홈은 빛나지 않음
-    # 이마 표식
-    fr=lambda X,Y: max((Z for Z in range(-6,20) if ins[Y+m.Y0,Z+m.Z,X+m.X]),default=None)
-    for Y in range(16,HT+1):
-        for X in range(-7,8):
-            Z=fr(X,Y)
-            if Z is not None and Z>zc+1: m.p(X,Y,Z,fld) if Y>=17 or abs(X)<3+(Y-16) else None
-    for j,row in enumerate(PAW):
-        for i,c in enumerate(row):
-            X,Y=i-5,26-j; Z=fr(X,Y)
-            if c=='X' and Z is not None: m.p(X,Y,Z,emb)
-    # 별자리: 표식 아래에서 무늬까지
-    for X,Y in((-6,16),(-4,15),(6,16),(4,15),(-2,16),(2,16)):
-        Z=fr(X,Y); m.p(X,Y,Z,emb) if Z is not None and abs(X)!=4 else m.p(X,Y,Z or 0,fld)
+    # 이마: 표식 없이 매끈하게, 꼭대기에 줄 두 겹만 두름
+    for Y in(HT-2,HT-1):
+        k=(y==Y)&(q>1)&(rad<=r+1.0); m.f(k,rope)
+    m.f((y==HT-4)&(dep>=0)&(dep<1.2)&ins,seam); m.f((y==HT-4)&(dep>=1.2)&(dep<2.2)&ins,R('sea_lantern'))
     # 문간: 안으로 겹겹이 좁아지는 틀
     for k in range(0,9):
         zz=round(zc+r[m.Y0+1,0,0])+1-k
@@ -81,9 +70,6 @@ def ga(state='주황'):   # 가: 항아리 모양 몸체 + 휘감는 새끼줄 �
             for Z in range(-5,6):
                 if X*X+Z*Z<r0*r0 and m.g(int(cx+X),0,int(cz+Z))==AIR: m.p(cx+X,-1,cz+Z,seam)
     coil(-14,zf+3,1,1.6,4.6,-.8); coil(14.5,zf+2,-1,1.6,4.6,-.8); coil(11,zf+9,-1,1.2,3.0,.2)
-    # 한쪽 귀퉁이 뿔처럼 말린 고리(살짝 어긋나게)
-    for k in np.arange(0,5.2,.1):
-        X,Y=6.2+1.7*np.cos(k),16+1.9*np.sin(k); [m.p(X,Y,zc+4+j,rope) for j in(0,1)]
     return m
 def na(state='주황'):   # 나: 우뚝 선 거친 바위 + 짐승 발톱 돌기둥 + 도는 빛 고리
     m=M(X=30,Z=30,Y1=38); x,y,z=m.x,m.y,m.z; rng=np.random.default_rng(5); n=ND.gaussian_filter(rng.normal(size=x.shape),1.6); n/=n.std(); zc=-4; HT=22
