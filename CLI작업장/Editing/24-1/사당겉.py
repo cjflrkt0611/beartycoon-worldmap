@@ -1,9 +1,10 @@
 """젤다 사당에서 배운 짜임으로 만든 사당 겉모습. 인자: 가|나  상태(주황|파랑) 시각(낮|밤)"""
 from 빛그림 import *
 sm_=lambda a: np.clip(a,0,1)
-def ga(state='주황'):   # 가: 항아리 모양 몸체 + 휘감는 새끼줄 무늬
-    m=M(X=30,Z=30,Y1=36); x,y,z=m.x,m.y,m.z; HT=27; zc=-5
-    body,rope,seam,frame=R('smooth_basalt'),R('dripstone_block'),R('light_blue_stained_glass'),R('polished_deepslate')
+PAL={'언덕':('light_blue_stained_glass','sea_lantern','dripstone_block'),'들판':('lime_stained_glass','verdant_froglight','tuff')}
+def ga(state='주황',pal='언덕'):   # 가: 항아리 모양 몸체 + 휘감는 새끼줄 무늬
+    m=M(X=30,Z=30,Y1=36); LAMP=R('sea_lantern') if pal=='언덕' else R('verdant_froglight',axis='y'); x,y,z=m.x,m.y,m.z; HT=27; zc=-5
+    body,rope,seam,frame=R('smooth_basalt'),R(PAL[pal][2]),R(PAL[pal][0]),R('polished_deepslate')
     t=sm_(y/HT); r=5.0+7.4*(1-t)**1.7-np.clip(y-HT+1.2,0,9)*.7; r=np.where((y>=0)&(y<=HT),r,0.01); px,pz=np.abs(x)/r,np.abs(z-zc)/(r*.93); q=(px**3.4+pz**3.4)**(1/3.4); rad=q*r; dep=r-rad       # dep: 껍질 안쪽 깊이
     ins=(q<=1)&(y>=0)&(y<=HT); m.f(ins,body)
     th=np.arctan2(x,z-zc); uu=th*9.; front=z-zc>0
@@ -18,10 +19,10 @@ def ga(state='주황'):   # 가: 항아리 모양 몸체 + 휘감는 새끼줄 �
         if not 0<=v<m.V.shape[0]-m.Y0: return
         if ax==0:
             c=[Z for Z in range(-3,25) if occ[v+m.Y0,Z+m.Z,u+m.X]]
-            if c and ddoor[v+m.Y0,c[-1]+m.Z,u+m.X]>.2: Z=c[-1]; m.p(u,v,Z,AIR if occ[v+m.Y0,Z-1+m.Z,u+m.X] else seam); m.p(u,v,Z-1,seam); m.p(u,v,Z-2,R('sea_lantern'))
+            if c and ddoor[v+m.Y0,c[-1]+m.Z,u+m.X]>.2: Z=c[-1]; m.p(u,v,Z,AIR if occ[v+m.Y0,Z-1+m.Z,u+m.X] else seam); m.p(u,v,Z-1,seam); m.p(u,v,Z-2,LAMP)
         else:
             c=[X for X in range(2,28) if occ[v+m.Y0,u+m.Z,ax*X+m.X]]
-            if c: X=c[-1]; m.p(ax*X,v,u,seam); m.p(ax*(X-1),v,u,R('sea_lantern'))
+            if c: X=c[-1]; m.p(ax*X,v,u,seam); m.p(ax*(X-1),v,u,LAMP)
     def spiral(ax,cu,cv,ro,turn,sg,a0):
         for k in np.arange(0,1.0001,.004):
             ra=.4+(ro-.4)*k; A=a0+sg*turn*2*np.pi*(k-1); cut(ax,cu+ra*np.cos(A),cv+ra*np.sin(A))
@@ -35,7 +36,7 @@ def ga(state='주황'):   # 가: 항아리 모양 몸체 + 휘감는 새끼줄 �
     # 이마: 표식 없이 매끈하게, 꼭대기에 줄 두 겹만 두름
     for Y in(HT-2,HT-1):
         k=(y==Y)&(q>1)&(rad<=r+1.0); m.f(k,rope)
-    m.f((y==HT-4)&(dep>=0)&(dep<1.2)&ins,seam); m.f((y==HT-4)&(dep>=1.2)&(dep<2.2)&ins,R('sea_lantern'))
+    m.f((y==HT-4)&(dep>=0)&(dep<1.2)&ins,seam); m.f((y==HT-4)&(dep>=1.2)&(dep<2.2)&ins,LAMP)
     # 문간: 안으로 겹겹이 좁아지는 틀
     for k in range(0,9):
         zz=round(zc+r[m.Y0+1,0,0])+1-k
@@ -60,6 +61,8 @@ def ga(state='주황'):   # 가: 항아리 모양 몸체 + 휘감는 새끼줄 �
     for X in range(-3,4):
         for Zz in range(zf-8,zf-1): m.p(X,1,Zz,frame) if m.g(X,2,Zz)==AIR else None; 
     for s in(-1,0,1): m.p(s,0,zf+10,R('andesite_slab',type='bottom',waterlogged='false')); m.p(s,0,zf+9,R('andesite'))
+    for X in(-1,0,1): m.p(X,1,zf+8,R('andesite_slab',type='bottom',waterlogged='false')); m.p(X,1,zf+9,AIR)
+    m.zf=zf
     # 바닥으로 기어 나온 새끼줄
     def coil(cx,cz,s,n,r0,a0):
         for k in np.arange(0,n*2*np.pi,.08):
