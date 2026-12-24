@@ -1,9 +1,11 @@
 """젤다 사당에서 배운 짜임으로 만든 사당 겉모습. 인자: 가|나  상태(주황|파랑) 시각(낮|밤)"""
 from 빛그림 import *
 sm_=lambda a: np.clip(a,0,1)
-PAL={'언덕':('light_blue_stained_glass','sea_lantern','dripstone_block'),'들판':('lime_stained_glass','verdant_froglight','tuff')}
+PAL={'언덕':('light_blue_stained_glass','sea_lantern','dripstone_block'),'들판':('lime_stained_glass','verdant_froglight','tuff'),
+  '화산':('orange_stained_glass','shroomlight','granite'),'사막':('yellow_stained_glass','ochre_froglight','cut_sandstone'),'붉은사막':('yellow_stained_glass','ochre_froglight','cut_red_sandstone'),'고원':('white_stained_glass','sea_lantern','calcite'),'녹슨섬':('cyan_stained_glass','sea_lantern','waxed_weathered_cut_copper'),'황혼':('purple_stained_glass','pearlescent_froglight','polished_tuff'),
+  '설원':('light_blue_stained_glass','sea_lantern','diorite'),'협곡':('light_blue_stained_glass','sea_lantern','smooth_red_sandstone'),'꽃섬':('pink_stained_glass','pearlescent_froglight','white_terracotta'),'엘프':('lime_stained_glass','verdant_froglight','mossy_cobblestone'),'버섯':('magenta_stained_glass','pearlescent_froglight','mossy_stone_bricks'),'쌍둥이':('blue_stained_glass','sea_lantern','andesite'),'늪':('green_stained_glass','verdant_froglight','packed_mud')}
 def ga(state='주황',pal='언덕'):   # 가: 항아리 모양 몸체 + 휘감는 새끼줄 무늬
-    m=M(X=30,Z=30,Y1=36); LAMP=R('sea_lantern') if pal=='언덕' else R('verdant_froglight',axis='y'); x,y,z=m.x,m.y,m.z; HT=27; zc=-5
+    m=M(X=30,Z=30,Y1=36); LAMP=R(PAL[pal][1],axis='y') if 'froglight' in PAL[pal][1] else R(PAL[pal][1]); x,y,z=m.x,m.y,m.z; HT=27; zc=-5
     body,rope,seam,frame=R('smooth_basalt'),R(PAL[pal][2]),R(PAL[pal][0]),R('polished_deepslate')
     t=sm_(y/HT); r=5.0+7.4*(1-t)**1.7-np.clip(y-HT+1.2,0,9)*.7; r=np.where((y>=0)&(y<=HT),r,0.01); px,pz=np.abs(x)/r,np.abs(z-zc)/(r*.93); q=(px**3.4+pz**3.4)**(1/3.4); rad=q*r; dep=r-rad       # dep: 껍질 안쪽 깊이
     ins=(q<=1)&(y>=0)&(y<=HT); m.f(ins,body)
