@@ -149,7 +149,7 @@ class Srv:
     def rel(s,b,k,n=1): p=s.pos(b.name); return (round(p[0]-n*256,2),round(p[1]-64,2),round(p[2]-k*256,2)) if p else None
     def blk(s,k,x,y,z,b,n=1): return 'passed' in s.ask(f'execute in bt_shrine:room run execute if block {n*256+math.floor(x)} {64+math.floor(y)} {k*256+math.floor(z)} minecraft:{b}').lower()
     def solidfn(s,k,n=1):
-        m=s.rooms[k]; nm=np.array([q.split('[')[0].split(':')[-1] for q in K.B.io.REG.keys]); fr=np.isin(nm,('air','light','lava','water','end_rod')); A=~fr[m.V]; O={}
+        m=s.rooms[k]; nm=np.array([q.split('[')[0].split(':')[-1] for q in K.B.io.REG.keys]); fr=np.isin(nm,('air','light','lava','water','end_rod','light_blue_carpet')); A=~fr[m.V]; O={}
         def f(x,y,z):
             x-=n*256; y-=64; z-=k*256
             if (x,y,z) in O: return O[x,y,z]

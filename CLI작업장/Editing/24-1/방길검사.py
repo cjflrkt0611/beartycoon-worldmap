@@ -1,7 +1,7 @@
 """문을 연 방에서 도착 자리 → 각 단계 → 제단까지 걸어지는지, 누르는 자리 옆에 설 수 있는지, 바닥 밝기"""
-from collections import deque; import 사당퍼즐 as Q2, 사당퍼즐2; from 사당방 import *; import sys
+from collections import deque; import 사당퍼즐 as Q2, 사당퍼즐3; from 사당방 import *; import sys
 for s in (int(v) for v in sys.argv[1:]):
-    m=getattr(Q2,f'room{s}')(); V=m.V; K_=Q2.io.REG.keys; nm=np.array([k.split('[')[0].replace('minecraft:','') for k in K_]); N_=nm[V]; g=Q2.THEME[s][0]+'_stained_glass'; free=np.isin(N_,['air','light','lantern','end_rod']); door=np.zeros(V.shape,bool)
+    m=getattr(Q2,f'room{s}')(); V=m.V; K_=Q2.io.REG.keys; nm=np.array([k.split('[')[0].replace('minecraft:','') for k in K_]); N_=nm[V]; g=Q2.THEME[s][0]+'_stained_glass'; free=np.isin(N_,['air','light','lantern','end_rod','light_blue_carpet']); door=np.zeros(V.shape,bool)
     for a,e in m.st: door[m.Y0:m.Y0+5,e+2+12,13:17]=1
     free|=door
     if s==6: free|=(m.ax<2)&(m.y>=0)&(m.y<4)&np.isin(N_,[c+'_stained_glass' for c in Q2.GC])

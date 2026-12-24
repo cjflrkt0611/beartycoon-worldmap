@@ -1,8 +1,8 @@
 """사당 데이터팩: 입구 원판 → 개인 던전(차원 bt_shrine:room) → 해결·포기하면 그 입구로. 1호 별조각 쌓기(테트리스), 2호 이어지는 촛불.
 만들기(폴더, 입구={번호:(x,y,z,돌아올x,y,z,돌아볼방향)}, 칸, 누구, 끊김기다림틱)   x·z 는 원판 한가운데 좌표"""
-import json,pathlib,shutil,struct,gzip,sys,functools; HERE=pathlib.Path(__file__).resolve().parent; sys.path.insert(0,str(HERE)); import 사당방 as B, 사당퍼즐 as Q, 사당퍼즐2 as Q2; from 개인던전팩 import sel
-NS='bt_shrine'; DIM=NS+':room'; GAP=256; Y0=64; NAME={1:'별조각 쌓기',2:'이어지는 촛불'}; HOW={1:'떨어지는 조각을 쌓아 가로줄 열둘을 지우세요',2:'정해진 수의 초로 불씨와 촛대를 모두 이으세요'}
-NAME.update(Q.NAME); HOW.update(Q.HOW); AIM=12; COL=['light_blue','yellow','magenta','lime','red','blue','orange']
+import json,pathlib,shutil,struct,gzip,sys,functools; HERE=pathlib.Path(__file__).resolve().parent; sys.path.insert(0,str(HERE)); import 사당방 as B, 사당퍼즐 as Q, 사당퍼즐2 as Q2, 사당퍼즐3 as Q3; from 개인던전팩 import sel
+NS='bt_shrine'; DIM=NS+':room'; GAP=256; Y0=64; NAME={1:'별조각 쌓기',2:'이어지는 촛불'}; HOW={1:'떨어지는 조각을 쌓아 가로줄 일곱을 지우세요',2:'정해진 수의 초로 불씨와 촛대를 모두 이으세요'}
+NAME.update(Q.NAME); HOW.update(Q.HOW); AIM=7; COL=['light_blue','yellow','magenta','lime','red','blue','orange']
 SH=[[(-1,0),(0,0),(1,0),(2,0)],[(0,0),(1,0),(0,1),(1,1)],[(-1,0),(0,0),(1,0),(0,1)],[(-1,0),(0,0),(0,1),(1,1)],[(-1,1),(0,1),(0,0),(1,0)],[(-1,1),(-1,0),(0,0),(1,0)],[(1,1),(-1,0),(0,0),(1,0)]]
 def rots(t):
     if t==1: return [SH[1]]*4
@@ -27,7 +27,9 @@ def structure(m,p):
 def 만들기(out,doors,slots=8,who='@a',grace=1200):
     out=pathlib.Path(out); shutil.rmtree(out,ignore_errors=True); F=out/f'data/{NS}/function'; cnt=[0]
     def w(n,*L):
-        q=[]; [q.extend(e) if isinstance(e,(list,tuple)) else q.append(e) for e in L]; p=F/(n+'.mcfunction'); assert n.startswith('say/') or not p.exists() or p.read_text(encoding='utf8')=='\n'.join(q)+'\n','함수 이름 겹침 '+n; p.parent.mkdir(parents=True,exist_ok=True); p.write_text('\n'.join(q)+'\n',encoding='utf8'); cnt[0]+=len(q)
+        q=[]; [q.extend(e) if isinstance(e,(list,tuple)) else q.append(e) for e in L]
+        if n.startswith('s30/'): q=[v.replace('distance=..110','distance=..125').replace('distance=..115','distance=..125') for v in q]          # 대포 섬은 던전이 길어 제단이 118칸 밖
+        p=F/(n+'.mcfunction'); assert n.startswith('say/') or not p.exists() or p.read_text(encoding='utf8')=='\n'.join(q)+'\n','함수 이름 겹침 '+n; p.parent.mkdir(parents=True,exist_ok=True); p.write_text('\n'.join(q)+'\n',encoding='utf8'); cnt[0]+=len(q)
     def j(p,o): p=out/p; p.parent.mkdir(parents=True,exist_ok=True); p.write_text(json.dumps(o,ensure_ascii=False,indent=1),encoding='utf8')
     fn=lambda n:f'function {NS}:{n}'; A=lambda e='': sel(who,e); tx=lambda t,c='white',**k: json.dumps({'text':t,'color':c,**k},ensure_ascii=False)
     CORE='@e[type=minecraft:marker,tag=bt_core,distance=..110,limit=1,sort=nearest]'; PC='@e[type=minecraft:marker,tag=bt_pc,distance=..70,limit=1]'; near=A('distance=..110')
@@ -43,7 +45,7 @@ def 만들기(out,doors,slots=8,who='@a',grace=1200):
     OB='bt_run bt_room bt_gm bt_w bt_x bt_st bt_t bt_k bt_ty bt_ro bt_nx bt_g bt_gi bt_ln bt_ok bt_kr bt_pl bt_pr bt_pt bt_pd bt_pn bt_hl bt_hr bt_ht bt_hd bt_b bt_cl bt_n bt_v bt_a bt_i bt_sg bt_l bt_r bt_ix bt_iz bt_dr bt_p bt_m0 bt_m1 bt_m2 bt_m3 bt_m4 bt_m5 bt_m6 bt_m7 bt_m8'.split()
     w('load',['scoreboard objectives add bt_s dummy','scoreboard objectives add bt_quit trigger',*[f'scoreboard objectives add {o} dummy' for o in OB],*[f'scoreboard objectives add bt_done{s} dummy' for s in doors],f'scoreboard players set #grace bt_s {grace}','scoreboard players add #runs bt_s 0','scoreboard players set #4 bt_s 4',*[f'scoreboard players add #st_{s}_{n} bt_s 0' for s in doors for n in range(1,slots+1)]])
     w('gm_save','scoreboard players set @s bt_gm 2','execute if entity @s[gamemode=survival] run scoreboard players set @s bt_gm 0','execute if entity @s[gamemode=creative] run scoreboard players set @s bt_gm 1','gamemode adventure @s')
-    w('gm_back','execute if score @s bt_gm matches 0 run gamemode survival @s','execute if score @s bt_gm matches 1 run gamemode creative @s','effect clear @s minecraft:resistance',*[f'scoreboard players reset @s {o}' for o in('bt_gm','bt_run','bt_room','bt_w','bt_x','bt_dr','bt_ix','bt_iz','bt_p','bt_v')],'execute if predicate {condition:"minecraft:entity_properties",entity:"this",predicate:{flags:{is_on_fire:true}}} run scoreboard players set #fire bt_s 1','effect clear @s minecraft:levitation','effect clear @s minecraft:fire_resistance','# 불이 붙은 채 나가면 꺼질 때까지 지켜 줌','execute if score #fire bt_s matches 1 run effect give @s minecraft:fire_resistance 16 0 true','scoreboard players set #fire bt_s 0','effect clear @s minecraft:blindness','ride @s dismount',*[f'tag @s remove {t}' for t in('bt_air','pusher','bt_sl','bt_fall','bt_last','bt_on','bt_drv','bt_go')],'attribute @s minecraft:jump_strength modifier remove bt_shrine:j','attribute @s minecraft:entity_interaction_range modifier remove bt_shrine:r')
+    w('gm_back','execute if score @s bt_gm matches 0 run gamemode survival @s','execute if score @s bt_gm matches 1 run gamemode creative @s','effect clear @s minecraft:resistance',*[f'scoreboard players reset @s {o}' for o in('bt_gm','bt_run','bt_room','bt_w','bt_x','bt_dr','bt_ix','bt_iz','bt_p','bt_v')],'execute if predicate {condition:"minecraft:entity_properties",entity:"this",predicate:{flags:{is_on_fire:true}}} run scoreboard players set #fire bt_s 1','effect clear @s minecraft:levitation','effect clear @s minecraft:fire_resistance','# 불이 붙은 채 나가면 꺼질 때까지 지켜 줌','execute if score #fire bt_s matches 1 run effect give @s minecraft:fire_resistance 16 0 true','scoreboard players set #fire bt_s 0','effect clear @s minecraft:blindness','ride @s dismount',*[f'tag @s remove {t}' for t in('bt_air','pusher','bt_sl','bt_fall','bt_last','bt_on','bt_drv','bt_go','bt_rec')],'attribute @s minecraft:jump_strength modifier remove bt_shrine:j','attribute @s minecraft:entity_interaction_range modifier remove bt_shrine:r')
     w('drop','# 던전 밖으로 나간 사람(죽음·순간이동): 기록만 지움',fn('gm_back')); w('full','title @s actionbar '+tx('던전이 모두 차 있습니다. 자리가 나면 들어갑니다','yellow'))
     w('click','advancement revoke @s only '+NS+':click','execute at @s as @e[type=minecraft:interaction,tag=bt_c,distance=..9] if data entity @s interaction at @s run '+fn('can/click'),'execute at @s as @e[type=minecraft:interaction,tag=bt_q,distance=..9] if data entity @s interaction at @s run '+fn('q/click'))
     noSpec=',gamemode=!spectator' if who=='@a' else ''
@@ -78,7 +80,7 @@ def 만들기(out,doors,slots=8,who='@a',grace=1200):
     intro=lambda s:[f'summon minecraft:marker ~ ~ ~ {{Tags:["bt_core"]}}',label('포기하고 나가기\n(3초 서 있기)',0,1.3,-8,'red',.9),label(NAME[s],0,6.2,10.6,'aqua',2.4),label(HOW[s],0,5.0,10.6,'white',1.2)]
     if 1 in doors: tetris(w,fn,tx,tell,bar,label,intro,common,CORE,PC,near)
     if 2 in doors: candle(w,fn,tx,tell,bar,label,intro,common,CORE,near,rooms[2])
-    FAST=(5,9,10,14,18,34)          # 여러 번 돌리는 자리: 받아들인 뒤 세 틱만 쉼. 나머지는 누르고 있는 동안 한 번
+    FAST=(5,9,10,13,14,18,22,34)          # 여러 번 돌리는 자리: 받아들인 뒤 세 틱만 쉼. 나머지는 누르고 있는 동안 한 번
     w('q/click','# 누른 사람은 기록을 지우기 전에 알아냄','tag @a[tag=pusher] remove pusher','execute on target run tag @s add pusher','data remove entity @s interaction',*[f'execute if entity @s[tag=q{s}] if score @s bt_hd > #now bt_s run return 0' for s in doors if s in FAST],'scoreboard players operation #old bt_s = @s bt_hd','scoreboard players operation @s bt_hd = #now bt_s','scoreboard players add @s bt_hd 6',*[f'execute if entity @s[tag=q{s}] run scoreboard players remove @s bt_hd 3' for s in doors if s in FAST],'execute if score #old bt_s > #now bt_s run return 0',f'execute unless score @s bt_sg = {CORE} bt_st run return 0',*[f'execute if entity @s[tag=q{s}] run return run '+fn(f's{s}/click') for s in doors if s>2 and s not in NOCLICK])
     for s in doors:
         if s<3: continue
@@ -93,7 +95,7 @@ def tetris(w,fn,tx,tell,bar,label,intro,common,CORE,PC,near):
     w('s1/start',intro(1),f'summon minecraft:marker ~.5 ~{BY+16}.5 ~{Z}.5 {{Tags:["bt_pc"]}}',*[f'scoreboard players set {CORE} {o} 0' for o in('bt_st','bt_ln','bt_g','bt_hl','bt_hr','bt_ht','bt_hd','bt_pl','bt_pr','bt_pt','bt_pd','bt_pn','bt_k','bt_ty','bt_ro')],
         *[label(t,x,.55,z,c,1.) for t,x,z,c in(('◀ 왼쪽',2,22,'aqua'),('오른쪽 ▶',-2,22,'aqua'),('▲ 돌리기',0,24,'yellow'),('▼ 빨리 내리기',0,20,'gold'))],label('다음 조각',-9,14.6,Z-.6,'white',2.2),label('지운 줄',10,14.6,Z-.6,'white',2.2),label('흰 판 위에 서면 시작합니다',0,9,Z-.8,'white',3.2).replace('"bt_txt"','"bt_txt","bt_go"'))
     w('s1/core',IF('bt_st','0',f'execute if score @s bt_pn matches 1 run '+fn('tet/begin')),IF('bt_st','1',fn('tet/tick')),*[S(o,0) for o in('bt_pl','bt_pr','bt_pt','bt_pd','bt_pn')])
-    w('tet/begin',S('bt_st',1),'kill @e[type=minecraft:text_display,tag=bt_go,distance=..70]',fn('tet/pick'),fn('tet/spawn'),tell('t_go','시작','가로줄 열둘을 지우세요','aqua','minecraft:block.note_block.bell'))
+    w('tet/begin',S('bt_st',1),'kill @e[type=minecraft:text_display,tag=bt_go,distance=..70]',fn('tet/pick'),fn('tet/spawn'),tell('t_go','시작','가로줄 일곱을 지우세요','aqua','minecraft:block.note_block.bell'))
     # 조각 뽑기: 일곱 가지가 한 바퀴 다 나온 뒤 다시(가방 방식)
     w('tet/pick',f'execute if entity @s[{",".join(f"tag=bag{t}" for t in range(7))}] run '+fn('tet/bag'),'execute store result score @s bt_nx run random value 0..6',*[f'execute if score @s bt_nx matches {t} if entity @s[tag=bag{t}] run return run '+fn('tet/pick') for t in range(7)],*[IF('bt_nx',t,f'tag @s add bag{t}') for t in range(7)])
     w('tet/bag',*[f'tag @s remove bag{t}' for t in range(7)])

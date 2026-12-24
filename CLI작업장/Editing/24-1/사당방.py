@@ -55,7 +55,7 @@ def 방1():
     fr=(z>=39)&(z<=40)&(ax<13)&(y>=-11)&(y<20); m.f(fr,R('smooth_basalt')); m.f(fr&(z==39)&(ax<6)&(y>=BY-1)&(y<=BY+18),R('polished_deepslate')); m.f((z==39)&(ax<5)&(y>=BY)&(y<BY+18),AIR); m.f((z==40)&(ax<5)&(y>=BY)&(y<BY+18),R('black_concrete'))
     for s in(0,1): m.f((z==39)&(ax>6)&(ax<7)&(y>=BY-1)&(y<=BY+18)&(y%3!=0),blue); m.f((z==40)&(ax>6)&(ax<7)&(y>=BY-1)&(y<=BY+18)&(y%3!=0),sea)
     m.f((z==39)&(x>=-12)&(x<=-8)&(y>=9)&(y<=14),R('polished_deepslate')); m.f((z==39)&(x>=-11)&(x<=-8)&(y>=10)&(y<=13),AIR); m.f((z==40)&(x>=-11)&(x<=-8)&(y>=10)&(y<=13),R('black_concrete'))     # 다음 조각
-    m.f((z==39)&(x>=8)&(x<=10)&(y>=BY)&(y<BY+14),R('polished_deepslate')); m.f((z==39)&(x==9)&(y>=BY+1)&(y<BY+13),R('redstone_lamp',lit='false'))                                         # 지운 줄 수 열둘
+    m.f((z==39)&(x>=8)&(x<=10)&(y>=BY)&(y<BY+9),R('polished_deepslate')); m.f((z==39)&(x==9)&(y>=BY+1)&(y<BY+8),R('redstone_lamp',lit='false'))                                         # 지운 줄 수 열둘
     m.f((z==38)&(ax<6)&(y>=BY)&(y<BY+18)&((x+y)%3==0),B('light',level='14',waterlogged='false')); m.f((z==38)&(x<=-8)&(x>=-11)&(y>=9)&(y<=14)&((x+y)%2==0),B('light',level='14',waterlogged='false'))
     # 놀이 단: 발판 다섯, 앞난간
     m.f((y==-1)&(z>=18)&(z<=25)&(ax<4),pol)

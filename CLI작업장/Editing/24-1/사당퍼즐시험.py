@@ -282,6 +282,7 @@ def S34(k,a,e):
     if st()==k: put(C_)
 def S35(k,a,e):
     d=D[k-1]; n=d['n']; G=Q2.lines35(d); f=lambda c:(3*c[0]-6,a+3+3*c[1]+2); P=[f(c) for c in d['답']]; P=[(P[0][0],a+2.5)]+P+[(P[-1][0],a+19.5)]; bad_=[q for q,w in zip(P,P[1:]) for t in range(7) if blk(q[0]+(w[0]-q[0])*t/6,0,q[1]+(w[1]-q[1])*t/6,'barrier')]; ok('답 길에 벽이 없음',not bad_,bad_); w=sum(blk(x-8,0,a+3+z,'barrier')!=bool(G[x,z]) for x in range(0,16,3) for z in range(16)); ok('보이지 않는 벽이 설계대로',w==0,w); ask(to(0,0,e-.5))
+exec((HERE/'시험3.py').read_text(encoding='utf8'))          # 12/24 수정한 방
 try:
     while 'Done (' not in rd() and p.poll() is None and time.time()-t0<150: time.sleep(.4)
     e_=[l[-300:] for l in rd().splitlines() if re.search('Failed to load|Whilst parsing|Couldn.t|ERROR',l) and 'Perflib' not in l and 'key layers' not in l]; print('읽기 오류',len(e_),*e_[:6],sep='\n')

@@ -281,9 +281,9 @@ def cmd11(c,m):
     c.W('off','ride @s dismount','tp @s ~ ~ ~','tag @s remove bt_sl',*o,c.f('land')); c.W('core2',*core); return st
 # ───────── 12 얼음덩이 밀기
 def room12():
-    D=J(12); m=chain([(9,d['n']+6,8,0) for d in D]); m.D=D; sl=B('polished_deepslate_slab',type='bottom',waterlogged='false')
+    D=J(12); m=chain([(9,d['n']+6,8,0) for d in D]); m.D=D; sl=R('light_blue_carpet')          # 드나드는 곳 네 칸: 턱 없이 걷고, 깔개가 얼음덩이만 막음
     for k,(d,(a,e)) in enumerate(zip(D,m.st)):
-        n=d['n']; h=n//2; g=(m.x>=-h)&(m.x<n-h)&(m.z>=a+3)&(m.z<a+3+n); rg=(m.x>=-h-1)&(m.x<=n-h)&(m.z>=a+2)&(m.z<=a+3+n)&~g; m.f(rg&(m.y>=0)&(m.y<2),R('polished_deepslate')); m.f(rg&((m.z==a+2)|(m.z==a+3+n))&(m.ax<1)&(m.y==0),sl); m.f(rg&((m.z==a+2)|(m.z==a+3+n))&(m.ax<1)&(m.y==1),AIR); m.f(g&(m.y==-1),R('snow_block')); m.f(g&(m.y==-1)&((m.x+m.z)%2==0),R('calcite'))
+        n=d['n']; h=n//2; g=(m.x>=-h)&(m.x<n-h)&(m.z>=a+3)&(m.z<a+3+n); rg=(m.x>=-h-1)&(m.x<=n-h)&(m.z>=a+2)&(m.z<=a+3+n)&~g; m.f(rg&(m.y>=0)&(m.y<2),R('polished_deepslate')); m.f(rg&((m.z==a+2)|(m.z==a+3+n))&(m.ax<2)&(m.y==0),sl); m.f(rg&((m.z==a+2)|(m.z==a+3+n))&(m.ax<2)&(m.y==1),AIR); m.f(g&(m.y==-1),R('snow_block')); m.f(g&(m.y==-1)&((m.x+m.z)%2==0),R('calcite'))
         for i,r in d['벽']: m.p(i-h,0,a+3+r,R('stone_bricks')); m.p(i-h,1,a+3+r,R('stone_bricks'))
         for i,r in d['목표']: m.p(i-h,-1,a+3+r,R('orange_concrete'))
         for i,r in d['덩이']: m.p(i-h,0,a+3+r,R('packed_ice')); m.p(i-h,1,a+3+r,R('packed_ice'))
