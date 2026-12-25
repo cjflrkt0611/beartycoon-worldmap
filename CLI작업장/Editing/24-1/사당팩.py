@@ -58,7 +58,7 @@ def 만들기(out,doors,slots=8,who='@a',grace=1200):
         w(f's{s}/quit','scoreboard players set #out bt_s 1',fn(f's{s}/home'),'title @s actionbar '+tx('포기하고 입구로 돌아왔습니다','gray'))
         w(f's{s}/solve','# 해결(@s): 증표는 한 사람 한 번','scoreboard players set #out bt_s 1',fn(f's{s}/home'),'# 입구로 온 뒤에 줘야 짐이 가득 차도 발밑에 떨어짐',f'execute unless score @s bt_done{s} matches 1.. at @s run '+fn(f's{s}/reward'),'title @s times 10 60 20',f'title @s subtitle {tx(NAME[s])}',f'title @s title {tx("사당을 풀었습니다","aqua")}','execute at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1')
         w(f's{s}/reward',f'scoreboard players set @s bt_done{s} 1',f'give @s minecraft:echo_shard[minecraft:item_name={tx(NAME[s]+" 사당의 증표","aqua")},minecraft:lore=[{tx("사당 "+str(s)+"호를 푼 이에게","gray")}],minecraft:rarity="rare",minecraft:enchantment_glint_override=true,minecraft:custom_data={{bt_seal:{s}}}] 1')
-        w(f's{s}/mark','# 이미 푼 사람에게만 보이는 빛 가루',f'particle minecraft:end_rod {ex} {ey+20} {ez-9} 3 3 3 0.01 6 force @s')
+        w(f's{s}/mark','# 이미 푼 사람에게만 보이는 빛 가루',f'particle minecraft:end_rod {ex} {ey+20} {ez+9 if byaw==180 else ez-9} 3 3 3 0.01 6 force @s')
         tick+=[f'execute if score #clock bt_s matches 0 positioned {ex} {ey} {ez} as {A("distance=..90,scores={bt_done%d=1..}"%s)} run '+fn(f's{s}/mark')]
         zmax=rooms[s].V.shape[1]-12
         for n in range(1,slots+1):
