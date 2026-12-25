@@ -34,8 +34,12 @@ def cells(d,q):
     for v in q: P.append((P[-1][0]+D4[v][0],P[-1][1]+D4[v][1]) if v<4 else P[-1])
     return P
 L=[]
-for n,d in enumerate(J(21),1): g=G(6,d['H'],f'{n}번 방 (디딜 자리)'); [g.box(i,r,'#fff') for i in range(6) for r in range(d['H'])]; path(g,[tuple(c) for c in d['길']]); L.append(g)
-join(21,shr(L,.75)); L=[]
+for n,d in enumerate(J(21),1):
+    g=G(d['W'],d['H'],f'{n}번 방 (붉은 선 = 외길)'); P=[tuple(c) for c in d['길']]; tn={tuple(c) for c in d['답']}
+    for a,b in zip([(P[0][0],-.7)]+P,P+[(P[-1][0],d['H']-.35)]): g.ln(a,b,'#c33',9,False)
+    for q,c in enumerate([tuple(c) for c in d['촛불']],1): x,y=g.c(*c); g.d.ellipse((x-15,y-15,x+15,y+15),fill='#ffd84a' if c in tn else '#fff',outline='#844',width=2); g.t(*c,q,n=15)
+    L.append(g)
+join(21,shr(L,.8)); L=[]
 WC=['하양','주황','자홍','하늘','연두','분홍','청록','보라','파랑','갈색','초록','검정','회색','연회']
 for n,d in enumerate([J(23)[0],J(23)[2]],1):
     S=110; g=G(3,3,f'{n}번 방 (숫자=밟는 차례와 색)'); [g.box(b%3,b//3,'#ffe08a' if b==d['날'] else '#c8e6b0' if b==d['들'] else '#fff') for b in range(9)]; O4=[(-.2,-.27),(.2,-.27),(-.2,.27),(.2,.27)]

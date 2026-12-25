@@ -1,30 +1,40 @@
 """12/24 사용자 수정: 13·21·22·24·30·31·32·34·35호 판. 인자: 번호 [씨앗] → 판/<번호>.json. 좌표 (i,r): i 는 +x(들어가며 왼쪽), r 은 +z(안쪽)"""
 import sys,json,random,itertools,time; from collections import deque; from pathlib import Path; from 퍼즐판2 import bfs,D4
 OUT=Path(__file__).resolve().parent/'판'; T0=time.time()
-def g13():          # 물 높이: 손잡이마다 통 높이가 정해진 만큼 오르내림. 넘치거나 모자라면 안 움직임
+def g13():          # 물 높이(전 버전 조작): 첫 방은 채우기·비우기·옮겨 붓기, 나머지는 옮겨 붓기만. 어디서든 풀 길이 남는 판
     o=[]
-    for n,cap,L,lo,hi in((2,6,3,3,4),(3,8,4,5,6),(3,8,4,7,9)):
+    for n,lo,hi,mx in((2,4,4,8),(3,4,4,9),(3,6,6,10)):
         while 1:
-            A=set()
-            while len(A)<L:
-                v=[0]*n; p=random.sample(range(n),2 if n==2 or random.random()<.75 else 3); sg=random.sample([1,-1],2)+[random.choice((1,-1))]
-                for q,i in enumerate(p): v[i]=sg[q]*random.randint(1,3)
-                A.add(tuple(v))
-            A=sorted(A,reverse=True); s0=tuple(random.randint(0,cap) for _ in range(n)); nx=lambda s:[(j,t) for j,v in enumerate(A) for t in[tuple(a+b for a,b in zip(s,v))] if all(0<=q<=cap for q in t)]
-            tg=tuple(random.randint(1,cap) for _ in range(n)); w,P,rev=bfs(s0,nx,lambda s:s==tg)
-            if w and lo<=len(w)<=hi and len(set(w))>=min(L,3) and all(abs(a-b)>=1 for a,b in zip(s0,tg)): break
-        o.append({'통':[cap]*n,'처음':s0,'목표':tg,'손잡이':A,'답':w})
+            cap=sorted(random.sample(range(2,mx+1),n),reverse=True)
+            if n==2: H=[('붓',0,1),('붓',1,0),('채',0,0),('채',1,1),('비',0,0),('비',1,1)]; s0=(0,0)
+            else: H=[('붓',a,b) for a in range(3) for b in range(3) if a!=b]; s0=(cap[0],0,0)
+            def act(s,h):
+                t=list(s); k,a,b=h
+                if k=='붓': v=min(t[a],cap[b]-t[b]); t[a]-=v; t[b]+=v
+                else: t[a]=cap[a] if k=='채' else 0
+                return tuple(t)
+            nx=lambda s:[(j,act(s,h)) for j,h in enumerate(H) if act(s,h)!=s]; al={s0}; q=[s0]
+            for s in q: [(al.add(t),q.append(t)) for _,t in nx(s) if t not in al]
+            tg=random.choice(sorted(al)); w,_,_=bfs(s0,nx,lambda s:s==tg)
+            if not w or not lo<=len(w)<=hi or (n==3 and sum(v>0 for v in tg)<2) or tg[0]==cap[0]: continue
+            if n==2 and (min(tg)!=0 or cap[0]<5): continue
+            if all(bfs(s,nx,lambda s:s==tg)[0] is not None or s==tg for s in al): break
+        o.append({'통':cap,'처음':s0,'목표':tg if n==3 else (tg[0] or None,tg[1] or None),'손잡이':H,'답':w})
     return o
-def g21():          # 세 방 모두 바닥이 똑같아 보임. 1 종소리, 2 삐걱 소리, 3 소리 없음(무너진 자리가 남음)
-    def path(W,H,mn,mx):
+def g21():          # 보이지 않는 외길: 마디 아홉 줄, 꺾이는 곳마다 촛불(셋째 방은 곧은 곳에도)
+    o=[]
+    for H,lo,hi,c0,c1,fk in((4,12,15,6,8,0),(5,21,25,11,13,0),(7,35,40,17,20,4)):
         while 1:
-            c=(random.randrange(W),0); p=[c]
-            while c[1]<H-1:
-                n=[(c[0]+a,c[1]+b) for a,b in((0,1),(1,0),(-1,0),(0,1),(0,-1))]; n=[t for t in n if 0<=t[0]<W and 0<=t[1]<H and t not in p and sum((t[0]+a,t[1]+b) in p for a,b in D4)==1 and not any((t[0]+a,t[1]+b) in p[:-2] for a in(-1,1) for b in(-1,1))]
-                if not n: break
-                c=random.choice(n); p.append(c)
-            if c[1]==H-1 and mn<=len(p)<=mx: return {'W':W,'H':H,'길':p,'답':p}
-    return [path(6,6,10,13),path(6,7,13,17),path(6,8,14,17)]
+            p=[(random.randrange(9),0)]; v=0
+            while 1:
+                q=[k for k in range(4) if k!=(v+2)%4 and 0<=p[-1][0]+D4[k][0]<9 and 0<=p[-1][1]+D4[k][1]<H and (p[-1][0]+D4[k][0],p[-1][1]+D4[k][1]) not in p]
+                if not q or len(p)>hi or (p[-1][1]==H-1 and len(p)>=lo and random.random()<.4): break
+                v=random.choice(q+[v]*(v in q)*2); p.append((p[-1][0]+D4[v][0],p[-1][1]+D4[v][1]))
+            if p[-1][1]!=H-1 or not lo<=len(p)<=hi: continue
+            f=[(p[0][0],-1)]+p+[(p[-1][0],H)]; tn=[b for a,b,c in zip(f,f[1:],f[2:]) if (b[0]-a[0],b[1]-a[1])!=(c[0]-b[0],c[1]-b[1])]; sr=[c for c in p if c not in tn]
+            if c0<=len(tn)<=c1 and len(sr)>=fk: break
+        k=tn+random.sample(sr[1:] if len(sr)>fk else sr,fk); o.append({'W':9,'H':H,'길':p,'촛불':[c for c in p if c in k],'꺾임':len(tn),'답':tn,'길이':3*(len(p)-1)+5})
+    return o
 def g22():          # 물길: 손잡이 하나 = 색 하나
     o=[]
     for W,H,C,G,Dn,mn,gn in((4,3,3,1,1,2,6),(5,4,5,2,1,3,11),(5,4,6,2,2,3,13)):

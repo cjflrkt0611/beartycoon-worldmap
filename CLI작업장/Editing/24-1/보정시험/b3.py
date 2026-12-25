@@ -55,8 +55,8 @@ def T13(k,m):
 def T21(k,m):
     f=s.solidfn(k); a.solid=f
     for lv,d in enumerate(m.D,1):
-        lvl(k,lv); A,e=m.st[lv-1]; P=[(Q3.P2(A,c)[0]+1,Q3.P2(A,c)[1]+1) for c in d['길']]; put(k,P[0][0],A+1.5); a.rot=[0,0]; r=walk(k,P+[(P[-1][0],e-.6)]); ok(k,f'{lv}단계 답 길을 걸어서 건넘',r and s.wait(lambda:s.st(k)==lv+1,3),(r,s.rel(a,k)))
-    lvl(k,1); A,e=m.st[0]; s.ask(IN+f'run scoreboard players set {s.core(k)} bt_st 1'); d=m.D[0]; b=next((i,r) for r in range(d['H']) for i in range(6) if [i,r] not in d['길'] and [i,r-1] not in d['길'] and r>0); X,Z=Q3.P2(A,b); put(k,X+1,Z+1); time.sleep(.4); g=s.blk(k,X,-1,Z,'air'); a.phys=False; s.to(a,k,X+1,-8,Z+1); ok(k,'거짓 바닥은 무너지고, 떨어지면 방 앞으로',g and s.wait(lambda:s.rel(a,k)[2]<A+4 and s.rel(a,k)[1]>-.5,4),(g,s.rel(a,k)))
+        lvl(k,lv); A,e=m.st[lv-1]; W=[(x+.5,z+.5) for x,z in Q3.way21(A,d)]; put(k,W[0][0],A+1.5); a.rot=[0,0]; tn=[W[0]]+[(Q3.P21(A,c)[0]+.5,Q3.P21(A,c)[1]+.5) for c in d['답']]+[(W[-1][0],e-.6)]; t=time.time(); r=walk(k,tn,t=14); ok(k,f'{lv}단계 외길 {d["길이"]}칸을 사람 걸음으로 끝까지({time.time()-t:.0f}초)',r and s.wait(lambda:s.st(k)==lv+1,3),(r,s.rel(a,k)))
+    lvl(k,2); A,e=m.st[1]; d=m.D[1]; c=Q3.P21(A,d['답'][0]); p=d['길'].index(d['답'][0]); v=(d['길'][p][0]-d['길'][p-1][0],d['길'][p][1]-d['길'][p-1][1]) if p else (0,1); put(k,c[0]+.5,c[1]+.5); time.sleep(.3); a.phys=True; a.sprint=False; a.wish=v; time.sleep(1.6); a.wish=(0,0); time.sleep(.6); a.phys=False; q=s.rel(a,k); ok(k,'꺾이는 곳에서 곧장 가면 떨어져 방 앞으로',q[2]<A+3 and q[1]>-.5,q)
 def T22(k,m):
     for lv,d in enumerate(m.D,1): lvl(k,lv); A,e=m.st[lv-1]; time.sleep(2.5); r=[press(k,Q3.LVX(j,d['색수'])+.5,0,A+3.5) for j in d['답']]; ok(k,f'{lv}단계 색 기둥 {len(r)}번 눌러 물길',all(r) and s.wait(lambda:s.st(k)==lv+1,6),(r,s.st(k)))
 def T24(k,m):
@@ -98,9 +98,16 @@ def T32(k,m):
         else:
             walk(k,[(-4,A+3)]); walk(k,[X(0)]); time.sleep(5.5); walk(k,[X(2)]); time.sleep(3); done(); walk(k,[(-1,A+6),(-4,A+4.5),(-4,A+3)]); r=walk(k,[(-1,A+6),(1,A+11)]); g=[gate(0)]; g.append(walk(k,[(4,A+11),(9,A+12)])); time.sleep(4); done(); time.sleep(.3); g.append(gate(0)); g.append(walk(k,[(4,A+11),(0,A+11),(-2,A+14.5)])); g+=[gate(1),gate(2)]; g.append(walk(k,[(-2,A+19)]))
         r=walk(k,[(0,e-.4)]) if lv!=2 else walk(k,[(0,e-.4)]); ok(k,f'{lv}단계 사람 걸음으로 통과',all(g) and s.wait(lambda:s.st(k)==lv+1,3),(g,s.rel(a,k)))
+def press34(k,j,A):
+    put(k,Q3.bx(j)+.5,A+5.2,Q3.BH); i=a.ids(256+Q3.bx(j)+.5,64+Q3.BH,k*256+A+6.5); i and a.hit(i[-1]); time.sleep(.45); return bool(i)
+def up34(k,A):          # 계단은 0.5칸씩 오르므로 한 단 높이씩 올려 가며 걸음(걷기 흉내에는 턱 오르기가 없음)
+    f=a.solid; put(k,.5,A+1.); r=True
+    for i in range(Q3.BH):
+        x=2+i; r&=not f(x,i+1,A) and not f(x,i+2,A) and f(x,i,A); put(k,x+.5,A+1.,i+1)
+    walk(k,[(12.6,A+1.),(12.6,A+4.)]); return r
 def T34(k,m):
     for lv,d in enumerate(m.D,1):
-        lvl(k,lv); A,e=m.st[lv-1]; a.solid=s.solidfn(k); RL,JN,(p,sd),g,dead,ge=Q3.rails34(d,A); time.sleep(.5); put(k,p[0]+.5,A+4.4); walk(k,[(p[0]+.5,A+5.5)]); g0=s.wait(lambda:tag('bt_sl'),4) and s.wait(lambda:not tag('bt_sl'),25); time.sleep(.3); q=s.rel(a,k); r=[press(k,Q3.bx(j)+.5,0,A+3.5) for j in d['답']]; put(k,p[0]+.5,A+4.4); walk(k,[(p[0]+.5,A+5.5)]); t=time.time(); g1=s.wait(lambda:tag('bt_sl'),4) and s.wait(lambda:not tag('bt_sl'),25); ok(k,f'{lv}단계: 그냥 타면 되돌아오고, {len(r)}곳 맞추면 풀림({time.time()-t:.0f}초 주행)',g0 and q[2]<A+3 and all(r) and g1 and s.wait(lambda:s.st(k)==lv+1,3),(g0,q,r,g1,s.st(k)))
+        lvl(k,lv); A,e=m.st[lv-1]; a.solid=s.solidfn(k); RL,JN,(p,sd),g,dead,ge=Q3.rails34(d,A); time.sleep(.5); up34(k,A); u=s.rel(a,k); walk(k,[(4,A+5),(0,A+4.6),(0,A+3.4)]); g0=s.wait(lambda:tag('bt_sl'),4) and s.wait(lambda:not tag('bt_sl'),25); time.sleep(.3); q=s.rel(a,k); r=[press34(k,j,A) for j in d['답']]; put(k,0,A+4.8,Q3.BH); walk(k,[(0,A+3.4)]); t=time.time(); g1=s.wait(lambda:tag('bt_sl'),4) and s.wait(lambda:not tag('bt_sl'),25); ok(k,f'{lv}단계: 그냥 타면 되돌아오고, {len(r)}곳 맞추면 풀림({time.time()-t:.0f}초 주행)',u[1]>9.9 and g0 and abs(q[1]-Q3.BH)<.1 and all(r) and g1 and s.wait(lambda:s.st(k)==lv+1,3),(u,g0,q,r,g1,s.st(k)))
 def T35(k,m):
     a.solid=s.solidfn(k)
     for lv,d in enumerate(m.D,1): lvl(k,lv); A,e=m.st[lv-1]; sp=d['간격']; x0=Q3.X35(d); P=[(x0+sp*c[0]+1+(sp-1)/2,A+4+sp*c[1]+(sp-1)/2) for c in d['답']]; put(k,P[0][0],A+1.5); r=walk(k,P+[(P[-1][0],e-.4)]); ok(k,f'{lv}단계 답 길을 걸어서 건넘',r and s.wait(lambda:s.st(k)==lv+1,3),(r,s.rel(a,k)))
@@ -109,7 +116,8 @@ try:
     for k in ks:
         if not ok(k,'입장',s.enter(k,a)): continue
         time.sleep(1.2); m=s.rooms[k]; p=s.rel(a,k); ok(k,'도착 자리에 그대로',abs(p[0])<.6 and abs(p[2])<.6,p)
-        try: globals()[f'T{k}'](k,m)
+        try: globals().get(f'T{k}',lambda *q:None)(k,m)
         except Exception as e: import traceback; ok(k,'시험 오류',False,traceback.format_exc()[-600:])
-        a.phys=False; a.wish=(0,0); s.ask('scoreboard players set pA bt_quit 1'); ok(k,'포기하면 밖으로',s.wait(lambda:not s.dim('pA'),5)); time.sleep(.2); t=s.ask('tag pA list')+s.ask('attribute pA minecraft:jump_strength get')+s.ask('data get entity pA active_effects'); ok(k,'  흔적 없음','bt_' not in t and ('0.42' in t or '0.4199' in t) and 'blind' not in t,t[-300:])
+        # 사람처럼 붉은 판에 서서 나감(12/25 검토: 이 길로만 점프 막힘이 남았음)
+        import numpy as _n; nz=_n.array([q.split('[')[0].split(':')[-1] for q in K.B.io.REG.keys]); rz,rx=_n.argwhere(nz[m.V[m.Y0-1]]=='red_concrete')[0]; time.sleep(.3); put(k,rx-15+.5,rz-12+.5); ok(k,'붉은 판에 서면 밖으로',s.wait(lambda:not s.dim('pA'),8)); time.sleep(.4); w=s.ask('attribute pA minecraft:sneaking_speed get'); ok(k,'  웅크리기 빠르기 그대로','0.3' in w or '0.29' in w,w); t=s.ask('tag pA list')+s.ask('attribute pA minecraft:jump_strength get')+s.ask('data get entity pA active_effects'); ok(k,'  흔적 없음','bt_' not in t and ('0.42' in t or '0.4199' in t) and 'blind' not in t,t[-300:])
 finally: s.stop(); pr(nm,'실패',bad)

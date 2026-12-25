@@ -1,64 +1,39 @@
 """12/24 사용자 수정: 13·21·22·24·30·35호 고침, 31·32·34호 새 퍼즐(구르는 주사위, 메아리 분신, 광차 갈림길). 판은 퍼즐판3.py"""
 from 사당퍼즐2 import *; import 사당퍼즐 as Q, 사당퍼즐2 as Q2, numpy as np, math, json
 Q.NAME.update({24:'화살 물결',31:'구르는 주사위',32:'메아리 분신',34:'광차 갈림길'})
-Q.HOW.update({13:'손잡이로 물을 올리고 내려 주황 띠에 맞추세요',21:'앞이 보이지 않는 바닥에서 진짜 길을 찾아 건너세요',22:'색 기둥으로 같은 색 수문을 여닫아 물길을 이으세요',24:'흐르는 화살 길을 갈아타며 출구로 가세요',30:'대포를 골라 타고 먼 섬으로 날아가세요',31:'주사위를 굴려 윗면 색을 자리의 색과 맞추세요',32:'지나간 내 움직임을 메아리로 남겨 문을 여세요',34:'갈림길을 미리 맞추고 광차로 보석을 모두 모으세요',35:'보이지 않는 벽을 더듬어 나가는 길을 찾으세요'})
+Q.HOW.update({21:'어둠 위의 보이지 않는 외길을 끝까지 걸어가세요',22:'색 기둥으로 같은 색 수문을 여닫아 물길을 이으세요',24:'흐르는 화살 길을 갈아타며 출구로 가세요',30:'대포를 골라 타고 먼 섬으로 날아가세요',31:'주사위를 굴려 윗면 색을 자리의 색과 맞추세요',32:'지나간 내 움직임을 메아리로 남겨 문을 여세요',34:'갈림길을 미리 맞추고 광차로 보석을 모두 모으세요',35:'보이지 않는 벽을 더듬어 나가는 길을 찾으세요. 지나온 자리에 흰 빛이 남습니다'})
 Q.THEME.update({31:('orange','polished_granite','chiseled_tuff_bricks','tuff_bricks'),32:('cyan','smooth_quartz','chiseled_quartz_block','deepslate_tiles'),34:('yellow','stripped_spruce_wood','chiseled_tuff_bricks','cobbled_deepslate')})
 def view(m,a):          # 들어서는 쪽 옆의 전망 턱: 계단 넷 위 높이 4, 판 쪽은 보이지 않는 난간
     q=(m.z>=a)&(m.z<=a+1)
     for i in range(4): m.f(q&(m.x==2+i)&(m.y>=0)&(m.y<i),R('polished_tuff')); [m.p(2+i,i,z,B('polished_tuff_stairs',facing='east',half='bottom',shape='straight',waterlogged='false')) for z in(a,a+1)]
     m.f(q&(m.x>=6)&(m.x<=8)&(m.y>=0)&(m.y<4),R('polished_tuff')); m.f((m.z==a+2)&(m.x>=2)&(m.x<=8)&(m.y>=0)&(m.y<8)&m.A,R('barrier'))
 def here(c,n): return ['scoreboard players set #in bt_s 0',*[f'execute if score {c.CORE} bt_st matches {k} at {c.CORE} positioned {pos(-15,-15,a)} if entity @s[dx=30,dy=40,dz={e-a+1}] run scoreboard players set #in bt_s 1' for k,(a,e) in enumerate(c.m.st[:n],1)]]          # 지금 단계 방 안인지
-# ───────── 13 물 높이: 손잡이마다 정해진 만큼만 오르내림
-TN={2:['왼쪽 통','오른쪽 통'],3:['왼쪽 통','가운데 통','오른쪽 통']}; TX={2:[4,-4],3:[7,0,-7]}; bx=lambda j:10-4*j-(1 if j>2 else 0); WT=['bt_l','bt_r','bt_g']; WS=['bt_hl','bt_hr','bt_ht']
-def room13():
-    D=J(13); m=chain([(12,14,13,0)]*3); m.D=D
-    for d,(a,e) in zip(D,m.st):
-        n=len(d['통'])
-        for i,cap in enumerate(d['통']):
-            X=TX[n][i]; q=(m.x>=X-2)&(m.x<=X+1)&(m.z>=a+8)&(m.z<=a+11)&(m.y>=0); inn=(m.x>=X-1)&(m.x<=X)&(m.z>=a+9)&(m.z<=a+10)&(m.y>=0); m.f(q&~inn&(m.y<=cap),R('glass')); m.f(q&~inn&(m.y==cap),R('polished_tuff')); m.f(q&~inn&(m.y==d['목표'][i]-1),R('orange_stained_glass')); m.f(inn&(m.y<d['처음'][i]),B('water',level='0'))
-        for j in [*range(len(d['손잡이'])),5]: m.p(bx(j),0,a+3,R('yellow_terracotta' if j==5 else 'chiseled_tuff'))
-    return fin(m,13,5)
-def cmd13(c,m):
-    st=[]; core=['scoreboard players add @s bt_t 1',c.IF('bt_t','4..',c.S('bt_t',0))]
-    for k,(d,(a,e)) in enumerate(zip(m.D,m.st),1):
-        n=len(d['통']); nm=TN[n]; put=lambda v:[c.S(WT[i],q) for i,q in enumerate(v)]; step=[]
-        for i,cap in enumerate(d['통']):
-            X=TX[n][i]; st.append(disp('spruce_planks',X,d['처음'][i]+.02,a+10,1.7,.15,1.7,f'rf{k}_{i}')); st.append(c.label(nm[i],X,cap+1.7,a+10,'aqua',1.1))
-            c.W(f'draw{k}_{i}',*[f'execute if score @s {WS[i]} matches {y+1}.. run '+fillc(X-1,y,a+9,X,y,a+10,'water') for y in range(cap)],*[f'execute unless score @s {WS[i]} matches {y+1}.. run '+fillc(X-1,y,a+9,X,y,a+10,'air') for y in range(cap)],*[f'execute if score @s {WS[i]} matches {y} run tp @e[type=minecraft:block_display,tag=rf{k}_{i},distance=..115] {pos(X,y+.02,a+10)}' for y in range(cap+1)])
-            step+=['scoreboard players set #c bt_s 0',f'execute if score @s {WS[i]} < @s {WT[i]} run scoreboard players set #c bt_s 1',f'execute if score @s {WS[i]} > @s {WT[i]} run scoreboard players set #c bt_s -1',f'scoreboard players operation @s {WS[i]} += #c bt_s','execute unless score #c bt_s matches 0 run scoreboard players set #m bt_s 1','execute unless score #c bt_s matches 0 run '+c.f(f'draw{k}_{i}')]
-        nxt=[q for o_ in(WT,WS) for q in [c.S(o_[i],v) for i,v in enumerate(m.D[k]['처음'])]] if k<3 else []
-        c.W(f'step{k}','scoreboard players set #m bt_s 0',*step,'execute if score #m bt_s matches 1 run '+c.snd('item.bucket.fill',.8,.35),'execute '+' '.join(f'if score @s {o_[i]} matches {v}' for i,v in enumerate(d['목표']) for o_ in(WT,WS))+' run '+c.done(k,*nxt)); core.append(f'execute if score @s bt_st matches {k} if score @s bt_t matches 0 run '+c.f(f'step{k}'))
-        for j,v in enumerate(d['손잡이']):
-            st+=c.q(k,j,bx(j)+.5,0,a+3.5,1.1,1.8); st.append(c.label('\n'.join(f'{nm[i]} {"▲" if q>0 else "▼"}{abs(q)}' for i,q in enumerate(v) if q),bx(j)+.5,1.35,a+3.5,'white',.8)); T=[]
-            for i,q in enumerate(v): T+=[f'scoreboard players operation #t{i} bt_s = @s {WT[i]}',f'scoreboard players {"add" if q>=0 else "remove"} #t{i} bt_s {abs(q)}'] if q else []
-            T+=[f'execute if score #t{i} bt_s matches {r} run return run '+c.f('no') for i,q in enumerate(v) if q for r in(['..-1'] if q<0 else [f'{d["통"][i]+1}..'])]; c.W(f'a{k}_{j}',*T,*[f'scoreboard players operation @s {WT[i]} = #t{i} bt_s' for i,q in enumerate(v) if q],c.snd('block.piston.extend',1.2,.5))
-        st+=c.q(k,5,bx(5)+.5,0,a+3.5,1.1,1.8); st.append(c.label('처음으로',bx(5)+.5,1.35,a+3.5,'yellow',.85)); c.W(f'a{k}_5',*put(d['처음']),c.snd('block.lever.click',.7))
-        st.append(c.rule(k,('손잡이마다 통의 물이 적힌 만큼 오르내립니다\n물을 모두 주황 띠에 맞추세요','넘치거나 모자라게 되는 손잡이는 움직이지 않습니다','차례를 바꾸면 되는 손잡이도 있습니다')[k-1],9.,1.3))
-    c.W('no',c.say('w_no','넘치거나 모자라서 움직이지 않습니다','red','block.note_block.bass')); c.W('click','playsound minecraft:block.lever.click block @a[distance=..20] ~ ~ ~ 1 1',*[f'execute if entity @s[tag=g{k},tag=i{j}] as {c.CORE} at @s run return run '+c.f(f'a{k}_{j}') for k,d in enumerate(m.D,1) for j in [*range(len(d['손잡이'])),5]]); c.W('core2',*core)
-    return st+[f'scoreboard players set {c.CORE} {o_} {v}' for O in(WT,WS) for o_,v in zip(O,m.D[0]['처음'])]+[f'scoreboard players set {c.CORE} bt_t 0']
-# ───────── 21 눈 감은 외길: 미리 보이는 길·지도 없음
+# 13 물 높이: 12/25 "전 버전이 조작이 더 쉽고 직관적" → 사당퍼즐.py 의 채우기·비우기·옮겨 붓기를 그대로 씀(판만 짧은 것으로)
+bx=lambda j:10-4*j-(1 if j>2 else 0)
+# ───────── 21 눈 감은 외길: 어둠 위에 놓인 보이지 않는 한 칸 너비 외길 하나. 꺾이는 곳에 닿으면 촛불이 켜져 남음
+P21=lambda a,c:(-13+3*c[0],a+5+3*c[1])          # 길 마디의 칸(한 칸 너비, 마디 사이 세 칸). 첫 줄·끝 줄은 앞뒤 턱에서 두 칸 떨어져 있어 금빛 판 앞으로만 이어짐
+def way21(a,d):          # 길이 지나는 칸을 차례로
+    L=[]; Q_=[(P21(a,d['길'][0])[0],a+3)]+[P21(a,c) for c in d['길']]; Q_.append((Q_[-1][0],Q_[-1][1]+2))
+    for (x0,z0),(x1,z1) in zip(Q_,Q_[1:]): n=max(abs(x1-x0),abs(z1-z0)); L+=[(x0+(x1-x0)*q//n,z0+(z1-z0)*q//n) for q in range(n)]
+    return L+[Q_[-1]]
 def room21():
-    D=J(21); m=chain([(9,2*d['H']+6,8,-9) for d in D]); m.D=D; m.fell=1
-    for d,(a,e) in zip(D,m.st): m.f((m.x>=-6)&(m.x<6)&(m.z>=a+3)&(m.z<a+3+2*d['H'])&(m.y==-1),R('cobbled_deepslate')); X=P2(a,d['길'][0])[0]; m.f((m.x>=X)&(m.x<=X+1)&(m.z==a+2)&(m.y==-1),R('gold_block'))
-    return fin(m,21,4)
+    D=J(21); m=chain([(14,3*d['H']+8,9,-9) for d in D]); m.D=D; bk=R('black_concrete'); m.keep=np.zeros(m.V.shape,bool)
+    for d,(a,e) in zip(D,m.st):
+        q=(m.z>=a+3)&(m.z<=e-3)&(m.y<9)&m.on&~m.A; m.f(q,bk); m.keep|=q; q=((m.z==a+2)|(m.z==e-2))&(m.y<-1)&m.on&~m.A; m.f(q,bk); m.keep|=q
+        m.p(P21(a,d['길'][0])[0],-1,a+2,R('gold_block')); m.p(P21(a,d['길'][-1])[0],-1,e-2,R('gold_block'))
+    fin(m,21,4)
+    for d,(a,e) in zip(D,m.st):          # 길은 빛을 다 놓은 뒤에: 길 따라 빛이 놓여 비치지 않게
+        for x,z in way21(a,d): m.p(x,-1,z,R('barrier'))
+    return m
 def cmd21(c,m):
-    D=m.D; st=[]; core=['scoreboard players add @s bt_t 1',c.IF('bt_t','28..',c.S('bt_t',0))]; zone=[]
+    D=m.D; st=[]; core=['scoreboard players add @s bt_t 1',c.IF('bt_t','10..',c.S('bt_t',0)),'execute if score @s bt_t matches 0 at @e[type=minecraft:marker,tag=k21,tag=lit,distance=..115] run particle minecraft:small_flame ~ ~.72 ~ .05 .02 .05 0 2 force @a[distance=..115]']; zone=[]
     for k,(d,(a,e)) in enumerate(zip(D,m.st),1):
-        zone.append(f'execute if score {c.CORE} bt_st matches {k} at {c.CORE} positioned {pos(-15,-12,a+3.3)} if entity @s[dx=30,dy=26,dz={e-a-6.3:.1f}] run return run execute at @s run '+c.f('dark')); core.append(c.reach(k,e-2)); H=d['H']
-        for i in range(-1,7):
-            for r in range(H):
-                X,Z=P2(a,(i,r)); g=[i,r] in d['길']; st+=c.k(k,d['길'].index([i,r]) if g else 100+(i+1)*H+r,X+1,0,Z+1,'ok' if g else 'bad' if 0<=i<6 else 'edge')
-        c.W(f'reset{k}',fillc(-6,-1,a+3,5,-1,a+2+2*H,'cobbled_deepslate') if k<3 else '# 셋째 방은 무너진 자리가 그대로 남음')
-    c.W('dark','execute unless entity @s[tag=bt_on] run playsound minecraft:block.sculk_shrieker.shriek block @s ~ ~ ~ .3 1.6','tag @s add bt_on','effect give @s minecraft:blindness 3 0 true','# 몸 너비(±0.3)에 닿은 거짓 칸은 모두 무너짐','execute if entity @s[y=63.9,dy=0] positioned ~-1.3 ~-.5 ~-1.3 as @e[type=minecraft:marker,tag=k21,tag=bad,dx=1.6,dy=0,dz=1.6] at @s run '+c.f('crumble'))
-    c.W('crumble','execute if block ~ ~-1 ~ minecraft:air run return 0','fill ~-1 ~-1 ~-1 ~ ~-1 ~ minecraft:air','playsound minecraft:block.deepslate.break block @a[distance=..16] ~ ~ ~ 1 .7','particle minecraft:large_smoke ~ ~-.5 ~ .5 .1 .5 .02 12')
-    c.W('feet2',NOJ,*zone,'execute if entity @s[tag=bt_on] run '+c.f('light')); c.W('light','tag @s remove bt_on','effect clear @s minecraft:blindness')
-    a,e=m.st[0]; n=len(D[0]['길']); core.append(f'execute if score @s bt_st matches 1 if score @s bt_t matches 0 as {c.A("distance=..110")} at @s run '+c.f('hint'))
-    c.W('hint','# 첫째 방: 다음에 디딜 판에서 종소리(그 사람에게만)','tag @s add me',c.f('hint2'),'tag @s remove me'); c.W('hint2','scoreboard players set #n bt_s 0','execute as @e[type=minecraft:marker,tag=k21,tag=g1,tag=ok,distance=..1.5,limit=1,sort=nearest] store result score #n bt_s run scoreboard players add @s bt_i 1','execute if score #n bt_s matches 1.. as @e[type=minecraft:marker,tag=k21,tag=g1,tag=ok,distance=..1.5,limit=1,sort=nearest] run scoreboard players remove @s bt_i 1',f'execute if score #n bt_s matches {n} at {c.CORE} positioned {pos(P2(a,D[0]["길"][-1])[0]+1,1,a+4+2*D[0]["H"])} run return run playsound minecraft:block.note_block.bell block @s ~ ~ ~ 1 1.6',f'execute as @e[type=minecraft:marker,tag=k21,tag=g1,tag=ok,distance=..30] if score @s bt_i = #n bt_s at @s run playsound minecraft:block.note_block.bell block @a[tag=me,distance=..16] ~ ~1 ~ 1 1.2')
-    # 둘째 방: 앞 → 왼쪽 → 오른쪽 → 뒤 차례로, 그쪽 바닥이 거짓이면 삐걱
-    for q,(x,z,p) in enumerate(((0,2,.8),(2,0,.8),(-2,0,.8),(0,-2,.8))):
-        core.append(f'execute if score @s bt_st matches 2 if score @s bt_t matches {q*7} as {c.A("distance=..110,tag=bt_on")} at @s run '+c.f(f'cr{q}')); c.W(f'cr{q}','tag @s add me',f'execute as @e[type=minecraft:marker,tag=k21,tag=g2,distance=..1.45,limit=1,sort=nearest] at @s positioned ~{x} ~ ~{z} if entity @e[type=minecraft:marker,tag=k21,tag=g2,tag=!ok,distance=..0.5] run playsound minecraft:block.wooden_door.open block @a[tag=me,distance=..6] ~ ~ ~ 1 {p-.3:.1f}','tag @s remove me')
-    fell(c,3); c.W('core2',*core)
-    return st+[f'scoreboard players set {c.CORE} bt_t 0']+[c.rule(k,t,6.2) for k,t in((1,'들어서면 앞이 보이지 않고, 거짓 바닥은 디디면 무너집니다\n종소리가 나는 쪽이 다음 자리입니다'),(2,'이번에는 거짓 바닥이 있는 쪽에서 삐걱 소리가 납니다\n앞 · 왼쪽 · 오른쪽 · 뒤 차례로 들립니다'),(3,'아무 소리도 나지 않습니다\n대신 무너진 자리는 다시 메워지지 않습니다'))]
+        zone.append(f'execute if score {c.CORE} bt_st matches {k} at {c.CORE} positioned {pos(-15,-12,a+3.1)} if entity @s[dx=30,dy=26,dz={e-a-6.1:.1f}] run return run execute at @s run '+c.f('dark')); core.append(c.reach(k,e-1))          # 몸이 턱에 닿기만 한 것은 건넌 것이 아님
+        for i,q in enumerate(d['촛불']): x,z=P21(a,q); st+=c.k(k,i,x+.5,0,z+.5,'cn')
+    c.W('dark','execute unless entity @s[tag=bt_on] run playsound minecraft:block.sculk_shrieker.shriek block @s ~ ~ ~ .3 1.6','tag @s add bt_on','effect give @s minecraft:blindness 3 0 true','execute if entity @s[y=63.9,dy=2] as @e[type=minecraft:marker,tag=k21,tag=cn,tag=!lit,distance=..1.7] at @s run '+c.f('lit'))
+    c.W('lit','tag @s add lit','summon minecraft:block_display ~ ~ ~ {Tags:["cd"],block_state:{Name:"minecraft:candle",Properties:{candles:"3",lit:"true"}},brightness:{sky:15,block:15},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[-.8f,0f,-.8f],scale:[1.6f,1.6f,1.6f]}}','particle minecraft:small_flame ~ ~.72 ~ .1 .1 .1 .01 12 force','playsound minecraft:item.flintandsteel.use block @a[distance=..16] ~ ~ ~ 1 1.2','playsound minecraft:block.note_block.bell block @a[distance=..16] ~ ~ ~ .7 1.2')
+    c.W('feet2',NOJ,'# 웅크리면 길 끝을 안전하게 더듬을 수 있으므로 웅크린 채로는 못 움직임','attribute @s minecraft:sneaking_speed modifier add bt_shrine:k -1 add_multiplied_total',*zone,'execute if entity @s[tag=bt_on] run '+c.f('light')); c.W('light','tag @s remove bt_on','effect clear @s minecraft:blindness'); c.W('core2',*core)
+    return st+[f'scoreboard players set {c.CORE} bt_t 0']+[c.rule(k,t,6.2) for k,t in((1,'어둠 위에 보이지 않는 외길이 하나 놓여 있습니다. 벗어나면 처음부터입니다\n꺾이는 곳에 닿으면 촛불이 켜집니다. 켜진 촛불은 떨어져도 남습니다'),(2,'촛불이 켜지면 왼쪽이나 오른쪽으로 꺾입니다\n떨어졌다면 켜 둔 촛불을 보고 길을 떠올리세요'),(3,'이번에는 꺾이지 않는 곳에도 촛불이 켜집니다'))]
 # ───────── 22 물길 열기: 기둥 하나 = 색 하나, 수문이 위로 들리고 내려옴
 def room22():
     D=J(22); m=chain([(12,20,9,-5),(12,24,9,-5),(12,24,9,-5)],pre=4,post=3); m.D=D; m.fall=-4
@@ -243,34 +218,40 @@ def rails34(d,a):          # (선로 칸→모양), 갈림길, 출발, 끝, 막�
     JN=[((i,r),s,b0,b1) for i,r,s,b0,b1 in d['갈림']]; js={j[0] for j in JN}
     for c,ds in N.items(): RL[RAX(a,c)]=shape(ds[0],(ds[0]+2)%4) if len(ds)==1 else shape(*ds) if len(ds)==2 else shape(next(j[1] for j in JN if j[0]==c),next(j[2+v] for j,v in zip(JN,d['처음']) if j[0]==c))
     ge=[(lambda x,z,q:(x+D4[q][0],z+D4[q][1]))(*RAX(a,(i,r)),q) for i,r,q in d['보석']]; s=tuple(d['들']); g=tuple(d['날']); return RL,JN,(RAX(a,s),N[s][0]),RAX(a,g),[RAX(a,tuple(c)) for c in d['막다름']],ge
+BH=10          # 34 조종대 바닥 높이
+def deck(m,a):          # 들어서는 쪽 위의 조종대: 양옆 계단 열 단, 앞은 보이지 않는 난간
+    tu=R('polished_tuff'); m.f((m.z>=a+2)&(m.z<=a+5)&(m.y==BH-1)&m.A,tu); m.f((m.z>=a)&(m.z<=a+1)&((m.x>=12)|(m.x<=-13))&(m.y==BH-1)&m.A,tu); m.f((m.z>=a+4)&(m.z<=a+5)&(m.y==BH-1)&(m.ax<12),R('glass')); m.f((m.z==a+6)&(m.y>=BH)&(m.y<BH+7)&m.A,R('barrier'))
+    for i in range(BH):
+        for x,fc in((2+i,'east'),(-3-i,'west')): [m.p(x,y,z,tu) for y in range(i) for z in(a,a+1)]; [m.p(x,i,z,B('polished_tuff_stairs',facing=fc,half='bottom',shape='straight',waterlogged='false')) for z in(a,a+1)]
+    [m.p(x,BH-1,z,R('gold_block')) for x in(-1,0) for z in(a+2,a+3)]; [m.p(x,BH-2,z,B('light',level='14',waterlogged='false')) for x in(-11,-6,0,5,10) for z in(a+3,)]
 def room34():
-    D=J(34); m=chain([(12,3*d['H']+10,9,0) for d in D]); m.D=D; m.tf=1; m.keep=np.zeros(m.V.shape,bool)
+    D=J(34); m=chain([(14,3*d['H']+10,17,0) for d in D]); m.D=D; m.tf=1; m.bk=(BH,4.5); m.keep=np.zeros(m.V.shape,bool)
     for d,(a,e) in zip(D,m.st):
         RL,JN,(s,sd),g,dead,ge=rails34(d,a); m.f((m.x>=-10)&(m.x<=9)&(m.z>=a+6)&(m.z<=a+8+3*d['H'])&(m.y==-1),R('coarse_dirt'))
-        for x,z in RL: m.p(x,-1,z,R('spruce_planks'))
+        for x,z in RL: m.p(x,-1,z,R('smooth_sandstone'))
         for j,(c,sm,b0,b1) in enumerate(JN):
             x,z=RAX(a,c); m.f((np.abs(m.x-x)<=1)&(np.abs(m.z-z)<=1)&(m.y==-1),R(CL[j]+'_wool'))
             for w_ in(-1,0,1): p=(x+D4[sm][0]*2+(w_ if sm%2==0 else 0),z+D4[sm][1]*2+(w_ if sm%2 else 0)); m.p(p[0],-1,p[1],R(CL[j]+'_wool') if w_==0 else m.V[m.Y0-1,p[1]+m.Z,p[0]+m.X])
         for x,z in dead: m.p(x,-1,z,R('red_nether_bricks'))
-        m.p(*[s[0],-1,s[1]],R('smooth_stone')); m.p(g[0],-1,g[1],R('emerald_block')); m.f((m.x>=s[0])&(m.x<=s[0])&(m.z>=a+5)&(m.z<=a+6)&(m.y==-1),R('gold_block'))
-        for j in range(len(JN)): [m.p(bx(j),y,a+3,R(CL[j]+'_concrete')) for y in(0,1)]
-        view(m,a); m.keep|=(m.y==-1)&(m.z>=a+5)&(m.z<=a+8+3*d['H'])
+        m.p(*[s[0],-1,s[1]],R('smooth_stone')); m.p(g[0],-1,g[1],R('emerald_block'))
+        for j in range(len(JN)): [m.p(bx(j),y,a+6,R(CL[j]+'_concrete') if y==BH else R('polished_tuff')) for y in(BH-1,BH)]
+        deck(m,a); m.keep|=(m.y==-1)&(m.z>=a+5)&(m.z<=a+8+3*d['H'])
     return fin(m,34,5)
 def cmd34(c,m):
     st=[]; core=[]; GO=[]; SLD='@e[type=minecraft:block_display,tag=sl34,distance=..115]'
     for k,(d,(a,e)) in enumerate(zip(m.D,m.st),1):
         RL,JN,(s,sd),g,dead,ge=rails34(d,a); n=len(JN); lay=[f'setblock {pos(x,0,z)} minecraft:rail[shape={v}] strict' for (x,z),v in sorted(RL.items())]; J_=lambda j:c.E(k,f'tag=jn,tag=i{j}','k')
         for j,(co,sm,b0,b1) in enumerate(JN):
-            x,z=RAX(a,co); st+=c.k(k,j,x+.5,.5,z+.5,'jn',bt_v=d['처음'][j],bt_l=d['처음'][j]); c.W(f'sh{k}_{j}',*[f'execute if score @s bt_v matches {v} at @s run setblock ~ ~ ~ minecraft:rail[shape={shape(sm,b)}] strict' for v,b in((0,b0),(1,b1))]); c.W(f'fl{k}_{j}','scoreboard players add @s bt_v 1',c.IF('bt_v','2..',c.S('bt_v',0)),c.f(f'sh{k}_{j}'))
+            x,z=RAX(a,co); st+=c.k(k,j,x+.5,.5,z+.5,'jn',bt_v=d['처음'][j],bt_l=d['처음'][j]); c.W(f'sh{k}_{j}',*[f'execute if score @s bt_v matches {v} at @s run setblock ~ ~ ~ minecraft:rail[shape={shape(sm,b)}] strict' for v,b in((0,b0),(1,b1))],*[f'execute if score @s bt_v matches {v} at @s run tp @e[type=minecraft:block_display,tag=sw{k}_{j},distance=..3] {pos(D4[b][0],-.42,D4[b][1])}' for v,b in((0,b0),(1,b1))]); c.W(f'fl{k}_{j}','scoreboard players add @s bt_v 1',c.IF('bt_v','2..',c.S('bt_v',0)),c.f(f'sh{k}_{j}'))
             c.W(f'jn{k}_{j}',f'execute unless score @s bt_dr matches {(sm+2)%4+1} run return run '+c.f(f'go{sm}'),f'scoreboard players operation #v bt_s = {J_(j)[:-1]},limit=1] bt_v',f'execute as {J_(j)} run '+c.f(f'fl{k}_{j}'),'playsound minecraft:block.lever.click block @a[distance=..20] ~ ~ ~ 1 1.3',*[f'execute if score #v bt_s matches {v} run return run '+c.f(f'go{b}') for v,b in((0,b0),(1,b1))]); GO.append(f'execute if entity @e[type=minecraft:marker,tag=k34,tag=jn,tag=g{k},tag=i{j},distance=..0.6] run return run '+c.f(f'jn{k}_{j}'))
-            st+=c.q(k,j,bx(j)+.5,0,a+3.5,1.05,2.05); st.append(c.label(CN[CL[j]]+' 갈림길',bx(j)+.5,2.3,a+3.5,TC[CL[j]],.85))
-        for i,(x,z) in enumerate(ge): st.append(disp('amethyst_cluster',x+.5,.35,z+.5,.95,.95,.95,f'gm gm{k} gi{i}'))
-        st+=c.k(k,90,g[0]+.5,.5,g[1]+.5,'tg'); [st.extend(c.k(k,91+i,x+.5,.5,z+.5,'tb')) for i,(x,z) in enumerate([s]+dead)]; st.append(disp('cauldron',s[0]+.5,.05,s[1]+.5,1.,.95,1.,f'ct ct{k}').replace('teleport_duration:8','teleport_duration:2')); st.append(c.label('타는 곳',s[0]+.5,1.5,a+5.6,'gold',1.)); st.append(c.label('도착',g[0]+.5,2.2,g[1]+.5,'green',1.2))
+            st+=c.q(k,j,bx(j)+.5,BH,a+6.5,1.05,1.05); st.append(c.label(CN[CL[j]],bx(j)+.5,BH+1.25,a+6.5,TC[CL[j]],.8)); st.append(disp('pearlescent_froglight',x+.5+D4[(b0,b1)[d['처음'][j]]][0],.08,z+.5+D4[(b0,b1)[d['처음'][j]]][1],.86,.12,.86,f'sw{k}_{j}').replace('teleport_duration:8','teleport_duration:4'))
+        for i,(x,z) in enumerate(ge): st.append(disp('amethyst_cluster',x+.5,.35,z+.5,1.5,1.5,1.5,f'gm gm{k} gi{i}'))
+        st+=c.k(k,90,g[0]+.5,.5,g[1]+.5,'tg'); [st.extend(c.k(k,91+i,x+.5,.5,z+.5,'tb')) for i,(x,z) in enumerate([s]+dead)]; st.append(disp('cauldron',s[0]+.5,.05,s[1]+.5,1.,.95,1.,f'ct ct{k}').replace('teleport_duration:8','teleport_duration:2')); st+=[c.label('금빛 판에 서면 광차가 떠납니다',0,BH+2.6,a+6.8,'gold',.9),c.label('▲ 양옆 계단으로 조종대에 오르세요',0,3.2,a+3.4,'yellow',1.1),c.label('출발',s[0]+.5,1.6,s[1]+.5,'gold',1.6),c.label('도착',g[0]+.5,2.2,g[1]+.5,'green',1.8)]
         c.W(f'home{k}','tag @s remove run',c.S('bt_p',-1),f'tp @e[type=minecraft:block_display,tag=ct{k},distance=..115] {pos(s[0]+.5,.05,s[1]+.5)}',*[f'tp @e[type=minecraft:block_display,tag=gm{k},tag=gi{i},distance=..115] {pos(x+.5,.35,z+.5)}' for i,(x,z) in enumerate(ge)],f'tag @e[type=minecraft:block_display,tag=gm{k},distance=..115] remove got',*[f'scoreboard players operation {J_(j)[:-1]},limit=1] bt_v = {J_(j)[:-1]},limit=1] bt_l' for j in range(n)],*[f'execute as {J_(j)} run '+c.f(f'sh{k}_{j}') for j in range(n)])
         INIT(c,k,*lay,*lay,*[f'execute as {J_(j)} run '+c.f(f'sh{k}_{j}') for j in range(n)]); core+=[init(c,k),f'execute if score @s bt_st matches {k} if entity @s[tag=run] unless entity {SLD} run '+c.f(f'home{k}'),f'execute if score @s bt_st matches {k} as {SLD} at @s run tp @e[type=minecraft:block_display,tag=ct{k},distance=..115] ~ ~-.55 ~']
         c.W(f'ar{k}',f'execute if entity @e[type=minecraft:block_display,tag=gm{k},tag=!got,distance=..115] run return run '+c.f('miss'),c.f('rest'),f'execute as {c.CORE} at @s run tag @s remove run',c.done(k))
         c.W(f'bd{k}',*[f'scoreboard players operation {J_(j)[:-1]},limit=1] bt_l = {J_(j)[:-1]},limit=1] bt_v' for j in range(n)],f'execute at {c.CORE} run tp {c.A("tag=bt_go,distance=..115")} {pos(s[0]+.5,0,s[1]+.5)} {[0,-90,180,90][sd]} 0',f'scoreboard players set {c.A("tag=bt_go,distance=..115")} bt_dr {sd+1}')
-        st.append(c.rule(k,('기둥으로 갈림길을 미리 맞추고 금빛 판에서 광차를 타세요\n보석을 모두 모아 초록 도착 자리로 가야 합니다','색 꼬리가 있는 쪽에서 들어온 광차만 갈라지고,\n갈라진 갈림길은 저절로 반대로 넘어갑니다','같은 갈림길을 여러 번 지납니다. 지날 때마다 넘어가는 것까지 셈하세요')[k-1],6.6,1.1))
+        st.append(c.rule(k,('기둥으로 갈림길을 미리 맞추고 금빛 판에서 광차를 타세요. 흰 빛이 열린 쪽입니다\n보석을 모두 모아 초록 도착 자리로 가야 합니다','색 꼬리가 있는 쪽에서 들어온 광차만 갈라지고,\n갈라진 갈림길은 저절로 반대로 넘어갑니다','같은 갈림길을 여러 번 지납니다. 지날 때마다 넘어가는 것까지 셈하세요')[k-1],13.,1.5))
     hd=kit(c,'sl34',2); RM=[]
     for p,q in((0,2),(1,3),(0,1),(0,3),(2,1),(2,3)): RM+=[f'execute if score @s bt_dr matches {(x+2)%4+1} if block ~ ~ ~ minecraft:rail[shape={shape(p,q)}] run return run '+c.f(f'go{y}') for x,y in((p,q),(q,p))]
     c.W('sled',*hd,'execute if score @s bt_v matches -2 run return run '+c.S('bt_v',-1),'execute if score @s bt_v matches -1 align xz run tp @s ~.5 ~ ~.5','execute if score @s bt_v matches -1 run return run '+c.S('bt_v',2),*[f'execute if score @s bt_v matches 1 if score @s bt_dr matches {d+1} run tp @s {n_(x/2)} ~ {n_(z/2)}' for d,(x,z) in enumerate(D4)],'execute if score @s bt_v matches 1 run return run '+c.S('bt_v',0),*[f'execute if score @s bt_v matches 2 if score @s bt_dr matches {d+1} run return run '+c.f(f'go{d}') for d in range(4)],'execute as @e[type=minecraft:block_display,tag=gm,tag=!got,distance=..0.7] at @s run '+c.f('gem'),*[f'execute if entity @e[type=minecraft:marker,tag=k34,tag=tg,tag=g{k},distance=..0.6] run return run '+c.f(f'ar{k}') for k in(1,2,3)],'execute if entity @e[type=minecraft:marker,tag=k34,tag=tb,distance=..0.6] run return run '+c.f('miss2'),*GO,*RM,c.f('miss2'))
@@ -279,7 +260,7 @@ def cmd34(c,m):
     c.W('miss','execute on passengers run title @s actionbar '+c.tx('보석이 남아 있습니다. 갈림길을 다시 맞추세요','red'),c.f('ret')); c.W('miss2','execute on passengers run title @s actionbar '+c.tx('선로 끝입니다. 갈림길을 다시 맞추세요','red'),c.f('ret')); c.W('ret','execute on passengers run '+FALL,c.f('rest'))
     core.insert(0,SL('sl34')+c.f('sled')); core.insert(0,f'execute as {SLD} at @s unless score @s bt_p = {c.CORE} bt_p run '+c.f('ret'))          # 끊겼다 온 사람의 지난 광차
     core.append('execute if entity @s[tag=run] if score @s bt_t matches 40.. run '+c.S('bt_t',0)); core.append('scoreboard players add @s bt_t 1'); core.append(f'execute if entity @s[tag=run] if score @s bt_t matches 1 as {SLD} at @s run playsound minecraft:entity.minecart.riding block @a[distance=..30] ~ ~ ~ .5 1.2')
-    c.W('feet2',NOJ,'execute if entity @s[tag=bt_sl] run return 0','execute unless block ~ ~-1 ~ minecraft:gold_block run return run '+c.S('bt_v',0),f'execute if entity {c.CORE[:-1]},tag=run] run return run title @s actionbar '+c.tx('광차가 달리고 있습니다','yellow'),'scoreboard players add @s bt_v 1','execute if score @s bt_v matches 1 run title @s actionbar '+c.tx('곧 출발합니다','gold'),'execute if score @s bt_v matches 16.. run '+c.f('board'))
+    c.W('feet2',NOJ,'execute if entity @s[tag=bt_sl] run return 0','# 지난 방의 금빛 판은 안 먹음',*here(c,3),'execute if score #in bt_s matches 0 run return run '+c.S('bt_v',0),'execute unless block ~ ~-1 ~ minecraft:gold_block run return run '+c.S('bt_v',0),f'execute if entity {c.CORE[:-1]},tag=run] run return run title @s actionbar '+c.tx('광차가 달리고 있습니다','yellow'),'scoreboard players add @s bt_v 1','execute if score @s bt_v matches 1 run title @s actionbar '+c.tx('곧 출발합니다','gold'),'execute if score @s bt_v matches 16.. run '+c.f('board'))
     c.W('board',c.S('bt_v',0),'tag @s add bt_go',f'tag {c.CORE} add run',f'scoreboard players set {c.CORE} bt_t 0',*[f'execute if score {c.CORE} bt_st matches {k} run '+c.f(f'bd{k}') for k in(1,2,3)],'tag @s remove bt_go','execute at @s run '+c.f('ride'),f'scoreboard players operation {c.CORE} bt_p = @s bt_p')
     c.W('click',f'execute if entity {c.CORE[:-1]},tag=run] run return run title @a[tag=pusher] actionbar '+c.tx('광차가 달리는 동안에는 바꿀 수 없습니다','yellow'),'playsound minecraft:block.lever.click block @a[distance=..20] ~ ~ ~ 1 1',*[f'execute if entity @s[tag=g{k},tag=i{j}] as {c.E(k,f"tag=jn,tag=i{j}","k")} run return run '+c.f(f'fl{k}_{j}') for k,d in enumerate(m.D,1) for j in range(len(d['갈림']))]); c.W('core2',*core); return st+[f'scoreboard players set {c.CORE} bt_t 0']
 # ───────── 35 보이지 않는 벽: 바닥 표시 없음. 부딪히면 잠깐 반짝
@@ -299,8 +280,9 @@ def room35():
                 if not G[x,z]: [m.p(x0+x,y,a+3+z,AIR) for y in range(4)]
     return fin(m,35,5)
 def cmd35(c,m):
-    st=[c.rule(k,('보이지 않는 벽이 미로를 이룹니다\n부딪힌 벽은 잠깐 반짝입니다','막다른 길이 더 깊어집니다','길이 좁아지고 훨씬 길어집니다')[k-1],5.8) for k in(1,2,3)]; c.W('core2',*[c.reach(k,e-1) for k,(a,e) in enumerate(m.st,1)])
-    c.W('feet2',NOJ,'scoreboard players set #n bt_s 0',*[f'execute if block ~{.36*x:g} ~ ~{.36*z:g} minecraft:barrier run '+c.f(f'bp{q}') for q,(x,z) in enumerate(D4)],'execute if score #n bt_s matches 0 run tag @s remove bt_on','execute if score #n bt_s matches 1 unless entity @s[tag=bt_on] run playsound minecraft:block.amethyst_block.hit block @s ~ ~ ~ .8 1.2','execute if score #n bt_s matches 1 run tag @s add bt_on')
-    for q,(x,z) in enumerate(D4): c.W(f'bp{q}','scoreboard players set #n bt_s 1',f'execute unless entity @s[tag=bt_on] run particle minecraft:end_rod ~{.4*x:g} ~1.1 ~{.4*z:g} {.05 if x else .35} .5 {.05 if z else .35} 0 9 normal @s')
-    return st
-for _k in(13,21,22,24,30,31,32,34,35): setattr(Q,f'room{_k}',globals()[f'room{_k}']); setattr(Q,f'cmd{_k}',globals()[f'cmd{_k}'])
+    st=[c.rule(k,('보이지 않는 벽이 미로를 이룹니다\n닿은 벽과 지나온 자리에 흰 빛이 남습니다','막다른 길이 더 깊어집니다','길이 좁아지고 훨씬 길어집니다')[k-1],5.8) for k in(1,2,3)]; c.W('core2',*[c.reach(k,e-1) for k,(a,e) in enumerate(m.st,1)],'# 남은 흰 빛: 넷으로 나눠 두 초마다 다시 뿌림','scoreboard players add @s bt_t 1',c.IF('bt_t','40..',c.S('bt_t',0)),*[f'execute if score @s bt_t matches {g*10} at @e[type=minecraft:marker,tag={t_},scores={{bt_i={g}}},distance=..115] run particle minecraft:end_rod ~ ~ ~ {v} force @a[distance=..115]' for g in range(4) for t_,v in(('w35','.12 .4 .12 0 3'),('p35','.06 0 .06 0 1'))])
+    c.W('glim','scoreboard players add #g bt_s 1','execute if score #g bt_s matches 4.. run scoreboard players set #g bt_s 0','scoreboard players operation @e[type=minecraft:marker,tag=nw35,distance=..2] bt_i = #g bt_s','tag @e[type=minecraft:marker,tag=nw35,distance=..2] remove nw35'); c.W('foot','execute if entity @e[type=minecraft:marker,tag=p35,distance=..0.4] run return 0','summon minecraft:marker ~ ~ ~ {Tags:["p35","nw35"]}','particle minecraft:end_rod ~ ~ ~ .06 0 .06 0 1 force @a[distance=..115]',c.f('glim')); c.W('wall','execute if entity @e[type=minecraft:marker,tag=w35,distance=..0.7] run return 0','summon minecraft:marker ~ ~ ~ {Tags:["w35","nw35"]}','particle minecraft:end_rod ~ ~ ~ .12 .4 .12 0 3 force @a[distance=..115]',c.f('glim'))
+    c.W('feet2',NOJ,*[f'execute at {c.CORE} positioned {pos(-15,-1,a+3)} if entity @s[dx=30,dy=3,dz={e-a-5}] at @s align xyz positioned ~.5 ~.2 ~.5 run '+c.f('foot') for a,e in m.st],'scoreboard players set #n bt_s 0',*[f'execute if block ~{.36*x:g} ~ ~{.36*z:g} minecraft:barrier run '+c.f(f'bp{q}') for q,(x,z) in enumerate(D4)],'execute if score #n bt_s matches 0 run tag @s remove bt_on','execute if score #n bt_s matches 1 unless entity @s[tag=bt_on] run playsound minecraft:block.amethyst_block.hit block @s ~ ~ ~ .8 1.2','execute if score #n bt_s matches 1 run tag @s add bt_on')
+    for q,(x,z) in enumerate(D4): c.W(f'bp{q}','scoreboard players set #n bt_s 1',f'execute positioned ~{.4*x:g} ~1.1 ~{.4*z:g} run '+c.f('wall'),f'execute unless entity @s[tag=bt_on] run particle minecraft:end_rod ~{.4*x:g} ~1.1 ~{.4*z:g} {.05 if x else .35} .5 {.05 if z else .35} 0 9 normal @s')
+    return st+[f'scoreboard players set {c.CORE} bt_t 0']
+for _k in(21,22,24,30,31,32,34,35): setattr(Q,f'room{_k}',globals()[f'room{_k}']); setattr(Q,f'cmd{_k}',globals()[f'cmd{_k}'])
