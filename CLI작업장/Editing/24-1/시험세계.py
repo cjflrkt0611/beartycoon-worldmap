@@ -1,6 +1,6 @@
-"""사용자가 직접 풀어 볼 시험 세계: 평지에 원판 서른다섯 개(남쪽 = 새 21~35호, 북쪽 = 1~20호). 인자: 임시 폴더 → saves/BearTycoon_사당시험"""
+"""사용자가 직접 풀어 볼 시험 세계: 평지에 원판 서른다섯 개(남쪽 = 새 21~35호, 북쪽 = 1~20호). 인자: 임시 폴더 → saves/BearTycoon_사당시험. --임시 = 만들기만(보정시험/c_world.py 로 시험한 뒤 옮김)"""
 import sys,os,re,time,subprocess,pathlib,glob,gzip,shutil,json; R=pathlib.Path(sys.argv[1]); H=pathlib.Path(__file__).resolve().parent; sys.path.insert(0,str(H)); import 사당팩 as K, 입구쓰기 as I
-T=pathlib.Path(os.path.expandvars(r'%APPDATA%\.minecraft\saves'))/'BearTycoon_사당시험'; assert not T.exists() or '--다시' in sys.argv; w=R/'w'; (w/'datapacks').mkdir(parents=True)
+T=pathlib.Path(os.path.expandvars(r'%APPDATA%\.minecraft\saves'))/'BearTycoon_사당시험'; assert not T.exists() or '--다시' in sys.argv or '--임시' in sys.argv; w=R/'w'; (w/'datapacks').mkdir(parents=True)
 P={s:(((s-1)%5-2)*-14 if s>20 else ((s-1)%5-2)*14,12+16*((s-21)//5) if s>20 else -12-16*((s-1)//5)) for s in range(1,36)}; D={s:(x+.5,-60,z+.5,x+.5,-60,z+(6.5 if s<=20 else -5.5),180 if s<=20 else 0) for s,(x,z) in P.items()}; K.만들기(w/'datapacks/bt_shrine',D,8,'@a',1200)
 J=glob.glob(os.path.expandvars(r'%LOCALAPPDATA%\Packages\Microsoft.4297127D64EC6_*\LocalCache\Local\runtime\java-runtime-epsilon\windows-x64\java-runtime-epsilon\bin\java.exe'))[0]
 (R/'eula.txt').write_text('eula=true\n'); (R/'server.properties').write_text('level-name=w\nlevel-type=minecraft\\:flat\nonline-mode=false\nserver-ip=127.0.0.1\nserver-port=25588\ngamemode=creative\nspawn-monsters=false\ngenerate-structures=false\npause-when-empty-seconds=-1\n'); L=R/'out.log'
@@ -14,5 +14,6 @@ p.stdin.write(''.join(q+'\n' for q in c)); p.stdin.flush(); time.sleep(5); p.std
 f=w/'level.dat'; b=bytearray(gzip.decompress(f.read_bytes())); i=b.find(b'allowCommands'); print('명령 허용 자리',i,b[i+13] if i>0 else None); 
 if i>0: b[i+13]=1
 i=b.find(b'LevelName'); n=int.from_bytes(b[i+9:i+11],'big'); nm='BearTycoon_사당시험'.encode(); b[i+9:i+11+n]=len(nm).to_bytes(2,'big')+nm; f.write_bytes(gzip.compress(bytes(b)))
+if '--임시' in sys.argv: print('만들기만',w); sys.exit()
 if T.exists(): shutil.rmtree(T)
 shutil.copytree(w,T,ignore=shutil.ignore_patterns('session.lock')); print(T,sum(q.stat().st_size for q in T.rglob('*') if q.is_file())//1024,'KB')

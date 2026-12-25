@@ -1,6 +1,6 @@
-"""시험 세계 복사본에서 원판 35곳: 들어가기 → 방 확인 → 포기 → 원판 옆으로. 인자: 이름 포트 시작 끝"""
+"""시험 세계 복사본에서 원판 35곳: 들어가기 → 방 확인 → 포기 → 원판 옆으로. 인자: 이름 포트 시작 끝 [세계 폴더]"""
 from 손님 import *; import shutil
-nm,port,a0,a1=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]),int(sys.argv[4]); SV=pathlib.Path(os.path.expandvars(r'%APPDATA%\.minecraft\saves\BearTycoon_사당시험'))
+nm,port,a0,a1=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]),int(sys.argv[4]); SV=pathlib.Path(sys.argv[5] if len(sys.argv)>5 else os.path.expandvars(r'%APPDATA%\.minecraft\saves\BearTycoon_사당시험'))
 class W(Srv):
     def __init__(s):
         o=K.만들기; K.만들기=lambda *a:{}; p=TMP/nm; shutil.rmtree(p,ignore_errors=True); cp=shutil.copytree(SV,TMP/(nm+'_w'),dirs_exist_ok=True)
