@@ -1,10 +1,10 @@
-"""정본 사본(입구 둘레 리전만, 실제로 들어간 팩 그대로)에서 진짜 접속자로 입장·도착·포기·돌아옴. 인자: 새 폴더 이름(%TEMP%/rev18 아래) 포트 사당번호들"""
-import sys,os,pathlib,shutil,subprocess,time,re; _k=[int(v) for v in sys.argv[3:]]; sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent/'보정시험')); from 손님 import *; nm,port=sys.argv[1],int(sys.argv[2]); sys.argv=['x']; import 입구쓰기 as I
-W=I.L.AR.parents[3]; KS=_k or list(I.SITE); A={k:I.자리(k) for k in KS}; OLD1=(3231.5,92,3341.0)
+"""정본 사본(입구 둘레 리전만, 실제로 들어간 팩 그대로)에서 진짜 접속자로 입장·도착·포기·돌아옴. 인자: 새 폴더 이름(%TEMP%/rev18 아래) 포트 사당번호들 [세계=<풀어 놓은 배포본 폴더>]"""
+import sys,os,pathlib,shutil,subprocess,time,re; _w=[v[3:] for v in sys.argv if v.startswith('세계=')]; _k=[int(v) for v in sys.argv[3:] if v.isdigit()]; sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent/'보정시험')); from 손님 import *; nm,port=sys.argv[1],int(sys.argv[2]); sys.argv=['x']; import 입구쓰기 as I
+W=pathlib.Path(_w[0]) if _w else I.L.AR.parents[3]; AR=W/'dimensions/minecraft/overworld/region'; KS=_k or list(I.SITE); A={k:I.자리(k) for k in KS}; OLD1=(3231.5,92,3341.0)
 def 사본(w):
     w.mkdir(parents=True); [shutil.copy2(p,w/p.name) for p in W.iterdir() if p.is_file() and p.name!='session.lock']
     for d in('datapacks','data'): (W/d).exists() and shutil.copytree(W/d,w/d)
-    d=w/'dimensions/minecraft/overworld/region'; d.mkdir(parents=True,exist_ok=True); need={(int(x+i)>>9,int(z+j)>>9) for x,_,z,*_r in [*A.values(),*([OLD1] if 1 in KS else [])] for i in(-60,60) for j in(-60,60)}; [shutil.copy2(I.L.AR/f'r.{a}.{b}.mca',d) for a,b in need if (I.L.AR/f'r.{a}.{b}.mca').exists()]
+    d=w/'dimensions/minecraft/overworld/region'; d.mkdir(parents=True,exist_ok=True); need={(int(x+i)>>9,int(z+j)>>9) for x,_,z,*_r in [*A.values(),*([OLD1] if 1 in KS else [])] for i in(-60,60) for j in(-60,60)}; [shutil.copy2(AR/f'r.{a}.{b}.mca',d) for a,b in need if (AR/f'r.{a}.{b}.mca').exists()]
 class C(Srv):
     def __init__(s):
         o,f,p=K.만들기,subprocess.Popen,TMP/nm; K.만들기=lambda *a:{}
