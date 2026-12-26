@@ -1,6 +1,7 @@
 from 공통 import *; import heapq
 x0,x1,z0,z1,y0,y1=BOX['쌍둥이']; T=None
-for n in ('두산오름','두산손질'):
+import sys
+for n in sys.argv[1:] or ('두산오름','두산손질'):
     V=load(n)[0]; T=C.tables(); G=ground(V)+y0; W=T['water'][V[-14-y0]]&(G<0)|T['water'][V[50-y0:70-y0]].any(0); N=np.where(W,-14,G).astype(int); S=snap('쌍둥이'); dn=(V!=S).any(0)
     zz,xx=np.mgrid[z0:z1,x0:x1]; Z=(zz>3562)&(zz<4038)&(xx>1562)&(xx<2038); F=np.full(N.shape,9999); q=[]; e=~Z|W; F[e]=N[e]
     for z,x in np.argwhere(e&ndi.binary_dilation(~e)): heapq.heappush(q,(int(F[z,x]),int(z),int(x)))
@@ -19,4 +20,4 @@ for n in ('두산오름','두산손질'):
     c5=(np.maximum(np.abs(np.diff(G.astype(int),axis=0,prepend=G[:1])),np.abs(np.diff(G.astype(int),axis=1,prepend=G[:,:1])))>=5)&dn
     print('   5칸↑ 벼랑 칸',int(c5.sum()))
     A=T['air'][V]; yy=np.arange(y0,y1)[:,None,None]; print('   바닥 밑 빈 칸',int((A&(yy<G[None])&(yy<=-8)&(Z&(np.hypot(xx-1770,zz-3853)<90))[None]).sum()),'방해석',int(((V==R('calcite'))&(V!=S)).sum()))
-a,b=load('두산오름')[0],load('두산손질')[0]; T=C.tables(); d=a!=b; print('벚나무·연못 물 바뀐 칸',int((d&(T['tree'][a]|T['tree'][b]|T['fluid'][a]|T['fluid'][b])).sum()),'인공',int((d&T['art'][a]).sum()),{io.REG.names[i] for i in np.unique(a[d&T['art'][a]])})
+a,b=load('두산손질' if n!='두산손질' else '두산오름')[0],load(n)[0]; T=C.tables(); d=a!=b; print('벚나무·연못 물 바뀐 칸',int((d&(T['tree'][a]|T['tree'][b]|T['fluid'][a]|T['fluid'][b])).sum()),'인공',int((d&T['art'][a]).sum()),{io.REG.names[i] for i in np.unique(a[d&T['art'][a]])})

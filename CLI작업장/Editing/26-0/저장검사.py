@@ -1,6 +1,6 @@
 """정본을 다시 읽어 설계와 대조, 지면 위 바이옴 기온, 이동 자리 판독"""
 from 공통 import *; import collections
-b=BOX['쌍둥이']; A=C.load_box(Path(L.AR),*b); V=load('두산손질')[0]; V0=snap('쌍둥이'); print('설계와 다른 칸',int((A!=V).sum())); G=ground(A)-40; ch=(V!=V0).any(0)
+b=BOX['쌍둥이']; A=C.load_box(Path(L.AR),*b); V=load('두산손질2')[0]; V0=snap('쌍둥이'); print('설계와 다른 칸',int((A!=V).sum())); G=ground(A)-40; ch=(V!=V0).any(0)
 cold={'windswept_hills','windswept_forest','windswept_gravelly_hills','taiga','snowy_plains','snowy_taiga','grove','snowy_slopes','frozen_peaks','jagged_peaks','old_growth_spruce_taiga'}
 o=collections.Counter(); bad=[]
 for rz in (6,7):
