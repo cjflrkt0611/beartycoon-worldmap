@@ -51,6 +51,9 @@ def work(a):
                     q = (cx*16+int(x), int(y)-64, cz*16+int(z)); v[y, z, x] = vn[y, z, x]; e.pop(q, None); hands.append((*q, ka, kb))
                     if q in en: e[q] = en[q]
         d = vb != v; idx = np.flatnonzero(d)
+        for y, z, x in np.argwhere(d & np.isin(v, [g for g in np.unique(v[d]) if nm(io.REG.keys[g]).endswith('_banner')])):      # 깃발은 블록 엔티티가 있어야 보이는데 우리 세계에 빠진 것이 있어 채운다
+            q = (cx*16+int(x), int(y)-64, cz*16+int(z))
+            if q not in e: e[q] = {'components': (10, {}), 'keepPacked': (1, b'\0'), **{k: (3, w.to_bytes(4, 'big', signed=True)) for k, w in zip('xyz', q)}, 'id': (8, 'minecraft:banner')}; r['채운 깃발'] += 1
         for q in set(eb) | set(e):
             if eb.get(q) != e.get(q): assert d[q[1]+64, q[2] & 15, q[0] & 15], ('블록은 같은데 속 내용만 다름', q)
         if not len(idx): continue
@@ -60,7 +63,7 @@ def work(a):
         for p, q in zip(s.tolist(), t.tolist()): runs += [int(idx[p])-last, q-p, P(A[p]), P(C[p])]; last = int(idx[p])+q-p
         chunks[f'{cx},{cz}'] = runs; r['칸'] += len(idx); r['청크'] += 1
         for q in sorted(e):
-            if e[q] != eb.get(q): bes.append([*q, base64.b64encode(io.serialize('', e[q])).decode()])
+            if d[q[1]+64, q[2] & 15, q[0] & 15]: bes.append([*q, base64.b64encode(io.serialize('', e[q])).decode()])
     if chunks:
         names = [io.REG.keys[g] for g in pal]
         d = dict(region=rn, palette=names, chunks=chunks, block_entities=bes); r['블록 엔티티'] = len(bes); r['리전'] = 1
