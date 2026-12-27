@@ -1,0 +1,1 @@
+import sys; from PIL import Image; a=sys.argv[2:]; P='../../Preview/29-0/'; I=[Image.open(f'{P}눈_{k}.png').resize((800,500),Image.LANCZOS) for k in a]; W=Image.new('RGB',(1608,508*((len(I)+1)//2)-8),'white'); [W.paste(m,(i%2*808,i//2*508)) for i,m in enumerate(I)]; W.save(P+sys.argv[1]+'.png')
