@@ -105,7 +105,10 @@ def shrine(s):
     B(s,-10,10,46,58,88,88,QZ); disc(s,0,59,87,2,8)
     for w in range(48,58): P(s,-11,w,87,ST(QI,s,'r','top')); P(s,-11,w,88,QZ); P(s,11,w,87,ST(QI,s,'l','top')); P(s,11,w,88,QZ)
     pic={'S':["..ggg..",".ggggg.","ggggggg","ggggggg","ggggggg",".ggggg.","..ggg.."],'W':["b.b.b.b",".b.b.b.","ccccccc","bcbcbcb","ccccccc","bbbbbbb","lllllll"],'E':["...g...","..ggg..","...g...","w.....w","wwwwwww",".wwwww.","bbbbbbb"],'N':["l..q..l",".l.q.l.","..qqq..","qqqqqqq","..qqq..",".l.q.l.","l..q..l"]}[s]
-    CH={'g':GO,'b':R('blue_terracotta'),'c':R('cyan_terracotta'),'l':R('lapis_block'),'w':R('stripped_acacia_log',axis='y'),'q':QZ,'.':SMO}
+    if s=='N': SM_=R('brown_terracotta')
+    else: SM_=SMO
+    CH={'g':GO,'b':R('blue_terracotta'),'c':R('cyan_terracotta'),'l':R('lapis_block'),'w':R('stripped_acacia_log',axis='y'),'q':QZ,'.':SM_}
+    if s=='W': CH.update(b=R('lapis_block'),c=R('prismarine'),l=R('dark_prismarine'))
     B(s,-4,4,47,47,76,84,CHI)
     for j,r in enumerate(pic):
         for i,c in enumerate(r): P(s,i-3,47,83-j,CH[c])
@@ -139,9 +142,10 @@ for s in SD:
     for u in(-15,-9,-3,3,9,15):
         for d in(0,1):
             for e in(0,1): B(s,u-d if u<0 else u+d,u-d if u<0 else u+d,15+e,15+e,105,111,QZ)
-        for d in(0,1):
-            q=u-d if u<0 else u+d; P(s,q,16,105,CHI); P(s,q,16,108,TC(s)); P(s,q,16,111,GO)
     for u in range(-18,19): P(s,u,18,112,ST(QI,s,'i','top'))
+for s in SD:
+    for u in(-15,-9,-3,3,9,15):
+        for d in(0,1): q=u-d if u<0 else u+d; P(s,q,16,105,CHI); P(s,q,16,108,TC(s)); P(s,q,16,111,GO)
 V[112+64][MM<=17]=QZ; V[113+64][MM<=18]=QZ
 for s in SD:
     for u in range(-18,19): P(s,u,18,113,GO if u%4==0 else TC(s) if u%2==0 else QZ)
@@ -209,8 +213,9 @@ for sx in(-1,1):
 def side_of(x,z): return ('E' if x>0 else 'W') if abs(x)>abs(z) else ('S' if z>0 else 'N')
 base=A0[4+64]; cols=[(x,z) for z in range(-134,135) for x in range(-134,135) if 104<=max(abs(x),abs(z))<=134 and nm(base[z+250,x+250])=='chiseled_sandstone' and nm(base[z+250,x+251])=='air' and nm(base[z+250,x+249])=='air' and nm(base[z+251,x+250])=='air']
 def XB(x0,x1,z0,z1,y0,y1,t): V[y0+64:y1+65,z0+250:z1+251,x0+250:x1+251]=t
+for x,z in cols: XB(x-2,x+2,z-2,z+2,4,23,AIR)
 for x,z in cols:
-    s=side_of(x,z); XB(x-2,x+2,z-2,z+2,4,23,AIR)
+    s=side_of(x,z)
     if min(abs(x),abs(z))<=22 and max(abs(x),abs(z))>=126: continue
     out=max(abs(x),abs(z))>=126
     for y in range(4,24):
@@ -246,7 +251,7 @@ def gate(s):
         k=max(0,(y-4)//10); uo=20-k; wo=138-k
         if y<4: 
             for u in range(-20,21):
-                if 6<=abs(u)<=20 and abs(u)>13:
+                if 6<=abs(u)<=20:
                     for w in range(130,139):
                         if nm(G(s,u,w,y))=='air' or nm(G(s,u,w,y)).endswith('_stairs'): P(s,u,w,y,SS if w<138 else CUT)
             continue
@@ -257,7 +262,7 @@ def gate(s):
         if 17<=y<=33: B(s,-5,5,127,135,y,y,CUT)
     for a_ in(-1,1):                                                 # 탑 처마
         for u in range(5,18):
-            P(s,a_*u,135,45,ST(SI,s,'i','top')); P(s,a_*u,125,45,ST(SI,s,'o','top')); B(s,a_*u,a_*u,125,135,46,46,SMO); P(s,a_*u,134,44,GO if u%4==3 else TC(s) if u%2 else CUT)
+            P(s,a_*u,135,45,ST(SI,s,'i','top')); P(s,a_*u,125,45,ST(SI,s,'o','top')); B(s,a_*u,a_*u,125,135,46,46,SMO); P(s,a_*u,134,44,GO if u%4==3 else TC(s) if u%2 else CUT) if u>5 else None
         for w in range(126,135): P(s,a_*17,w,45,ST(SI,s,'l' if a_>0 else 'r','top')); P(s,a_*5,w,45,ST(SI,s,'r' if a_>0 else 'l','top'))
         for u in(9,16):                                                # 깃대 홈과 깃발
             for y in range(4,53):
@@ -293,7 +298,9 @@ def gate(s):
                     else: t=SMO
                     for j in q[2]: P(s,a_*(k_ if q[0]=='u' else j),(j if q[0]=='u' else k_),y,t); 
                     for j in q[2]: P(s,a_*(k_ if q[0]=='u' else j),(j if q[0]=='u' else k_),y-1,CUT) if y-1>3 else None
-        B(s,a_*15,a_*16,133,134,25,25,SMO)
+        B(s,a_*15,a_*16,133,134,25,25,SMO); B(s,a_*15,a_*16,133,134,26,28,CUT)
+        for u in range(6,17): P(s,a_*u,126,44,GO if u%4==3 else TC(s) if u%2 else CUT)
+        disc(s,a_*11,126,35,3); P(s,a_*11,126,35,OCH)
         B(s,a_*8,a_*9,126,127,4,6,AIR); B(s,a_*17,a_*20,131,132,26,28,AIR); B(s,a_*17,a_*20,131,132,25,25,SMO)
 for s in SD: gate(s)
 # ---------- 8) 곰 석상(앉은 곰, 해 관) · 돌바늘 · 계단 받침
@@ -317,7 +324,7 @@ def bear(s,u0,w0,y0,k=1.,body=SMO):
     d=(a/k)**2+(Y-28.5)**2; m=(abs(Z+.5)<=e)&(d<=3.2**2); put(m,GO); put(m&(d<=1.2),OCH)
     for j_,i_,q in np.argwhere(col!=-1): P(s,u0+a[j_,i_,q],w0+c[j_,i_,q],y0+j_,col[j_,i_,q])
 def oblisk(s,u,w,y0,h):
-    B(s,u-3,u+3,w-3,w+3,y0-2,y0,CUT); B(s,u-2,u+2,w-2,w+2,y0+1,y0+2,CHI)
+    B(s,u-3,u+3,w-3,w+3,y0-4,y0,CUT); B(s,u-2,u+2,w-2,w+2,y0+1,y0+2,CHI)
     for y in range(y0+3,y0+h):
         p=1; B(s,u-p,u+p,w-p,w+p,y,y,CUT)
         c=TC(s) if (y-y0)%6 in(1,2,3) else CHI
@@ -361,5 +368,41 @@ for s in SD:
         for w in(110,132): inlay(s,u,w,25)
     for u in(-134,-122,122,134): inlay(s,u,135,26)
     for u in(-22,22): inlay(s,u,134,3)
+    for u,w,y in((0,119,25),(29,117,25),(83,117,25),(96,117,25),(35,135,3),(15,118,26),(109,116,26),(116,109,26)): inlay(s,u,w,y); inlay(s,-u,w,y)
     for u in range(-12,13,8): inlay(s,u,17,104); inlay(s,u,9,104)
+# ---------- 10) 독립 검토 고침: 옛 돌바늘 구덩이 메움, 단 가장자리 난간, 계단 귀퉁이 모양, 받침·턱 빛
+for s in SD:
+    for a_ in(-1,1):
+        U0,U1=range(a_*17-7,a_*17+8),range(152,165); h=np.full((len(U0),len(U1)),np.nan)
+        for i,u in enumerate(U0):
+            for j,w in enumerate(U1):
+                if 12<=abs(u)<=22 and 154<=w<=161: continue
+                y=next((y for y in range(12,-40,-1) if nm(G(s,u,w,y)) not in('air','dead_bush','short_dry_grass','tall_dry_grass','cactus')),-14); h[i,j]=y if nm(G(s,u,w,y)) in('sand','sandstone','smooth_sandstone','cut_sandstone') else np.nan
+        k=np.isnan(h); h[k]=np.nanmedian(h)
+        for _ in range(400): m=(np.pad(h,1,'edge')[:-2,1:-1]+np.pad(h,1,'edge')[2:,1:-1]+np.pad(h,1,'edge')[1:-1,:-2]+np.pad(h,1,'edge')[1:-1,2:])/4; h[k]=m[k]
+        for i,u in enumerate(U0):
+            for j,w in enumerate(U1):
+                if 12<=abs(u)<=22 and 154<=w<=161:
+                    for y in range(-16,int(round(h[i,j]))+1):
+                        if nm(G(s,u,w,y))=='air' or nm(G(s,u,w,y)).startswith(('chis','cut_')): P(s,u,w,y,R('sand') if y>h[i,j]-3 else SS)
+    for y,p,m,skip in((55,84,SMO,lambda u:abs(u)<=7),(76,61,SMO,lambda u:abs(u)<=7),(103,28,QZ,lambda u:11<=abs(u)<=15)):
+        for u in range(-p,p+1):
+            if not skip(u) and nm(G(s,u,p,y))=='air' and nm(G(s,u,p,y-1))!='air': P(s,u,p,y,m)
+    for u,w,y in((20,139,5),(34,139,5),(20,151,5),(34,151,5),(109,121,26),(133,121,26),(109,133,26),(133,109,26),(121,109,26)): inlay(s,u,w,y); inlay(s,-u,w,y)
+_D={'south':(1,0),'north':(-1,0),'east':(0,1),'west':(0,-1)}; _O={'south':'north','north':'south','east':'west','west':'east'}; _C={'north':'west','west':'south','south':'east','east':'north'}
+_st=np.isin(V,[i for i,n in enumerate(io.REG.names) if n.endswith('_stairs')])
+def _at(y,z,x): return io.REG.props[V[y,z,x]] if _st[y,z,x] else None
+def shp(y,z,x):
+    p=_at(y,z,x); f,h=p['facing'],p['half']; d=_D[f]; can=lambda e:(lambda q:q is None or q['facing']!=f or q['half']!=h)(_at(y,z+_D[e][0],x+_D[e][1]))
+    for k,n in((1,'outer'),(-1,'inner')):
+        q=_at(y,z+k*d[0],x+k*d[1])
+        if q and q['half']==h and _D[q['facing']][0]*d[0]+_D[q['facing']][1]*d[1]==0 and can(_O[q['facing']] if k==1 else q['facing']): return n+('_left' if q['facing']==_C[f] else '_right')
+    return 'straight'
+_fx=[]
+for y,z,x in np.argwhere(_st&(V!=A0)):
+    if 0<z<500 and 0<x<500:
+        e=shp(y,z,x); p=io.REG.props[V[y,z,x]]
+        if p['shape']!=e: _fx.append((y,z,x,R(nm(V[y,z,x]),**{**p,'shape':e})))
+for y,z,x,t in _fx: V[y,z,x]=t
+print('귀퉁이 계단',len(_fx))
 u_,i_=np.unique(V,return_inverse=True); np.savez_compressed(E2/'겉_새.npz',v=i_.reshape(V.shape).astype(np.uint16),keys=np.array([io.REG.keys[k] for k in u_])); print('바뀐 칸',int((V!=A0).sum()),'블록 종류',len(u_))

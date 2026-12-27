@@ -36,4 +36,4 @@ for _ in range(15):
     LV=np.where(op|(LV>0)&~op&np.isin(N,list(EM_)),m,LV)
 up_=np.zeros_like(LV); up_[:-1]=LV[1:]; st=(H>=0)&~np.char.endswith(N,'_stairs')&~np.isin(N,['jungle_leaves']); 
 for t,y0,y1,r0,r1 in(('주랑',3,3,99,136),('넓은 단',25,26,101,136),('둘째 단',54,54,73,84),('셋째 단',75,75,48,61),('꼭대기',102,104,0,28)):
-    z=st[y0+24:y1+25]&(MM>=r0)&(MM<=r1); g=up_[y0+24:y1+25][z]; q=[W3((p[0]+y0+24,p[1],p[2])) for p in np.argwhere(z)[g==0]]; print('밤빛',t,'설 자리',len(g),'빛0',len(q),Counter((a//12*12,b,c//12*12) for a,b,c in q).most_common(5))
+    z=st[y0+24:y1+25]&(MM>=r0)&(MM<=r1); g=up_[y0+24:y1+25][z]; q=[W3((p[0]+y0+24,p[1],p[2])) for p in np.argwhere(z)[g==0]]; print('밤빛',t,'설 자리',len(g),'빛0',len(q),Counter((abs(a),b,abs(c)) for a,b,c in q).most_common(24))
