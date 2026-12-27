@@ -1,0 +1,36 @@
+
+[고원 x4724-5385 z1562-2020] 칸 202831  높이 [137, 162, 164, 178, 206] 경사중앙 0.21 평평(<.08) 27%
+ 땅 [('grass_block', '80.6%'), ('coarse_dirt', '2.4%'), ('polished_andesite_slab', '2.1%'), ('smooth_stone', '1.7%'), ('andesite', '1.5%'), ('stone', '1.3%'), ('polished_andesite', '1.3%'), ('moss_block', '1.0%'), ('tuff_bricks', '0.7%'), ('stone_brick_stairs', '0.7%'), ('calcite', '0.7%'), ('stone_bricks', '0.6%')]
+ 나무 덮음 4.6% 지표식물 0.0% 사람손 12.7%
+ 바이옴 [('meadow', '97%'), ('forest', '3%'), ('plains', '0%')]
+ 건물 4 덮음 1.3%
+
+[고원 x4332-4672 z1777-2100] 칸 68675  높이 [134, 137, 139, 141, 146] 경사중앙 0.12 평평(<.08) 32%
+ 땅 [('grass_block', '90.7%'), ('coarse_dirt', '2.8%'), ('gravel', '1.6%'), ('white_wool', '1.1%'), ('dirt', '0.6%'), ('stone', '0.6%'), ('andesite', '0.5%'), ('spruce_fence', '0.4%'), ('light_blue_wool', '0.4%'), ('cobblestone', '0.3%'), ('stone_brick_stairs', '0.1%'), ('spruce_trapdoor', '0.1%')]
+ 나무 덮음 10.4% 지표식물 0.0% 사람손 5.2%
+ 바이옴 [('meadow', '96%'), ('forest', '4%')]
+ 건물 5 덮음 5.1%
+
+[고원 x5238-5573 z1974-2267] 칸 63025  높이 [135, 143, 145, 146, 154] 경사중앙 0.12 평평(<.08) 37%
+ 땅 [('grass_block', '89.0%'), ('coarse_dirt', '2.5%'), ('gravel', '2.4%'), ('white_wool', '1.5%'), ('spruce_fence', '0.8%'), ('cobblestone', '0.5%'), ('stone', '0.5%'), ('dirt', '0.4%'), ('andesite', '0.4%'), ('light_blue_wool', '0.3%'), ('spruce_planks', '0.3%'), ('spruce_trapdoor', '0.2%')]
+ 나무 덮음 7.1% 지표식물 0.0% 사람손 7.7%
+ 바이옴 [('meadow', '96%'), ('forest', '4%')]
+ 건물 8 덮음 12.4%
+
+[고원 x4906-5210 z2111-2387] 칸 54136  높이 [126, 131, 133, 135, 143] 경사중앙 0.12 평평(<.08) 31%
+ 땅 [('grass_block', '89.8%'), ('gravel', '2.7%'), ('coarse_dirt', '2.5%'), ('white_wool', '1.5%'), ('dirt', '0.7%'), ('spruce_fence', '0.5%'), ('stone', '0.3%'), ('andesite', '0.3%'), ('sand', '0.2%'), ('light_blue_wool', '0.2%'), ('stone_brick_stairs', '0.2%'), ('spruce_planks', '0.2%')]
+ 나무 덮음 11.4% 지표식물 0.0% 사람손 3.3%
+ 바이옴 [('meadow', '99%'), ('forest', '1%')]
+ 건물 4 덮음 5.8%
+
+[고원 x5308-5533 z1366-1667] 칸 45970  높이 [139, 148, 150, 152, 161] 경사중앙 0.13 평평(<.08) 31%
+ 땅 [('grass_block', '84.7%'), ('coarse_dirt', '4.6%'), ('white_wool', '3.4%'), ('gravel', '2.6%'), ('light_blue_wool', '0.8%'), ('spruce_planks', '0.7%'), ('stone', '0.5%'), ('spruce_fence', '0.4%'), ('spruce_trapdoor', '0.4%'), ('cobblestone', '0.3%'), ('yellow_wool', '0.3%'), ('dirt', '0.2%')]
+ 나무 덮음 6.6% 지표식물 0.0% 사람손 7.0%
+ 바이옴 [('meadow', '95%'), ('forest', '5%'), ('snowy_plains', '0%')]
+ 건물 5 덮음 19.2%
+
+[고원 x4598-4806 z1349-1635] 칸 37845  높이 [138, 155, 157, 159, 170] 경사중앙 0.13 평평(<.08) 26%
+ 땅 [('grass_block', '83.0%'), ('coarse_dirt', '3.6%'), ('white_wool', '3.5%'), ('gravel', '2.7%'), ('spruce_planks', '0.9%'), ('stone', '0.9%'), ('red_wool', '0.7%'), ('light_blue_wool', '0.5%'), ('stone_brick_stairs', '0.5%'), ('cobblestone', '0.4%'), ('dirt', '0.4%'), ('gray_wool', '0.4%')]
+ 나무 덮음 6.7% 지표식물 0.0% 사람손 8.4%
+ 바이옴 [('meadow', '98%'), ('forest', '2%'), ('snowy_plains', '0%'), ('taiga', '0%'), ('snowy_taiga', '0%')]
+ 건물 8 덮음 12.8%

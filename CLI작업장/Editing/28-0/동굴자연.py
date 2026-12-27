@@ -12,7 +12,7 @@ w=0; f=0; D3=None
 for n,cx,cz,fl,rx,rz,h in LB:
     q=((xg-cx)/rx)**2+((zg-cz)/rz)**2; k=np.exp(-2.2*q)+1e-9; w=w+k; f=f+k*fl; dd=np.sqrt(((x3-cx)/rx)**2+((z3-cz)/rz)**2+((y3-fl-2)/np.where(y3>fl,h,9))**2); D3=dd if D3 is None else np.minimum(D3,dd)
 F1=f/w+np.round(p12*1.3)*1.0+p5*.35; dist,ix=ND.distance_transform_edt(~ex,return_indices=True); t=np.clip(dist/9,0,1); t=t*t*(3-2*t); F=np.where(ex,F0,F0[ix[0],ix[1]]*(1-t)+F1*t); 
-main=np.sqrt(((x3-1068)/60)**2+((z3-1095)/49)**2+((y3-72)/np.where(y3>72,58,20))**2); D3=np.minimum(D3,main)+.14*n9+.06*n4
+main=np.sqrt(((x3-1068)/60)**2+((z3-1095)/49)**2+((y3-72)/np.where(y3>72,58,20))**2); ED_=np.minimum(np.minimum(x3-O[0],O[0]+XX-1-x3),np.minimum(z3-O[2],O[2]+ZZ-1-z3)).astype(np.float32); D3=np.minimum(D3,main)+.14*n9+.06*n4+np.clip((13-ED_)/11,0,1)*.9   # 상자 끝에서 막힘
 CAVE=(D3<1)&(y3>F[None])&(y3<137); V[CAVE&~man&~lava0]=AIR
 # 용암 주머니 터짐 막기: 새로 드러난 용암(못·줄기 말고)
 fall=lava0&(np.hypot(x3-1070,z3-1102)<8)&(y3>49); V[fall]=A[fall]
@@ -124,7 +124,9 @@ for cx,cz,ax,az in((974,1080,-1,-.3),(1144,1072,1,-.4),(1000,1156,-.6,1),(1098,1
             if e<3.6 and not RD[i+a,j+c]: 
                 for k in range(g-4,g+1): B.s(x+c,k,z+a,'lava' if e<2.2 and k==g else 'magma_block' if e<2.9 and k==g else 'smooth_basalt')
                 for k in range(g+1,g+4): B.s(x+c,k,z+a,'air')
-    for k in range(g,tp+2): B.s(x,k,z,'lava'); 
+    for k in range(g,tp+2): B.s(x,k,z,'lava',level='0' if k in(g,tp+1) else '8')   # 위 샘 하나에서 흘러내림
+    for a_,c_ in((1,0),(-1,0),(0,1),(0,-1)): B.s(x+a_,tp+1,z+c_,'magma_block') if B.g(x+a_,tp+1,z+c_)=='air' else None
+    
     occ[i-4:i+5,j-4:j+5]=1
 # 6) 굴집: 바위벽에 난 문과 창
 LOG,PL='stripped_dark_oak_log','spruce_planks'; AW=['brown','orange','red','terracotta','brown']
@@ -183,14 +185,15 @@ def ok_home(i,j,k,fi):
     I=i-dz*vs[:,None]+a[1]*us[None]; J=j-dx*vs[:,None]+a[0]*us[None]
     if I.min()<1 or J.min()<1 or I.max()>=ZZ-1 or J.max()>=XX-1: return False
     return sol[k:k+6][:,I,J].mean()>.8 and not RD[I,J].any()
-nn_=0; up_=0; PIC=[]
+nn_=0; up_=0; PIC=[]; import os,json as js_; BAN=[tuple(q) for q in js_.load(open('_굴집뺄것.json'))] if os.path.exists('_굴집뺄것.json') else []; r0_=r
 for i,j,k,fi,lv in cs:
     if nn_>=62: break
     if any((i-a)**2+(j-c)**2+((k-e)*1.2)**2<58 for a,c,e in hs_): continue
     if lv and (up_>=26): continue
     if np.hypot(j+O[0]-1070,i+O[2]-1102)<20 or not ok_home(i,j,k,fi): continue
-    dx,dz=DI[fi]; cavehome(j-dx*2+O[0],k+O[1],i-dz*2+O[2],fi,nn_,lv); hs_.append((i,j,k)); nn_+=1; up_+=lv>0; PIC.append((j+O[0],k+O[1],i+O[2],fi,lv)); occ[i-3:i+4,j-3:j+4]=1
-print('굴집',nn_,'그중 위층',up_,round(time.time()-t0,1))
+    if (j+O[0],k+O[1],i+O[2]) in BAN: continue
+    r=np.random.default_rng(abs(hash((int(i),int(j),int(k))))%2**32); dx,dz=DI[fi]; cavehome(j-dx*2+O[0],k+O[1],i-dz*2+O[2],fi,nn_,lv); hs_.append((i,j,k)); nn_+=1; up_+=lv>0; PIC.append((j+O[0],k+O[1],i+O[2],fi,lv)); occ[i-3:i+4,j-3:j+4]=1
+r=np.random.default_rng(77); print('굴집',nn_,'그중 위층',up_,round(time.time()-t0,1))
 # 7) 바위집·노점·모닥불
 def rockhut(x,y,z,R,f,k):
     n=ns(2,(R*2+6,2*R+5,2*R+5)); q0=['tuff','cobbled_deepslate','dripstone_block','andesite','tuff']; H=R*1.25

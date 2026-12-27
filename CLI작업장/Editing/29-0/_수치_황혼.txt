@@ -1,0 +1,12 @@
+
+[황혼 전체] 칸 1736500  높이 [-19, 3, 11, 39, 126] 경사중앙 0.30 평평(<.08) 8%
+ 땅 [('grass_block', '73.4%'), ('stone', '10.7%'), ('andesite', '6.7%'), ('gravel', '1.8%'), ('dirt', '1.5%'), ('clay', '1.4%'), ('snow_block', '1.2%'), ('tuff', '1.2%'), ('coarse_dirt', '0.5%'), ('spruce_fence', '0.5%'), ('oak_fence', '0.3%'), ('jungle_fence', '0.1%')]
+ 나무 덮음 28.1% 지표식물 0.0% 사람손 1.2%
+ 바이옴 [('russet', '28%'), ('maple', '23%'), ('olive', '14%'), ('amber', '14%'), ('copper', '9%'), ('old_lakebed', '7%'), ('snowy_plains', '3%'), ('snowy_taiga', '2%'), ('meadow', '1%')]
+
+[단풍 바이옴] 칸 1643183  높이 [-19, 3, 11, 39, 126] 경사중앙 0.30 평평(<.08) 8%
+ 땅 [('grass_block', '74.4%'), ('stone', '10.5%'), ('andesite', '6.8%'), ('gravel', '1.8%'), ('dirt', '1.6%'), ('clay', '1.5%'), ('tuff', '1.2%'), ('coarse_dirt', '0.5%'), ('spruce_fence', '0.5%'), ('oak_fence', '0.3%'), ('jungle_fence', '0.1%'), ('dark_oak_fence', '0.1%')]
+ 나무 덮음 29.2% 지표식물 0.0% 사람손 1.2%
+ 바이옴 [('russet', '30%'), ('maple', '24%'), ('olive', '15%'), ('amber', '15%'), ('copper', '9%'), ('old_lakebed', '7%')]
+잎 종류 [('oak_leaves', 399499), ('dark_oak_leaves', 67601), ('spruce_leaves', 663), ('jungle_leaves', 231), ('azalea_leaves', 3)]
+잎이 놓인 바이옴 [('beartycoon:maple', '28%'), ('beartycoon:russet', '26%'), ('beartycoon:amber', '18%'), ('beartycoon:olive', '12%'), ('beartycoon:copper', '9%'), ('beartycoon:old_lakebed', '6%')]

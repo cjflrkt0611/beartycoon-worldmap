@@ -12,7 +12,7 @@ def cof(n):
     c=tuple(int(v) for v in _c(n))
     if c==(170,80,170): return {'red_carpet':(160,40,35),'yellow_carpet':(240,190,50),'orange_carpet':(235,120,30),'potted_cactus':(70,120,40)}.get(n,(150,112,72))
     return c
-def load(n): d=np.load(f'지도_{n}.npz'); return {k:d[k] for k in d.files}
+def load(n): d=np.load(Path(__file__).resolve().parent/f'지도_{n}.npz'); return {k:d[k] for k in d.files}
 def image(M,x0,x1,z0,z1,s=1):
     o=M['o']; w=np.s_[z0-o[1]:z1-o[1],x0-o[0]:x1-o[0]]; nm=M['names']; col=np.array([cof(n) for n in nm],np.float32); sf=M['sf'][w]; im=col[sf].copy(); b=M['bio'][w]; bn=M['bn']; gt=np.array([TINT.get(k,((145,189,89),(119,171,47)))[0] for k in bn],np.float32); ft=np.array([TINT.get(k,((145,189,89),(119,171,47)))[1] for k in bn],np.float32)
     isg=np.isin(nm,['grass_block','short_grass','tall_grass','fern','large_fern','bush']); isl=np.isin(nm,['oak_leaves','dark_oak_leaves','jungle_leaves','acacia_leaves','mangrove_leaves','vine']); g=isg[sf]; l=isl[sf]; im[g]=gt[b][g]*.86; im[l]=ft[b][l]*.72; wt=nm[sf]=='water'; im[wt]=(58,105,190)
