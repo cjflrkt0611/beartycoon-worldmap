@@ -2,7 +2,7 @@
 만들기(폴더, 입구={번호:(x,y,z,돌아올x,y,z,돌아볼방향)}, 칸, 누구, 끊김기다림틱)   x·z 는 원판 한가운데 좌표"""
 import json,pathlib,shutil,struct,gzip,sys,functools; HERE=pathlib.Path(__file__).resolve().parent; sys.path.insert(0,str(HERE)); import 사당방 as B, 사당퍼즐 as Q, 사당퍼즐2 as Q2, 사당퍼즐3 as Q3; from 개인던전팩 import sel
 NS='bt_shrine'; DIM=NS+':room'; GAP=256; Y0=64; NAME={1:'별조각 쌓기',2:'이어지는 촛불'}; HOW={1:'떨어지는 조각을 쌓아 가로줄 일곱을 지우세요',2:'정해진 수의 초로 불씨와 촛대를 모두 이으세요'}
-NAME.update(Q.NAME); HOW.update(Q.HOW); AIM=7; COL=['light_blue','yellow','magenta','lime','red','blue','orange']
+NAME.update(Q.NAME); HOW.update(Q.HOW); import 사당이름; assert NAME==사당이름.OLD; NAME.update(사당이름.NAME); AIM=7; COL=['light_blue','yellow','magenta','lime','red','blue','orange']
 SH=[[(-1,0),(0,0),(1,0),(2,0)],[(0,0),(1,0),(0,1),(1,1)],[(-1,0),(0,0),(1,0),(0,1)],[(-1,0),(0,0),(0,1),(1,1)],[(-1,1),(0,1),(0,0),(1,0)],[(-1,1),(-1,0),(0,0),(1,0)],[(1,1),(-1,0),(0,0),(1,0)]]
 def rots(t):
     if t==1: return [SH[1]]*4
@@ -57,7 +57,7 @@ def 만들기(out,doors,slots=8,who='@a',grace=1200):
         w(f's{s}/home','# 이 사당 입구로(@s)',fn('gm_back'),f'execute in minecraft:overworld run tp @s {bx} {by} {bz} {byaw} 0','execute at @s run playsound minecraft:block.beacon.deactivate master @s ~ ~ ~ .7 1.4')
         w(f's{s}/quit','scoreboard players set #out bt_s 1',fn(f's{s}/home'),'title @s actionbar '+tx('포기하고 입구로 돌아왔습니다','gray'))
         w(f's{s}/solve','# 해결(@s): 증표는 한 사람 한 번','scoreboard players set #out bt_s 1',fn(f's{s}/home'),'# 입구로 온 뒤에 줘야 짐이 가득 차도 발밑에 떨어짐',f'execute unless score @s bt_done{s} matches 1.. at @s run '+fn(f's{s}/reward'),'title @s times 10 60 20',f'title @s subtitle {tx(NAME[s])}',f'title @s title {tx("사당을 풀었습니다","aqua")}','execute at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1')
-        w(f's{s}/reward',f'scoreboard players set @s bt_done{s} 1',f'give @s minecraft:echo_shard[minecraft:item_name={tx(NAME[s]+" 사당의 증표","aqua")},minecraft:lore=[{tx("사당 "+str(s)+"호를 푼 이에게","gray")}],minecraft:rarity="rare",minecraft:enchantment_glint_override=true,minecraft:custom_data={{bt_seal:{s}}}] 1')
+        w(f's{s}/reward',f'scoreboard players set @s bt_done{s} 1',f'give @s minecraft:echo_shard[minecraft:item_name={tx(NAME[s]+" 증표","aqua")},minecraft:lore=[{tx("사당 "+str(s)+"호를 푼 이에게","gray")}],minecraft:rarity="rare",minecraft:enchantment_glint_override=true,minecraft:custom_data={{bt_seal:{s}}}] 1')
         w(f's{s}/mark','# 이미 푼 사람에게만 보이는 빛 가루',f'particle minecraft:end_rod {ex} {ey+20} {ez+9 if byaw==180 else ez-9} 3 3 3 0.01 6 force @s')
         tick+=[f'execute if score #clock bt_s matches 0 positioned {ex} {ey} {ez} as {A("distance=..90,scores={bt_done%d=1..}"%s)} run '+fn(f's{s}/mark')]
         zmax=rooms[s].V.shape[1]-12

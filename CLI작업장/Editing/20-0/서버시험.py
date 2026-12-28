@@ -17,7 +17,7 @@ for n in ([] if LST else ('떠있음', '샘', '요철', '고목뿌리')): walk(j
 T = sorted({(a >> 2, c >> 2) for a, c in ch if 0 <= a < 376 and 0 <= c < 376}); print('고친 청크', len(ch), '여는 묶음(4×4청크)', len(T), flush=True)
 pre = set(re.findall(r'다열림_(\d+)_(\d+)', open(sys.argv[2], encoding='utf8', errors='replace').read())) if len(sys.argv) > 2 else set(); T = [q for q in T if (str(q[0]), str(q[1])) not in pre]; print('앞 시험에서 열린 묶음', len(pre), '남은', len(T), flush=True)
 (BASE/'w').exists() or shutil.copytree(W, BASE/'w', ignore=shutil.ignore_patterns('session.lock')); (BASE/'eula.txt').write_text('eula=true\n')
-(BASE/'server.properties').write_text('level-name=w\nonline-mode=false\nserver-ip=127.0.0.1\nserver-port=25598\ngamemode=creative\nmax-tick-time=-1\n', encoding='utf8')
+(BASE/'server.properties').write_text('level-name=w\nonline-mode=false\nserver-ip=127.0.0.1\nserver-port='+os.environ.get('SRVPORT','25598')+'\ngamemode=creative\nmax-tick-time=-1\n', encoding='utf8')
 L = BASE/'out.log'; read = lambda: L.read_text(encoding='utf8', errors='replace')
 p = subprocess.Popen([J, '-Xmx6G', '-Dstdout.encoding=UTF-8', '-Dstdin.encoding=UTF-8', '-Dfile.encoding=UTF-8', '-cp', (SRC/'cp.txt').read_text().strip(), 'net.minecraft.server.Main', '--nogui'], cwd=BASE, stdin=subprocess.PIPE, stdout=open(L, 'w', encoding='utf8'), stderr=subprocess.STDOUT, text=True, encoding='utf8')
 say = lambda c: (p.stdin.write(c+'\n'), p.stdin.flush()); t = time.time(); ok = False

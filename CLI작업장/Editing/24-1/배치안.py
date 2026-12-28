@@ -1,6 +1,6 @@
 """사당 서른다섯 곳 예상 배치안: 자리·지역·고른 까닭과 지도 → output/24-1_배치안/사당_예상배치.png. 세계는 읽지 않음(바탕 = 12/18 지형 자료). 자리는 자리고르기.py → 자리확인.py(지금 정본)로 고름"""
 import sys,numpy as np; from pathlib import Path; from PIL import Image,ImageDraw,ImageFont; H=Path(__file__).resolve().parent; sys.path.insert(0,str(H)); _a=sys.argv; sys.argv=['x']; import 사당퍼즐 as Q, 사당퍼즐3; sys.argv=_a
-NM={1:'별조각 쌓기',2:'이어지는 촛불',**Q.NAME}
+from 사당이름 import NAME as NM
 # 사당: (x, y, z, 지역 묶음, 자리, 어울리는 까닭, 가장 가까운 지은 것까지 칸. 0 = 90칸 안에 없음)
 PLAN={
 3:(960,-11,189,'화끈불끈산','화산 북쪽 재 벌판','화산의 불꽃',0),4:(697,-14,1530,'화끈불끈산','화산 남서쪽 기슭','굳었다 녹는 용암',0),31:(740,-15,738,'화끈불끈산','화산 서쪽 기슭','화산에서 굴러온 돌 주사위',0),34:(1608,-12,1630,'화끈불끈산','화산 동남쪽 벌판','화산 광산의 광차',0),
