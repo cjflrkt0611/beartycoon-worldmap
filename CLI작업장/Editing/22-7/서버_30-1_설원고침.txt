@@ -1,0 +1,15 @@
+고친 청크 2540 여는 묶음(4×4청크) 290
+앞 시험에서 열린 묶음 0 남은 290
+열림 8초
+다 열린 묶음 290 / 290 안 열린 []
+종료 0
+오류·경고 줄 8
+[16:02:01] [main/ERROR]: Unable to locate English counter names in registry Perflib 009. Counters may need to be rebuilt: 
+com.sun.jna.platform.win32.Win32Exception: 매개 변수가 틀립니다.
+[16:02:01] [main/WARN]: Unable to locate English counter names in registry Perflib 009. Assuming English counters. Error 0x80070057. See https://support.microsoft.com/en-us/help/300956/how-to-manually-rebuild-performance-counter-library-values
+[16:02:04] [main/WARN]: Missing data pack fabric-convention-tags-v2
+[16:02:07] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[16:02:07] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[16:02:07] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[16:02:07] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+['[16:02:04] [main/WARN]: Missing data pack fabric-convention-tags-v2', '[16:02:04] [main/INFO]: Found new data pack file/bt_pyramid, loading it automatically']
