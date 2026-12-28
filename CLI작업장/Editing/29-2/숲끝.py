@@ -1,7 +1,10 @@
 """29-2 황혼의 숲 서쪽·남쪽 숲 끝 풀기(시안, 정본 쓰기 0). 숲끝.py 서끝|남끝 → 안_<이름>.npz, _심은곳_<이름>.npy"""
 import sys,time; sys.path[:0]=['../29-0','../28-0','../26-0']
 from 짓기 import *; from 마무리도구 import Nm,full,support,loose; from scipy.spatial import cKDTree
-n=sys.argv[1]; t0=time.time(); d=np.load(f'지금_{n}.npz'); A=ids(d['keys'])[d['v']]; O=tuple(int(q) for q in d['o']); V=A.copy(); H,Z,X=V.shape; M=np.load('../29-0/지도_황혼.npz'); mo=M['o']; sl=np.s_[O[2]-mo[1]:O[2]-mo[1]+Z,O[0]-mo[0]:O[0]-mo[0]+X]; art=ND.binary_dilation(M['art'][sl]>0,iterations=7); r=np.random.default_rng(12 if n=='서끝' else 34); zz,xx=np.mgrid[0:Z,0:X]
+n=sys.argv[1]; t0=time.time(); d=np.load(f'지금_{n}.npz'); A=ids(d['keys'])[d['v']]; O=tuple(int(q) for q in d['o']); 
+if n=='남끝':      # 서쪽 숲 끝을 먼저 얹고 그 위에서 이어 만듦(겹치는 귀퉁이)
+    q_=np.load('지금_서끝.npz'); w_=np.load('안_서끝.npz'); a0,b0,o0=ids(q_['keys'])[q_['v']],ids(w_['keys'])[w_['v']],w_['o']; y_,z_,x_=np.nonzero(a0!=b0); X1,Z1=x_+int(o0[0])-O[0],z_+int(o0[2])-O[2]; Y1=y_+int(o0[1])-O[1]; g_=(X1>=0)&(X1<A.shape[2])&(Z1>=0)&(Z1<A.shape[1])&(Y1>=0)&(Y1<A.shape[0]); A=A.copy(); A[Y1[g_],Z1[g_],X1[g_]]=b0[y_[g_],z_[g_],x_[g_]]; print('서끝에서 얹음',int(g_.sum())); del a0,b0
+V=A.copy(); H,Z,X=V.shape; M=np.load('../29-0/지도_황혼.npz'); mo=M['o']; sl=np.s_[O[2]-mo[1]:O[2]-mo[1]+Z,O[0]-mo[0]:O[0]-mo[0]+X]; art=ND.binary_dilation(M['art'][sl]>0,iterations=7); r=np.random.default_rng(12 if n=='서끝' else 34); zz,xx=np.mgrid[0:Z,0:X]
 N=Nm(A); wd=N.end(('_wood','_log')); lf=N.end(('_leaves',)); vin=N.isin(['vine','moss_carpet','cocoa']); gnd=~(wd|lf|N.isin(PL_:=['air','water','short_grass','tall_grass','fern','large_fern','bush','leaf_litter','dead_bush','short_dry_grass','tall_dry_grass','azure_bluet','dandelion','poppy','oxeye_daisy','allium','lily_of_the_valley','pink_tulip','sweet_berry_bush','firefly_bush','snow','vine','moss_carpet','cocoa'])); G=np.where(gnd.any(0),H-1-np.argmax(gnd[::-1],0),0)
 lab,k=ND.label(wd,np.ones((3,3,3))); ob=ND.find_objects(lab); T=[]
 for i,s in enumerate(ob,1):
@@ -19,7 +22,7 @@ lim=slice(None)
 D=np.array([dep(z,x) for _,z,x,*_ in T]); E_=e[np.array([al(z,x) for _,z,x,*_ in T])]
 p=np.clip((E_+14-D)/30,0,1); p=np.where(D<E_-4,1,p*.75); near=(D>-8)&(D<120)
 if not ax: near&=(T[:,2]+O[0]>2068)&(T[:,2]+O[0]<3440)
-gone=T[near&(r.random(len(T))<p)&~art[T[:,1],T[:,2]]]; gm=np.zeros(k+1,bool); gm[gone[:,0]]=1; km=gm[own]; V[km]=AIR; print('뺀 나무',len(gone),'칸',int(km.sum()))
+gone=T[near&(r.random(len(T))<p)&~art[T[:,1],T[:,2]]]; sd_=np.zeros(k+1,bool); [sd_.__setitem__(np.unique(q),True) for q in(own[:,0],own[:,-1],own[:,:,0],own[:,:,-1])]; gone=gone[~sd_[gone[:,0]]]; gm=np.zeros(k+1,bool); gm[gone[:,0]]=1; km=gm[own]; V[km]=AIR; print('뺀 나무',len(gone),'칸',int(km.sum()))
 soil=['grass_block','dirt','podzol','coarse_dirt','moss_block','rooted_dirt']; GR=ids(['minecraft:grass_block[snowy=false]'])[0]; DI_=ids(['minecraft:dirt'])[0]
 for z,x in np.argwhere((gm[lab]).any(0)):       # 밑동 자리 메움
     g=int(G[z,x]); c=V[:,z,x]; nb=[int(G[a,b]) for a in range(max(0,z-4),min(Z,z+5),2) for b in range(max(0,x-4),min(X,x+5),2) if not wd[:,a,b].any()]; y=int(np.median(nb)) if nb else g; lo=c[max(0,y-6):y]; lo[lo==AIR]=DI_; 
