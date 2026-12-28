@@ -37,7 +37,7 @@
 | 정본(작업 대상) | `%APPDATA%\.minecraft\saves\BearTycoon_W07_건축배치` |
 | 인계 시점 사본 | `output/월드정본/BearTycoon_W07_건축배치_정본_20261229_0436/` 과 `_해시.txt` |
 | 항목마다 쓰기 전 백업 | `CLI작업장/백업/15-1/<항목>_전/` |
-| 다른 PC에서 받기 | 팀 전용 비공개 저장소 `beartycoon-worldmap-team` 릴리스 v2026.12.26. **26-0 뒤 작업(12/27~12/29)은 들어 있지 않고, 새벽녘마을 우물 동굴 입구 두 곳이 막힌 판이다** |
+| 다른 PC에서 받기 | 팀 전용 비공개 저장소 `beartycoon-worldmap-team` 릴리스 **v2026.12.29**(34-0까지 모두 들어 있음, 346MB). 이전 v2026.12.26은 우물 동굴 입구 두 곳이 막힌 판이니 쓰지 않는다 |
 
 ## 4. 자주 쓰는 명령
 저장소의 `CLI작업장/Editing/34-0`(또는 이 폴더의 `src/CLI작업장/Editing/34-0`)에서 Git Bash로 돌린다. 파이썬은 numpy, scipy, pillow가 있는 것으로 `-X utf8`을 붙인다(이 PC는 `C:\Users\처리\AppData\Local\Python\pythoncore-3.15-64\python.exe`).

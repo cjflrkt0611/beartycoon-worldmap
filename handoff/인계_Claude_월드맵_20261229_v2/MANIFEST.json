@@ -1,6 +1,6 @@
 {
- "이름": "인계_Claude_월드맵_20261229_v1",
- "버전": 1,
+ "이름": "인계_Claude_월드맵_20261229_v2",
+ "버전": 2,
  "만든 날": "2026-12-29",
  "받는 쪽": "이전 대화를 모르는 AI",
  "파일 수": 93,
@@ -12,13 +12,13 @@
   },
   {
    "path": "docs/결정기록.md",
-   "size": 4488,
-   "sha256": "7918f7b37ee61794249abb1f0b809464bfc9e82789ba7d0fd4a0dd0594dd4e75"
+   "size": 4579,
+   "sha256": "e6b87bfe82b94812b5d38cdf5c27b8dfae18046963a8720656397aa5ba9a451b"
   },
   {
    "path": "docs/현재상태.md",
-   "size": 4139,
-   "sha256": "d5e75ac4d0a18431e4dd61b36aad131cd45c5204e0b4fe6c5e129b9fb4ae5d20"
+   "size": 4553,
+   "sha256": "65d36e76102e3b0bbd4ad3707ee9ea0a491401f1a951c9e8e9d3978441355bb0"
   },
   {
    "path": "PROMPT_첫작업.md",
@@ -263,7 +263,7 @@
   {
    "path": "src/CLI작업장/Editing/34-0/자리다시.py",
    "size": 756,
-   "sha256": "f365ab9d0dfa8944b0faf261b8300104d7f3e652d1c3cd79da089a2ff56650fc"
+   "sha256": "e95ed92293e2615716cbcd077db0803c6d60cf0706d4df0487366d0da072c5a9"
   },
   {
    "path": "src/CLI작업장/Editing/34-0/학원바깥.py",
@@ -402,8 +402,8 @@
   },
   {
    "path": "START_HERE.md",
-   "size": 5437,
-   "sha256": "ead66df1dc94a21e466a219d16d6fa778c0d1d2b45d929e1ba694f9458bdf68a"
+   "size": 5446,
+   "sha256": "4e49b56158ae8cb00e34e6e2cc74449f1d45662c0c9716cc747f64a5996c3e1c"
   },
   {
    "path": "그림/보고_별채언덕_전후.png",
@@ -442,13 +442,13 @@
   },
   {
    "path": "참고/34-0_별채_검토.md",
-   "size": 17062,
-   "sha256": "e9fda942ca420dc37819a400409ee558c162633ddc6de049f6aac5f54a54e439"
+   "size": 17727,
+   "sha256": "e0750fe0ca57b45834c70b65d4735b0cb0010e5d7b7d717aedf644ab50061af5"
   },
   {
    "path": "참고/34-0_학원받침_다리_옛진입로.md",
-   "size": 10832,
-   "sha256": "d8b8fd2e2afed0dc0b14cac37db0a64d6e666222d13338a2042625aceb1e8f68"
+   "size": 10876,
+   "sha256": "559e9d7bff7cbe94abbb946e3e2feb56f774d0c41ed538709b01e06a9028b1cb"
   },
   {
    "path": "참고/LESSONS.md",
