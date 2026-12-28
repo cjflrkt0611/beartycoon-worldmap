@@ -1,9 +1,9 @@
 """29-6 진입로와 네 곳을 정본에 넣기: 시안을 상자별로 합치고(겹치는 칸은 뒤 것), 손질·검사하고, 목록을 만듦"""
 import sys,os,json,time,collections; from pathlib import Path; H_=Path(__file__).resolve().parent; os.chdir(H_); sys.path[:0]=[str(H_.parent/q) for q in('29-0','28-0','26-0','28-0/검토')]
 from 짓기 import *; from 마무리도구 import Nm,full,support,loose,connect,PLN; from 공통 import C,L; import 걷기 as K; import 상태검사 as SC; import 빛 as LI
-AR=Path(L.AR); import 표 as TB; TB.FLO+=['short_dry_grass','tall_dry_grass','dead_bush','beetroots','sugar_cane','firefly_bush','sweet_berry_bush','sunflower','lilac','peony','rose_bush','cobweb']
+AR=Path(os.environ.get('BT_AR') or L.AR); import 표 as TB; TB.FLO+=['short_dry_grass','tall_dry_grass','dead_bush','beetroots','sugar_cane','firefly_bush','sweet_berry_bush','sunflower','lilac','peony','rose_bush','cobweb']
 # 이름: (x0,x1,z0,z1,y0,y1), 걷기 시작(x,y,z)
-BX=dict(서끝=(1970,2190,870,2020,-40,130),남끝=(2050,3520,1880,2060,-40,130),호수=(2640,2960,1340,1700,-64,90),
+BX=dict(돌무지=(4872,5022,1878,1998,132,230),서끝=(1970,2190,870,2020,-40,130),남끝=(2050,3520,1880,2060,-40,130),호수=(2640,2960,1340,1700,-64,90),
  사막1=(4260,4700,2660,3140,-30,86),사막2=(4680,5100,2660,3140,-30,86),사막3=(5080,5620,2660,3230,-30,86),사막4=(4260,4700,3120,3620,-30,86),사막5=(4680,5270,3120,3860,-30,86),사막6=(5250,5620,3210,4070,-30,86),사막7=(4260,4700,3600,4070,-30,86),사막8=(4680,5270,3840,4070,-30,86),
  마을=(5040,5420,2920,3232,-30,86),골짜기=(4290,4510,3680,3900,-30,86),비탈=(4360,4600,2740,2940,-30,86),
  가운데1=(4740,5090,1520,2070,130,215),가운데2=(5080,5400,1520,2070,130,215),

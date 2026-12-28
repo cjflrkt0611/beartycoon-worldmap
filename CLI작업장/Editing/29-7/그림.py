@@ -6,4 +6,4 @@ if n!='지금': c,_,a=rdl(f'안_{n}.npz'); V[c[:,1]-b[4],c[:,2]-b[2],c[:,0]-b[0]
 S=Sc(V,(b[0],b[4],b[2]))
 for k,(t,e,l,f) in VW.items():
     if len(sys.argv)>2 and k not in sys.argv[2:]: continue
-    pic(S,e,l,f,size=(800,500),title=dict(바람배='가. 바람배',어워='나. 깃대 돌무지',바위='다. 바람이 뚫은 바위').get(n,n)+' - '+t).save(PV/f'_{n}_{k}.png')
+    pic(S,e,l,f,size=(800,500),title=dict(바람배='가. 바람배',어워='나. 깃대 돌무지',돌무지='깃대 돌무지',지금='깃대 돌무지',바위='다. 바람이 뚫은 바위').get(n,n)+' - '+t).save(PV/f'_{n}_{k}.png')

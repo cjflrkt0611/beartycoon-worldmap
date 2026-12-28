@@ -27,7 +27,7 @@ hol=~sol&~K.is_('water','lava')[V]; hol[1:]&=True; cov=np.zeros(V.shape,bool); s
 print(f'걷기 {time.time()-t0:.0f}s',flush=True)
 hi=min(V.shape[0],int(np.nonzero(ch.any((1,2)))[0].max())+4); lo=max(0,int(np.nonzero(ch.any((1,2)))[0].min())-4); z_=ND.binary_dilation(ch.any(0),iterations=2)[None]; full_=K.tabs()['full']; air=K.tab(lambda n,p:n in('air','short_grass','short_dry_grass','fern','leaf_litter') or n.endswith('_carpet'))
 def dark(U,F_): U=U[lo:hi]; L1=LI.light(U); sp=np.zeros(U.shape,bool); sp[1:-1]=full_[U[:-2]]&air[U[1:-1]]&air[U[2:]]; q=sp&F_[lo:hi]&z_; return L1,sp,q
-if n in('마을','호수','서','북서','북동','남동','남'):
+if n in('돌무지','마을','호수','서','북서','북동','남동','남'):
     L0,sp0,q0=dark(A,F0); L1,sp1,q1=dark(V,F); print('  빛0',f'{(q0&(L0==0)).sum()/max(1,q0.sum()):.0%} → {(q1&(L1==0)).sum()/max(1,q1.sum()):.0%}')
     man=K.tab(lambda n,p:n.endswith(('_wool','_planks','_log','_slab','_stairs','bricks')) or n in('smooth_sandstone','terracotta'))[V[lo:hi]]&ch[lo:hi]; cv=np.maximum.accumulate(man[::-1],0)[::-1]; k=q1&cv&(L1==0); l,m=ND.label(ND.binary_dilation(k,iterations=2)); print('  지붕 밑 빛0',int(k.sum()),'곳',m,[(lambda p:(int(p[2])+O[0],int(p[0])+lo+O[1],int(p[1])+O[2]))(np.argwhere((l==i)&k)[0]) for i in range(1,min(m,10)+1)])
 # 투어·사당 자리
