@@ -1,6 +1,6 @@
 """34-0 마술학원 받침: 드러난 흙·비탈 잔디를 바위로, 잔디 비탈을 턱진 바위 언덕으로. 건물 블록 0. → 합_학원바위.npz"""
 from 공 import *; t0=time.time()
-K_=sys.argv[1]; b={'서':(1622,1712,4790,4936,-30,60),'북':(1770,1912,4630,4706,-30,60)}[K_]; A=rdw(*b); O=(b[0],b[4],b[2]); B=Bd(A,O); V=B.V; X0,Y0,Z0=O; H,Z,X=V.shape; n=names(A); T=TT; ii,jj=np.mgrid[:Z,:X]
+K_=sys.argv[1]; b={'서':(1622,1712,4790,4936,-30,60),'북':(1770,1912,4630,4706,-30,60),'별채':(1738,1916,4516,4660,-30,110)}[K_]; A=rdw(*b); O=(b[0],b[4],b[2]); B=Bd(A,O); V=B.V; X0,Y0,Z0=O; H,Z,X=V.shape; n=names(A); T=TT; ii,jj=np.mgrid[:Z,:X]
 SOIL=['dirt','grass_block','coarse_dirt','rooted_dirt','podzol','packed_mud','mud','granite','dripstone_block','brown_terracotta','clay']
 ROCK=['stone','andesite','diorite','tuff','deepslate','cobblestone','mossy_cobblestone','moss_block','smooth_basalt','calcite','gravel','coal_ore','iron_ore','copper_ore','cobbled_deepslate']
 air=(T['air']|T['plant'])[A]; tree=T['tree'][A]; wat=T['fluid'][A]; soil=np.isin(n,SOIL); nat=soil|np.isin(n,ROCK); art=~(air|tree|wat|nat)
@@ -13,7 +13,9 @@ gf=np.where(opn,g,np.nan); w1=ND.uniform_filter(opn.astype(float),7); gm=ND.unif
 relief=ND.maximum_filter(np.where(opn,g,-99),9)-(-ND.maximum_filter(np.where(opn,-g,-999),9)); steep=np.clip((relief/8.-.38)/.34,0,1); steep=ND.gaussian_filter(steep*opn,1.5)/np.maximum(ND.gaussian_filter(opn.astype(float),1.5),1e-3); S=(steep*hull).clip(0,1)
 # ---- 길·건물 발치·나무·물은 높이 고정
 way=np.zeros((Z,X),bool); w_=np.load('../33-0/_학원길.npy'); w_=w_[(w_[:,0]>=X0)&(w_[:,0]<b[1])&(w_[:,1]>=Z0)&(w_[:,1]<b[3])]; way[w_[:,1]-Z0,w_[:,0]-X0]=True
-q0=np.load('합_학원바위.npz')['c']; q0=q0[(q0[:,0]>=X0)&(q0[:,0]<b[1])&(q0[:,2]>=Z0)&(q0[:,2]<b[3])]; dn0=np.zeros((Z,X),bool); dn0[q0[:,2]-Z0,q0[:,0]-X0]=True; dn0=ND.binary_dilation(dn0,iterations=1); inn=np.zeros((Z,X),bool); inn[3:-3,3:-3]=True; dw=ND.distance_transform_edt(~way); tr=tree[:].any(0)&False; trunk=np.zeros((Z,X),bool); lg=np.char.endswith(n,'_log')&tree if tree.any() else np.zeros_like(tree)
+q0=np.concatenate([np.load(f'합_{f}.npz')['c'] for f in(['학원바위']+(['고침학원'] if K_=='별채' else []))]); q0=q0[(q0[:,0]>=X0)&(q0[:,0]<b[1])&(q0[:,2]>=Z0)&(q0[:,2]<b[3])]; dn0=np.zeros((Z,X),bool); dn0[q0[:,2]-Z0,q0[:,0]-X0]=True; dn0=ND.binary_dilation(dn0,iterations=1)
+if K_=='별채': xx_,zz_=jj+X0,ii+Z0; md=(topn=='mud')&(xx_>1822)&(zz_<4572); md=ND.binary_dilation(ND.binary_closing(md,iterations=3),iterations=2); dn0|=md; dn0|=(zz_<4534)
+if 1: inn=np.zeros((Z,X),bool); inn[3:-3,3:-3]=True; dw=ND.distance_transform_edt(~way); tr=tree[:].any(0)&False; trunk=np.zeros((Z,X),bool); lg=np.char.endswith(n,'_log')&tree if tree.any() else np.zeros_like(tree)
 for z,x in np.argwhere(lg.any(0)):
     y=int(np.argmax(lg[:,z,x])); trunk[z,x]=abs(y-1-g[z,x])<=2
 dt=ND.distance_transform_edt(~trunk); wd=ND.distance_transform_edt(~wat.any(0)); lock=np.clip((dw-1.6)/3,0,1)*np.clip((fd-1.2)/3.5,0,1)*np.clip((dt-1.6)/2.5,0,1)*np.clip((wd-2)/4,0,1)*np.clip((ND.distance_transform_edt(opn)-1)/3,0,1); lock*=~dn0; lock[:8]=lock[-8:]=0; lock[:,:8]=lock[:,-8:]=0
@@ -53,5 +55,5 @@ if __name__=='__main__':
     for t,W,N in(('전',A,n),('후',V,n3)): 
         E0=(TT['air']|TT['plant'])[W]; s0=np.zeros(E0.shape,bool); s0[:,1:]|=E0[:,:-1]; s0[:,:-1]|=E0[:,1:]; s0[:,:,1:]|=E0[:,:,:-1]; s0[:,:,:-1]|=E0[:,:,1:]; print(t,'옆 드러난 흙(잔디 빼고)',int((np.isin(N,SOIL)&(N!='grass_block')&s0&(hull>0)[None]).sum()),'옆 드러난 잔디',int(((N=='grass_block')&s0&(hull>0)[None]).sum()))
     print('바뀐 칸',int((V!=A).sum()),'건물 바뀜',int((art&(V!=A)).sum()),'물 바뀜',int((wat&(V!=A)).sum()),'나무 바뀜',int((tree&(V!=A)).sum()),'뜬 칸 지움',int(fx.sum()),round(time.time()-t0)); V[:,dn0]=A[:,dn0]; lst('합_고침학원'+K_,A,V,O)
-    E_={'서':[('서쪽 비탈',(1636,12,4826),(1690,-12,4856),80),('서쪽 다리 밑',(1650,14,4925),(1672,-12,4870),80)],'북':[('북쪽 다리 끝',(1905,24,4640),(1850,-6,4676),75),('북쪽 위',(1782,34,4640),(1830,-6,4670),75)]}[K_]
+    E_={'서':[('서쪽 비탈',(1636,12,4826),(1690,-12,4856),80),('서쪽 다리 밑',(1650,14,4925),(1672,-12,4870),80)],'별채':[('사용자 자리',(1822.9,22.8,4508),(1822,8,4540),75),('북동',(1905,18,4545),(1845,2,4590),75)],'북':[('북쪽 다리 끝',(1905,24,4640),(1850,-6,4676),75),('북쪽 위',(1782,34,4640),(1830,-6,4670),75)]}[K_]
     eyes(A,O,[(a+' 전',*r) for a,*r in E_],f'_고침학원{K_}_전.png'); eyes(V,O,[(a+' 후',*r) for a,*r in E_],f'_고침학원{K_}_후.png')

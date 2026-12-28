@@ -1,0 +1,474 @@
+{
+ "이름": "인계_Claude_월드맵_20261229_v1",
+ "버전": 1,
+ "만든 날": "2026-12-29",
+ "받는 쪽": "이전 대화를 모르는 AI",
+ "파일 수": 93,
+ "파일": [
+  {
+   "path": "docs/게임확인_목록.md",
+   "size": 3357,
+   "sha256": "345af2c92e0d6ddc053ee4c9177bcdb0ef723f4081ab7cefeecf0083633a5f79"
+  },
+  {
+   "path": "docs/결정기록.md",
+   "size": 4488,
+   "sha256": "7918f7b37ee61794249abb1f0b809464bfc9e82789ba7d0fd4a0dd0594dd4e75"
+  },
+  {
+   "path": "docs/현재상태.md",
+   "size": 4139,
+   "sha256": "d5e75ac4d0a18431e4dd61b36aad131cd45c5204e0b4fe6c5e129b9fb4ae5d20"
+  },
+  {
+   "path": "PROMPT_첫작업.md",
+   "size": 2027,
+   "sha256": "eb4b02c8768728a8285c758d9ffd8981963104ffea530fe6cb6e4a6da57bfdc9"
+  },
+  {
+   "path": "src/CLI작업장/Editing/08-0_설치팩/목록.json",
+   "size": 473104,
+   "sha256": "f09371f2f42b2320033360e2845459d9374a4c85d8b0697d2b38e70b5b046a65"
+  },
+  {
+   "path": "src/CLI작업장/Editing/20-0/서버시험.py",
+   "size": 4168,
+   "sha256": "00093ef932cb760533634c5566b5c8db619d19f6f7857b44e49ec7f5c76611b2"
+  },
+  {
+   "path": "src/CLI작업장/Editing/22-0/건물대조.py",
+   "size": 8028,
+   "sha256": "ef55eeae02a12e1215bd800e50a05e83d964aaf82996bb92714646bb4c43c27c"
+  },
+  {
+   "path": "src/CLI작업장/Editing/22-7/서버.sh",
+   "size": 435,
+   "sha256": "1e19d881ccfcc047784085104751de784b9efafa8b7c7b578042ec7cdaf5e643"
+  },
+  {
+   "path": "src/CLI작업장/Editing/22-8/검토/lib.py",
+   "size": 10810,
+   "sha256": "79cef0dd7374c95b40af72a30bbd918ee3c83d6564484e97901ec7e933719a2f"
+  },
+  {
+   "path": "src/CLI작업장/Editing/22-8/계단_목록.json",
+   "size": 147349,
+   "sha256": "6f83b30856718944aa9be2000611847d154bfd3ef269883ceaac6a874a232131"
+  },
+  {
+   "path": "src/CLI작업장/Editing/23-1/단장.py",
+   "size": 8965,
+   "sha256": "c4267a51a9e8f4465f0b65bc5a57b08acdbbf7f7e8cda783c99da22702fa1f5c"
+  },
+  {
+   "path": "src/CLI작업장/Editing/23-1/시안그림.py",
+   "size": 1869,
+   "sha256": "f82596c45d0a2b9b7e957ab629db61661624c0215611765d268dd2be3eb98727"
+  },
+  {
+   "path": "src/CLI작업장/Editing/24-1/빛그림.py",
+   "size": 6436,
+   "sha256": "4bc35d573af6a93ff772414a45d74b065264b805d09e9f03906c45c339fa5113"
+  },
+  {
+   "path": "src/CLI작업장/Editing/26-0/공통.py",
+   "size": 4267,
+   "sha256": "38484fe650c4edfcbe12e9318b66c6c8b1f0b6d3b110cdd8c9f888ae12129ea3"
+  },
+  {
+   "path": "src/CLI작업장/Editing/26-0/색.npz",
+   "size": 238874,
+   "sha256": "4b8f79305e17fd5f22d89259b5cb177651c54a6f3c7562108148c4c9daddd6f9"
+  },
+  {
+   "path": "src/CLI작업장/Editing/28-0/그림도구.py",
+   "size": 7544,
+   "sha256": "cfb2e0a677cd6d9ddeb997f81f3174cd83f87463863e6db0da0b7090927bc0e1"
+  },
+  {
+   "path": "src/CLI작업장/Editing/28-0/마무리도구.py",
+   "size": 10371,
+   "sha256": "dae528e361ba9cb5b10863bc6d17ecc71ff60c53196fc8126c2cc7cc08d8be95"
+  },
+  {
+   "path": "src/CLI작업장/Editing/28-0/짓기.py",
+   "size": 9876,
+   "sha256": "e07535960f79f2d48fc658cf97e794b79a1be546d03365da2dee5aeaba325f17"
+  },
+  {
+   "path": "src/CLI작업장/Editing/33-0/도구.py",
+   "size": 4179,
+   "sha256": "1795a56066d5a6261643dad540af88b95d63699f70e042e3e4308432201abb2f"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/_잠금.npz",
+   "size": 2392638,
+   "sha256": "e5d7932df8eecc896ca0473fc65189d6960783fb6ec5846bceca6d96f41589b0"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/공.py",
+   "size": 564,
+   "sha256": "435d7c0682aa6f18e878c21ae891973d6d9abf2b45a123bccebf3e8703f92181"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/공전.py",
+   "size": 912,
+   "sha256": "a744ee4158b4b58d74c7120edd2698089c225c44dc59d74cdc1512456e577f7b"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/다리밑.py",
+   "size": 652,
+   "sha256": "614cb501dcc9d3f8664e8bf996e1a223641314a2e81cf24bfd339af91658805a"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/다리밑2.py",
+   "size": 1455,
+   "sha256": "e8012df67e6165d092a9818e1db4e53531a19076012c2e546095893552630d64"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/둘레눈.py",
+   "size": 1107,
+   "sha256": "3a9420ae26624013a6fa02de81e2fe2b2c1b941a686f63f687d5052b3c4bc415"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/둘레마무리.py",
+   "size": 2919,
+   "sha256": "0e2ffaf72560ae15c20d5953262a2fe9baf644204190b2c5611bd298b0a8615d"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/둘레언덕.py",
+   "size": 8616,
+   "sha256": "a9d09b9d517a4b3563926fe86d59f88c758331f98dfb5d0e9b195acab841afe3"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/둘레언덕2.py",
+   "size": 9306,
+   "sha256": "7b38388d2ac7b8ca547a77fa62d7d8632cad355a8a7c493f0ac3d71c497b4616"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/마감눈.py",
+   "size": 974,
+   "sha256": "9255669006f2755afa52227b2d79d3892102bdc35e9118da822ab908eefb3511"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/마을뜬것.py",
+   "size": 1459,
+   "sha256": "7e7d7a0c870b6b2c8ed6fb231072e2bd3f75008313379f62180296ef101cb8b5"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/마지막손질.py",
+   "size": 1828,
+   "sha256": "a3b295f9f0b5e7040843b8ef182c3fe65b65ad2d9243f7574b4bded75aeff236"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/모두쓰기.sh",
+   "size": 716,
+   "sha256": "972f28da5f72eff96d5b79f33226295d5e18d5672c135ce07377e111a878f8fa"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/모음.py",
+   "size": 295,
+   "sha256": "fc9148e5edeb89b80e0562ca23c6cc6dbfffbe217590764f16317e272385b9f2"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/미확인재기.py",
+   "size": 1646,
+   "sha256": "44c6676ce33f4fb7256b0f962fc1fc8b09710e8bcf13730d73fd32079c139fe5"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/별채검사.py",
+   "size": 4766,
+   "sha256": "f77c6d78e9c80f316d1c4bf39ee071b19a0d775576a32d27a994d29c5a021a3d"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/별채다듬.py",
+   "size": 3428,
+   "sha256": "b35358424bae2decc7e64a15c69988013f2ede0243609fee4f9de8cd0533eba2"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/별채마감.py",
+   "size": 7456,
+   "sha256": "ffde3639d257e18d56ca73c88d3378e1e7257809b8c1d4ef61f52a69051696d1"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/별채마감2.py",
+   "size": 8017,
+   "sha256": "d8d9f0c5444a8adce11e74db04dc3489e17b74f801cc3541d4156d61eff16198"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/별채언덕.py",
+   "size": 8223,
+   "sha256": "51e99c6f206d0e035f15c1d0c6aea1a3a22e79afee3e22de32017e7bdbe2ffac"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/보기.py",
+   "size": 1083,
+   "sha256": "7e378ce80c592a4ce789b5cda168e4d6eaefd33e7a6ec56ab4462873b728737b"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/북둑턱.py",
+   "size": 4296,
+   "sha256": "177b961fc6c3425ac5459a6d5ce161e8d190aa77774de3dfbf54347a4032e61f"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/북언덕지도.py",
+   "size": 1173,
+   "sha256": "229716f971e64b01195d2e54f6a5eba7680cf0c7a9e28c8f9614d9698e362398"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/분수고침.py",
+   "size": 2767,
+   "sha256": "9be3edb00f7d581a5fb862ca000aa97e1d4b0dcb1b87b889b20abd40d34e691e"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/분수비교.py",
+   "size": 705,
+   "sha256": "44a68661d7f99714304c5218b4b43a1b393fb56d6252a9e7aac1a6016df99143"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/사용자눈.py",
+   "size": 298,
+   "sha256": "ae2a2cd8ab0ffadf1654e07cf51d03393cea59dd31a9793da0ee93cd63f3e7f9"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/설자리.py",
+   "size": 1157,
+   "sha256": "349e51c6c5f9f0bc29ba079d37cce39f4cfd7d1f7c718491804a6e2e6f487b17"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/안쪽.py",
+   "size": 2193,
+   "sha256": "d4445ab548d9b5c322c789533c83c14c3201beee6090802e312afe1257176ff6"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/엔티티.py",
+   "size": 1764,
+   "sha256": "a5b78a6483ad7274809d40b1f336f000ff86813b1d75a28952603d3ffc181ae9"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/엔티티보기.py",
+   "size": 1864,
+   "sha256": "830d1eeb23783200b82c55b8215e97bbc77f64a8c15b51aad5e905f21efe2b65"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/우물이력.py",
+   "size": 1092,
+   "sha256": "e97e78411516eaa22fe6ed2a44a6881d8e97757344a3aa79823857ab25f9dea0"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/우물확인.py",
+   "size": 624,
+   "sha256": "d9fd688e18c65b295ce4dc380eb79a1637bc79200f541ef6c8b5c35786dbc858"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/자리다시.py",
+   "size": 756,
+   "sha256": "f365ab9d0dfa8944b0faf261b8300104d7f3e652d1c3cd79da089a2ff56650fc"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/학원바깥.py",
+   "size": 8449,
+   "sha256": "2bae4af43c8a2621bfce9346b458105d7d7395bc4a17971dd055d195861233a7"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_고침학원.npz",
+   "size": 149914,
+   "sha256": "fe4ee30f665385d3b2835bb101132a59087834daf85975fca7eeae950bed5a29"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_노점틈.npz",
+   "size": 2325,
+   "sha256": "4da1f24a40ef19b5d91b1c0a56887e3a21b309e389bd77e3f68e6cca7123e28e"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_다리밑흙.npz",
+   "size": 949,
+   "sha256": "f5e6dc9d1dda3920c986bbee9d0ce57002d01a73919073d702b7377cea79df83"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_다리밑흙2.npz",
+   "size": 1010,
+   "sha256": "8a650a2b3819cbd5da62e85b56baff04387bde8d495f9c7d14e480a9105ea9c0"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_다리밑흙3.npz",
+   "size": 854,
+   "sha256": "e887ced735901806af4f7d02287dcb3d16039df6d044073b32d4ee67c2c827f6"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_둘레_동물가.npz",
+   "size": 11569,
+   "sha256": "9dbd234beeed7982f1f9ea974c80bb52b80195a72b9f40ba371a0201a5ca90c3"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_둘레_마무리.npz",
+   "size": 27116,
+   "sha256": "18dd2d1b968f9850955f27f342a1671f1edb9a54237ea00800976ec32d31cace"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_둘레_북둑.npz",
+   "size": 95518,
+   "sha256": "4bc14aa237a159911fa226a99b8d690ae928a31508a31711221572be6ebd7506"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_둘레_서언덕.npz",
+   "size": 35499,
+   "sha256": "b9b1bbb2a52c7de8320721eb23705e934a35023f0ecd2ec2b6f855c87dd7594c"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_별채고침.npz",
+   "size": 144017,
+   "sha256": "3bc922fa1865e49cd7e0018e06d1c5b94d54f3b2380a71808a32276187aa66c3"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_별채고침2.npz",
+   "size": 16822,
+   "sha256": "58707c7823b58a2f0f0f968558ebd1b7eafb2272c14e134de3e8a3aaabe7767f"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_별채언덕.npz",
+   "size": 55372,
+   "sha256": "2f683e07b2acff96bacaed9090fca66e0be1f7ba451ac2f550b1582c03a09343"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_북둑턱.npz",
+   "size": 2064,
+   "sha256": "c604d79e1c2e11b50cbc78a07ab966c2d45a208cea314004c59ed831effb9d51"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_분수.npz",
+   "size": 1975,
+   "sha256": "8250f1b32cf6c98a7e3a76ed4392da14ccdf9bd2e6837176f9f369b11513297a"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_우물지붕.npz",
+   "size": 874,
+   "sha256": "6d5446a6e37f713c2df697d5fc9e9f38a956e96c8a1e46ef92a95cb3ace1cc98"
+  },
+  {
+   "path": "src/CLI작업장/Editing/34-0/합_학원바위.npz",
+   "size": 219999,
+   "sha256": "500ab547f015e54fceb870458bcfdcf606849d5a1614a8488940bc49f8e600a4"
+  },
+  {
+   "path": "src/CLI작업장/Source/12-13_공통.py",
+   "size": 11587,
+   "sha256": "a0585ea243b3df03456f0661b68142ec4143706eeae89ce8a7ba3fc36a6dd480"
+  },
+  {
+   "path": "src/CLI작업장/Source/15-1_고침.py",
+   "size": 8316,
+   "sha256": "224fbb5707185b278d8cd1d7e9e0571890f74bea29eafd7279115adb2a9987f5"
+  },
+  {
+   "path": "src/CLI작업장/Source/22-7_배열쓰기.py",
+   "size": 5169,
+   "sha256": "9064100e4e909e3da86870934c1b216b6e46db7f2038191bdf42dfbdbabc8ce8"
+  },
+  {
+   "path": "src/CLI작업장/Source/b31_io.py",
+   "size": 11941,
+   "sha256": "e7c2f988d7007d375c2f729f4865e2ede9db8d15b3215d0fc393158f6ec972dd"
+  },
+  {
+   "path": "src/CLI작업장/Source/b94_lib.py",
+   "size": 3483,
+   "sha256": "4ba69cf2529fee58e8f7491f04f0252e20d328eff7c99eb1534c7f5508af1af9"
+  },
+  {
+   "path": "src/CLI작업장/Source/scan151.py",
+   "size": 13068,
+   "sha256": "0bbf1ad60e0d214b09421131ad3f2a9262e06dfe37ace460413ba95070be0916"
+  },
+  {
+   "path": "src/CLI작업장/Source/리전해시기록.py",
+   "size": 1366,
+   "sha256": "a177ad032cedc442ab2f485ce8ede484f5b473a96b4899ff32b8ed7300bef433"
+  },
+  {
+   "path": "src/CLI작업장/Source/배포압축.py",
+   "size": 4653,
+   "sha256": "c11bc4b36797173b86448481ecfcd9a31b7b31da086b37f322681028de81e891"
+  },
+  {
+   "path": "src/CLI작업장/Source/정본스냅숏.py",
+   "size": 1839,
+   "sha256": "0e867a22c25effc2f626650ee053eb7ff5e96ac3bd026f1f7f72caf9d16094b7"
+  },
+  {
+   "path": "src/README.md",
+   "size": 3300,
+   "sha256": "d3769171ab16ef07dff7a35feee21bc372d0c12dd9fc75aa29f1e7bee1d5718f"
+  },
+  {
+   "path": "START_HERE.md",
+   "size": 5437,
+   "sha256": "ead66df1dc94a21e466a219d16d6fa778c0d1d2b45d929e1ba694f9458bdf68a"
+  },
+  {
+   "path": "그림/보고_별채언덕_전후.png",
+   "size": 1105959,
+   "sha256": "4b9dfa27618859e8f4641fc34bdf753cc2e17049e68a1130212ac4b60d12381b"
+  },
+  {
+   "path": "그림/보고_북쪽둑_전후.png",
+   "size": 675375,
+   "sha256": "ca43249dca372b92fbd030a0672828029e3fe0467c0a17891cda14f259fe20fa"
+  },
+  {
+   "path": "그림/보고_분수_전후.png",
+   "size": 1108122,
+   "sha256": "47b1b8c45728a35a6941387dff5bdaf80d39766744b7fc365fd49515ff909aa8"
+  },
+  {
+   "path": "참고/24-1_사당_푸는법.md",
+   "size": 23734,
+   "sha256": "2fb9c8a39a110e08516d53906d27332fb16a9c02349453f65ab4a670b8e15f0f"
+  },
+  {
+   "path": "참고/27-0_빛의우물_안내.md",
+   "size": 2593,
+   "sha256": "81a4967d9c87e951f3693fac6b43b14a346df68ff891b1333d8435cc3aecc766"
+  },
+  {
+   "path": "참고/32-0_일곱가지.md",
+   "size": 2217,
+   "sha256": "e689280da0302e1b659420ceb34b9a4467e96219105630ffac4cfaf8dbec9c06"
+  },
+  {
+   "path": "참고/33-0_열한가지.md",
+   "size": 4845,
+   "sha256": "fcd18ba6e8b2ec09c35346b3fcb22417bf2c2292955177870c0c08c4176413e8"
+  },
+  {
+   "path": "참고/34-0_별채_검토.md",
+   "size": 17062,
+   "sha256": "e9fda942ca420dc37819a400409ee558c162633ddc6de049f6aac5f54a54e439"
+  },
+  {
+   "path": "참고/34-0_학원받침_다리_옛진입로.md",
+   "size": 10832,
+   "sha256": "d8b8fd2e2afed0dc0b14cac37db0a64d6e666222d13338a2042625aceb1e8f68"
+  },
+  {
+   "path": "참고/LESSONS.md",
+   "size": 78215,
+   "sha256": "6f72a33fcc5af7cb5d736780de53dd9250f24f5274e6407453ca982c966206ff"
+  },
+  {
+   "path": "참고/QUALITY_BAR.md",
+   "size": 29188,
+   "sha256": "bdd6e25e6414f8af7ffb81ca7bdefcb5a8e0ec3c0e86bab12448cb0fe0c8bc91"
+  },
+  {
+   "path": "참고/서버_운영_메모.md",
+   "size": 2033,
+   "sha256": "5b82ffc93d4a37b58de3c55b4a19e37aaa9e3add387c24e9730984670bac6506"
+  },
+  {
+   "path": "참고/지역이름_확정.md",
+   "size": 1571,
+   "sha256": "14e6eb03a7e7e28452595bc1651904f6447ef5954bec0fc812b47bb7932ac0c3"
+  }
+ ]
+}

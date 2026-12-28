@@ -1,0 +1,5 @@
+"""학원과 별채 둘레 전체: 비탈에 드러난 흙·잔디 옆면 지도. 인자 k(0~5) → _북{k}.npz"""
+from 공 import *
+k=int(sys.argv[1]); xs=[1560,1700,1840,1990]; zs=[4440,4640,4840,5030][:]; i,j=k%3,k//3; b=(xs[i]-2,xs[i+1]+2,zs[j]-2,zs[j+1]+2,-40,150); V=rdw(*b); T=TT; n=names(V); E=(T['air']|T['plant'])[V]; sd=np.zeros(E.shape,bool); sd[:,1:]|=E[:,:-1]; sd[:,:-1]|=E[:,1:]; sd[:,:,1:]|=E[:,:,:-1]; sd[:,:,:-1]|=E[:,:,1:]
+so=np.isin(n,['dirt','grass_block','coarse_dirt','rooted_dirt','podzol','mud','packed_mud']); g=~(E|T['tree'][V]); g[-1]=False; h=V.shape[0]-1-g[::-1].argmax(0); top=names(np.take_along_axis(V,h[None],0)[0]); NAT=['dirt','grass_block','coarse_dirt','rooted_dirt','podzol','packed_mud','mud','granite','dripstone_block','stone','andesite','diorite','tuff','deepslate','cobblestone','mossy_cobblestone','moss_block','smooth_basalt','gravel','sand','clay','calcite','coal_ore','iron_ore','copper_ore','muddy_mangrove_roots']
+art=(~(E|T['tree'][V]|T['fluid'][V]|np.isin(n,NAT))).sum(0); wat=T['fluid'][V].any(0); c=(slice(2,-2),slice(2,-2)); np.savez(f'_북{k}.npz',h=(h-40)[c],top=top[c],side=(so&sd).sum(0)[c],art=art[c],wat=wat[c])
