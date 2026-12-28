@@ -1,0 +1,18 @@
+import sys; sys.argv=['x']; exec(open('위지도.py',encoding='utf8').read().split("if __name__")[0]); import collections
+def pre(n): M=load(n); nm=M['names']; return M,nm,nm[M['sf']],nm[M['top']],M['hg'].astype(int)-64,M['hs'].astype(int)-64
+FL={'dandelion','poppy','blue_orchid','allium','azure_bluet','red_tulip','orange_tulip','white_tulip','pink_tulip','oxeye_daisy','cornflower','lily_of_the_valley','sunflower','lilac','rose_bush','peony','wildflowers','pink_petals','torchflower','cactus_flower','firefly_bush','flowering_azalea'}
+M,nm,sf,top,hg,hs=pre('섬'); ox,oz=M['o']; land=(sf!='water')&(hg>=-18); lab,n=ndi.label(ndi.binary_opening(land,iterations=2)); 
+for k,(nme,x,z) in enumerate([('녹슨파도섬',3080,4430),('물방울개울가',3560,4560),('베른협곡',3120,5070),('꽃바람섬',3850,5060)]):
+    d=ndi.distance_transform_edt(~(lab>0),return_indices=True)[1]; l=lab[d[0][z-oz,x-ox],d[1][z-oz,x-ox]]; m=lab==l; N=int(m.sum()); s=ndi.find_objects(m.astype(int))[0]
+    c=collections.Counter(sf[m].tolist()); g=collections.Counter(top[m].tolist()); sand=np.isin(top,['sand','red_sand','gravel','sandstone'])&m; sea=ndi.binary_dilation(~ndi.binary_fill_holes(m),iterations=1)
+    dist=ndi.distance_transform_edt(ndi.binary_fill_holes(m)); outer=ndi.binary_fill_holes(m)&(dist<1.5); inn=~sand; di=ndi.distance_transform_edt(~(m&~sand)); wv=di[outer&m]; gr=np.hypot(*np.gradient(ndi.gaussian_filter(hg.astype(float),3)))[m]
+    fl=sum(v for q,v in c.items() if q in FL); gl=hg[m&(M['tree']==0)]
+    print(nme,'땅',N,'상자',s[1].start+ox,s[1].stop+ox,s[0].start+oz,s[0].stop+oz,'| 높이 중앙',int(np.median(hg[m])),'99%',int(np.percentile(hg[m],99)),'최고',int(hg[m].max()),'| 평평(<1:5)%.0f%%'%((gr<.2).mean()*100),'| 나무 %.0f%%'%((M['tree'][m]>0).mean()*100),'꽃 %.1f%%'%(fl/N*100),'모래 %.0f%%'%(sand.sum()/N*100),'| 해변 폭 중앙 %.1f 표준편차/평균 %.2f'%(np.median(wv),wv.std()/max(wv.mean(),.1)))
+    print('   겉',c.most_common(12)); print('   땅',g.most_common(9)); print('   꽃',[(q,v) for q,v in c.items() if q in FL])
+w=(sf=='water'); dep=hs-hg; near=w&(ndi.distance_transform_edt(~land)<40); print('섬 둘레 40칸 물 깊이 중앙',np.median(dep[near]),'바닥',collections.Counter(top[near].tolist()).most_common(8)); b=M['bn'][M['bio']]; print(collections.Counter(b[land].tolist()).most_common(8))
+print('\n늪'); M,nm,sf,top,hg,hs=pre('늪'); ox,oz=M['o']; S=np.s_[3990-oz:4900-oz,1280-ox:2290-ox]; w=np.isin(sf,['water','lily_pad','seagrass'])&(hs<=-10); W_=w[S]; dep=(hs-hg)[S]; bi=M['bn'][M['bio']][S]; print('바이옴',collections.Counter(bi.ravel().tolist()).most_common(6)); print('물 높이',collections.Counter(hs[S][sf[S]=='water'].tolist()).most_common(5)); print('물 비율 %.0f%%'%(W_.mean()*100),'깊이 분포',{k:round(float(np.percentile(dep[W_],k)),1) for k in(10,50,75,90,99)})
+di=ndi.distance_transform_edt(w)[S]; print('가장 넓은 빈 물 반지름',[ (int(di.max())) ],'물 가운데 뭍에서 30칸 넘게 떨어진 비율 %.0f%%'%((di>30).sum()/W_.sum()*100)); c=collections.Counter(sf[S].ravel().tolist()); print('겉',c.most_common(25)); print('물밑',collections.Counter(top[S][W_].tolist()).most_common(8)); Ld=~W_; print('뭍 높이',{k:int(np.percentile(hg[S][Ld],k)) for k in(10,50,75,90,99)},'나무 %.0f%%'%((M['tree'][S][Ld]>0).mean()*100),'평평 %.0f%%'%((np.hypot(*np.gradient(ndi.gaussian_filter(hg.astype(float),3)))[S][Ld]<.2).mean()*100))
+lab,n=ndi.label(di>25); 
+for s in ndi.find_objects(lab): 
+    if (s[0].stop-s[0].start)>40: q=di[s]; j=np.unravel_index(q.argmax(),q.shape); print('빈 물',s[1].start+1280+j[1],s[0].start+3990+j[0],'반지름',int(q.max()))
+D=np.load('설계.npz'); q=np.argwhere((D['new']>74)&D['m']); print('설계 74 넘음',len(q),q.min(0)[::-1]+[3400,0],q.max(0)[::-1]+[3400,0]); print('구멍 자리',D['nat'][1150:1230:12,4860-3400:4980-3400:15],D['m'][1150:1230:12,4860-3400:4980-3400:15].astype(int),D['new'][1150:1230:12,4860-3400:4980-3400:15])
