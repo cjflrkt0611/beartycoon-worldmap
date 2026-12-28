@@ -24,7 +24,8 @@ det=art&(np.char.endswith(n,'_stairs')|np.char.endswith(n,'_slab')|np.char.endsw
 dl=np.where(det.any(0),np.argmax(det&(Y>=gl-1),0),999); dl=np.where((det&(Y>=gl-1)).any(0),dl,999); H1=np.minimum(H1,np.maximum(ND.minimum_filter(dl,7)-2,gl))
 road=~surf&~foot; road|=np.isin(n[(gl.clip(0),)+col],['dirt_path','stone_bricks','cobblestone_slab','polished_andesite']); ok=surf&~art.any(0)|surf&(np.where(art.any(0),np.argmax(art&(Y>gl),0),999)>gl+7); ok&=~ND.binary_dilation(road,iterations=2)
 wc=wat.any(0); ok&=~ND.binary_dilation(wc,iterations=1); ok&=~((xx>=1764)&(xx<=1808)&(zz>=4764)&(zz<=4852)); ok[:6]=ok[-6:]=False; ok[:,:6]=ok[:,-6:]=False
-tr=tree.any(0); ok&=~ND.binary_dilation(tr&(np.where(tr,np.argmax(tree,0),999)<=gl+2),iterations=1); core=(src>gl+2)|foot|(art.any(0)&~road)
+way=np.zeros((Z,X),bool); w_=np.load('_학원길.npy'); way[w_[:,1]-Z0,w_[:,0]-X0]=True; way=ND.distance_transform_edt(~way)<=np.clip(2.1+nz(3,41)*1.1,1.45,4.5); ok&=~way    # 지금 걸어 들어가는 길은 폭 3↑ 골짜기로 남김
+tr=tree.any(0); ok&=~ND.binary_dilation(tr&(np.where(tr,np.argmax(tree,0),999)<=gl+2),iterations=1); core=((src>gl+2)|foot|(art.any(0)&~road))&~way
 if k=='가':
     H1=np.minimum(H1,gl+27); off=nz(6,21)*3.0; stp=7.; q=(H1+off)/stp; fr=q-np.floor(q); H1=np.maximum(np.where(H1>gl+1.5,stp*(np.floor(q)+np.clip((fr-.5)/.5,0,1)**.7)-off,H1),gl)   # 바위 턱
     L=np.where(ok,ND.gaussian_filter(H1,.45),np.where(core,1e3,gl)); L=np.maximum(L,gl)

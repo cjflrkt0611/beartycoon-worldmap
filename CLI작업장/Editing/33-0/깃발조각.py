@@ -1,0 +1,1 @@
+from 도구 import *; b=(3110,3150,3225,3260,80,110); A=rdw(*b); O=(b[0],b[4],b[2]); V=A.copy(); q=(slice(93-80,96-80),3242-3225,slice(3131-3110,3134-3110)); m=names(A)[q]=='red_wool'; s=V[q]; s[m]=AIR; V[q]=s; lst('합_깃발조각',A,V,O)
