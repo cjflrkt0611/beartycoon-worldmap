@@ -3,7 +3,7 @@ import sys; _n=sys.argv[1]; exec(open(_n+'.py',encoding='utf8').read().split("if
 if _n=='던1': POT=(3411,75,3146)
 else: V[:]=np.where((V!=A)|~TT['plant'][A],V,A); 뜬것걷기(V,A,O); 뜬것걷기(V,A,O)
 Z=np.load('새_'+_n+'.npz',allow_pickle=True); f=뜬것(V,A,O); ch=V!=A; print('==',_n,'바뀐 칸',int(ch.sum()),'뜬 것',len(f),f[:4])
-px,py,pz=POT; ax=PO[4]; nn=np.array([ax[0],ax[1]],float) if not isinstance(ax,str) else np.array([0,1.] if ax=='z' else [1.,0]); so=TT['air'][V]|TT['plant'][V]|np.isin(names(V),['moss_carpet','pale_moss_carpet','vine'])
+px,py,pz=POT; ax=PO[4] if PO else 'z'; nn=np.array([ax[0],ax[1]],float) if not isinstance(ax,str) else np.array([0,1.] if ax=='z' else [1.,0]); so=TT['air'][V]|TT['plant'][V]|np.isin(names(V),['moss_carpet','pale_moss_carpet','vine'])
 rr=np.array([nn[1],-nn[0]]); bad=[]; fl=[]
 for a in range(-5,6):
     for b in range(-5,6):

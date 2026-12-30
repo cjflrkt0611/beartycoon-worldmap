@@ -116,9 +116,32 @@ def _rail(nm,top):
     if nm=='oak_wood': return _alb('oak_log',False)
     return _alb(nm,top)
 GD.alb=_rail; GD.EM['bamboo_fence']=(.13,.09,.02)
+엇판={'cobweb':'cobweb','pale_hanging_moss':'pale_hanging_moss','brown_mushroom':'brown_mushroom','closed_eyeblossom':'closed_eyeblossom'}
+_엇={}
+def _엇무늬(n):
+    """잎·거미줄처럼 X자로 서는 블록의 무늬(투명 포함)"""
+    if n not in _엇:
+        import zipfile,os,io as I0; _엇[n]=np.asarray(Image.open(I0.BytesIO(zipfile.ZipFile(os.path.expandvars(r'%APPDATA%\.minecraft\versions\26.2\26.2.jar')).read(f'assets/minecraft/textures/block/{n}.png'))).convert('RGBA').resize((16,16),0)).astype(np.float32)/255
+    return _엇[n]
+def 엇그림(a,s,V,O,e,l,fv,size):
+    """그림 a 위에 X자 블록을 먼 것부터 겹쳐 그림(가려진 곳은 뺌)"""
+    n=names(V); C_=np.argwhere(np.isin(n,list(엇판))); 
+    if not len(C_): return a
+    o0=-np.array(O,float); E=np.array(e,float)+[.5,0,.5]+o0; T=np.array(l,float)+[.5,0,.5]+o0; fd=T-E; fd/=np.linalg.norm(fd); rt=np.cross(fd,[0,1,0]); rt/=np.linalg.norm(rt); up=np.cross(rt,fd); tt=np.tan(np.radians(fv/2)); W,H=size
+    px=(np.arange(W)+.5)/W*2-1; py=1-(np.arange(H)+.5)/H*2; D=fd+px[None,:,None]*tt*rt+py[:,None,None]*tt*H/W*up; D/=np.linalg.norm(D,axis=2,keepdims=True); dist,_=s.march(np.repeat(E[None],W*H,0),D.reshape(-1,3),400.); dist=dist.reshape(H,W)
+    P=C_[:,[2,0,1]].astype(float); o=np.argsort(-np.linalg.norm(P+.5-E,axis=1))
+    for i in o:
+        p=P[i]; K=p+np.array(list(np.ndindex(2,2,2)))-E; z=K@fd
+        if z.min()<.15: continue
+        X=(K@rt)/z/tt; Y=(K@up)/z/(tt*H/W); x0,x1=np.clip([int((X.min()+1)/2*W),int((X.max()+1)/2*W)+2],0,W); y0,y1=np.clip([int((1-Y.max())/2*H),int((1-Y.min())/2*H)+2],0,H)
+        if x1<=x0 or y1<=y0: continue
+        d=D[y0:y1,x0:x1]; tx=_엇무늬(엇판[io.REG.names[int(V[tuple(C_[i])])]]); L=.62+.38*min(1,max(0,1-s.oc[tuple(C_[i])]*1.2))
+        for sg in(1,-1):
+            nn=np.array([1.,0,sg]); c=p+.5; q=((c-E)@nn)/(d@nn+1e-9); Q=E+d*q[...,None]-p; w=(Q[...,0]>=0)&(Q[...,0]<1)&(Q[...,1]>=0)&(Q[...,1]<1)&(q>0)&(q<dist[y0:y1,x0:x1]-.01); c4=tx[np.clip(((1-Q[...,1])*16).astype(int),0,15),np.clip((Q[...,0]*16).astype(int),0,15)]; al=(c4[...,3]*w)[...,None]; b=a[y0:y1,x0:x1]; b[:]=b*(1-al)+c4[...,:3]*L*al
+    return a
 def 그림판(V):
     """광차 길을 바닥 무늬로 바꾼 그림용 사본"""
-    P=V.copy(); P[np.isin(names(V),['cave_vines','cave_vines_plant'])]=io.REG.get('bamboo_fence'); k=np.array(io.REG.keys+['?']).astype(str); 
+    P=V.copy(); P[np.isin(names(V),list(엇판))]=AIR; P[np.isin(names(V),['cave_vines','cave_vines_plant'])]=io.REG.get('bamboo_fence'); k=np.array(io.REG.keys+['?']).astype(str); 
     for y,z,x in np.argwhere(names(V)=='rail'):
         ns='north_south' in k[V[y,z,x]]; g=io.REG.names[V[y-1,z,x]]=='gravel'; P[y-1,z,x]=io.REG.get(('light_gray' if g else 'cyan') if 0 else ('light_gray' if ns else 'gray') if g else ('cyan' if ns else 'blue'))  if 0 else io.REG.get({(1,1):'light_gray',(1,0):'gray',(0,1):'cyan',(0,0):'blue'}[(int(g),int(ns))]+'_glazed_terracotta'); P[y,z,x]=AIR
     return P
@@ -127,6 +150,7 @@ def 찍기(V,O,L,f,portal=None,cols=2,size=(720,450),cave=False,ss=1):
     GD.CAVE=cave; s=GD.Sc(그림판(V),O); I=[]
     for t,e,l,fv in L:
         im=GD.pic(s,e,l,fv,size=size,ss=ss,title=None); a=np.asarray(im).astype(np.float32)/255
+        a=엇그림(a.copy(),s,V,O,e,l,fv,size)
         if portal:
             c=np.array(portal[0],float)+[.5,0,.5]; rw,rh,col,axk=portal[1:]; o0=-np.array(O,float); E=np.array(e,float)+[.5,0,.5]; T=np.array(l,float)+[.5,0,.5]; fd=T-E; fd/=np.linalg.norm(fd); rt=np.cross(fd,[0,1,0]); rt/=np.linalg.norm(rt); up=np.cross(rt,fd); tt=np.tan(np.radians(fv/2)); W,H=size
             px=(np.arange(W)+.5)/W*2-1; py=1-(np.arange(H)+.5)/H*2; D=fd+px[None,:,None]*tt*rt+py[:,None,None]*tt*H/W*up; D/=np.linalg.norm(D,axis=2,keepdims=True); nn=np.array([axk[0],0,axk[1]],float) if not isinstance(axk,str) else np.array([0,0,1.] if axk=='z' else [1.,0,0]); rr=np.array([nn[2],0,-nn[0]]); dist=((c-E)@nn)/(D@nn); Q=E+D*dist[...,None]; du=((Q-c)@rr)/rw; dh=(Q[...,1]-c[1])/rh; q2=np.hypot(du,dh); m=(q2<1.25)&(dist>0); ij=np.argwhere(m)
