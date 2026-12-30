@@ -9,7 +9,7 @@ import b31_io as io
 kind, f = sys.argv[1], Path(sys.argv[2])
 name, root = io.parse(gzip.decompress(f.read_bytes()))
 n = 0
-OBJ = {'bt_p', 'bt_use', 'bt_left', 'bt_pt', 'bt_id', 'bt16_t', 'bt16_i', 'bt16_m', 'bt16_c', 'bt16_v', 'bt16_n'}
+OBJ = {'bt_p', 'bt_use', 'bt_left', 'bt_pt', 'bt_id', 'bt16_t', 'bt16_i', 'bt16_m', 'bt16_c', 'bt16_v', 'bt16_n', 'bt_npc'}
 if kind == 'scoreboard':
     d = root['data'][1]
     if 'PlayerScores' in d:
@@ -18,7 +18,7 @@ if kind == 'scoreboard':
 elif kind == 'level':
     dp = root['Data'][1]['DataPacks'][1]
     for k in ('Enabled', 'Disabled'):
-        et, a = dp[k][1]; b = [x for x in a if x not in ('file/bt_tour16', 'file/bt_place')]; n += len(a) - len(b); dp[k] = (9, (et if b else 0, b))
+        et, a = dp[k][1]; b = [x for x in a if x not in ('file/bt_tour16', 'file/bt_place', 'file/bt_npc')]; n += len(a) - len(b); dp[k] = (9, (et if b else 0, b))
 f.write_bytes(gzip.compress(io.serialize(name, root)))
 io.parse(gzip.decompress(f.read_bytes()))
 print('손질', kind, '뺀 것', n)
