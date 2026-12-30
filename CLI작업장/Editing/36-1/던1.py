@@ -86,7 +86,7 @@ for u,v in((-14,-12),(-13,-11)):
     if l.g(u,-1,v)=='water': l.s_(u,0,v,'lily_pad')
 # 등: 문설주 위와 길가 돌기둥, 이끼 속 은은한 빛
 for sg in(-1,1): l.lamp(sg*5,3 if l.soft(sg*5,3,-3) else 4,-3,False)
-for u,v in((-5,-9),(5,-11),(-6,-17)):
+for u,v in((-5,-9),(5,-11),(-6,-17),(4,-19),(-2,-23)):
     if l.soft(u,0,v): l.s_(u,0,v,'mossy_stone_brick_wall',up='true',north='none',south='none',east='none',west='none',waterlogged='false'); l.s_(u,1,v,'mossy_stone_brick_wall',up='true',north='none',south='none',east='none',west='none',waterlogged='false'); l.lamp(u,2,v,False)
 for u,h,v in((-2,9,7),(2,9,5)):
     q=next((y for y in range(3,13) if not l.soft(u,y,v)),None)

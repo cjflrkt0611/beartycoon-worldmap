@@ -1,13 +1,18 @@
-"""광6 쌍풍차: 벼랑 중턱 턱 위. 갱도 위 바위벽에 나무 집 둘을 달고 큰 날개를 하나씩"""
+"""광6 쌍풍차(12/30 자리 옮김: 유성의 폭포 서쪽 굴 북쪽 50칸, 들에서 바로 보이는 벼랑 밑). 갱도 위 바위벽에 나무 집 둘을 달고 큰 날개를 하나씩"""
 from 틀 import *
-O=(4980,10,1940); A=rdw(4980,5080,1940,2040,10,110); V=A.copy(); l=L_(V,O,5037,45,1999,'west'); r=np.random.default_rng(6); n3=noise((90,80,80),2,7); N=lambda u,h,v:n3[(h+20)%90,(v+40)%80,(u+40)%80]
-OUT,SL,FK,CK=[float(q) for q in (sys.argv[-1].split(',') if ',' in sys.argv[-1] else (9,1,1.5,3))]
-터(l,lambda u,h,v:'stone' if N(u,0,v)>-.4 else 'andesite',-8,9,int(OUT),top=14,slope=SL,fk=FK,ck=CK)
+O=(4240,-35,1870); A=rdw(4240,4350,1870,1990,-35,75); V=A.copy(); l=L_(V,O,4310,-7,1928,'west'); r=np.random.default_rng(6); n3=noise((90,80,80),2,7); N=lambda u,h,v:n3[(h+20)%90,(v+40)%80,(u+40)%80]
+OUT,SL,FK,CK=[float(q) for q in (sys.argv[-1].split(',') if ',' in sys.argv[-1] else (10,.8,8,99))]
+터(l,lambda u,h,v:'grass_block' if N(u,0,v)>-.5 or v<-9 else 'andesite' if N(u,0,v)>-1.1 else 'coarse_dirt',-8,9,int(OUT),top=14,slope=SL,fk=FK,ck=CK)
+for u in range(-11,13):                                  # 마당에 쌓인 옛 흙길 더미를 걷음
+    for v in range(-13,1):
+        for h in range(8,-1,-1):
+            if l.g(u,h,v) in('dirt_path','cobblestone','mossy_cobblestone','moss_block','moss_carpet'): l.s_(u,h,v,'air')
+        if l.g(u,-1,v) in('dirt_path','dirt') and l.soft(u,0,v): l.s_(u,-1,v,'grass_block')
 벽채움(l,lambda u,h,v:'stone' if N(u,h,v)>-.4 else 'andesite',8,12,14)
 for u in range(-9,10):                                   # 틀 뒤 돌쌓기
     for h in range(0,12):
         if abs(u)>=4 or h>=7: [l.s_(u,h,v,'stone_bricks' if N(u*2,h*2,v)>.2 else 'cobblestone' if N(u*2,h*2,v)>-.9 else 'mossy_cobblestone') for v in(0,1) if h<11-abs(u)*.15]
-갱도틀(l,dict(post='stripped_spruce_log',beam='spruce_log',plank='spruce',foot='stone_bricks',bed='gravel',floor=['stone','andesite','cobblestone'],rock=['stone','andesite','coal_ore','iron_ore']),seed=6)
+갱도틀(l,dict(post='stripped_spruce_log',beam='spruce_log',plank='spruce',foot='stone_bricks',bed='gravel',floor=['stone','andesite','cobblestone'],rock=['stone','andesite','coal_ore','iron_ore']),seed=6,rail_u=0)
 def 풍차(c,hub,rot,col):
     B=hub-3; f=next((v for v in range(-2,9) if sum(not l.soft(c+a,h,v) for a in(-2,2) for h in(B,hub+3))>=2),2)
     for v in range(-4,f+3):                               # 나무 집 5×7
@@ -45,4 +50,5 @@ l.s_(3,11,-1,'barrel',facing='up',open='false')
 for u,v in((-7,-5),(-8,-5),(-7,-6)): l.s_(u,0,v,'barrel',facing='up',open='false') if l.soft(u,0,v) else None
 l.lamp(-7,1,-5,False)
 등기둥(l,((-7,-10),(5,-12)),'stripped_spruce_log','lantern')
-if __name__=='__main__': 마무리(l,V,A,O,'광6','쌍풍차',views=[('시안 · 멀리서',[(0,9,-3),(-6,5,-3),(6,5,-3),(0,3,0),(-9,17,-7),(9,17,-7),(-15,17,-7),(15,17,-7),(-9,23,-7),(9,23,-7),(-9,11,-7),(9,11,-7)],(24,38),(8,45),(0,12,-3),80),('시안 · 정면',[(0,9,-3),(-6,5,-3),(6,5,-3),(0,3,0),(-9,17,-7),(9,17,-7),(-15,17,-7),(15,17,-7),(-9,23,-7),(9,23,-7),(-9,11,-7),(9,11,-7)],(17,25),(0,16),(0,12,-3),94),('시안 · 비스듬히',[(0,9,-3),(-6,5,-3),(6,5,-3),(0,3,0),(-9,17,-7),(9,17,-7),(-15,17,-7),(15,17,-7),(-9,23,-7),(9,23,-7),(-9,11,-7),(9,11,-7)],(16,28),(-42,22),(0,11,-3),100)])
+T_=[(0,9,-3),(-6,5,-3),(6,5,-3),(0,3,0),(-9,17,-7),(9,17,-7),(-15,17,-7),(15,17,-7),(-9,23,-7),(9,23,-7),(-9,11,-7),(9,11,-7)]
+if __name__=='__main__': 마무리(l,V,A,O,'광6','쌍풍차',views=[('새 자리 · 멀리서',T_,(34,52),(0,30),(0,11,-3),70),('새 자리 · 정면',T_,(20,30),(0,14),(0,10,-3),88),('새 자리 · 비스듬히',T_,(18,32),(-38,20),(0,10,-3),92)])

@@ -2,8 +2,10 @@
 import sys,importlib.util; _n=sys.argv[1]; exec(open(_n+'.py',encoding='utf8').read().split("if __name__=='__main__'")[0])
 흙옆면(l,V,A); V[:]=orphan(V,A); 뜬것걷기(V,A,O); 뜬것걷기(V,A,O)
 Z=np.load(f'새_{_n}.npz',allow_pickle=True); print(_n,'저장본 칸',{k:Z[k].shape for k in Z.files})
-S={'광1':(3234,90,3225),'광3':(1140,None,2492),'광5':(1050,None,1240),'광6':(5008,None,2010),'광7':(4030,None,500),'광8':(3335,None,5215),'광9':(1895,None,4470),'광10':(2861,None,1335)}[_n]
-if S[1] is None: 
+S={'광1':(3234,90,3225),'광3':(1140,None,2492),'광5':(1050,None,1240),'광6':(4262,-7,1948),'광7':(4030,None,500),'광8':(3335,None,5215),'광9':(1895,None,4470),'광10':(2861,None,1335)}[_n]
+if _n=='광6':
+    g=[y for y in range(1,60) if not (TT['air']|TT['plant'])[V[y-1,S[2]-O[2],S[0]-O[0]]] and (TT['air']|TT['plant'])[V[y,S[2]-O[2],S[0]-O[0]]]]; S=(S[0],g[-1]+O[1],S[2])
+if S[1] is None:
     c=V[:,S[2]-O[2],S[0]-O[0]]; so=(TT['air']|TT['plant'])[c]; 
     ys=[y for y in range(1,len(c)-2) if not so[y-1] and so[y] and so[y+1] and '_leaves' not in io.REG.names[int(c[y-1])]]; S=(S[0],(min(ys,key=lambda y:abs(y+O[1]-45)) if _n=='광5' else ys[-1] if _n not in('광3','광10') else ys[0])+O[1],S[2])
 T={'포탈 자리':l.w(0,0,2),'굴 안쪽':l.w(0,0,8),'앞마당':l.w(0,0,-8)}; POT=l.w(0,0,2); air=TT['air'][V]

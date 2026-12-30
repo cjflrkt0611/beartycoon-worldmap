@@ -129,7 +129,7 @@ def 찍기(V,O,L,f,portal=None,cols=2,size=(720,450),cave=False,ss=1):
         im=GD.pic(s,e,l,fv,size=size,ss=ss,title=None); a=np.asarray(im).astype(np.float32)/255
         if portal:
             c=np.array(portal[0],float)+[.5,0,.5]; rw,rh,col,axk=portal[1:]; o0=-np.array(O,float); E=np.array(e,float)+[.5,0,.5]; T=np.array(l,float)+[.5,0,.5]; fd=T-E; fd/=np.linalg.norm(fd); rt=np.cross(fd,[0,1,0]); rt/=np.linalg.norm(rt); up=np.cross(rt,fd); tt=np.tan(np.radians(fv/2)); W,H=size
-            px=(np.arange(W)+.5)/W*2-1; py=1-(np.arange(H)+.5)/H*2; D=fd+px[None,:,None]*tt*rt+py[:,None,None]*tt*H/W*up; D/=np.linalg.norm(D,axis=2,keepdims=True); k=2 if axk=='z' else 0; dist=(c[k]-E[k])/D[...,k]; Q=E+D*dist[...,None]; du=(Q[...,0 if k==2 else 2]-c[0 if k==2 else 2])/rw; dh=(Q[...,1]-c[1])/rh; q2=np.hypot(du,dh); m=(q2<1.25)&(dist>0); ij=np.argwhere(m)
+            px=(np.arange(W)+.5)/W*2-1; py=1-(np.arange(H)+.5)/H*2; D=fd+px[None,:,None]*tt*rt+py[:,None,None]*tt*H/W*up; D/=np.linalg.norm(D,axis=2,keepdims=True); nn=np.array([axk[0],0,axk[1]],float) if not isinstance(axk,str) else np.array([0,0,1.] if axk=='z' else [1.,0,0]); rr=np.array([nn[2],0,-nn[0]]); dist=((c-E)@nn)/(D@nn); Q=E+D*dist[...,None]; du=((Q-c)@rr)/rw; dh=(Q[...,1]-c[1])/rh; q2=np.hypot(du,dh); m=(q2<1.25)&(dist>0); ij=np.argwhere(m)
             if len(ij):
                 hit,_=s.march(np.repeat((E+o0)[None],len(ij),0),D[m],400.); vis=hit>dist[m]-.02; qq=q2[m]; th=np.arctan2(dh[m],du[m]); sw=.5+.5*np.sin(3*th+9*qq); al=np.where(qq<1,.80,np.clip((1.25-qq)/.25,0,1)*.35)*vis; cc=np.array(col)[None]*(.35+.75*sw[:,None]*np.clip(qq,.25,1)[:,None])+(np.clip((qq-.82)/.18,0,1)*(qq<1))[:,None]*.35; a[m]=a[m]*(1-al[:,None])+np.clip(cc,0,1)*al[:,None]
         a=np.clip(a,0,1)**(.78 if cave else 1)
@@ -265,3 +265,10 @@ def 마무리(l,V,A,O,tag,name,tree=False,cave=False,views=None,now=None):
     if tree: ch=(V!=A).any(0); V[:]=treefix(V,A,ch,O)
     흙옆면(l,V,A); V[:]=orphan(V,A); 뜬것걷기(V,A,O); 뜬것걷기(V,A,O); f=뜬것(V,A,O); print(tag,name,'바뀐 칸',int((V!=A).sum()),'뜬 것',len(f),f[:6])
     if __import__('sys').argv[-1]!='검사': 저장(tag,A,V,O); fast='빨리' in sys.argv; 네그림(l,A,V,O,f'{tag}_{name}_시안',cave,views,now,*(((600,380),1) if fast else ((900,570),2)))
+
+def 던마무리(l,V,A,O,tag,name,views,cave=False,PO=None,keep=()):
+    """던전 시안: 뜬 조각 걷고 저장, 지금 1장 + 시안 3장(포탈 설 자리에 빛 소용돌이를 그려 넣음)"""
+    V[:]=np.where((V!=A)|~TT['plant'][A],V,A); 뜬것걷기(V,A,O); 뜬것걷기(V,A,O); f=뜬것(V,A,O); print(tag,name,'바뀐 칸',int((V!=A).sum()),'뜬 것',len(f),f[:6])
+    if sys.argv[-1]=='검사': return
+    저장(tag,A,V,O); fast='빨리' in sys.argv; S,ss=((600,380),1) if fast else ((900,570),2); a=찍기(A,O,[('지금',)+tuple(views[0][1:])],f'_a{tag}.png',None,1,S,cave,ss); b=찍기(V,O,[tuple(q) for q in views],f'_b{tag}.png',PO,1,S,cave,ss); n=len(views)+1; R=-(-n//2); W_=Image.new('RGB',(S[0]*2+6,S[1]*R+6*(R-1)),(255,255,255)); W_.paste(a,(0,0)); [W_.paste(b.crop((0,i*S[1],S[0],i*S[1]+S[1])),(((i+1)%2)*(S[0]+6),((i+1)//2)*(S[1]+6))) for i in range(n-1)]; W_.save(PV/f'{tag}_{name}_시안.jpg',quality=90); [(PV/f'_{k}{tag}.png').unlink() for k in 'ab']
+def 눈(l,u,h,v): x,y,z=l.w(0,0,0); a=VEC[l.D['right']]; b=VEC[l.D['inn']]; return (float(x+a[0]*u+b[0]*v),float(y+h),float(z+a[1]*u+b[1]*v))
