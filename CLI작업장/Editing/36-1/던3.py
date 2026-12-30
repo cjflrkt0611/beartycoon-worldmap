@@ -1,4 +1,4 @@
-"""던3 모래 왕묘: 황금사장 무덤 맨 안쪽 방, 금 제단 뒤 끝벽. 활짝 열린 왕의 돌문과 지키는 곰 석상 둘"""
+"""던3 모래 왕묘: 황금사장 무덤 맨 안쪽 방, 금 제단 뒤 끝벽. 활짝 열린 왕의 돌문과 금 가면을 쓴 왕의 파수꾼 석상 둘"""
 from 틀 import *
 O=(4938,-4,3380); A=rdw(4938,4998,3380,3450,-4,42); V=A.copy(); l=L_(V,O,4968,6,3407,'south'); r=np.random.default_rng(3); G='gold_block'; SS='smooth_sandstone'; CS='cut_sandstone'; CH='chiseled_sandstone'; BL='blue_terracotta'; CY='cyan_terracotta'; OR='orange_terracotta'
 for v in range(-1,10):                                     # 문 안 굴
@@ -40,7 +40,7 @@ def 문짝(sg,ang):
             if abs(u)<2 or v<0 or (u,v) in seen: continue
             seen.add((u,v)); [l.s_(u,h,v,G if h in(0,10) or t>3.3 and h in(4,5) else BL if h in(2,8) else 'orange_terracotta' if h in(3,7) else 'terracotta') for h in range(0,11)]
 문짝(1,np.radians(80)); 문짝(-1,np.radians(80))
-# 지키는 곰 석상
+# 지키는 석상: 두건과 금 가면(곰 형태 금지, 품질 규칙 B35)
 def 석상(c):
     f=-2
     for h in range(-2,0): [l.s_(c+u,h,v,CS if h==-2 else SS) for u in range(-2,3) for v in range(-5,1)]
@@ -55,10 +55,13 @@ def 석상(c):
     for h in range(9,13):                                                  # 두건과 머리
         for u in range(-2,3):
             for v in range(-3,0): l.s_(c+u,h,v,CS if abs(u)<2 and v==-3 else (BL if (h%2) else G))
-    for u in(-1,0,1): l.s_(c+u,9,-4,SS)
-    l.s_(c,9,-4,'brown_terracotta'); l.s_(c-1,11,-3,'black_terracotta'); l.s_(c+1,11,-3,'black_terracotta'); l.s_(c,11,-3,SS)
-    for sg in(-1,1): l.s_(c+sg*2,13,-3,SS); l.s_(c+sg*2,13,-2,SS)
-    l.s_(c,13,-2,G)
+    for h in range(9,13):                                                  # 얼굴 대신 민무늬 금 가면, 가는 눈금 하나(귀·코 없음)
+        for u in(-1,0,1): l.s_(c+u,h,-3,'black_terracotta' if h==11 and u else G if h<12 else BL)
+    l.s_(c,8,-4,BL); l.s_(c,7,-4,BL)                                       # 턱 밑으로 곧게 늘인 왕의 수염
+    for sg in(-1,1):                                                       # 어깨까지 내려온 두건 자락
+        for h in range(7,11): l.s_(c+sg*2,h,-4 if h<9 else -3,BL if h%2 else G)
+    for u in(-1,0,1): l.s_(c+u,13,-2,SS)
+    l.s_(c,13,-3,G); l.s_(c,14,-3,G)                                       # 이마 장식
 석상(-9); 석상(9)
 for sg in(-1,1): l.lamp(sg*3,10,1,True); l.s_(sg*5,0,-3,'sandstone_wall',up='true',north='none',south='none',east='none',west='none',waterlogged='false') if 0 else None
 for q in(-4,4): l.lamp(q,0,8,False); l.lamp(q,10,8,True)
