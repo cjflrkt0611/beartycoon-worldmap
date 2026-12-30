@@ -5,7 +5,7 @@ from 카드 import G as GR,M
 Z=zipfile.ZipFile(os.path.expandvars(r'%APPDATA%\.minecraft\versions\26.2\26.2.jar'))
 import io as _io
 def item(n):
-    n=n.split(':')[1]
+    n=n.split(':')[1]; n={'clock':'clock_00'}.get(n,n)
     try: return np.array(Image.open(_io.BytesIO(Z.read(f'assets/minecraft/textures/item/{n}.png'))).convert('RGBA'),float)[:16,:16]
     except KeyError: return None
 def Rx(a): c,s=np.cos(a),np.sin(a); return np.array([[1,0,0],[0,c,-s],[0,s,c]])

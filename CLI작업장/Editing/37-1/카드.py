@@ -1,4 +1,4 @@
-"""시범 여섯 자리 일곱 명. 자리·모습·대사·소품은 여기 한 곳에만 적는다(팩·그림·표가 모두 이 파일을 읽음).
+"""시범 여섯 자리 일곱 명(1~6)과 둘째 묶음(7~, 카드2.py). 자리·모습·대사·소품은 여기 한 곳에만 적는다(팩·그림·표가 모두 이 파일을 읽음).
 자리 y = 발이 닿는 높이. 앉음=True면 y는 앉는 면. yaw 0 남, 90 서, 180 북, -90 동.
 소품: ('b',블록상태,x,y,z(낮은 모서리),(가로,높이,세로),yaw) / ('i',아이템,x,y,z(가운데),크기,yaw,눕힘)"""
 M={
@@ -55,6 +55,18 @@ dict(번호=6,자리='강 위 긴 돌다리',사람={'cheombeong':(3997.5,-6,274
 G[1]['말']=[dict(때='처음',있음=[],없음=['m_teobeok'],줌='m_teobeok',줄=[('teobeok','쉿. 얘가 방금 잠들었어.'),('teobeok','해 지는 쪽 산 중턱에 큰 벚나무가 있거든. 꽃 냄새만 맡으면 얘가 안 돌아와.'),('teobeok','남서쪽 늪은 말이 싫어해. 장대 위에 집을 짓고 사는 사람들은 좋아하던데.')]),
   dict(때='다시',있음=[],없음=[],줌=None,줄=[('teobeok','길은 지도쟁이한테 묻지 마. 북서쪽 망루에 서 있는 애 말이야.')])]
 G[1]['혼잣말']=[[('teobeok','착하지, 착하지.')],[('teobeok','꼬리에 또 도깨비풀이네.')],[('teobeok','코 고는 말은 처음 봐.')],[('teobeok','한 번만 더 빗자.')]]
+# ── 둘째 묶음(카드2.py + 자리2.json)
+import json as _j,pathlib as _p
+if (_p.Path(__file__).parent/'자리2.json').exists():
+    from 카드2 import G2,M2,가리킴2
+    M.update(M2); _S={r['자리']:r for r in _j.loads((_p.Path(__file__).parent/'자리2.json').read_text(encoding='utf8'))}
+    for _i,_g in enumerate(G2,7):
+        _r=_S[_g['자리']]; _k=_g['사람']; _n={M2[a]['이름']:a for a in _k}
+        def _l(t): 
+            a,_,b=t.partition(': '); return (_n[a],b) if len(_k)>1 else (_k[0],t)
+        G.append(dict(번호=_i,마을=_g['마을'],자리=_g['자리'],사람={a:(*v[:3],((v[3]+180)%360)-180,4,False) for a,v in _r['사람'].items()},보기=tuple(_r['보기']),소품=[],가리킴=가리킴2.get(_g['자리'],[]),
+          말=[dict(때='처음',있음=[],없음=['m_'+_k[0]],줌='m_'+_k[0],줄=[_l(t) for t in _g['처음']]),dict(때='다시',있음=[],없음=[],줌=None,줄=[_l(t) for t in _g['다시']])],혼잣말=[[_l(t) for t in b.split('|')] for b in _g['혼']]))
+for _g,_v in zip(G,('새벽녘마을','산들바람언덕','드르렁들판','드르렁들판','꾸벅나른숲','드르렁들판')): _g['마을']=_v
 if __name__=='__main__':
     import math
     for g in G:
@@ -62,4 +74,4 @@ if __name__=='__main__':
         for n,x,z,d in g['가리킴']:
             if x: a=math.degrees(math.atan2(x-p[0],-(z-p[2])))%360; print(g['번호'],n,'말:',d,'잰 방위',round(a),['북','북동','동','남동','남','남서','서','북서'][round(a/45)%8],round(math.hypot(x-p[0],z-p[2])),'칸')
         for b in g['말']: assert len(b['줄'])<=3; [print('  김',len(t),t) for w,t in b['줄'] if len(t)>45]
-        assert len(g['혼잣말'])>=3; [print('  혼잣말 김',len(t),t) for q in g['혼잣말'] for w,t in q if len(t)>16]
+        assert len(g['혼잣말'])>=3; [print('  혼잣말 김',len(t),t) for q in g['혼잣말'] for w,t in q if len(t)>18]

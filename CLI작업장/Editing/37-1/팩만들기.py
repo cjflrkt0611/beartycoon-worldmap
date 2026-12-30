@@ -5,7 +5,7 @@ OUT=pathlib.Path(sys.argv[1]); D=OUT/'bt_npc'; F=D/'data/bt_npc/function'
 if D.exists(): shutil.rmtree(D)
 F.mkdir(parents=True); w=lambda n,L: ((F/f'{n}.mcfunction').parent.mkdir(parents=True,exist_ok=True),(F/f'{n}.mcfunction').write_text('\n'.join(L)+'\n',encoding='utf8',newline='\n'))
 j=lambda p,o:(p.parent.mkdir(parents=True,exist_ok=True),p.write_text(json.dumps(o,ensure_ascii=False,indent=1),encoding='utf8',newline='\n'))
-j(D/'pack.mcmeta',{'pack':{'description':'BearTycoon 시범 NPC 일곱 명(배포본에는 넣지 않음)','min_format':[107,1],'max_format':[107,1]}})
+j(D/'pack.mcmeta',{'pack':{'description':'BearTycoon 임시 NPC(배포본에는 넣지 않음)','min_format':[107,1],'max_format':[107,1]}})
 j(D/'data/minecraft/tags/function/load.json',{'values':['bt_npc:load']})
 j(D/'data/bt_npc/advancement/click.json',{'criteria':{'c':{'trigger':'minecraft:player_interacted_with_entity'}},'rewards':{'function':'bt_npc:click'}})
 q=lambda s:json.dumps(s,ensure_ascii=False); S='bt_npc'
@@ -68,7 +68,8 @@ w('load',load+[f'scoreboard players set #off {S} 0','function bt_npc:tick']); w(
 w('click',['advancement revoke @s only bt_npc:click','tag @s add bt_npc_now','execute at @s as @e[type=minecraft:interaction,tag=bt_npc_c,distance=..9] if data entity @s interaction run function bt_npc:hit','tag @s remove bt_npc_now'])
 w('remove',rem+[f'scoreboard players set #off {S} 1','kill @e[tag=bt_npc]']); w('on',[f'scoreboard players set #off {S} 0'])
 tags=sorted({b['줌'] for g in G for b in g['말'] if b['줌']}); w('reset',['# 처음 만난 것으로 되돌림']+[f'tag @s remove bt_npc_{t}' for t in tags])
-for g in G: x,y,z=g['보기']; a=list(g['사람'].values()); cx=sum(v[0] for v in a)/len(a); cz=sum(v[2] for v in a)/len(a); w(f'go/{g["번호"]}',[f'tp @s {x} {y} {z} facing {f(cx)} {f(a[0][1]+1.2)} {f(cz)}'])
+for g in G: x,y,z=g['보기']; a=list(g['사람'].values()); cx=sum(v[0] for v in a)/len(a); cz=sum(v[2] for v in a)/len(a); w(f'go/{g["번호"]}',[f'tp @s {x} {y} {z} facing {f(cx)} {f(a[0][1]+1.2)} {f(cz)}',f'scoreboard players set @s {S} {g["번호"]}',f'title @s actionbar {{text:{q(str(g["번호"])+" / "+str(len(G))+"  "+g["마을"]+" · "+g["자리"])}}}'])
+w('next',['# 다음 자리로 이동',f'scoreboard players add @s {S} 1',f'execute if score @s {S} matches {len(G)+1}.. run scoreboard players set @s {S} 1']+[f'execute if score @s {S} matches {g["번호"]} run return run function bt_npc:go/{g["번호"]}' for g in G])
 R=OUT/'resources.zip'
 with zipfile.ZipFile(R,'w',zipfile.ZIP_DEFLATED) as z:
     z.writestr('pack.mcmeta',json.dumps({'pack':{'description':'BearTycoon 시범 NPC 모습','min_format':[88,0],'max_format':[88,0]}},ensure_ascii=False))
