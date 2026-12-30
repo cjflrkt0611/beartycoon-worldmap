@@ -69,8 +69,8 @@ for u in range(-17,18):
         if l.g(u,-1,v)=='lava':
             for a,b in((1,0),(-1,0),(0,1),(0,-1)):
                 if l.g(u+a,-1,v+b)!='lava' and l.soft(u+a,-1,v+b): l.s_(u+a,-1,v+b,'blackstone')
-for u,v,h in((8,-13,0),(7,-13,0),(8,-14,0),(8,-13,1),(-7,-12,0),(-7,-13,0)): l.s_(u,h,v,'coal_block' if u>0 else 'raw_iron_block') if l.soft(u,h,v) else None
-l.s_(-7,0,-14,'anvil',facing='right'); l.s_(-6,0,-16,'barrel',facing='up',open='false'); l.s_(-7,0,-16,'barrel',facing='up',open='false'); l.lamp(-7,1,-16,False)
+for u,v,h in((8,-13,0),(7,-13,0),(8,-14,0),(8,-13,1),(-7,-12,0),(-7,-13,0)): l.s_(u,h,v,'deepslate_coal_ore' if u>0 else 'raw_iron_block') if l.soft(u,h,v) else None
+l.s_(-7,0,-14,'anvil',facing='right'); l.s_(-6,0,-16,'blast_furnace',facing='out',lit='false'); l.s_(-7,0,-16,'blast_furnace',facing='out',lit='false'); l.lamp(-7,1,-16,False)
 for u,v in((-9,-20),(9,-20),(-4,-29),(4,-38),(-5,-46)):
     if l.soft(u,0,v): [l.s_(u,h,v,'polished_blackstone_wall',up='true',north='none',south='none',east='none',west='none',waterlogged='false') for h in(0,1)]; l.lamp(u,2,v,False)
 for u,v,ln in((-5,-14,6),(5,-17,5)):

@@ -15,7 +15,7 @@ for u in range(-9,10):                                  # 돌로 쌓은 앞벽
                 if h<=10.4-abs(u)*.12+.5*N(u,h,0): l.s_(u,h,v,wall(u,h,v))
 for q in(-8,8):
     for h in range(0,9): l.s_(q,h,-1,'stone_bricks' if h%4 else 'mossy_stone_bricks')
-    l.st(q,9,-1,'stone_brick_stairs','inn')
+    l.st(q,9,-1,'stone_brick_stairs','inn','top')
 갱도틀(l,dict(post='stripped_spruce_log',beam='spruce_log',plank='spruce',foot='mossy_stone_bricks',bed='gravel',floor=['stone','cobblestone','andesite'],rock=['cobblestone','stone','andesite','iron_ore','coal_ore']),seed=1,rail_u=-2,out=9)
 # 물길: 바퀴 밑 한 칸 깊이, 돌 테두리
 for u in range(7,25):
