@@ -59,7 +59,7 @@ def 갱도틀(l,M,seed=1,rail_u=2,out=9,deep=13):
         for v in range(-3,1): l.log(q,8,v,M['post'],'v')
     for u in range(-7,8):
         for v in range(-3,1):
-            l.sl(u,9,v,M['plank']+'_slab')
+            l.sl(u,9,v,M['plank']+'_slab',M.get('roof','bottom'))
     for u in range(-7,8): l.st(u,9,-4,M['plank']+'_stairs','inn')
     # 바깥 기둥 둘: 지붕을 받침
     for q in(-5,5):
@@ -69,14 +69,14 @@ def 갱도틀(l,M,seed=1,rail_u=2,out=9,deep=13):
             if l.soft(q,h,-3): l.s_(q,h,-3,M['foot'])
     for u in range(-6,7): 
         if abs(u)!=5: l.log(u,8,-3,M['beam'],'u')
-    for u in(-3,3): l.chain(u,7,-3); l.lamp(u,6,-3)
+    for u in(-3,3): l.chain(u,7,-3); l.lamp(u,6,-3,True,M.get('lamp','lantern'))
     # 안쪽 받침 틀
     for v in(4,8,12):
         W=3 if v==4 else 2; H=6 if v==4 else 5
         for q in(-W,W): [l.log(q,h,v,M['post']) for h in range(0,H)]
         for u in range(-W,W+1): l.log(u,H,v,M['beam'],'u')
         for q in(-W,W): l.st(q-np.sign(q),H-1,v,M['plank']+'_stairs','right' if q>0 else 'left','top') if v!=4 else None
-        l.lamp(-1 if v!=4 else -2,H-1,v)
+        l.lamp(-1 if v!=4 else -2,H-1,v,True,M.get('lamp','lantern'))
     # 끝은 무너진 바위더미
     for v in range(9,deep+1):
         for u in range(-2,3):
@@ -87,14 +87,14 @@ def 갱도틀(l,M,seed=1,rail_u=2,out=9,deep=13):
     for v in range(end-1,8):
         for u in range(ru-1,ru+2):
             if v<-1 or abs(u)<=3:
-                l.s_(u,-1,v,M['bed'] if (v%2 or u==ru and v%2) else M['plank']+'_planks')
+                l.s_(u,-1,v,M['bed'] if (v%2 or u==ru and v%2) else M.get('tie',M['plank']+'_planks'))
                 if v<-1: [l.s_(u,h,v,'air') for h in range(0,5) if not(abs(u)==5 or v>=-6 and h>5) and l.g(u,h,v) not in('iron_chain','lantern')]
                 if l.soft(u,-2,v): l.s_(u,-2,v,M['floor'][0])
         if v>end: l.rail(ru,0,v,'v')
     l.rail(ru,0,end,('inn','right'))
     for u in range(ru+1,ru+6):
         for v in(end-1,end,end+1):
-            l.s_(u,-1,v,M['bed'] if u%2 else M['plank']+'_planks'); [l.s_(u,h,v,'air') for h in range(0,4)]
+            l.s_(u,-1,v,M['bed'] if u%2 else M.get('tie',M['plank']+'_planks')); [l.s_(u,h,v,'air') for h in range(0,4)]
             if l.soft(u,-2,v): l.s_(u,-2,v,M['floor'][0])
         l.rail(u,0,end,'u')
     e=ru+6
@@ -161,3 +161,107 @@ def 걷기(V,O,s,goals):
                     if (a2,b2,c2) not in D: D[(a2,b2,c2)]=D[(a,b,c)]+1; q.append((a2,b2,c2))
                     break
     return {k:D.get(g(p)) for k,p in goals.items()},D
+
+NATR=('stone','andesite','diorite','granite','tuff','dirt','grass_block','coarse_dirt','podzol','moss_block','rooted_dirt','gravel','sand','red_sand','snow_block','snow','packed_ice','ice','blue_ice','basalt','smooth_basalt','blackstone','deepslate','cobblestone','mossy_cobblestone','cobbled_deepslate','mud','packed_mud','clay','calcite','dripstone_block','magma_block','netherrack','powder_snow','mycelium','cobbled_basalt','sandstone')
+def 땅인가(n): return n in NATR or n.endswith('terracotta') or n.endswith('_ore')
+def 터(l,mat,u0,u1,out,top=11,seed=3,slope=1.0,keep=(),fk=8,ck=99):
+    """입구 앞마당을 평평하게(발 높이 0). 바깥으로 갈수록 원래 땅에 이어짐. 자연 땅만 깎고, 나무는 손대는 칸만"""
+    nz=noise((90,90),3,seed)
+    for u in range(u0-9,u1+10):
+        for v in range(-out-10,0):
+            k=max(u0-u,u-u1,0)**2+max(-out-v,0)**2; k=np.sqrt(k)+.6*nz[v+40,u+45]*(k>0); hi=int(np.floor(max(k,0)*slope)); lo=-1-int(np.floor(max(k,0)*slope))
+            if not all(0<=a<b for a,b in zip(l.idx(u,0,v),l.V.shape)): continue
+            surf=None
+            for h in range(top,hi-1,-1) if k<ck else ():
+                n=l.g(u,h,v)
+                if 땅인가(n) and n not in keep: surf=surf or n; l.s_(u,h,v,'air')
+                elif TT['plant'][int(l.V[l.idx(u,h,v)])] and k<2: l.s_(u,h,v,'air')
+            if surf and l.g(u,hi-1,v) in('dirt','stone') and surf in('grass_block','snow_block','moss_block','podzol'): l.s_(u,hi-1,v,surf)
+            h=lo; 
+            if l.soft(u,h,v) and k<fk:
+                top_=mat(u,h,v)
+                while h>lo-14 and l.soft(u,h,v): l.s_(u,h,v,top_ if h==lo else 'dirt' if top_ in('grass_block','moss_block','podzol') and h>lo-2 else 'stone'); h-=1
+def 벽채움(l,mat,W=7,H=11,D=14,wob=None):
+    """갱도 둘레가 허공으로 뚫리지 않게 채움"""
+    for v in range(0,D+2):
+        for u in range(-W,W+1):
+            for h in range(-2,H+1):
+                if l.soft(u,h,v) and (wob is None or h<=H-abs(u)*.35+wob(u,h,v)): l.s_(u,h,v,mat(u,h,v))
+def 덩이(l,inside,mat,box,over=False):
+    for u in range(box[0],box[1]+1):
+        for h in range(box[2],box[3]+1):
+            for v in range(box[4],box[5]+1):
+                if (over or l.soft(u,h,v)) and inside(u,h,v): l.s_(u,h,v,mat(u,h,v))
+def 결정(l,b,d,ln,r,mat,tip=.62):
+    """뾰족한 여섯모 기둥. b=밑점 d=뻗는 쪽"""
+    b=np.array(b,float); d=np.array(d,float); d/=np.linalg.norm(d); a=np.cross(d,[0,0,1.]); a/=np.linalg.norm(a); c=np.cross(d,a); R=int(ln+r+2); lo=np.floor(np.minimum(b,b+d*ln)-r-1).astype(int); hi=np.ceil(np.maximum(b,b+d*ln)+r+1).astype(int)
+    for u in range(lo[0],hi[0]+1):
+        for h in range(lo[1],hi[1]+1):
+            for v in range(lo[2],hi[2]+1):
+                q=np.array([u,h,v])-b; t=q@d
+                if not 0<=t<=ln: continue
+                x,y=abs(q@a),abs(q@c); hx=max(x,x*.5+y*.866); rr=r if t<ln*tip else r*(1-(t-ln*tip)/(ln*(1-tip)))+.25
+                if hx<=rr and l.soft(u,h,v) : l.s_(u,h,v,mat(t/ln,hx/max(rr,.1),u,h,v))
+def 공(l,c,r,mat,over=False,sq=(1,1,1)):
+    for u in range(int(c[0]-r-1),int(c[0]+r+2)):
+        for h in range(int(c[1]-r-1),int(c[1]+r+2)):
+            for v in range(int(c[2]-r-1),int(c[2]+r+2)):
+                if ((u-c[0])/sq[0])**2+((h-c[1])/sq[1])**2+((v-c[2])/sq[2])**2<=r*r+.2 and (over or l.soft(u,h,v)): l.s_(u,h,v,mat(u,h,v))
+def 줄기(l,P,a,b,mat,seed=1,pw=.8,over=False,keepout=None):
+    from scipy.interpolate import CubicSpline
+    P=np.array(P,float); T=np.linspace(0,len(P)-1,len(P)*26); C_=CubicSpline(range(len(P)),P)(T); w=noise((len(T),3),(9,0),seed)
+    for i,c in enumerate(C_):
+        R=a*(1-i/len(T))**pw+b; c=c+w[i]*.3; m=int(np.ceil(R))
+        for du in range(-m,m+1):
+            for dh in range(-m,m+1):
+                for dv in range(-m,m+1):
+                    q=np.round(c+[du,dh,dv]).astype(int)
+                    if np.linalg.norm(q-c)<=R+.12 and q[1]>=-1 and not(keepout and keepout(*q)) and (over or l.soft(*q)): l.s_(*q,mat,axis='h')
+def 흙옆면(l,V,A,n1='stone',n2='mossy_cobblestone'):
+    """새로 드러난 맨 흙 옆면을 돌로(품질 규칙 B31)"""
+    so=TT['air']|TT['plant']; e=lambda W:np.logical_or.reduce([np.roll(so[W],s,a) for s in(1,-1) for a in(1,2)]); q=np.isin(names(V),['dirt','rooted_dirt','coarse_dirt','grass_block','podzol'])&e(V)&~(e(A)&(V==A)); q[:,[0,-1]]=False; q[:,:,[0,-1]]=False
+    g=np.isin(names(V),['grass_block','podzol']); up=np.zeros_like(q); up[:-1]=so[V[1:]]; q&=~(g&up); P=np.argwhere(q); r=np.random.default_rng(1); a,b=io.REG.get(n1),io.REG.get(n2)
+    for y,z,x in P: V[y,z,x]=b if r.random()<.25 else a
+    ch=V!=A; g=np.isin(names(V),['sand','red_sand','gravel']); u=np.zeros_like(g); u[1:]=g[1:]&so[V[:-1]]&(ch[1:]|ch[:-1]); V[u]=a
+    if len(P) or u.any(): print('드러난 흙 옆면을 돌로',len(P),'받침 없는 모래를 돌로',int(u.sum()))
+def 등기둥(l,P,post,lamp='lantern'):
+    """앞마당 양쪽의 등 달린 말뚝"""
+    for u,v in P:
+        h=ground(l,u,v,4,-4)
+        if h>-4 and all(l.soft(u,h+k,v) for k in(1,2,3)): l.log(u,h+1,v,post); l.log(u,h+2,v,post); l.lamp(u,h+3,v,False,lamp)
+def 저장(tag,A,V,O): lst(f'새_{tag}',A,V,O)
+def 눈자리(l,O,t,u,v,look,fv,up=1.8):
+    """볼 곳까지 트인 눈자리: 막히면 앞으로 당김"""
+    s=1.
+    while s>.45:
+        uu,vv=int(round(u*s)),int(round(v*s)); 
+        try: h=next(h for h in range(9,-12,-1) if not l.soft(uu,h,vv) and l.g(uu,h,vv) not in('iron_chain',) and not l.g(uu,h,vv).endswith(('_leaves','_wool')))
+        except StopIteration: s-=.06; continue
+        e=np.array([uu,h+1+up,vv],float); q=np.array([0,5,-2.])-e; n=np.linalg.norm(q); bad=0
+        for k in np.arange(1.,n-3,.5):
+            p=np.round(e+q/n*k-[0,.3,0]).astype(int); bad+=not l.soft(*p)
+        if bad<=1: break
+        s-=.06
+    E=np.array(l.w(*e)); L=np.array(l.w(*look),float); return (t,tuple(E),tuple(L),fv)
+def 눈고르기(l,O,T,rng,ang,n=1500):
+    """걸어서 닿는 칸 가운데 T(볼 점들)가 가장 많이 트인 자리. rng=거리 범위, ang=(가운데 각, 폭) 0=정면 +=오른쪽"""
+    _,D=걷기(l.V,O,l.w(0,0,-6),{}); so=TT['air'][l.V]|TT['plant'][l.V]; so[np.char.endswith(names(l.V),'_leaves')]=False; best=(-9,None); r=np.random.default_rng(0); C_=list(D); C_=[C_[i] for i in r.permutation(len(C_))]; k=0; o=np.array(l.w(0,0,0)); R=np.array(VEC[l.D['right']]); I_=np.array(VEC[l.D['inn']])
+    W=[np.array(l.w(*t),float)+.5 for t in T]
+    for y,z,x in C_:
+        p=np.array([x+O[0],z+O[2]])-o[[0,2]]; u,v=p@R,p@I_; d=np.hypot(u,v); a=np.degrees(np.arctan2(u,-v))
+        if not(rng[0]<=d<=rng[1] and abs(a-ang[0])<=ang[1]): continue
+        k+=1
+        if k>n: break
+        e=np.array([x+O[0]+.5,y+O[1]+1.65,z+O[2]+.5]); s=0
+        for q in W:
+            m=np.linalg.norm(q-e); pts=np.floor(e+(q-e)*(np.arange(.5,m-1.6,.45)/m)[:,None]).astype(int)-np.array(O); ok=((pts>=0)&(pts<np.array(l.V.shape)[[2,0,1]])).all(1); pts=pts[ok]; s+=so[pts[:,1],pts[:,2],pts[:,0]].all()
+        s=s/len(W)+.004*d
+        if s>best[0]: best=(s,tuple(e))
+    print('볼 자리',ang,'트임',round(best[0],2),best[1] and tuple(round(c) for c in best[1])); return best[1]
+def 네그림(l,A,V,O,f,cave=False,views=None,now=None,S=(900,570),ss=2):
+    vw=views or [('시안 · 멀리서',10,-27,(0,5,0),64),('시안 · 정면',0,-20,(0,5.5,0),78),('시안 · 비스듬히',-15,-17,(1,4.5,0),74)]; L=[눈자리(l,O,*q) if len(q)==5 else (q[0],눈고르기(l,O,q[1],q[2],q[3]),tuple(np.array(l.w(*q[4]),float)),q[5]) for q in vw]
+    a=찍기(A,O,[now or ('지금',)+L[0][1:]],f'_a{f}.png',None,1,S,cave,ss); b=찍기(V,O,L,f'_b{f}.png',None,1,S,cave,ss); W_=Image.new('RGB',(S[0]*2+6,S[1]*2+6),(255,255,255)); W_.paste(a,(0,0)); [W_.paste(b.crop((0,i*S[1],S[0],i*S[1]+S[1])),(q[0]*(S[0]+6),q[1]*(S[1]+6))) for i,q in enumerate(((1,0),(0,1),(1,1)))]; W_.save(PV/f'{f}.jpg',quality=90); [ (PV/f'_{k}{f}.png').unlink() for k in 'ab']
+def 마무리(l,V,A,O,tag,name,tree=False,cave=False,views=None,now=None):
+    if tree: ch=(V!=A).any(0); V[:]=treefix(V,A,ch,O)
+    흙옆면(l,V,A); V[:]=orphan(V,A); 뜬것걷기(V,A,O); 뜬것걷기(V,A,O); f=뜬것(V,A,O); print(tag,name,'바뀐 칸',int((V!=A).sum()),'뜬 것',len(f),f[:6])
+    if __import__('sys').argv[-1]!='검사': 저장(tag,A,V,O); fast='빨리' in sys.argv; 네그림(l,A,V,O,f'{tag}_{name}_시안',cave,views,now,*(((600,380),1) if fast else ((900,570),2)))
