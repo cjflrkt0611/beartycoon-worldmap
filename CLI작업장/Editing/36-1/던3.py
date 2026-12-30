@@ -51,7 +51,7 @@ def 석상(c):
     for sg in(-1,1):
         for h in range(4,9): l.s_(c+sg*3,h,-2,SS); l.s_(c+sg*3,h,-1,SS)
         for q in(1,2): l.s_(c+sg*q,6+(q==1),-4,G if q==2 else SS)          # 엇갈린 팔
-    w=c-3*int(np.sign(c)); [l.s_(w,h,-4,'stripped_dark_oak_log' if h<11 else G,axis='h') for h in range(-2,13)]; l.s_(w,5,-3,SS) # 창은 안쪽 손에
+    w=c-3*int(np.sign(c)); [l.s_(w,h,-4,'stripped_dark_oak_log',axis='h') if h<11 else l.s_(w,h,-4,G) for h in range(-2,13)]; l.s_(w,5,-3,SS) # 창은 안쪽 손에
     for h in range(9,13):                                                  # 두건과 머리
         for u in range(-2,3):
             for v in range(-3,0): l.s_(c+u,h,v,CS if abs(u)<2 and v==-3 else (BL if (h%2) else G))

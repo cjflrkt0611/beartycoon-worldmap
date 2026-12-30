@@ -115,8 +115,9 @@ def _rail(nm,top):
         a=np.ones((16,16,3),np.float32)*np.array([70,110,40],np.float32)*(.8+.4*np.random.default_rng(2).random((16,16,1))).astype(np.float32); a[5:9,5:10]=(255,165,60); return a
     if nm=='oak_wood': return _alb('oak_log',False)
     return _alb(nm,top)
+import re
 GD.alb=_rail; GD.EM['bamboo_fence']=(.13,.09,.02)
-엇판={'cobweb':'cobweb','pale_hanging_moss':'pale_hanging_moss','brown_mushroom':'brown_mushroom','closed_eyeblossom':'closed_eyeblossom'}
+엇판={'cobweb':'cobweb','pale_hanging_moss':'pale_hanging_moss','brown_mushroom':'brown_mushroom','closed_eyeblossom':'closed_eyeblossom','iron_chain':'iron_chain'}
 _엇={}
 def _엇무늬(n):
     """잎·거미줄처럼 X자로 서는 블록의 무늬(투명 포함)"""
@@ -136,6 +137,11 @@ def 엇그림(a,s,V,O,e,l,fv,size):
         X=(K@rt)/z/tt; Y=(K@up)/z/(tt*H/W); x0,x1=np.clip([int((X.min()+1)/2*W),int((X.max()+1)/2*W)+2],0,W); y0,y1=np.clip([int((1-Y.max())/2*H),int((1-Y.min())/2*H)+2],0,H)
         if x1<=x0 or y1<=y0: continue
         d=D[y0:y1,x0:x1]; tx=_엇무늬(엇판[io.REG.names[int(V[tuple(C_[i])])]]); L=.62+.38*min(1,max(0,1-s.oc[tuple(C_[i])]*1.2))
+        if io.REG.names[int(V[tuple(C_[i])])]=='iron_chain':                                  # 사슬: 제 축을 따라 선 가는 판 둘
+            ak=re.search(r'axis=(\w)',str(io.REG.keys[int(V[tuple(C_[i])])])); ak='xyz'.index(ak.group(1)) if ak else 1; e0,e1,e2=np.eye(3)[[ak,(ak+1)%3,(ak+2)%3]]
+            for sg in(1,-1):
+                nn=e1+sg*e2; pr=(e1-sg*e2)/np.sqrt(2); c=p+.5; q=((c-E)@nn)/(d@nn+1e-9); Q=E+d*q[...,None]-c; al_=Q@e0+.5; ac=(Q@pr)*16+1.5; w=(al_>=0)&(al_<1)&(ac>=0)&(ac<3)&(q>0)&(q<dist[y0:y1,x0:x1]-.01); c4=tx[np.clip((al_*16).astype(int),0,15),np.clip(ac.astype(int)+(0 if sg>0 else 3),0,5)]; A_=(c4[...,3]*w)[...,None]; b=a[y0:y1,x0:x1]; b[:]=b*(1-A_)+c4[...,:3]*L*A_
+            continue
         for sg in(1,-1):
             nn=np.array([1.,0,sg]); c=p+.5; q=((c-E)@nn)/(d@nn+1e-9); Q=E+d*q[...,None]-p; w=(Q[...,0]>=0)&(Q[...,0]<1)&(Q[...,1]>=0)&(Q[...,1]<1)&(q>0)&(q<dist[y0:y1,x0:x1]-.01); c4=tx[np.clip(((1-Q[...,1])*16).astype(int),0,15),np.clip((Q[...,0]*16).astype(int),0,15)]; al=(c4[...,3]*w)[...,None]; b=a[y0:y1,x0:x1]; b[:]=b*(1-al)+c4[...,:3]*L*al
     return a
