@@ -109,7 +109,7 @@ def prop(b,n,g,c):   # 손 자리가 원점, 위가 +y, 앞이 +z (몸 기울기
     elif n=='종': B((0,-3,0),(4.4,4,4.4),'d8a84a','쇠'); B((0,-5.6,0),(6,1.6,6),'c08f38','쇠'); B((0,-6.8,0),(1.4,1.4,1.4),'5a4028'); B((0,-.4,0),(1,1.4,2.4),'8a5a2c')
     elif n=='피리': B((2.6,1.5,.2),(15,1.4,1.4),'8a6238','나무'); [B((x,2.3,.2),(.8,.3,.8),'4a3220') for x in(-3,-1,1,3)]
     elif n=='뿔피리': B((0,2.6,1),(2,2,5),'d8c9a4','',(-20,0,0)); B((0,4.4,5.4),(3,3,5),'cbb98c','',(-44,0,0)); B((0,8,8),(4.6,4.6,4),'e4d8b8','',(-70,0,0))
-    elif n=='실타래': B((0,2,1),(5.4,5,5.4),c or 'b04a3a','털'); B((0,2,1),(5.8,1.4,5.8),'d8b05a','털')
+    elif n=='실타래': c=c or '5f8290'; B((0,2,1),(4.6,5,4.6),c,'털'); B((0,2,1),(5.6,3.4,3.4),c,'털',(0,0,28)); B((0,2,1),(3.4,3.4,5.6),mix(c,1.14),'털',(30,0,0)); B((2.6,-1.4,2.4),(.7,3.6,.7),mix(c,1.14),'털',(0,0,14)); B((0,4.6,.6),(.6,.6,8),'d9c49a','나무',(24,30,0))
     elif n=='돌': B((0,-2.6,0),(6.4,5.4,6),'8e8576','돌'); B((0,-2.6,0),(5,6.2,6.6),'9a907e','돌'); B((0,1,0),(.8,3,.8),'c9b478')
     elif n=='그릇탑': [B((0,1.4+i*2.6,0),(6.4-i*.5,2.2,6.4-i*.5),['e9e4d8','8fb8c8','e9e4d8','c98a6a'][i%4],'',(0,0,(-1)**i*3)) for i in range(5)]
     elif n=='밀단': B((0,3,0),(4,12,4),'d8b04e','털'); B((0,10,0),(6.4,5,6),'e4c262','털'); B((0,2.4,0),(4.8,1.4,4.8),'8a5a34')
@@ -132,7 +132,7 @@ def prop(b,n,g,c):   # 손 자리가 원점, 위가 +y, 앞이 +z (몸 기울기
     elif n=='스키': [B((x,2,0),(2.2,30,1),'a5763f','나무',(0,0,x*2)) for x in(-1.6,1.6)]
     elif n=='썰매': B((0,-1,3),(9,1.4,18),'a5673a','나무',(30,0,0)); [B((x,-2.8,3),(1.2,2.4,19),'6b7074','쇠',(30,0,0)) for x in(-3.6,3.6)]
     elif n=='눈덩이': B((0,1.4,1),(4.6,4.6,4.6),'eef4f8'); 
-    elif n=='측량자': stick(-16,20,1.6,'e6dcc0'); [B((0,-14+i*4.6,0),(1.8,1.6,1.8),'b8402e') for i in range(8)]
+    elif n=='측량자': stick(-16,20,1.6,'e6dcc0'); [B((0,-14+i*4.6,0),(1.8,1.6,1.8),'2f4858') for i in range(8)]
     elif n=='새장': B((0,-10,0),(7,1,7),'b98f4e','쇠'); B((0,-2.6,0),(7,1,7),'b98f4e','쇠'); B((0,-1.4,0),(3.6,1.6,3.6),'b98f4e','쇠'); [B((x,-6.3,z),(.6,6.6,.6),'d8b45e','쇠') for x in(-3,-1,1,3) for z in(-3,3)]; [B((x,-6.3,z),(.6,6.6,.6),'d8b45e','쇠') for x in(-3,3) for z in(-1,1)]; B((0,-7.6,0),(2.6,3,3.6),'e0c040'); B((0,-6.4,2.2),(1,.8,1),'d8703a')
     elif n=='양털': [B((x,2+yy,1+z),(q,q,q),'f0ece0','털',(0,a,0)) for x,yy,z,q,a in((-2,0,0,5,10),(2,.4,.6,5,40),(0,2.6,.2,4.6,25))]
     elif n=='톱': B((0,0,0),(1.6,4,3.4),'7a4a2c','나무'); b.push((0,0,0),(28,0,0)); B((0,7.6,0),(.6,13,4),f,'쇠'); [B((0,2.6+i*2.2,2.3),(.5,1.2,1),mix(f,1.2),'쇠',(45,0,0)) for i in range(5)]; b.pop()
@@ -152,7 +152,7 @@ def human(seed,**o):
     STK=('지팡이','굽은지팡이','장대등','창','노','석장','만년설봉','측량자','빗자루','삽','스키')
     H={}
     for g,n in((1,'L'),(-1,'R')):   # 다리
-        h,k=ps['l'+n]; b.push((g*hx_,y,0),(h[0],h[1]*g,h[2]*g)); th=Lg*.5
+        h,k=ps['l'+n]; b.push((g*hx_,y,0),(h[0],h[1]*g,h[2]*g),part='l'+n); th=Lg*.5
         wide=G('통바지',0); cw=lg+(2.2 if long_ and sit else 0)+wide*1.6; c1=robec if long_ and (sit or ps['root']!=(0,0,0) or G('갈래',0)) else pt
         if c1==robec and long_: cw=lg+1.6
         b.box((g*hx_,y-th*.5+.3,0),(cw,th+.6,cw+.3),c1,kt); b.push((g*hx_,y-th,0),(k[0],k[1]*g,k[2]*g)); sh_=Lg-th; bare=G('맨다리',0)
@@ -171,7 +171,7 @@ def human(seed,**o):
             if trim: b.box((0,y-L+1.4,0),(max(W-.4+bel*.5,2*(hx_+lg/2)+.9)+fl*1.6,1.1,5.2+bel*.6+fl*1.5),trim,kt)
             if G('겹'): b.box((0,y-L*.44,2.6+bel*.3+fl*.6),(2.4,L*.9,.8),G('겹'),kt,(-6,0,0))
         else: [b.box((0,y-L*.4,zz),(W-.6,L*.8,.9),robec,kt,(a,0,0),(0,y+1,zz)) for zz,a in((2.4,-10),(-2.4,14))]
-    b.push((0,y,0),ps['tor'])
+    b.push((0,y,0),ps['tor'],part='몸')
     d=4.4+G('두께',0); b.box((0,y+T*.3,0),(W-.8+bel,T*.62,d-.2+bel*1.1),top,kt); b.box((0,y+T*.73,0),(W,T*.52,d+.3),top,kt); b.box((0,y+T-.3,0),(W-2.4,1.2,d-.6),mix(top,.94),kt)
     if fem and not kid: b.box((0,y+T*.7,d*.5+.25),(W-1.6,3.6,1.2),mix(top,1.04),kt,(8,0,0))
     if bel>1: b.box((0,y+T*.32,d*.5+bel*.4),(W-1.4+bel*.6,T*.42,1.6),mix(top,1.03),kt)
@@ -216,7 +216,7 @@ def human(seed,**o):
         if po=='절': want=world([g*4.4,min(q['t'][1]-abs(q['R'][1])@q['h'] for q in b.L)+1.2,(t0+R0@np.array([0,sh,0]))[2]+6.5])
         if po=='걸터앉' and G('손')is None and G('손L') is None: want=world([g*2.9,y+3.4,6.6])
         if want is not None: s1,e=reach((s1,e),ax-g*(W/2+.6),ua,T*.47,g,want,np.array([g*(W/2+.6),sh,0.]))
-        b.push((g*(W/2+.6),sh,0),(s1[0],s1[1]*g,s1[2]*g)); b.box((ax,sh-ua*.5+.8,0),(al,ua+1.4,al+.3),top if slv else sk,kt if slv else ''); (slv and trim) and b.box((ax,sh-ua+1,0),(al+.4,.9,al+.6),trim,kt)
+        b.push((g*(W/2+.6),sh,0),(s1[0],s1[1]*g,s1[2]*g),part='a'+n); b.box((ax,sh-ua*.5+.8,0),(al,ua+1.4,al+.3),top if slv else sk,kt if slv else ''); (slv and trim) and b.box((ax,sh-ua+1,0),(al+.4,.9,al+.6),trim,kt)
         if G('어깨덧'): b.box((ax,sh+.9,0),(al+1.6,2.6,al+2),G('어깨덧'),'쇠' if G('갑옷') else '털' if G('털단') else kt)
         b.push((ax,sh-ua,0),(e[0],e[1]*g,e[2]*g)); fa=T*.47*((1.65 if kid else 1.35) if ps['root'][0]==180 else 1); lng=slv>=1
         b.box((ax,sh-ua-fa*.5,0),(al-.3,fa,al),sk if not lng else top,'' if not lng else kt)
@@ -229,7 +229,7 @@ def human(seed,**o):
             nm,cc=(pr if isinstance(pr,tuple) else (pr,None)); yaw=G('물건돌림',0); mid=G('두손',nm in('통','상자','자루','물동이','옷감','쟁반','접시만두','책','종이','지도','옷걸이','깃펜책')); H['p'+n]=(nm,cc,g,mid,yaw)
         b.pop(); b.pop()
     # 머리
-    hs=G('머리크기',1.) if not kid else 1.16; ny=y+T; b.push((0,ny,0),ps['head'],k=hs); b.box((0,ny+.6,-.2),(3,2.4,3),dk); hh=8.; cy=ny+1.2+hh/2; wd=G('얼굴너비',7.8); hc=hr; hd=mix(hr,.82); ew=G('눈','4a3524'); smile=G('입','웃음'); blind=G('눈가림')
+    hs=G('머리크기',1.) if not kid else 1.16; ny=y+T; b.push((0,ny,0),ps['head'],k=hs,part='머리'); b.box((0,ny+.6,-.2),(3,2.4,3),dk); hh=8.; cy=ny+1.2+hh/2; wd=G('얼굴너비',7.8); hc=hr; hd=mix(hr,.82); ew=G('눈','4a3524'); smile=G('입','웃음'); blind=G('눈가림')
     F=['ssssssss']*8; F=[list(x) for x in F]; bw=G('눈썹',1)
     if not blind:
         if G('감음'): F[3]=list('ssssssss'); F[4]=list('slsssls '.replace(' ','s')) ; F[4]=list('sllssllss'[:8])
@@ -249,6 +249,8 @@ def human(seed,**o):
     if G('얼굴무늬'): F[5][1]=F[5][6]='k'; F[6][1]=F[6][6]='k'
     wn=['%s'%''.join(x) for x in F]; pal=dict(l='3a2a22',b=mix(hr,.8),w='f6f1e4',e=ew,m=blend(sk,'7a3028',.6),t='f4efe4',c=blend(sk,'e07a5c',.4),d=mix(sk,.86),f=mix(sk,.76),o='4a4240',k=G('얼굴무늬','a8442c'))
     b.box((0,cy,0),(wd,hh,7.6),sk,art=[('front',0,0,wn,pal)]); ns=G('코',1.); b.box((0,cy-.7,4.1),(1.5*ns,1.8*ns,1.1+.6*ns),mix(sk,.95)); b.two((wd/2+.35,cy-.3,-.2),(.9,2.2,1.6),sk)
+    if G('귀'):   # 숲 엘프의 긴 귀
+        for g in(1,-1): b.push((g*3.8,cy,-.4),(0,32*g,20*g)); b.box((g*5.8,cy+.1,-.4),(4.4,2.2,1),sk); b.box((g*5.6,cy-.1,.05),(3.2,1.1,.4),blend(sk,'d9806a',.35)); b.box((g*8.8,cy+.55,-.4),(3,1.3,.8),sk); b.box((g*10.8,cy+.9,-.4),(1.8,.7,.6),sk); G('귀')==2 and b.box((g*7.4,cy-.9,-.3),(.7,1.2,1.3),'d8b04e','쇠'); b.pop()
     if G('턱'): b.box((0,cy-3.6,.6),(wd-1.6,1.6,6.8),mix(sk,.97))
     if G('귀걸이'): b.two((wd/2+.6,cy-2,-.1),(.8,1.4,.8),G('귀걸이'),'쇠')
     st=G('머리꼴','짧은'); hat=G('모자'); hn=hat[0] if isinstance(hat,tuple) else hat; hcx=hat[1] if isinstance(hat,tuple) else None; cov=hn in('터번','베일','두건','후드','털모자','안전모','비니','에보시','고깔','보닛','수건','케피야','실크햇','선장모','납작','중절모','밀짚','삿갓','깃털모자','모험모')
@@ -319,13 +321,13 @@ def human(seed,**o):
     if G('어깨띠'): b.box((0,y+T*.6,d*.5+.5),(2.8,T*1.05,.8),G('어깨띠'),kt,(0,0,34)); b.box((0,y+T*.6,-d*.5-.4),(2.8,T*1.05,.8),G('어깨띠'),kt,(0,0,-34))
     if G('폼폼'): [b.box((g*1.9,y+T*q,d*.5+1),(1.9,1.9,1.4),G('폼폼'),'털') for g in(1,-1) for q in(.78,.45)]
     b.pop(); b.pop(); b.pop()
-    assert len(b.S)==1
+    assert len(b.S)==1; b.meta=dict(자세=po,R=pn(G('손')),L=pn(G('손L')),두손=bool('pR' in H and H['pR'][3]),뜸=G('뜸',0) or 0,앉=bool(sit),누움=ps['root']!=(0,0,0),팔=(po,),머리위=bool(G('머리위')),눈가림=bool(blind),seat=0.)
     # 물건: 손 자리에 곧게. 긴 도구가 땅 밑으로 내려가면 그만큼 올림
     gy=min(q['t'][1]-abs(q['R'][1])@q['h'] for q in b.L)
     for n in 'RL':
-        if 'p'+n in H: nm,cc,g,mid,yaw=H['p'+n]; q=H[n].copy(); mid and q.__setitem__(slice(None),(H['R']+H['L'])/2+np.array([0,.6,.8])); b.S.append((Rot(0,yaw,0),q)); n0=len(b.L); (nm=='등' and po=='높이들기') and b.S.append((b.S[-1][0],b.S[-1][1]+np.array([-1.4,-.6,3.4]))); prop(b,nm,g,cc); (nm=='등' and po=='높이들기') and b.S.pop(); b.S.pop(); lo=min(z['t'][1]-abs(z['R'][1])@z['h'] for z in b.L[n0:]); lo<gy and not G('뜸') and not G('기둥') and [z.__setitem__('t',z['t']+np.array([0,gy-lo,0])) for z in b.L[n0:]]
+        if 'p'+n in H: nm,cc,g,mid,yaw=H['p'+n]; q=H[n].copy(); mid and q.__setitem__(slice(None),(H['R']+H['L'])/2+np.array([0,.6,.8])); b.S.append((Rot(0,yaw,0),q)); n0=len(b.L); b.P.append('a'+('R' if mid else n)); (nm=='등' and po=='높이들기') and b.S.append((b.S[-1][0],b.S[-1][1]+np.array([-1.4,-.6,3.4]))); prop(b,nm,g,cc); (nm=='등' and po=='높이들기') and b.S.pop(); b.S.pop(); b.P.pop(); lo=min(z['t'][1]-abs(z['R'][1])@z['h'] for z in b.L[n0:]); lo<gy and not G('뜸') and not G('기둥') and [z.__setitem__('t',z['t']+np.array([0,gy-lo,0])) for z in b.L[n0:]]
     if G('자리'):   # 걸터앉은 것
-        zz=min(q['t'][1]-abs(q['R'][1])@q['h'] for q in b.L); y0=y-2.; n=G('자리'); h=y0-zz; z0=-.6
+        zz=min(q['t'][1]-abs(q['R'][1])@q['h'] for q in b.L); y0=y-2.; n=G('자리'); h=y0-zz; b.meta['seat']=h; z0=-.6
         if n=='통': b.box((0,zz+h/2,z0),(9,h,9),'8a6038','나무'); [b.box((0,zz+h*q,z0),(9.6,1,9.6),'6b6f72','쇠') for q in(.2,.8)]
         if n=='상자': b.box((0,zz+h/2,z0),(10,h,9),'9a7242','나무'); b.box((0,zz+h-.7,z0),(10.6,1.4,9.6),'6b4c2c','나무')
         if n=='돌': b.box((0,zz+h/2,z0),(11,h,9),'8a8578','돌'); b.box((1,zz+h*.4,z0),(12.4,h*.7,10),'7f7a6e','돌')
@@ -333,11 +335,13 @@ def human(seed,**o):
         if n=='짚단': b.box((0,zz+h/2,z0),(12,h,9),'d3ab4c','털'); b.two((3.4,zz+h/2,z0),(1,h+.3,9.3),'8a5a34')
         if n=='방석': b.box((0,zz+h/2 if h>1 else zz+.5,0),(12,max(1,h),11),G('방석색','a8442c'),kt)
     zz=min(q['t'][1]-abs(q['R'][1])@q['h'] for q in b.L); up=G('뜸',0); 
-    for q in b.L: q['t']=q['t']+np.array([0,-zz+up,0])
+    if not G('자리') and sit: b.meta['seat']=y-2.-zz
+    b.shift((0,-zz+up,0)); b.P.append('돌')
+    if G('돌추') or G('기둥'): b.J['돌']=dict(p=np.zeros(3),R=np.eye(3),up=None)
     if G('돌추'):   # 떠오르지 않게 매단 돌
         xs=[(q['t'],q) for q in b.L]; cx=[max(q['t'][0]+abs(q['R'][0])@q['h'] for q in b.L)*.62,min(q['t'][0]-abs(q['R'][0])@q['h'] for q in b.L)*.62]
         for i,x in enumerate(cx[:G('돌추')]): b.box((x,2+up*.5+1,1),(.6,up+1,.6),'8a7a5a'); b.box((x,2,1),(5,3.6,4.4),'8a8172','돌'); b.box((x,2,1),(4,4.2,5),'968c7a','돌')
-    if G('기둥'): h=G('기둥'); [q.__setitem__('t',q['t']+np.array([0,h,0])) for q in b.L]; fx=min(b.L,key=lambda q:q['t'][1])['t']; b.box((fx[0],h/2,fx[2]),(4,h,4),'8a6a48','나무'); b.box((fx[0],h-1,fx[2]),(4.8,1.4,4.8),'c9b478','털'); b.box((fx[0],1,fx[2]),(8,2,7),'8e8576','돌')
+    if G('기둥'): h=G('기둥'); b.shift((0,h,0)); fx=min(b.L,key=lambda q:q['t'][1])['t']; b.box((fx[0],h/2,fx[2]),(4,h,4),'8a6a48','나무'); b.box((fx[0],h-1,fx[2]),(4.8,1.4,4.8),'c9b478','털'); b.box((fx[0],1,fx[2]),(8,2,7),'8e8576','돌')
     return b
 if __name__=='__main__':   # 자세 모음 그림
     import sys; from 사람그림 import *; from multiprocessing import Pool

@@ -29,9 +29,15 @@ def tex(c,w,h,kind,r,side):
     else: k*=r.choice([.95,1,1,1.04],(h,w))
     return np.dstack([np.clip(hx(c)*k[...,None],0,255),np.full((h,w),255.)])
 class Body:
-    def __init__(s,seed=1): s.L=[]; s.r=np.random.default_rng(seed); s.S=[(np.eye(3),np.zeros(3))]; s.item=None
-    def push(s,piv,rot=(0,0,0),mv=(0,0,0),k=1.): R,t=s.S[-1]; q=Rot(*rot)*k; p=np.array(piv,float); s.S.append((R@q,t+R@(p+np.array(mv,float)-q@p)))
-    def pop(s): s.S.pop()
+    def __init__(s,seed=1): s.L=[]; s.r=np.random.default_rng(seed); s.S=[(np.eye(3),np.zeros(3))]; s.item=None; s.P=['밑']; s.J={'밑':dict(p=np.zeros(3),R=np.eye(3),up=None)}; s.meta={}   # P 부품 이름, J 부품마다 관절
+    def push(s,piv,rot=(0,0,0),mv=(0,0,0),k=1.,part=None,up=None):
+        R,t=s.S[-1]; q=Rot(*rot)*k; p=np.array(piv,float)
+        if part: s.J[part]=dict(p=t+R@(p+np.array(mv,float)),R=R/np.linalg.norm(R[:,0]),up=up or s.P[-1])
+        s.P.append(part or s.P[-1]); s.S.append((R@q,t+R@(p+np.array(mv,float)-q@p)))
+    def pop(s): s.S.pop(); s.P.pop()
+    def shift(s,v):
+        for q in s.L: q['t']=q['t']+np.array(v,float)
+        for k,j in s.J.items(): j['p']=j['p']+np.array(v,float)*(k!='밑')
     def box(s,c,sz,col,kind='',rot=(0,0,0),piv=None,art=None,cols=None):
         R,t=s.S[-1]; q=Rot(*rot); c=np.array(c,float); p=c if piv is None else np.array(piv,float); T=t+R@(p+q@(c-p)); w,h,d=sz; F={}
         for f,(a,b) in dict(front=(w,h),back=(w,h),left=(d,h),right=(d,h),top=(w,d),bot=(w,d)).items(): F[f]=tex((cols or {}).get(f,col),a,b,kind,s.r,f)
@@ -39,7 +45,7 @@ class Body:
             for j,l in enumerate(rows):
                 for i,ch in enumerate(l):
                     if ch in pal and 0<=y0+j<F[f].shape[0] and 0<=x0+i<F[f].shape[1]: F[f][y0+j,x0+i,:3]=hx(pal[ch])
-        k=np.linalg.norm(R[:,0]); h_=np.array(sz,float)/2*k; s.L.append(dict(R=R@q/k,t=T,h=h_,F=F)); return s
+        k=np.linalg.norm(R[:,0]); h_=np.array(sz,float)/2*k; s.L.append(dict(R=R@q/k,t=T,h=h_,F=F,p=s.P[-1]))
     def two(s,c,sz,col,kind='',rot=(0,0,0),piv=None,**k):
         for g in(1,-1): s.box((c[0]*g,c[1],c[2]),sz,col,kind,(rot[0],rot[1]*g,rot[2]*g),None if piv is None else (piv[0]*g,piv[1],piv[2]),**k)
     def pebble(s,c,sz,col,kind='돌',rot=(0,0,0),art=None):

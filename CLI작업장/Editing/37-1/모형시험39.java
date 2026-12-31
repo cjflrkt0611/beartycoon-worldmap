@@ -1,0 +1,9 @@
+import java.io.*; import java.nio.file.*; import java.util.*; import org.joml.*; import net.minecraft.client.resources.model.cuboid.*;
+// 게임 자신의 모형 읽는 부분으로 모형을 읽고, 게임이 화면에 놓는 순서(변환 -> 180도 -> -0.5)대로 모서리를 셈해 설계 모서리와 비교
+public class 모형시험39 { public static void main(String[] a) throws Exception { double worst=0; int n=0,el=0; File[] fs=new File(a[0]).listFiles((d,s)->s.matches(".*\\.json")); Arrays.sort(fs);
+ for(File f:fs){ String b=f.getPath().replace(".json",""); CuboidModel m=CuboidModel.fromStream(new FileReader(f)); List<CuboidModelElement> E=((UnbakedCuboidGeometry)m.geometry()).elements(); double[] c=Arrays.stream(Files.readString(Path.of(b+".cfg")).trim().split(" ")).mapToDouble(Double::parseDouble).toArray(); List<double[]> W=new ArrayList<>(); for(String l:Files.readAllLines(Path.of(b+".txt"))) W.add(Arrays.stream(l.split(" ")).mapToDouble(Double::parseDouble).toArray());
+  int i=0; double w=0; for(CuboidModelElement e:E){ List<double[]> P=new ArrayList<>(); for(int q=0;q<8;q++){ Vector3f v=new Vector3f((q&4)>0?e.to().x():e.from().x(),(q&2)>0?e.to().y():e.from().y(),(q&1)>0?e.to().z():e.from().z()); v.div(16f); if(e.rotation()!=null){ v.sub(e.rotation().origin()); e.rotation().transform().transformPosition(v); v.add(e.rotation().origin()); }
+    v.sub(.5f,.5f,.5f); v.set(-v.x,v.y,-v.z); P.add(new double[]{v.x*c[0]+c[1],v.y*c[0]+c[2],v.z*c[0]+c[3]}); }
+   for(int q=0;q<8;q++){ double[] t=W.get(i*8+q),p=P.get(q); double d=java.lang.Math.sqrt((t[0]-p[0])*(t[0]-p[0])+(t[1]-p[1])*(t[1]-p[1])+(t[2]-p[2])*(t[2]-p[2])); w=java.lang.Math.max(w,d); } i++; el++; }
+  if(i*8!=W.size()) System.out.println("상자 수 다름 "+f.getName()); worst=java.lang.Math.max(worst,w); n++; if(w>.003) System.out.println(f.getName()+" 어긋남 "+w); }
+ System.out.println("읽은 모형 "+n+" 상자 "+el+" 가장 큰 어긋남(칸) "+worst); } }

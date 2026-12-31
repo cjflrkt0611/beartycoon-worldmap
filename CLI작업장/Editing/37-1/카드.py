@@ -69,6 +69,16 @@ if (_p.Path(__file__).parent/'자리2.json').exists():
 for _g,_v in zip(G,('새벽녘마을','산들바람언덕','드르렁들판','드르렁들판','꾸벅나른숲','드르렁들판')): _g['마을']=_v
 from 이름모습 import N as _N   # 37-6 새 이름·종족·키
 for _k,(_a,_b,_c) in _N.items(): M[_k].update(옛이름=M[_k]['이름'],이름=_a,종족=_b,키=_c); M[_k]['slim']=M[_k]['slim'] or _b=='잎귀'
+# 37-9 약사 페넬은 그믐달마을 토디네 솥 앞으로 옮김(사용자 12/31)
+_g=next(g for g in G if 'monggeul' in g['사람']); _g.update(마을='그믐달마을',자리='토디네 솥 앞',사람={'monggeul':(2036.5,-7,4116.5,-45,4,False)},보기=(2033.5,-7,4116.5))
+_g=next(g for g in G if 'euracha' in g['사람']); _g['사람'].update(burya=(3103.5,10,5209.5,-54,4,False),euracha=(3107.5,10,5213.5,95,4,False)); _g['보기']=(3099.5,10,5214.5)   # 브록이 커져 창고 어귀를 보고 섬
+import copy as _c; G0=_c.deepcopy(G)   # 새 몸에 맞춰 옮긴 자리는 자리39.json이 덮어씀
+_q=_p.Path(__file__).parent/'자리39.json'
+if _q.exists():
+    _q=_j.loads(_q.read_text(encoding='utf8'))
+    for _g in G:
+        for _k,_v in _g['사람'].items():
+            if _k in _q: _g['사람'][_k]=(*_q[_k][:4],_v[4],_v[5])
 if __name__=='__main__':
     import math
     for g in G:

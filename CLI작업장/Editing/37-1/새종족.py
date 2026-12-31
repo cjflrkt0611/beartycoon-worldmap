@@ -4,7 +4,7 @@ from 몸 import *
 def lava(seed,skin='6e5148',rock='3f3a3b',glow='ff8a34',cloth='7a4630',kid=0,fem=0,old=0,tool=None):
     b=Body(seed); r=np.random.default_rng(seed); lt=mix(skin,1.28); dk=mix(skin,.75)
     b.two((5.4,5,0),(6.6,8.4,7.4),mix(skin,.9),'돌'); b.two((5.6,1.4,2.2),(7.6,2.8,10.4),skin,'돌'); b.two((5.6,4.4,0),(7.2,1.8,8),rock,'돌'); [b.two((5.6+q,1.1,7.7),(2,2.2,1.6),mix(skin,1.1),'돌') for q in(-2.4,0,2.4)]
-    b.push((0,8,-2),(20,0,0),(0,1.6,0)); b.box((0,15,-1),(20,15,14),skin,'돌'); b.box((0,9.5,-.6),(17.5,8,14.6),skin,'돌'); b.box((0,13.5,5.4),(14,13,2.6),lt,'돌')
+    b.push((0,8,-2),(20,0,0),(0,1.6,0),part='몸'); b.box((0,15,-1),(20,15,14),skin,'돌'); b.box((0,9.5,-.6),(17.5,8,14.6),skin,'돌'); b.box((0,13.5,5.4),(14,13,2.6),lt,'돌')
     if cloth: b.box((0,9,6.3),(12.5,10,2.4),cloth,'천'); b.box((0,8.2,-.4),(20.6,2.2,15.6),mix(cloth,.7),'천'); b.box((0,8.2,7.8),(3.4,2.8,.8),'b88a4a','쇠')
     b.box((0,20.5,-3.6),(21.6,6,11),rock,'돌')
     if not kid:   # 등의 돌기둥과 숨구멍
@@ -15,7 +15,7 @@ def lava(seed,skin='6e5148',rock='3f3a3b',glow='ff8a34',cloth='7a4630',kid=0,fem
     for g in(1,-1): b.box((g*10.6,19.6,-1.5),(6.4,7,10),mix(rock,1.12),'돌',(0,0,-14*g))
     b.pop()
     hy,hz=(22.6,9.2) if not kid else (21.4,8.6)
-    b.push((0,hy,hz-4),(4,0,0)); b.box((0,hy+1,hz),(12.6,9,10),skin,'돌'); b.box((0,hy-3.4,hz+.8),(14,5,11),lt,'돌',art=[('front',3,2,['mmmmmmmm'],{'m':'38231f'})]); b.box((0,hy+3.7,hz+4.6),(12.4,2.2,3),mix(rock,1.2),'돌')
+    b.push((0,hy,hz-4),(4,0,0),part='머리',up='몸'); b.box((0,hy+1,hz),(12.6,9,10),skin,'돌'); b.box((0,hy-3.4,hz+.8),(14,5,11),lt,'돌',art=[('front',3,2,['mmmmmmmm'],{'m':'38231f'})]); b.box((0,hy+3.7,hz+4.6),(12.4,2.2,3),mix(rock,1.2),'돌')
     b.box((0,hy+.6,hz+5.5),(3,4.4,2.2),rock,'돌'); b.box((0,hy-1.,hz+5.9),(4.4,1.8,2.2),mix(rock,1.18),'돌'); b.two((5.2,hy-1.6,hz+5.3),(2.2,2.2,.8),rock,'돌',(0,0,20)); b.two((4.2,hy-4.4,hz+6.2),(1.5,2.6,1.2),'d9cbb0'); b.eye(3.9,hy+1.9,hz+5.1,2.2,1.8,glow if 0 else 'd4581c','fbe3b0')
     if fem: b.box((0,hy+7,hz-2),(9,4.6,7),rock,'돌'); b.box((0,hy+9.6,hz-4.4),(5.4,5,5.4),mix(rock,1.2),'돌'); b.box((0,hy+4.9,hz-.6),(13.2,1.8,10.6),mix(cloth or 'a8743c',1.35),'천')
     else: b.box((-1.4,hy+6.4,hz-2),(8,3.4,7),rock,'돌'); b.box((2.6,hy+6,hz-1),(5,2.6,5.6),mix(rock,1.2),'돌')
@@ -23,7 +23,7 @@ def lava(seed,skin='6e5148',rock='3f3a3b',glow='ff8a34',cloth='7a4630',kid=0,fem
     b.pop()
     for g in(1,-1):   # 긴 팔, 주먹 짚기(주먹 밑이 땅)
         up=tool and g==-1
-        b.push((g*12,21.5,3),((-22 if up else 10),0,(4 if up else 10)*g)); b.box((g*13.4,16.4,3),(7.6,11.6,7.6),skin,'돌'); b.push((g*13.4,11.6,3),((-58 if up else -10),0,(2 if up else -10)*g)); b.box((g*13.4,7.6,3),(9.4,9,9.2),mix(skin,.92),'돌'); b.box((g*13.4,10,3),(10.2,2.8,10),rock,'돌'); b.box((g*13.4,2.6,3.2),(10,4.4,9.8),mix(skin,.84),'돌')
+        b.push((g*12,21.5,3),((-22 if up else 10),0,(4 if up else 10)*g),part='a'+'LR'[g<0],up='몸'); b.box((g*13.4,16.4,3),(7.6,11.6,7.6),skin,'돌'); b.push((g*13.4,11.6,3),((-58 if up else -10),0,(2 if up else -10)*g)); b.box((g*13.4,7.6,3),(9.4,9,9.2),mix(skin,.92),'돌'); b.box((g*13.4,10,3),(10.2,2.8,10),rock,'돌'); b.box((g*13.4,2.6,3.2),(10,4.4,9.8),mix(skin,.84),'돌')
         for i in(-1,0,1): b.box((g*13.4+i*3.2,2.2,8.6),(2.7,3.6,1.8),mix(skin,1.02),'돌')
         if up:
             X=g*13.4
@@ -36,7 +36,7 @@ def lava(seed,skin='6e5148',rock='3f3a3b',glow='ff8a34',cloth='7a4630',kid=0,fem
 def elf(seed,skin='efd2b4',hair='c9a35a',eye='4f8a5a',top='5d7348',pant='4a4030',cloak=None,style='긴',robe=0,hood=0,circ=None,wide=0,apron=None,mark=None,kid=0,old=0,hold=None,boot='4b3524',sleeve=1,soft=0):
     b=Body(seed); d=mix(skin,.86); hd=mix(hair,.82); w=7.6+wide; LEG=13.5 if not kid else 9
     b.two((1.9,LEG/2,0),(3.4,LEG,3.6),pant,'천'); b.two((1.9,LEG*.23,.15),(3.9,LEG*.46,4.3),boot,'천'); b.two((1.9,.8,.9),(3.9,1.6,6),mix(boot,.85)); b.two((1.9,LEG*.46,.15),(4.3,.9,4.7),mix(boot,1.35))
-    y=LEG
+    y=LEG; b.push((0,y,0),part='몸')
     b.box((0,y+3,0),(w-1.4,6,4),top,'천'); b.box((0,y+8,0),(w,5.4,4.6),top,'천'); b.box((0,y+3.2,0),(w-.8,1.5,4.7),'6b4a2c'); b.box((0,y+3.2,2.3),(1.6,1.8,.5),'d8b04e','쇠')
     b.box((0,y+9.9,1.9),(3,1.8,1.4),skin); b.box((0,y+11.6,-.2),(2.8,2.4,2.8),d)
     for a in range(4):   # 옷자락
@@ -44,7 +44,7 @@ def elf(seed,skin='efd2b4',hair='c9a35a',eye='4f8a5a',top='5d7348',pant='4a4030'
         b.box((s[0],y+2.6-L/2,s[2]),sz,mix(top,.94),'천',ro,(s[0],y+2.6,s[2]),art=[(f,0,int(L)-1,['g'*12],{'g':'d2b25c'}) for f in('front','back','left','right')] if robe else None)
     if apron: b.box((0,y+4.5,2.7),(5.6,9.6,.7),apron,'천'); b.box((0,y-3.2,3.3),(6.4,6.4,.7),apron,'천',(-12,0,0),(0,y,3)); b.two((2,y+10,1.2),(1,1.6,4.6),apron)
     for g in(1,-1):   # 팔
-        u=hold and g==-1; b.push((g*(w/2+1.2),y+10,0),((-34 if u else 4),0,(4 if u else 9)*g)); b.box((g*(w/2+1.2),y+7.4,0),(3.1,6.2,3.4),top if sleeve else skin,'천' if sleeve else ''); b.box((g*(w/2+1.2),y+10,0),(3.9,1.8,4.2),mix(top,1.18),'천')
+        u=hold and g==-1; b.push((g*(w/2+1.2),y+10,0),((-34 if u else 4),0,(4 if u else 9)*g),part='a'+'LR'[g<0]); b.box((g*(w/2+1.2),y+7.4,0),(3.1,6.2,3.4),top if sleeve else skin,'천' if sleeve else ''); b.box((g*(w/2+1.2),y+10,0),(3.9,1.8,4.2),mix(top,1.18),'천')
         b.push((g*(w/2+1.2),y+4.5,0),((-46 if u else -10),0,0)); b.box((g*(w/2+1.2),y+2,0),(2.7,5.6,3),skin); b.box((g*(w/2+1.2),y+2.8,0),(3.3,3.2,3.6),'6b4a2c' if not robe else top,'천')
         if robe: b.box((g*(w/2+1.2),y+1.6,-.6),(4.4,3.4,5.4),top,'천')
         if u:
@@ -65,7 +65,7 @@ def elf(seed,skin='efd2b4',hair='c9a35a',eye='4f8a5a',top='5d7348',pant='4a4030'
     pal=dict(b=blend(hd,skin,.35),l='4a362b',w='f6f1e4',e=e,n=d,m='b5695c',c=blend(skin,'e07a5c',.32))
     if mark: f[5]='kssnnssk'; f[4]='wekssKew'.replace('K','k') if 0 else f[4]; pal['k']=mark
     if old: f[3]='sllssllss'[:8]; f[4]='ssssssss'
-    b.push((0,h-4,0),(3,0,0)); b.box((0,h,0),(7.6,8,7.4),skin,art=[('front',0,0,f,pal)]); b.box((0,h-3.6,.6),(5.6,1.6,6.6),skin)
+    b.push((0,h-4,0),(3,0,0),part='머리'); b.box((0,h,0),(7.6,8,7.4),skin,art=[('front',0,0,f,pal)]); b.box((0,h-3.6,.6),(5.6,1.6,6.6),skin)
     for g in(1,-1):   # 귀: 가늘고 뒤로 눕힘
         b.push((g*3.6,h-.2,-.4),(0,-34*g if 0 else 32*g,20*g)); b.box((g*5.4,h-.1,-.4),(4.4,2.2,1),skin); b.box((g*5.2,h-.3,.05),(3.2,1.1,.4),blend(skin,'d9806a',.35)); b.box((g*8.4,h+.35,-.4),(3,1.3,.8),skin); b.box((g*10.4,h+.7,-.4),(1.8,.7,.6),skin)
         if mark or wide: b.box((g*7,h-1.1,-.3),(.7,1.2,1.3),'d8b04e','쇠')
@@ -84,7 +84,7 @@ def elf(seed,skin='efd2b4',hair='c9a35a',eye='4f8a5a',top='5d7348',pant='4a4030'
     if circ: b.box((0,h+2.2,0),(8.7,.9,8.4),circ); b.box((0,h+2.4,4.3),(1.5,1.9,.6),'8fe0c0','빛')
     b.pop()
     if cloak: b.box((0,y+10.9,-.2),(w+3.6,1.8,6.4),cloak,'천'); b.box((0,y+9.6,2.7),(1.7,1.7,.6),'d8b04e','쇠'); L=y+8; b.box((0,y+10.4-L/2,-3.2),(w+3.4,L,1),cloak,'천',(6,0,0),(0,y+10.4,-3)); b.two((w/2+1.4,y+10.2-L*.42,-2.6),(1.2,L*.84,2.6),mix(cloak,.88),'천',(5,0,4),(w/2+1.2,y+10.4,-2.6))
-    return b
+    b.pop(); return b
 # ── 바람 고원 1안: 돌탑 수행자. 떠 있는 돌, 시험을 하나 넘을 때마다 돌이 하나 는다
 def cairn(seed,n=4,col='8e8576',c2='a3957c',band='b5502f',flags=1,moss=0,hold=None,tilt=1.,open_=0):
     b=Body(seed); r=np.random.default_rng(seed); y=0.; X=0.; slabs=[(21,4.6),(15.5,3.4),(18,4),(12.5,3),(15.5,4.2),(11,2.8)][:{1:1,2:2,3:4,4:5,5:6}[n]]; cs=[col,mix(c2,.88),mix(col,.8),c2,mix(col,1.08),mix(c2,.8)]
