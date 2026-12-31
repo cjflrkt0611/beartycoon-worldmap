@@ -3,7 +3,7 @@
 import json,math,pathlib,shutil,sys,zipfile,io as _io,zlib; import numpy as np; from PIL import Image; from multiprocessing import Pool
 from 카드 import G,M; from 전원 import E; from 새인물2 import 짐승; from 움직임 import *
 WK=json.load(open('걷기39.json',encoding='utf8')); VER='bt_npc_r'+__import__('time').strftime('%m%d%H%M')   # 넣을 때마다 달라야 옛 몸이 치워짐
-WALK='bittul jomul chagok kkingkking ppanhi sarak bureup dwicheok todak umul arong jabak taltal ssapssal heodung duribeon ttubeok jjallang ppeolppeol kkulleok jongjong malkkeum kkamkkam seueuk hilkkeum jjuppyeot ttobak edmon binggeul'.split()
+WALK='bittul jomul chagok kkingkking ppanhi sarak bureup dwicheok todak umul arong jabak taltal ssapssal heodung duribeon ttubeok jjallang ppeolppeol kkulleok jongjong malkkeum kkamkkam seueuk hilkkeum jjuppyeot ttobak edmon binggeul sikeun sobok bajjak hapum pokpok kollok giut burya wageul'.split()
 PN={'밑':'base','몸':'body','머리':'head','aR':'ar','aL':'al','lR':'lr','lL':'ll','코':'trunk','꼬리':'tail','돌':'stone'}; U=.9375/16; S='bt_npc'
 CALM={k:'갸웃' for k in 'arong jabak jeolttuk meolttung sorereu chikchik ppyongppyong todak'.split()}; NOTURN=set(json.load(open('안돌기39.json',encoding='utf8')))   # 든 것이 머리를 뚫는 동작 빼기 / 돌면 벽에 박히는 사람은 고개만
 ways={v[0]:v for v in WK['길'].values()}; q=lambda s:json.dumps(s,ensure_ascii=False)
@@ -74,7 +74,7 @@ def main():
                 L+=[f'scoreboard players set {sf("m")} {max(1,t//2)}',f'scoreboard players set {sf("f")} {nxt}',*extra]; w(fdir+f'i{i}',L)
             C=B['C']; ids=[]
             if B['walk']:
-                _,L_,hd_,*_=ways[k]; L_=min(L_,6.); run=B['meta'].get('자세')=='뛰기'; A_=34 if run else 25 if B['fn']=='human' else 17; a=math.radians(hd_); dx,dz=-math.sin(a),math.cos(a); N=max(3,round(L_/(2*B['leg']*math.sin(math.radians(A_))))); 
+                _,L_,hd_,*_=ways[k]; L_=min(L_,12.); run=B['meta'].get('자세')=='뛰기'; A_=34 if run else 25 if B['fn']=='human' else 17; a=math.radians(hd_); dx,dz=-math.sin(a),math.cos(a); N=max(3,round(L_/(2*B['leg']*math.sin(math.radians(A_))))); 
                 po=B['meta'].get('자세'); fr_=[a_ for a_,h_ in (('aR',B['meta'].get('R')),('aL',B['meta'].get('L'))) if not h_ and not B['meta'].get('두손') and po not in('팔짱','짐지기','안기','어깨짐','메기','허리손','한손허리','이고서기','긁적')]
                 def stp(i): s=1 if i%2 else -1; return {'lR':(A_*s,0,0),'lL':(-A_*s,0,0),'몸':(2,4*s,0,.5*(i%2)),'머리':(-1,-3*s,0),**{a_:((-20 if a_=='aR' else 20)*s*(1. if B['fn']=='human' else .5),0,0) for a_ in fr_}}
                 seq=[]; idle=C['일']; half=max(3,len(idle)//2); P0=(x,z,yaw); 

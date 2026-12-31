@@ -49,8 +49,13 @@ def solve(a):
         if m>.13 and k not in FIXED: nt.append(k)
     return n,out,info,nt
 if __name__=='__main__':
-    from 카드 import G0 as G; S=set(map(int,sys.argv[1:])); big={127:12.,144:4,145:4}
-    J=[(g['번호'],g['사람'],g['보기'],big.get(g['번호'],3.)) for g in G if not S or g['번호'] in S]
+    from 카드 import G0 as G; S=set(map(int,sys.argv[1:])); big={195:6.,144:4,145:4}
+    from 새자리 import 짝; W_={k:g for g in G for k in g['사람']}; P_={a:k for k,(a,_) in 짝.items()}   # 짝은 함께 풀어 서로 겹치지 않게
+    J=[]
+    for g in G:
+        k=list(g['사람'])[0]
+        if k in 짝 or S and g['번호'] not in S: continue
+        J.append((g['번호'],{**g['사람'],**(W_[P_[k]]['사람'] if k in P_ else {})},g['보기'],big.get(g['번호'],3.)))
     with Pool(7) as p: L=p.map(solve,J,chunksize=2)
     p_=Path('자리39.json'); A=json.loads(p_.read_text(encoding='utf8')) if S and p_.exists() else {}; I=[]
     NT=set(json.loads(Path('안돌기39.json').read_text(encoding='utf8'))) if S and Path('안돌기39.json').exists() else set()

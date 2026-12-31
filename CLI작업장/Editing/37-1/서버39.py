@@ -38,7 +38,7 @@ for i in range(3):
     time.sleep(.8)
     for g,k in KS: say(f'say @일{i} {k}',.004); tra(k)
 WK=[k for g,k in KS if k in WAY]; t1=time.time()
-while WK and time.time()-t1<19:
+while WK and time.time()-t1<30:
     t2=time.time()
     for k in WK: say(f'say @걷기 {k}',.002); pos(k)
     time.sleep(max(0,.3-(time.time()-t2)))

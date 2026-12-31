@@ -12,7 +12,7 @@ def path(a):
         best=None
         for t in range(0,360,15):
             dx,dz=math.sin(math.radians(t)),math.cos(math.radians(t)); L=0
-            while L<8 and body_ok(x+dx*(L+.25),z+dz*(L+.25)) and over(P,W,O,x+dx*(L+.25),y,z+dz*(L+.25),-t)<.012: L+=.25
+            while L<14 and body_ok(x+dx*(L+.25),z+dz*(L+.25)) and over(P,W,O,x+dx*(L+.25),y,z+dz*(L+.25),-t)<.012: L+=.25
             s=L-.15*(math.hypot(x+dx*L/2-view[0],z+dz*L/2-view[2])>9)
             if L>=3 and (best is None or s>best[0]): best=(s,L,t,dx,dz)
         if best: out['길']=(k,round(best[1],2),(-best[2]+180)%360-180,bool(sky[int(z//1)-O[2],int(x//1)-O[0]]),fn,m.get('자세'))
