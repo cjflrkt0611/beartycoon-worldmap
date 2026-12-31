@@ -11,7 +11,7 @@ for s in os.listdir(W/D):
 (B/'eula.txt').write_text('eula=true\n'); (B/'server.properties').write_text(f'level-name=w\nonline-mode=false\nserver-ip=127.0.0.1\nserver-port={25616+PART}\npause-when-empty-seconds=-1\nview-distance=5\nsimulation-distance=5\nspawn-protection=0\n')
 (B/'일.txt').write_text('\n'.join('\t'.join(map(str,(g['번호'],k,*v[:3]))) for g in G_ for k,v in g['사람'].items()),encoding='utf8')
 J=glob.glob(os.path.expandvars(r'%LOCALAPPDATA%\Packages\Microsoft.4297127D64EC6_*\LocalCache\Local\runtime\java-runtime-epsilon\windows-x64\java-runtime-epsilon\bin\java.exe'))[0]; JT=os.path.expandvars(r'%TEMP%\claude\s\160715172789\scratchpad\jt'); t0=time.time()
-p=subprocess.Popen([J,'-Xmx3G','--add-opens','java.base/java.lang=ALL-UNNAMED','-Dstdout.encoding=UTF-8','-Dfile.encoding=UTF-8','-cp',JT+';'+(SRC/'cp.txt').read_text().strip(),'가짜사람','일.txt','결과.txt','--nogui'],cwd=B,stdin=subprocess.PIPE,stdout=open(B/'out.log','w',encoding='utf8'),stderr=subprocess.STDOUT)
+p=subprocess.Popen([J,'-Xmx2G','--add-opens','java.base/java.lang=ALL-UNNAMED','-Dstdout.encoding=UTF-8','-Dfile.encoding=UTF-8','-cp',JT+';'+(SRC/'cp.txt').read_text().strip(),'가짜사람','일.txt','결과.txt','--nogui'],cwd=B,stdin=subprocess.PIPE,stdout=open(B/'out.log','w',encoding='utf8'),stderr=subprocess.STDOUT)
 try: p.wait(1500)
 except subprocess.TimeoutExpired: p.kill()
 log=(B/'out.log').read_text(encoding='utf8',errors='replace').splitlines(); err=[l[:260] for l in log if re.search('ERROR|Exception|Failed to load|Unknown|Incorrect',l)]
@@ -32,7 +32,8 @@ for g in G_:
         if len(q)>1 and q[1].startswith('뜬 수') and q[1]!='뜬 수 1': bad.append((n,'여러 번 뜸',q[1]))
         if len(q)>1 and q[1].startswith('닫기') and '닫힘' not in q[1]: bad.append((n,q))
         if q[0].startswith('가만히') and q[1]!='0': bad.append((n,q))
-        if q[0].startswith('멀리서') and '닫힘' not in q[1]: bad.append((n,q))
+        if q[0].startswith(('멀리서','연 채')) and q[1] not in('null','닫힘'): bad.append((n,q))
+        if q[0].startswith('번호 모두') and q[1]!='0': bad.append((n,q))
         if len(q)>2 and q[1].startswith('닫기'):
             w=sum(b['선물'][2] for b in g['말'] if b.get('선물') and ('다' if b['때']!='처음' else '처')==('처' if q[0]=='0' else '다')); 
             if int(q[2].split()[-1])!=(w if q[0] in('0','1') else 0): bad.append((n,'선물 수',q,w))
