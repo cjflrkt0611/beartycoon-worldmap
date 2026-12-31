@@ -9,7 +9,7 @@ for g in G:
     x,y,z=g['보기']; L+=[f'forceload add {int(x)-20} {int(z)-20} {int(x)+20} {int(z)+20}']
 L+=['#wait 4','summon armor_stand 0 -60 0 {Tags:["P"],NoGravity:true,Invulnerable:true}']
 say=lambda n,k:f'data get entity @e[tag=bt_npc_t_{k},limit=1] text'
-part=int(sys.argv[2]); order={0:[1,1,3,1,3,4,4,3],1:[4,2,2,5,5,6,6,6],2:[],3:[8,43,97,97],4:[118,120,166]}[part]
+part=int(sys.argv[2]); order={0:[1,1,3,1,3,4,4,3],1:[4,2,2,5,5,6,6,6],2:[],3:[8,43,97,97],4:[118,120,166],5:[167,168,169,170]}[part]
 for n in order:
     g=G[n-1]; x,y,z=g['보기']; ks=list(g['사람']); L+=[f'say === {n}',f'tp @e[tag=P] {x} {y} {z}','#wait 2.2',f'execute if entity @e[tag=bt_npc_g{n}]','tag @e[tag=P] add bt_npc_now']
     for i in range(4):

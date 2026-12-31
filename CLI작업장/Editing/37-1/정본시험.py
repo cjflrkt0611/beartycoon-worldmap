@@ -26,7 +26,7 @@ for g in G:
     say(f'say 셈 {g["번호"]}'); say(f'execute if entity @e[tag=bt_npc_g{g["번호"]}]')
     for k,(x,y,z,_,_,sit) in list(g['사람'].items())+[('보는자리',(*g['보기'],0,0,False))]:
         fx,fz=int(x//1),int(z//1); say(f'say {k} 발밑·발칸·머리칸'); yy=int(y//1); say(f'execute if block {fx} {yy-1} {fz} #minecraft:replaceable run say 발밑 빔 {k}')
-        for h in (0,1):
+        for h in range(2 if k not in M or sit else max(2,-(-int((1.8*M[k]['키']+.02)*100)//100))):
             say(f'execute unless block {fx} {yy+h} {fz} #minecraft:replaceable run say 몸칸 막힘 {k} {h}')
             if k in M and not sit:
                 say(f'execute as @e[tag=bt_npc_b_{k}] at @s unless block ~ ~{h} ~ #minecraft:replaceable run say 몸 막힘 {k}')

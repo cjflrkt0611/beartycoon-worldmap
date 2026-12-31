@@ -1,6 +1,12 @@
 """카드.py → 데이터팩 bt_npc + 리소스팩. python 팩만들기.py <출력 폴더>"""
 import json,pathlib,shutil,sys,zipfile
 from 카드 import G,M
+import 종족 as J; MO=json.load(open('모형/모형.json',encoding='utf8'))
+def wear(k):   # 머리에 쓴 입체 모형 + 몸통 겉껍질·날개(리소스팩이 없으면 막대로 보임)
+    X=MO[k]; a=''
+    if X['모형']: a+=f',head:{{id:"minecraft:stick",count:1,components:{{"minecraft:item_model":"bt_npc:npc/{k}"}}}}'
+    if X['껍질'] or X['날개']: a+=f',chest:{{id:"minecraft:stick",count:1,components:{{"minecraft:equippable":{{slot:"chest",asset_id:"bt_npc:npc/{k}"}}}}}}'
+    return a
 OUT=pathlib.Path(sys.argv[1]); D=OUT/'bt_npc'; F=D/'data/bt_npc/function'
 if D.exists(): shutil.rmtree(D)
 F.mkdir(parents=True); w=lambda n,L: ((F/f'{n}.mcfunction').parent.mkdir(parents=True,exist_ok=True),(F/f'{n}.mcfunction').write_text('\n'.join(L)+'\n',encoding='utf8',newline='\n'))
@@ -21,11 +27,11 @@ load=['scoreboard objectives add bt_npc dummy','tag @a remove bt_npc_now']; tick
 for g in G:
     n=g['번호']; gt=f'bt_npc_g{n}'; P=g['사람']; c=list(P.values())[0]; ctr=f'{f(c[0])} {f(c[1])} {f(c[2])}'; sp=[f'kill @e[tag={gt}]']; cnt=0; T=lambda *a:'['+','.join(q(t) for t in ('bt_npc',gt)+a)+']'
     for k,(x,y,z,yaw,pit,sit) in P.items():
-        m=M[k]; s=m['키']; man=f'profile:{{texture:"bt_npc:npc/{k}",model:"{"slim" if m["slim"] else "wide"}"}},immovable:true,hide_description:true,CustomName:{q(m["이름"])},CustomNameVisible:true,Invulnerable:true,Silent:true,Rotation:[{f(yaw)}f,{f(pit)}f],equipment:{{mainhand:{{id:"{m["손"]}",count:1}}}},attributes:[{{id:"minecraft:scale",base:{f(s)}d}}]'
+        m=M[k]; s=m['키']; man=f'profile:{{texture:"bt_npc:npc/{k}",model:"{"slim" if m["slim"] else "wide"}"}},immovable:true,hide_description:true,CustomName:{q(m["이름"])},CustomNameVisible:true,Invulnerable:true,Silent:true,Rotation:[{f(yaw)}f,{f(pit)}f],equipment:{{mainhand:{{id:"{m["손"]}",count:1}}{wear(k)}}},attributes:[{{id:"minecraft:scale",base:{f(s)}d}}]'
         if sit: sp.append(f'summon block_display {f(x)} {f(y)} {f(z)} {{Tags:{T()},Passengers:[{{id:"minecraft:mannequin",Tags:{T("bt_npc_b_"+k)},{man}}}]}}'); cnt+=1; base=y-.6*s
         else: sp.append(f'summon mannequin {f(x)} {f(y)} {f(z)} {{Tags:{T("bt_npc_b_"+k)},{man}}}'); base=y
         # 말풍선은 이름표 위
-        sp.append(f'summon text_display {f(x)} {f(base+1.8*s+.85)} {f(z)} {{Tags:{T("bt_npc_t_"+k)},text:"",billboard:"center",background:0,line_width:190,see_through:false,view_range:0.6f,brightness:{{sky:15,block:15}}}}')
+        sp.append(f'summon text_display {f(x)} {f(base+1.8*s+.85+max(0,J.top(k,MO[k]['모형'])-2)*.9375/16*s)} {f(z)} {{Tags:{T("bt_npc_t_"+k)},text:"",billboard:"center",background:0,line_width:190,see_through:false,view_range:0.6f,brightness:{{sky:15,block:15}}}}')
         sp.append(f'summon interaction {f(x)} {f(base)} {f(z)} {{Tags:{T("bt_npc_c")},width:1.1f,height:{f(1.95*s)}f,response:true}}'); cnt+=3
         g.setdefault('기준',{})[k]=base
     if '동물' in g:
@@ -73,5 +79,12 @@ w('next',['# 다음 자리로 이동',f'scoreboard players add @s {S} 1',f'execu
 R=OUT/'resources.zip'
 with zipfile.ZipFile(R,'w',zipfile.ZIP_DEFLATED) as z:
     z.writestr('pack.mcmeta',json.dumps({'pack':{'description':'BearTycoon 시범 NPC 모습','min_format':[88,0],'max_format':[88,0]}},ensure_ascii=False))
-    for k in M: z.write(f'스킨/{k}.png',f'assets/bt_npc/textures/npc/{k}.png')
+    A='assets/bt_npc/'; js=lambda p,o:z.writestr(A+p,json.dumps(o,ensure_ascii=False))
+    for k in M:
+        z.write(f'스킨/{k}.png',A+f'textures/npc/{k}.png'); X=MO[k]
+        if X['모형']: z.write(f'모형/{k}_머리.png',A+f'textures/item/npc/{k}.png'); z.write(f'모형/{k}.json',A+f'models/item/npc/{k}.json'); js(f'items/npc/{k}.json',{'model':{'type':'minecraft:model','model':f'bt_npc:item/npc/{k}'}})
+        ly={}
+        for on,n,l in ((X['껍질'],'몸','humanoid'),(X['날개'],'날개','wings')):
+            if on: z.write(f'모형/{k}_{n}.png',A+f'textures/entity/equipment/{l}/npc/{k}.png'); ly[l]=[{'texture':f'bt_npc:npc/{k}'}]
+        if ly: js(f'equipment/npc/{k}.json',{'layers':ly})
 print('파일',sum(1 for _ in D.rglob('*') if _.is_file()),R.stat().st_size)

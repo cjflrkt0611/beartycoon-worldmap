@@ -67,6 +67,8 @@ if (_p.Path(__file__).parent/'자리2.json').exists():
         G.append(dict(번호=_i,마을=_g['마을'],자리=_g['자리'],사람={a:(*v[:3],((v[3]+180)%360)-180,4,False) for a,v in _r['사람'].items()},보기=tuple(_r['보기']),소품=[],가리킴=가리킴2.get(_g['자리'],[]),
           말=[dict(때='처음',있음=[],없음=['m_'+_k[0]],줌='m_'+_k[0],줄=[_l(t) for t in _g['처음']]),dict(때='다시',있음=[],없음=[],줌=None,줄=[_l(t) for t in _g['다시']])],혼잣말=[[_l(t) for t in b.split('|')] for b in _g['혼']]))
 for _g,_v in zip(G,('새벽녘마을','산들바람언덕','드르렁들판','드르렁들판','꾸벅나른숲','드르렁들판')): _g['마을']=_v
+from 이름모습 import N as _N   # 37-6 새 이름·종족·키
+for _k,(_a,_b,_c) in _N.items(): M[_k].update(옛이름=M[_k]['이름'],이름=_a,종족=_b,키=_c); M[_k]['slim']=M[_k]['slim'] or _b=='잎귀'
 if __name__=='__main__':
     import math
     for g in G:

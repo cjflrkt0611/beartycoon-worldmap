@@ -2,6 +2,7 @@
 from 공용 import *
 import 그림도구 as GT, zipfile, os
 from 카드 import G as GR,M
+import json as _j; MO=_j.load(open('모형/모형.json',encoding='utf8')) if os.path.exists('모형/모형.json') else {}
 Z=zipfile.ZipFile(os.path.expandvars(r'%APPDATA%\.minecraft\versions\26.2\26.2.jar'))
 import io as _io
 def item(n):
@@ -25,6 +26,19 @@ def person(k,x,y,z,yaw,pitch,sit):
     la=np.radians(81) if sit else 0; sp=np.radians(18) if sit else 0
     add('rl',Ry(-sp)@Rx(-la),(-1.9,12,0),(-2,-12,-2),(2,0,2),.25); add('ll',Ry(sp)@Rx(-la),(1.9,12,0),(-2,-12,-2),(2,0,2),.25)
     aa=np.radians(36 if sit else 0); ra=aa*.5+np.radians(18); RA=Rx(-ra); add('ra',RA,(-5,22,0),(-(aw-1),-10,-2),(1,2,2),.25); add('la',Rx(-aa),(5,22,0),(-1,-10,-2),(aw-1,2,2),.25)
+    X=MO.get(k) or {}; solid=lambda c,sh=1.:{f:np.dstack([np.clip(np.array([int(c[i:i+2],16) for i in(0,2,4)])*np.random.default_rng(9).choice([.92,.97,1,1.04],(6,6,1))*sh,0,255),np.full((6,6),255.)]) for f in('top','bot','right','left','front','back')}
+    HR0=W@Rx(ph); HT=np.array([x,y,z])+W@(np.array([0,24,0])*s)
+    for lo,hi,c,ax,an,o in X.get('모형',[]):   # 머리에 쓴 입체 모형
+        r=np.radians(an); L=np.eye(3) if not an else {'x':Rx(r),'y':Ry(r),'z':np.array([[np.cos(r),-np.sin(r),0],[np.sin(r),np.cos(r),0],[0,0,1]])}[ax]; o=np.array(o,float)
+        B.append(box(HR0@L,HT+HR0@(o*s),(np.array(lo)-o)*s,(np.array(hi)-o)*s,solid(c)))
+    if X.get('껍질'):   # 몸통 겉껍질(갑옷 겹): 몸통·팔 1픽셀 부풂
+        Q=np.array(Image.open(f'모형/{k}_몸.png').convert('RGBA'),float)
+        for u0,v0,w_,h_,d_,R,piv,lo,hi in((16,16,8,12,4,np.eye(3),(0,24,0),(-4,-12,-2),(4,0,2)),(40,16,4,12,4,RA,(-5,22,0),(-3,-10,-2),(1,2,2)),(40,16,4,12,4,Rx(-aa),(5,22,0),(-1,-10,-2),(3,2,2))):
+            q=lambda a,b,ww,hh: Q[b:b+hh,a:a+ww]; F=dict(top=q(u0+d_,v0,w_,d_),bot=q(u0+d_+w_,v0,w_,d_),right=q(u0,v0+d_,d_,h_),front=q(u0+d_,v0+d_,w_,h_),left=q(u0+d_+w_,v0+d_,d_,h_),back=q(u0+2*d_+w_,v0+d_,w_,h_))
+            B.append(box(W@R,np.array([x,y,z])+W@(np.array(piv,float)*s),(np.array(lo,float)-1)*s,(np.array(hi,float)+1)*s,F))
+    if X.get('날개'):   # 등에 접은 날개(겉날개 겹)
+        q=np.array(Image.open(f'모형/{k}_날개그림.png').convert('RGBA'),float)
+        for sg in(-1,1): r=np.radians(15); B.append(box(W@Rx(r)@np.array([[np.cos(sg*r),-np.sin(sg*r),0],[np.sin(sg*r),np.cos(sg*r),0],[0,0,1]]),np.array([x,y,z])+W@(np.array([sg*5,24,-2.3])*s),(np.array([-10 if sg>0 else 0,-20,-1.]))*s,(np.array([0 if sg>0 else 10,0,1.]))*s,{f:(q if sg>0 else q[:,::-1]) for f in('front','back')}|{f:q[:,:2] for f in('left','right','top','bot')}))
     I=item(m['손'])
     if I is not None:   # 손에 든 것: 앞뒤 세로판
         g=13.6*s if m['손'].split(':')[1] in('brush','stick','fishing_rod') else 9*s; t=np.array([x,y,z])+W@(np.array([-5,22,0])*s)+W@RA@(np.array([-(aw-2)/2,-10,1])*s); h=s*.5; q=I[:,::1]

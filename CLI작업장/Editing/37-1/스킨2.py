@@ -1,18 +1,22 @@
 """카드2의 '모습' 글을 읽어 64x64 스킨을 그림. python 스킨2.py"""
-import zlib; from 스킨그리기 import *; from 카드2 import M2
+import zlib; from 스킨그리기 import *; from 카드2 import M2; import 종족 as J; HR={}
 K=dict(빨='a8443a',노='d9ab45',파='3f6a92',초='55794a',남='34415f',보='76568a',분='d78fa4',하늘='86b4c8',갈='7a5233',검='35322f',흰='ece8dd',회='8b8d8c',크림='e9ddc2',베이지='cdb48c',이끼='6f7d45')
 H=dict(갈='6e4526',검='2d2623',노='c99a4a',빨='a04a28',회='8f8c88',흰='e6e2da',초='5d7348',남='3c4a72')
 SK=['efc29c','e5b48e','d9a27a','c68a60','a8704a']; TONE={'텁터비사막':(2,5),'매마린마을':(2,5),'휘파람마을':(2,4),'소곤잎새마을':(0,2)}
 dk=lambda c,k=.8: hx(c)*k
 def draw(k,m,vil):
     seed=zlib.crc32(k.encode()); s=S(m['slim'],seed); r=np.random.default_rng(seed); w=m['모습'].split(); o={a.split('=')[0]:a.split('=')[1] for a in w if '=' in a}; has=lambda a:a in w
-    lo,hi=TONE.get(vil,(0,4)); sk=SK[r.integers(lo,hi)]; hr=H[o['머리']]; old=o['머리'] in('흰','회'); fem=has('여'); kid=m['키']<.8
+    r.integers(0,4); sk=J.tone(k,vil); hr=J.FUR[0] if J.sp(k)=='눈털보' else {'갈':'4d423d','검':'35302e','빨':'7a4434','회':'8f8c88','흰':'d9d4cc'}.get(o['머리'],'4d423d') if J.sp(k)=='바위살' else H[o['머리']]; HR[k]=hr
+    if J.sp(k)=='바위살' and '여' not in w and '대머리' not in w: w.append('대머리')
+    if J.sp(k)=='잎귀' and '귀' in w: w.remove('귀')
+    if J.sp(k) in('땅딸보','바위살','깃머리') and '수염' in w: w.remove('수염')
+    old=o['머리'] in('흰','회'); fem=has('여'); kid=m['키']<.8
     base(s,sk,sk if has('대머리') else hr); rows=['hhhhhhhh','hhhhhhhh','hhhhhhh.','hhhhh.h.','hhhh....','hhh.....'] if not fem else ['hhhhhhhh','hhhhhhhh','hhhhhhhh','hhhhhhh.','hhhhhh..','hhhhh...','hhhh....']
     if has('대머리'): rows=['........','........','hhhh....','hhhhh...','hhh.....']; s.fill('head',sk,0,2,sides=('back',))
     hair_side(s,hr,rows); eye=['4a3524','3f5c3a','39606b','5b4034','2f4658'][r.integers(5)]; line='hhhhhhhh' if not has('대머리') else 'ssssssss'; fringe=['hhsssshh','hhhhsshh','hsshhssh','hhshhshh','hsssssss'][r.integers(5)] if not has('대머리') else 'ssssssss'
     face=[line,line if not has('대머리') else 'ssssssss',fringe,'sbbssbbs' if not fem else 'ssssssss','swessews','spsnnsps' if fem or kid else 'sssnnsss','ssssssss','sssmmsss']
     if old and m['키']<.96: face[4]='seesseEs'.lower()
-    s.art('head','front',face,{'h':hr,'s':sk,'b':dk(hr,.85) if 0 else hr,'w':'f6f3ea','e':eye,'p':'dd917c','n':'c08a66' if sk<'d' else 'd39b76','m':'a5574a'})
+    s.art('head','front',face,{'h':hr,'s':sk,'b':dk(hr,.85) if 0 else hr,'w':'f6f3ea','e':eye,'p':'dd917c' if J.sp(k)=='사람' else J.mix(sk,1.1),'n':J.mix(sk,.88),'m':'a5574a'})
     if has('안경'): s.art('head','front',['.gg..gg.','g..gg..g','.gg..gg.'],{'g':'b89a55'},x=0,y=3)
     if has('수염'):
         s.fill('head',hr,6,8,1,sides=('front',),x0=1,x1=7); s.fill('head',hr,5,6,1,sides=('front',),x0=2,x1=6)
@@ -52,8 +56,17 @@ def draw(k,m,vil):
         for part,sd,n in (('head','front',2),('body','front',5),('ra','front',3),('la','front',3),('rl','front',3)):
             u,v,ww,hh=rect(s.P[part],0,sd)
             for _ in range(n): x,y=int(r.integers(ww)),int(r.integers(5 if part=='head' else 0,hh)); s.A[v+y,u+x,:3]*=.72
-    s.save(k)
+    J.skinfix(s,k,sk,hr); s.save(k)
+HAND=dict(bittul=('e8b48c','7a4a2a'),teobeok=('c98f66','4a2f1f'),hanadul=('f0c39c','2f2723'),ssaegeun=('e3b293','e9e4dc'),ppodeuk=('d9a27a','b5682e'),cheombeong=('c4895e','3a3a3e'),pongdang=('eab58e','a8472c'))
 if __name__=='__main__':
-    from 카드2 import G2
-    for g in G2: [draw(k,M2[k],g['마을']) for k in g['사람']]
-    print(len(M2))
+    import pathlib; from 카드2 import G2; from 카드 import M; import 스킨그리기 as Q
+    [f() for f in (Q.bittul,Q.teobeok,Q.hanadul,Q.ssaegeun,Q.ppodeuk,Q.cheombeong,Q.pongdang)]; T={}
+    for g in G2:
+        for k in g['사람']: draw(k,dict(M2[k],키=M[k]['키']),g['마을']); T[k]=(J.tone(k,g['마을']),HR[k])
+    T.update(HAND); O=pathlib.Path('모형'); O.mkdir(exist_ok=True); X={}
+    for k,(sk,hr) in T.items():
+        B=J.boxes(k,M[k],sk,hr); X[k]=dict(모형=B,껍질=J.bulk(k),날개=J.sp(k)=='깃머리' and M[k]['키']>.9)
+        if B: Image.fromarray(J.texture(k,B),'RGBA').save(O/f'{k}_머리.png'); (O/f'{k}.json').write_text(__import__('json').dumps(J.model(k,B)),encoding='utf8')
+        if X[k]['껍질']: Image.fromarray(np.clip(J.armor(k,M[k]['slim']),0,255).astype(np.uint8),'RGBA').save(O/f'{k}_몸.png')
+        if X[k]['날개']: q,w=J.wing(k); [Image.fromarray(np.clip(a,0,255).astype(np.uint8),'RGBA').save(O/f'{k}_{n}.png') for a,n in((w,'날개'),(q,'날개그림'))]
+    (O/'모형.json').write_text(__import__('json').dumps(X,ensure_ascii=False),encoding='utf8'); print(len(T),'모형',sum(bool(v['모형']) for v in X.values()),'껍질',sum(v['껍질'] for v in X.values()),'날개',sum(v['날개'] for v in X.values()))
