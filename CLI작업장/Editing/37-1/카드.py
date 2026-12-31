@@ -85,6 +85,7 @@ if _q.exists():
 from 새대사 import 입히기 as _입, D as _D
 if len(_D)==len(G): _입(G,M)   # 37-10 새 말투 대사
 from 방랑자 import 더하기 as _더; _더(G,M)   # 37-13 방랑자무리 197~236
+from 새벽녘안 import 더하기 as _안; _안(G,M)   # 39-0 새벽녘 건물 안 237~262(손님 13은 이름표·누르는 칸 없음)
 if __name__=='__main__':
     import math
     for g in G:

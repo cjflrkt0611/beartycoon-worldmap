@@ -61,7 +61,9 @@ def main():
                 X,Y,Z=pos(x,z,yaw,B['ent'](p)); t_,r_=r0[p]; hd=p=='머리' and B['look']; tg=T(tag(p),*(['bt_npc_h_'+id_] if hd else ['bt_npc_v_'+id_]),*(['bt_npc_b_'+id_] if p=='밑' else [])); sh=',shadow_radius:%sf,shadow_strength:.7f'%f(min(1.8,B['r']*.8)) if 0 else ''
                 sp.append(f'summon item_display {f(X)} {f(Y)} {f(Z)} {{Tags:{tg},Rotation:[{f(yaw)}f,0f],teleport_duration:{td},item:{{id:"minecraft:stick",count:1,components:{{"minecraft:item_model":"bt_npc:npc/{id_}/{PN[p]}"}}}},item_display:"none"{sh},transformation:{{translation:{vec(t_)},left_rotation:{vec(r_)},right_rotation:[0f,0f,0f,1f],scale:{vec([s_*sc]*3)}}}}}'); cnt+=1
             assert '밑' in B['O'],(k,list(B['O']))
-            if not beast:
+            if g.get('손님'):   # 이름 없는 손님: 혼잣말 말풍선만
+                sp.append(f'summon text_display {f(x)} {f(y0+ty)} {f(z)} {{Tags:{T("bt_npc_s_"+id_)},text:"",billboard:"center",background:0,line_width:190,see_through:false,view_range:0.35f,teleport_duration:{td},brightness:{{sky:15,block:15}}}}'); cnt+=1
+            elif not beast:
                 sp.append(f'summon text_display {f(x)} {f(y0+ty)} {f(z)} {{Tags:{T("bt_npc_t_"+id_)},text:{{text:{q(M[k]["이름"])},color:"#ffe9b8"}},billboard:"center",background:0,line_width:190,see_through:false,view_range:0.4f,teleport_duration:{td},brightness:{{sky:15,block:15}}}}'); sp.append(f'summon text_display {f(x)} {f(y0+ty+.34)} {f(z)} {{Tags:{T("bt_npc_s_"+id_)},text:"",billboard:"center",background:0,line_width:190,see_through:false,view_range:0.35f,teleport_duration:{td},brightness:{{sky:15,block:15}}}}'); sp.append(f'summon interaction {f(x)} {f(y0)} {f(z)} {{Tags:{T("bt_npc_c","bt_npc_c_"+id_)},width:{f(min(3.6,max(.9,B["r"]*1.9)))}f,height:{f(max(.9,H))}f,response:true}}'); cnt+=3
             # 장면들
             sel=lambda p:f'@e[type=item_display,tag={tag(p)},{NEAR},limit=1]'; fdir=f'n/{id_}/'; sf=lambda a:f'#{a}_{id_} {S}'; last={}
@@ -109,6 +111,8 @@ def main():
             if B['look']: L+=[f'execute store success score #y {S} positioned ^ ^ ^4 if entity @a[distance=..3.8,gamemode=!spectator]',f'execute if score #y {S} matches 1 positioned ^ ^ ^4 run tag @a[distance=..3.8,gamemode=!spectator,sort=nearest,limit=1] add bt_npc_lk',f'execute if score #y {S} matches 1 as @e[type=item_display,tag=bt_npc_h_{id_},distance=..4,limit=1] at @s run function bt_npc:look',f'execute if score #y {S} matches 1 run tag @a remove bt_npc_lk',f'execute if score #y {S} matches 0 if score {sf("h")} matches 1 rotated as @s as @e[type=item_display,tag=bt_npc_h_{id_},distance=..4,limit=1] run rotate @s ~ ~',f'scoreboard players operation {sf("h")} = #y {S}']
             L+=[f'scoreboard players remove {sf("m")} 1',f'execute if score {sf("m")} matches ..0 run function bt_npc:{fdir}go']; w(fdir+'t',L); mv.append(f'execute as @e[type=item_display,tag=bt_npc_b_{id_},{NEAR},limit=1] at @s run function bt_npc:{fdir}t')
             load+=[f'scoreboard players set {sf(a)} 0' for a in 'mghk']+[f'scoreboard players set {sf("f")} 0' if B['walk'] else f'execute store result score {sf("f")} run random value 0..{len(seq)-1}']; ST[k]=dict(부품=len(B['O']),장면=len(seq),무엇=C['무엇'],걷기=B['walk'],돌아봄=bool(tr) and k not in NOTURN,고개=B['look'],키=round(H,2))
+        if g.get('무리') and g['소품']:   # 야영지 모닥불 연기: 길에서 멀리서도 보이게(깃대 대신)
+            c_=g['소품'][0]; tick.append(f'execute if score #c {S} matches 0 if score #off {S} matches 0 positioned {f(c_[2]+.5)} {f(c_[3]+.9)} {f(c_[4]+.5)} if loaded ~ ~ ~ run particle minecraft:campfire_signal_smoke ~ ~ ~ 0 0.07 0 1 0 force @a[distance=..180]')
         if '동물' in g:
             e,x,y,z,yaw=g['동물']; sp.append(f'summon {e} {f(x)} {f(y)} {f(z)} {{Tags:{T()},NoAI:true,Silent:true,Invulnerable:true,PersistenceRequired:true,Tame:true,Variant:1027,DeathLootTable:"minecraft:empty",Rotation:[{f(yaw)}f,25f]}}'); sp.append(f'summon interaction {f(x)} {f(y)} {f(z)} {{Tags:{T("bt_npc_c")},width:1.5f,height:1.7f,response:true}}'); cnt+=2
         for p in g['소품']: sp.append(disp(p,T())); cnt+=1
@@ -131,9 +135,12 @@ def main():
         w(f'g{n}/end',[('' if o in P else f'execute unless score #q{num[o]} {S} matches 1..99 run ')+f'data merge entity {bub(o)} {{text:"",background:0}}' for o in ALL]+[f'tag @a[tag=bt_npc_w{n}] remove bt_npc_w{n}']+[f'scoreboard players set #q{n} {S} 0',f'scoreboard players set #i{n} {S} 0',f'execute store result score #t{n} {S} run random value 200..450'])   # 20~45초 쉼
         w(f'g{n}/bark',[f'execute store result score #r{n} {S} run random value 1..{len(bk)-1}',f'scoreboard players operation #l{n} {S} += #r{n} {S}',f'execute if score #l{n} {S} matches {len(bk)}.. run scoreboard players remove #l{n} {S} {len(bk)}',f'scoreboard players operation #q{n} {S} = #l{n} {S}',f'scoreboard players add #q{n} {S} 100',f'scoreboard players set #i{n} {S} 0',f'function bt_npc:g{n}/next'])
         # ── 대화: 말풍선 한 마디씩. #q 1~99 몇째 이야기 / #i 몇째 마디 / w 태그 = 읽는 사람 / #d 마지막으로 누른 때(누르고 있어도 안 넘어가게)
+        load+=[f'scoreboard players set #{a}{n} {S} 0' for a in 'wqildv']+[f'scoreboard players set #a{n} {S} -1',f'tag @a remove bt_npc_w{n}']+[f'execute store result score #t{n} {S} run random value 20..400']
+        tick+=[f'execute if score #off {S} matches 0 positioned {ctr} if loaded ~ ~ ~ if entity @a[distance=..64] run function bt_npc:g{n}/near',f'execute if score #c {S} matches 0 if score #v{n} {S} matches 1 positioned {ctr} unless entity @a[distance=..90] run function bt_npc:g{n}/gone']
+        if g.get('손님'): continue
         (who,)=P; ask=g.get('물음'); 말=[dict(b) for b in g['말']]
-        if ask:   # 길잡이: 첫 인사 뒤에 길 이야기, 그다음부터 횃불 → 가는 곳 → 다시 인사와 길 이야기를 돌아가며
-            여,던,음=[[(who,t) for t in a] for _,a in ask]; assert len(말)==2; 말=[{**말[0],'줄':말[0]['줄']+여},dict(때='횃불',줄=던,있음=[],없음=[],줌=None),dict(때='가는 곳',줄=음,있음=[],없음=[],줌=None),{**말[1],'줄':말[1]['줄']+여}]
+        if ask:   # 길잡이: 첫 인사 뒤에 길 이야기, 그다음부터 다녀온 사람 → 가는 곳 → 다시 인사와 길 이야기를 돌아가며
+            여,던,음=[[(who,t) for t in a] for _,a in ask]; assert len(말)==2; 말=[{**말[0],'줄':말[0]['줄']+여},dict(때='다녀온 사람',줄=던,있음=[],없음=[],줌=None),dict(때='가는 곳',줄=음,있음=[],없음=[],줌=None),{**말[1],'줄':말[1]['줄']+여}]
         clk=[]; stp=[f'scoreboard players add #i{n} {S} 1']
         for bi,b in enumerate(말,1):
             cond=''.join(f',tag=bt_npc_{t}' for t in b['있음'])+''.join(f',tag=!bt_npc_{t}' for t in b['없음']); setq=f'scoreboard players set #q{n} {S} {bi}'
@@ -151,8 +158,7 @@ def main():
         w(f'g{n}/talk',[f'execute if score #q{n} {S} matches 1..99 if entity @s[tag=!bt_npc_w{n}] run return run title @s actionbar {{text:"지금은 다른 분과 이야기하고 있어요",color:"#ffe9b8"}}',
             f'execute if score #q{n} {S} matches 100.. run function bt_npc:g{n}/end',f'execute if score #q{n} {S} matches 0 run tag @a[tag=bt_npc_w{n}] remove bt_npc_w{n}',f'execute if score #q{n} {S} matches 0 run scoreboard players set #i{n} {S} 0',f'tag @s add bt_npc_w{n}',f'execute if score #q{n} {S} matches 0 run function bt_npc:g{n}/pick',f'function bt_npc:g{n}/step'])
         w(f'g{n}/click',[f'execute store result score #z {S} run time query gametime',f'scoreboard players operation #y {S} = #z {S}',f'scoreboard players operation #y {S} -= #d{n} {S}',f'scoreboard players operation #d{n} {S} = #z {S}',f'execute if score #y {S} matches 0..6 run return 0',f'execute as @a[tag=bt_npc_now,limit=1] at @s run function bt_npc:g{n}/talk'])
-        load+=[f'scoreboard players set #{a}{n} {S} 0' for a in 'wqildv']+[f'scoreboard players set #a{n} {S} -1',f'tag @a remove bt_npc_w{n}']+[f'execute store result score #t{n} {S} run random value 20..400']
-        tick+=[f'execute if score #off {S} matches 0 positioned {ctr} if loaded ~ ~ ~ if entity @a[distance=..64] run function bt_npc:g{n}/near',f'execute if score #c {S} matches 0 if score #v{n} {S} matches 1 positioned {ctr} unless entity @a[distance=..90] run function bt_npc:g{n}/gone']; hit.append(f'execute if entity @s[tag={gt}] run function bt_npc:g{n}/click')
+        hit.append(f'execute if entity @s[tag={gt}] run function bt_npc:g{n}/click')
     w('load',load+[f'scoreboard players set #off {S} 0','function bt_npc:tick']); w('tick',tick); w('hit',hit)
     w('click',['advancement revoke @s only bt_npc:click','tag @s add bt_npc_now','execute at @s as @e[type=minecraft:interaction,tag=bt_npc_c,distance=..12] if data entity @s interaction run function bt_npc:hit','tag @s remove bt_npc_now'])
     w('remove',['# NPC와 소품을 모두 치움(가까이 있어 불러온 곳만)',f'scoreboard players set #off {S} 1','kill @e[tag=bt_npc]']); w('on',[f'scoreboard players set #off {S} 0'])

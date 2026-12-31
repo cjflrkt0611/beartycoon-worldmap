@@ -3,7 +3,7 @@ import os,pathlib,re,sys,zipfile
 O=pathlib.Path(sys.argv[1])/'시험팩'; O.mkdir(parents=True); W=pathlib.Path(os.path.expandvars(r'%APPDATA%\.minecraft\saves\BearTycoon_W07_건축배치'))/'datapacks'
 def fix(t):
     if '@a' not in t and '@p' not in t: return t
-    t='\n'.join('say 선물' if l.startswith('give ') else l for l in t.split('\n') if 'playsound' not in l and not l.startswith('advancement')); t=re.sub(r'@a\[','@e[tag=P,',t); t=re.sub(r'@a\b','@e[tag=P]',t); return t.replace('@p[','@e[tag=P,sort=nearest,limit=1,').replace(',gamemode=!spectator','')
+    t='\n'.join('say 선물' if l.startswith('give ') else l for l in t.split('\n') if 'playsound' not in l and 'run particle' not in l and not l.startswith('advancement')); t=re.sub(r'@a\[','@e[tag=P,',t); t=re.sub(r'@a\b','@e[tag=P]',t); return t.replace('@p[','@e[tag=P,sort=nearest,limit=1,').replace(',gamemode=!spectator','')
 for d in [pathlib.Path('팩/bt_npc'),*[q for q in W.iterdir() if q.name!='bt_npc']]:
     if d.is_file(): (O/d.name).write_bytes(d.read_bytes()); continue
     with zipfile.ZipFile(O/d.name if d.name.endswith('.zip') else O/(d.name+'.zip'),'w',zipfile.ZIP_DEFLATED,compresslevel=1) as z:

@@ -229,7 +229,7 @@ def 만들기(i,log=print):
                 if j-k<3 or not np.array(h)[j,z,x]: continue
                 V[j-1,z,x]=B('lantern',hanging='true'); li[z,x]=1
                 if j-k>5: V[j-1,z,x]=B('iron_chain',axis='y'); V[j-2,z,x]=B('lantern',hanging='true')
-            REP.append((y,use,n0,dict(S.done),int(S.C.sum())))
+            REP.append((y,use,n0,dict(S.done),int(S.C.sum()),[(int(a[1])+O[0],int(a[0])+O[2]) for a in np.argwhere(C)]))
     # 식탁마다 케이크가 있던 것을 셋에 하나만 남기고 촛불·꽃으로
     nmz=np.array(io.REG.names).astype(str)
     for n_,q in enumerate(np.argwhere((nmz[V]=='cake')&(V!=A))):
@@ -242,4 +242,4 @@ if __name__=='__main__':
     with Pool(5) as p:
         for i,n,R in p.imap(만들기,ks,chunksize=1):
             print('■',i,이름[i],'바뀐 칸',n)
-            for a in R: print('   ',*a)
+            for a in R: print('   ',*a[:5])
