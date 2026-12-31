@@ -5,7 +5,7 @@ W=pathlib.Path(os.environ['APPDATA'])/'.minecraft/saves/BearTycoon_W07_건축배
 L=pathlib.Path('../../../handoff/교신/세계잠금.md'); raw=L.read_bytes(); assert raw.count(b'\n|')==2,'다른 잠금 있음'
 def H(p): return {str(f.relative_to(p)):hashlib.sha1(f.read_bytes()).hexdigest() for f in sorted(p.rglob('*')) if f.is_file()}
 st=lambda:{str(f.relative_to(W)):(f.stat().st_size,f.stat().st_mtime_ns) for f in W.rglob('*') if f.is_file() and D not in f.parents and f!=Z}
-L.write_bytes(raw.rstrip()+f"\n| BearTycoon_W07_건축배치 | Max | {datetime.datetime.now():%m/%d %H:%M} | 37-13 NPC 데이터팩·리소스팩 교체(블록 0) |\n".encode())
+L.write_bytes(raw.rstrip()+f"\n| BearTycoon_W07_건축배치 | Max | {datetime.datetime.now():%m/%d %H:%M} | 38-0 NPC 데이터팩·리소스팩 교체(블록 0) |\n".encode())
 try:
     a=st(); B.mkdir(parents=True); shutil.copytree(D,B/'bt_npc'); shutil.copy2(Z,B/'resources.zip'); assert H(D)==H(B/'bt_npc')
     shutil.rmtree(D); shutil.copytree('팩/bt_npc',D); shutil.copy2('팩/resources.zip',Z)

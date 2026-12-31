@@ -1,8 +1,8 @@
 """37-9 카드.py + 전원.py + 움직임.py → 데이터팩 bt_npc + 리소스팩. 몸은 부품마다 item_display(머리는 따로 사람을 봄). python 팩만들기.py <출력 폴더>
-37-13 대화 = 서버와 같은 대화창(대화창.py), 누른 사람에게만 뜨고 눌러야만 넘어감. 머리 위 이름(t)은 늘 그대로, 혼잣말은 따로 뜨는 말풍선(s).
+38-0 대화 = 머리 위 말풍선(s). 눌러야만 넘어가고, 읽는 사람이 있으면 혼잣말·다른 사람 클릭이 못 끼어듦. 이름(t)은 늘 그대로.
 한 사람: b 밑(기준) / v 머리 뺀 부품 / h 머리 / t 이름·말풍선 / c 누르는 칸. 점수 #f 장면 번호(0~ 일, 100~ 쉼, 200~ 말) #m 남은 때 #g 하던 일"""
 import json,math,pathlib,shutil,sys,zipfile,io as _io,zlib; import numpy as np; from PIL import Image; from multiprocessing import Pool
-from 카드 import G,M; from 전원 import E; from 새인물2 import 짐승; from 움직임 import *; import 대화창 as UI
+from 카드 import G,M; from 전원 import E; from 새인물2 import 짐승; from 움직임 import *
 from 방랑자모습 import 탐; RQ=json.load(open('방랑자자리.json',encoding='utf8')); RIDER=set(탐.values())
 WK=json.load(open('걷기39.json',encoding='utf8')); VER='bt_npc_r'+__import__('time').strftime('%m%d%H%M')   # 넣을 때마다 달라야 옛 몸이 치워짐
 WALK='bittul jomul chagok kkingkking ppanhi sarak bureup dwicheok todak umul arong jabak taltal ssapssal heodung duribeon ttubeok jjallang ppeolppeol kkulleok jongjong malkkeum kkamkkam seueuk hilkkeum jjuppyeot ttobak edmon binggeul sikeun sobok bajjak hapum pokpok kollok giut burya wageul'.split()
@@ -33,8 +33,8 @@ def main():
     if D.exists(): shutil.rmtree(D)
     F.mkdir(parents=True); w=lambda n,L: ((F/f'{n}.mcfunction').parent.mkdir(parents=True,exist_ok=True),(F/f'{n}.mcfunction').write_text('\n'.join(L)+'\n',encoding='utf8',newline='\n'))
     j=lambda p,o:(p.parent.mkdir(parents=True,exist_ok=True),p.write_text(json.dumps(o,ensure_ascii=False,indent=1),encoding='utf8',newline='\n'))
-    KS=[k for g in G for k in g['사람']]; PG=[0,0]   # 쪽 번호 1 = 닫기
-    with Pool(7) as p: FACE=dict(p.map(UI.초상,KS,chunksize=4)); BB=dict(p.map(make,[(k,0) for g in G for k in g['사람']]+[(k,1) for k in 짐승],chunksize=6))
+    PG=[0,0]
+    with Pool(7) as p: BB=dict(p.map(make,[(k,0) for g in G for k in g['사람']]+[(k,1) for k in 짐승],chunksize=6))
     j(D/'pack.mcmeta',{'pack':{'description':'BearTycoon 임시 NPC(배포본에는 넣지 않음)','min_format':[107,1],'max_format':[107,1]}}); j(D/'data/minecraft/tags/function/load.json',{'values':['bt_npc:load']}); j(D/'data/bt_npc/advancement/click.json',{'criteria':{'c':{'trigger':'minecraft:player_interacted_with_entity'}},'rewards':{'function':'bt_npc:click'}})
     def disp(p,tags):
         if p[0]=='b':
@@ -46,10 +46,9 @@ def main():
     order=[]; 
     for g in G: order.append(g)
     vs=list(dict.fromkeys(g['마을'] for g in G)); order=sorted(order,key=lambda g:vs.index(g['마을'])); 
-    load=['scoreboard objectives add bt_npc dummy',f'scoreboard objectives add {UI.OBJ} trigger','tag @a remove bt_npc_now']; tick=['schedule function bt_npc:tick 2t replace',f'execute as @a[scores={{{UI.OBJ}=1..}}] at @s run function bt_npc:pick',f'scoreboard players add #c {S} 1',f'execute if score #c {S} matches 10.. run scoreboard players set #c {S} 0',f'execute if score #c {S} matches 0 run kill @e[tag=bt_npc,tag=!{VER}]']; hit=['data remove entity @s interaction']; ST={}
-    w('pick',[f'execute store result storage bt_npc:p n int 1 run scoreboard players get @s {UI.OBJ}',f'scoreboard players reset @s {UI.OBJ}',f'execute if data storage bt_npc:p {{n:{UI.CLOSE}}} run return run dialog clear @s','function bt_npc:open with storage bt_npc:p']); w('open',['$function bt_npc:p/$(n)'])
+    load=['scoreboard objectives add bt_npc dummy','scoreboard objectives remove bt_npc_p','tag @a remove bt_npc_now']; tick=['schedule function bt_npc:tick 2t replace',f'scoreboard players add #c {S} 1',f'execute if score #c {S} matches 10.. run scoreboard players set #c {S} 0',f'execute if score #c {S} matches 0 run kill @e[tag=bt_npc,tag=!{VER}]']; hit=['data remove entity @s interaction']; ST={}
     w('look',['rotate @s facing entity @p[tag=bt_npc_lk] eyes','execute at @s if entity @s[x_rotation=32..90] run rotate @s ~ 32','execute at @s if entity @s[x_rotation=-90..-36] run rotate @s ~ -36'])
-    NEAR='distance=..32'
+    NEAR='distance=..32'; BG=0xF2FFF6E1-(1<<32)
     for g in G:
         n=g['번호']; gt=f'bt_npc_g{n}'; P={k:v for k,v in g['사람'].items()}; c=list(P.values())[0]; ctr=f'{f(c[0])} {f(c[1])} {f(c[2])}'; sp=[f'kill @e[tag={gt}]']; cnt=0; T=lambda *a:'['+','.join(q(t) for t in('bt_npc',VER,gt)+a)+']'; extra=g.get('짐승') or {144:['짐매머드'],145:['아기매머드']}.get(n,[]); PP=[(k,k,v,0) for k,v in P.items()]+[(e_,'beast'+str(list(짐승).index(e_)),(*(WK['짐승'].get(e_) or RQ['탈것'][e_]),0,False),1) for e_ in extra]
         near_=[]; mv=[]
@@ -63,7 +62,7 @@ def main():
                 sp.append(f'summon item_display {f(X)} {f(Y)} {f(Z)} {{Tags:{tg},Rotation:[{f(yaw)}f,0f],teleport_duration:{td},item:{{id:"minecraft:stick",count:1,components:{{"minecraft:item_model":"bt_npc:npc/{id_}/{PN[p]}"}}}},item_display:"none"{sh},transformation:{{translation:{vec(t_)},left_rotation:{vec(r_)},right_rotation:[0f,0f,0f,1f],scale:{vec([s_*sc]*3)}}}}}'); cnt+=1
             assert '밑' in B['O'],(k,list(B['O']))
             if not beast:
-                sp.append(f'summon text_display {f(x)} {f(y0+ty)} {f(z)} {{Tags:{T("bt_npc_t_"+id_)},text:{{text:{q(M[k]["이름"])},color:"#ffe9b8"}},billboard:"center",background:0,line_width:190,see_through:false,view_range:0.4f,teleport_duration:{td},brightness:{{sky:15,block:15}}}}'); sp.append(f'summon text_display {f(x)} {f(y0+ty+.34)} {f(z)} {{Tags:{T("bt_npc_s_"+id_)},text:"",billboard:"center",background:0,line_width:170,see_through:false,view_range:0.35f,teleport_duration:{td},brightness:{{sky:15,block:15}}}}'); sp.append(f'summon interaction {f(x)} {f(y0)} {f(z)} {{Tags:{T("bt_npc_c","bt_npc_c_"+id_)},width:{f(min(3.6,max(.9,B["r"]*1.9)))}f,height:{f(max(.9,H))}f,response:true}}'); cnt+=3
+                sp.append(f'summon text_display {f(x)} {f(y0+ty)} {f(z)} {{Tags:{T("bt_npc_t_"+id_)},text:{{text:{q(M[k]["이름"])},color:"#ffe9b8"}},billboard:"center",background:0,line_width:190,see_through:false,view_range:0.4f,teleport_duration:{td},brightness:{{sky:15,block:15}}}}'); sp.append(f'summon text_display {f(x)} {f(y0+ty+.34)} {f(z)} {{Tags:{T("bt_npc_s_"+id_)},text:"",billboard:"center",background:0,line_width:190,see_through:false,view_range:0.35f,teleport_duration:{td},brightness:{{sky:15,block:15}}}}'); sp.append(f'summon interaction {f(x)} {f(y0)} {f(z)} {{Tags:{T("bt_npc_c","bt_npc_c_"+id_)},width:{f(min(3.6,max(.9,B["r"]*1.9)))}f,height:{f(max(.9,H))}f,response:true}}'); cnt+=3
             # 장면들
             sel=lambda p:f'@e[type=item_display,tag={tag(p)},{NEAR},limit=1]'; fdir=f'n/{id_}/'; sf=lambda a:f'#{a}_{id_} {S}'; last={}
             def frame(i,t,fr,nxt,mvto=None,extra=()):
@@ -115,43 +114,45 @@ def main():
         for p in g['소품']: sp.append(disp(p,T())); cnt+=1
         g['수']=cnt; w(f'g{n}/spawn',sp+[f'scoreboard players set #w{n} {S} 0',f'function bt_npc:g{n}/end'])
         w(f'g{n}/mv',mv); w(f'g{n}/count',[f'execute store result score #n{n} {S} if entity @e[tag={gt}]',f'execute if score #n{n} {S} matches {cnt} run return run scoreboard players set #w{n} {S} 0',f'scoreboard players add #w{n} {S} 1',f'execute if score #w{n} {S} matches 2.. run function bt_npc:g{n}/spawn'])
-        w(f'g{n}/near',[f'execute if score #c {S} matches 0 run function bt_npc:g{n}/count',f'execute if entity @a[distance=..44] run function bt_npc:g{n}/mv',f'execute if entity @a[distance=..26] run return run function bt_npc:g{n}/act',f'execute if score #q{n} {S} matches 100.. run function bt_npc:g{n}/end'])
+        w(f'g{n}/gone',[f'kill @e[tag={gt}]',f'scoreboard players set #v{n} {S} 0']); w(f'g{n}/near',[f'scoreboard players set #v{n} {S} 1',f'execute if score #c {S} matches 0 run function bt_npc:g{n}/count',f'execute if entity @a[distance=..44] run function bt_npc:g{n}/mv',f'execute if entity @a[distance=..26] run return run function bt_npc:g{n}/act',f'execute unless score #q{n} {S} matches 0 run function bt_npc:g{n}/end'])
         # ── 혼잣말: 말풍선에만. #q 0 쉼, 100~ 몇째 혼잣말 / #i 그 안의 순서 / #t 남은 때
-        w(f'g{n}/act',[f'scoreboard players remove #t{n} {S} 1',f'execute if score #t{n} {S} matches ..0 if score #q{n} {S} matches 0 run return run function bt_npc:g{n}/bark',f'execute if score #t{n} {S} matches ..0 run function bt_npc:g{n}/next'])
+        far=26 if g.get('길') else 12
+        w(f'g{n}/act',[f'scoreboard players remove #t{n} {S} 1',f'execute if score #q{n} {S} matches 1..99 unless entity @a[tag=bt_npc_w{n},distance=..{far}] run return run function bt_npc:g{n}/end',f'execute if score #q{n} {S} matches 1..99 if score #t{n} {S} matches ..0 run return run function bt_npc:g{n}/end',f'execute if score #q{n} {S} matches 1..99 run return 0',f'execute if score #t{n} {S} matches ..0 if score #q{n} {S} matches 0 run return run function bt_npc:g{n}/bark',f'execute if score #t{n} {S} matches ..0 run function bt_npc:g{n}/next'])
         bk=g['혼잣말']; nx=[f'scoreboard players add #i{n} {S} 1']; bub=lambda o:f'@e[type=text_display,tag=bt_npc_s_{o},{NEAR},limit=1]'; ALL=sorted({who for L in bk for who,_ in L}|set(P)); num={k:h['번호'] for h in G for k in h['사람']}
         def motion(who,k_): s_=lambda a:f'#{a}_{who} {S}'; return [f'execute if score {s_("f")} matches 0..99 run scoreboard players operation {s_("g")} = {s_("f")}',f'scoreboard players set {s_("f")} 200',f'scoreboard players set {s_("m")} 0',f'scoreboard players set {s_("k")} {k_}']
         for bi,L in enumerate(bk):
             for i,(who,t) in enumerate(L,1):
                 nx.append(f'execute if score #q{n} {S} matches {100+bi} if score #i{n} {S} matches {i} run return run function bt_npc:g{n}/s{100+bi}_{i}'); d=(44+int(2.6*len(t)))//2; X=[]
                 if i==1:   # 다른 번호 사람과 주고받으면 그 사람 혼잣말은 쉼
-                    for o in {num[a] for a,_ in L}-{n}: X+=[f'function bt_npc:g{o}/end',f'scoreboard players add #t{o} {S} 160']
+                    for o in {num[a] for a,_ in L}-{n}: X+=[f'execute if score #q{o} {S} matches 1..99 run return run function bt_npc:g{n}/end',f'function bt_npc:g{o}/end',f'scoreboard players add #t{o} {S} 160']
+                if i>1 and num[who]!=n: X.append(f'execute if score #q{num[who]} {S} matches 1..99 run return run function bt_npc:g{n}/end')
                 X+=[f'data merge entity {bub(who)} {{text:{{text:{q(t)},color:"#f4f0e2"}},background:-1289411296}}',f'scoreboard players set #t{n} {S} {d}',*motion(who,1)]; w(f'g{n}/s{100+bi}_{i}',X)
         w(f'g{n}/next',nx+[f'function bt_npc:g{n}/end'])
-        w(f'g{n}/end',[f'data merge entity {bub(o)} {{text:"",background:0}}' for o in ALL]+[f'scoreboard players set #q{n} {S} 0',f'scoreboard players set #i{n} {S} 0',f'execute store result score #t{n} {S} run random value 200..450'])   # 20~45초 쉼
+        w(f'g{n}/end',[('' if o in P else f'execute unless score #q{num[o]} {S} matches 1..99 run ')+f'data merge entity {bub(o)} {{text:"",background:0}}' for o in ALL]+[f'tag @a[tag=bt_npc_w{n}] remove bt_npc_w{n}']+[f'scoreboard players set #q{n} {S} 0',f'scoreboard players set #i{n} {S} 0',f'execute store result score #t{n} {S} run random value 200..450'])   # 20~45초 쉼
         w(f'g{n}/bark',[f'execute store result score #r{n} {S} run random value 1..{len(bk)-1}',f'scoreboard players operation #l{n} {S} += #r{n} {S}',f'execute if score #l{n} {S} matches {len(bk)}.. run scoreboard players remove #l{n} {S} {len(bk)}',f'scoreboard players operation #q{n} {S} = #l{n} {S}',f'scoreboard players add #q{n} {S} 100',f'scoreboard players set #i{n} {S} 0',f'function bt_npc:g{n}/next'])
-        # ── 대화창: 쪽마다 함수 하나(p/번호). 누른 사람이 @s
-        (who,)=P; face=UI.얼굴글자(KS.index(who)); st=dict(번호=n); ask=g.get('물음')
-        def page(줄,다음,고르기,쪽,끝=(),처음=()):
-            PG[0]=max(PG[0],1)+1; i=PG[0]; u=UI.만들기(M[who]['이름'],g['마을'],face,줄,다음,고르기,쪽); t=u.snbt(); PG[1]+=len(t.encode())
-            w(f'p/{i}',[f'execute unless entity @e[type=interaction,tag=bt_npc_c_{who},distance=..9] run return run dialog clear @s',*처음,f'scoreboard players enable @s {UI.OBJ}',f'dialog show @s {t}',f'execute at @e[type=interaction,tag=bt_npc_c_{who},distance=..9,limit=1] run playsound minecraft:entity.villager.ambient neutral @s ~ ~ ~ 0.35 {M[who]["목소리"]}',f'execute if score #q{n} {S} matches 100.. run function bt_npc:g{n}/end',f'scoreboard players set #t{n} {S} 400',*motion(who,max(1,round(sum(map(len,줄))/14))),*끝]); return i
-        def talk(말,고르기,끝=(),처음=()):   # 뒤쪽부터 만들어 다음 쪽 번호를 앎
-            Q=UI.쪽나눔(말); 다=None
-            for j in range(len(Q)-1,-1,-1): 다=page(Q[j],다,고르기 if j==len(Q)-1 else (),(j+1,len(Q)),끝 if j==len(Q)-1 else (),처음)
-            return 다
-        bye=('고마워요, 그만 갈게요.',UI.CLOSE); again=[('또 올게요.',UI.CLOSE)]
-        if ask:   # 길잡이: 답을 듣고 다시 고를 수 있게, 답 쪽 번호를 먼저 정해 둠
-            need=[len(UI.쪽나눔(a)) for _,a in ask]; base=max(PG[0],1); no=[base+sum(need[:i+1]) for i in range(len(ask))]; again=[(t,no[i]) for i,(t,_) in enumerate(ask)]+[bye]
-            for i,(t,a) in enumerate(ask): got=talk(a,again); assert got==no[i],(got,no)
-        clk=[]; 
-        for bi,b in enumerate(g['말'],1):
-            cond=''.join(f',tag=bt_npc_{t}' for t in b['있음'])+''.join(f',tag=!bt_npc_{t}' for t in b['없음']); last=[]; 처=[]
-            if b.get('선물'): it,nm_,ct=b['선물']; last+=[f'execute if entity @s[tag=!bt_npc_{b["줌"]}] run give @s {it}[custom_name={{text:{q(nm_)},italic:false}}] {ct}']; assert b['줌']
-            if b['줌']: last.append(f'tag @s add bt_npc_{b["줌"]}')
-            if b['있음'] or b.get('선물'): 처=[f'execute unless entity @s[{cond[1:]}] run return run dialog clear @s']   # 번호를 손으로 쳐서 선물을 또 받지 못하게
-            i=talk([t for _,t in b['줄']],again,last,처); clk.append(f'execute if entity @s[{cond[1:]}] run return run function bt_npc:p/{i}' if cond else f'function bt_npc:p/{i}')
-        w(f'g{n}/talk',clk); w(f'g{n}/click',[f'execute as @a[tag=bt_npc_now] at @s run function bt_npc:g{n}/talk'])
-        load+=[f'scoreboard players set #{a}{n} {S} 0' for a in 'wqil']+[f'execute store result score #t{n} {S} run random value 20..400']
-        tick+=[f'execute if score #off {S} matches 0 positioned {ctr} if loaded ~ ~ ~ if entity @a[distance=..64] run function bt_npc:g{n}/near',f'execute if score #c {S} matches 0 positioned {ctr} unless entity @a[distance=..90] run kill @e[tag={gt}]']; hit.append(f'execute if entity @s[tag={gt}] run function bt_npc:g{n}/click')
+        # ── 대화: 말풍선 한 마디씩. #q 1~99 몇째 이야기 / #i 몇째 마디 / w 태그 = 읽는 사람 / #d 마지막으로 누른 때(누르고 있어도 안 넘어가게)
+        (who,)=P; ask=g.get('물음'); 말=[dict(b) for b in g['말']]
+        if ask:   # 길잡이: 첫 인사 뒤에 길 이야기, 그다음부터 횃불 → 가는 곳 → 다시 인사와 길 이야기를 돌아가며
+            여,던,음=[[(who,t) for t in a] for _,a in ask]; assert len(말)==2; 말=[{**말[0],'줄':말[0]['줄']+여},dict(때='횃불',줄=던,있음=[],없음=[],줌=None),dict(때='가는 곳',줄=음,있음=[],없음=[],줌=None),{**말[1],'줄':말[1]['줄']+여}]
+        clk=[]; stp=[f'scoreboard players add #i{n} {S} 1']
+        for bi,b in enumerate(말,1):
+            cond=''.join(f',tag=bt_npc_{t}' for t in b['있음'])+''.join(f',tag=!bt_npc_{t}' for t in b['없음']); setq=f'scoreboard players set #q{n} {S} {bi}'
+            if ask and bi>1: clk.append(f'execute if score #a{n} {S} matches {bi-2} run {setq}')
+            else: clk.append(f'execute if score #q{n} {S} matches 0 '+(f'if entity @s[{cond[1:]}] ' if cond else '')+f'run {setq}')
+            for i,(_,t) in enumerate(b['줄'],1):
+                stp.append(f'execute if score #q{n} {S} matches {bi} if score #i{n} {S} matches {i} run return run function bt_npc:g{n}/s{bi}_{i}'); PG[0]+=1; end=i==len(b['줄'])
+                X=[f'data merge entity {bub(who)} {{text:[{{text:{q(t)},color:"#33291c"}}'+('' if end else ',{text:" ▼",color:"#b5762b"}')+f'],background:{BG}}}',f'execute at @s run playsound minecraft:entity.villager.ambient neutral @s ~ ~ ~ 0.35 {M[who]["목소리"]}',f'scoreboard players set #t{n} {S} 300',*motion(who,max(1,round(len(t)/14)))]
+                if end and b.get('선물'): it,nm_,ct=b['선물']; X.append(f'execute if entity @s[tag=!bt_npc_{b["줌"]}] run give @s {it}[custom_name={{text:{q(nm_)},italic:false}}] {ct}')
+                if end and b['줌']: X.append(f'tag @s add bt_npc_{b["줌"]}')
+                w(f'g{n}/s{bi}_{i}',X)
+        if ask:   # 처음 만난 사람이 아니면 돌아가며
+            clk=[clk[0],f'execute unless score #q{n} {S} matches 0 run return 0',f'scoreboard players add #a{n} {S} 1',f'execute if score #a{n} {S} matches 3.. run scoreboard players set #a{n} {S} 0']+clk[1:]
+        w(f'g{n}/pick',clk); w(f'g{n}/step',stp+[f'function bt_npc:g{n}/end'])
+        w(f'g{n}/talk',[f'execute if score #q{n} {S} matches 1..99 if entity @s[tag=!bt_npc_w{n}] run return run title @s actionbar {{text:"지금은 다른 분과 이야기하고 있어요",color:"#ffe9b8"}}',
+            f'execute if score #q{n} {S} matches 100.. run function bt_npc:g{n}/end',f'execute if score #q{n} {S} matches 0 run tag @a[tag=bt_npc_w{n}] remove bt_npc_w{n}',f'execute if score #q{n} {S} matches 0 run scoreboard players set #i{n} {S} 0',f'tag @s add bt_npc_w{n}',f'execute if score #q{n} {S} matches 0 run function bt_npc:g{n}/pick',f'function bt_npc:g{n}/step'])
+        w(f'g{n}/click',[f'execute store result score #z {S} run time query gametime',f'scoreboard players operation #y {S} = #z {S}',f'scoreboard players operation #y {S} -= #d{n} {S}',f'scoreboard players operation #d{n} {S} = #z {S}',f'execute if score #y {S} matches 0..6 run return 0',f'execute as @a[tag=bt_npc_now,limit=1] at @s run function bt_npc:g{n}/talk'])
+        load+=[f'scoreboard players set #{a}{n} {S} 0' for a in 'wqildv']+[f'scoreboard players set #a{n} {S} -1',f'tag @a remove bt_npc_w{n}']+[f'execute store result score #t{n} {S} run random value 20..400']
+        tick+=[f'execute if score #off {S} matches 0 positioned {ctr} if loaded ~ ~ ~ if entity @a[distance=..64] run function bt_npc:g{n}/near',f'execute if score #c {S} matches 0 if score #v{n} {S} matches 1 positioned {ctr} unless entity @a[distance=..90] run function bt_npc:g{n}/gone']; hit.append(f'execute if entity @s[tag={gt}] run function bt_npc:g{n}/click')
     w('load',load+[f'scoreboard players set #off {S} 0','function bt_npc:tick']); w('tick',tick); w('hit',hit)
     w('click',['advancement revoke @s only bt_npc:click','tag @s add bt_npc_now','execute at @s as @e[type=minecraft:interaction,tag=bt_npc_c,distance=..12] if data entity @s interaction run function bt_npc:hit','tag @s remove bt_npc_now'])
     w('remove',['# NPC와 소품을 모두 치움(가까이 있어 불러온 곳만)',f'scoreboard players set #off {S} 1','kill @e[tag=bt_npc]']); w('on',[f'scoreboard players set #off {S} 0'])
@@ -160,10 +161,10 @@ def main():
     w('next',['# 다음 자리로 이동(마을 순서)',f'scoreboard players add @s {S} 1',f'execute if score @s {S} matches {len(G)+1}.. run scoreboard players set @s {S} 1']+[f'execute if score @s {S} matches {i} run return run function bt_npc:go/{g["번호"]}' for i,g in enumerate(order,1)])
     R=OUT/'resources.zip'
     with zipfile.ZipFile(R,'w',zipfile.ZIP_DEFLATED) as z:
-        UI.자산(z,FACE); z.writestr('pack.mcmeta',json.dumps({'pack':{'description':'BearTycoon NPC 모습','min_format':[88,0],'max_format':[88,0]}},ensure_ascii=False)); A='assets/bt_npc/'
+        z.writestr('pack.mcmeta',json.dumps({'pack':{'description':'BearTycoon NPC 모습','min_format':[88,0],'max_format':[88,0]}},ensure_ascii=False)); A='assets/bt_npc/'
         for k,B in BB.items():
             id_=k if k not in 짐승 else 'beast'+str(list(짐승).index(k)); o=_io.BytesIO(); Image.fromarray(B['A'],'RGBA').quantize(256,method=Image.Quantize.FASTOCTREE).save(o,'PNG') if 0 else Image.fromarray(B['A'],'RGBA').save(o,'PNG',optimize=True); z.writestr(A+f'textures/item/npc/{id_}.png',o.getvalue())
             for p,(m,_,_) in B['O'].items(): z.writestr(A+f'models/item/npc/{id_}/{PN[p]}.json',json.dumps(m,separators=(',',':'))); z.writestr(A+f'items/npc/{id_}/{PN[p]}.json',json.dumps({'model':{'type':'minecraft:model','model':f'bt_npc:item/npc/{id_}/{PN[p]}'}}))
     json.dump(dict(사람=ST,수={g['번호']:g['수'] for g in G},길={k:v for g in G for k,v in g.get('길',{}).items()}),open(OUT/'셈.json','w',encoding='utf8'),ensure_ascii=False,indent=0)
-    print('대화 쪽',PG[0],'글자',PG[1],'파일',sum(1 for _ in D.rglob('*') if _.is_file()),'리소스팩',R.stat().st_size,'부품',sum(v['부품'] for v in ST.values()),'걷는 사람',sum(v['걷기'] for v in ST.values()),'고개',sum(v['고개'] for v in ST.values()),'돌아봄',sum(v['돌아봄'] for v in ST.values()),'그림 가장 큰 것',max(B['A'].shape[0] for B in BB.values()))
+    print('대화 마디',PG[0],'파일',sum(1 for _ in D.rglob('*') if _.is_file()),'리소스팩',R.stat().st_size,'부품',sum(v['부품'] for v in ST.values()),'걷는 사람',sum(v['걷기'] for v in ST.values()),'고개',sum(v['고개'] for v in ST.values()),'돌아봄',sum(v['돌아봄'] for v in ST.values()),'그림 가장 큰 것',max(B['A'].shape[0] for B in BB.values()))
 if __name__=='__main__': main()
