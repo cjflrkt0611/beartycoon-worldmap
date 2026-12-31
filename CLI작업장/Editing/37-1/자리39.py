@@ -54,7 +54,7 @@ if __name__=='__main__':
     J=[]
     for g in G:
         k=list(g['사람'])[0]
-        if k in 짝 or S and g['번호'] not in S: continue
+        if g.get('무리') or k in 짝 or S and g['번호'] not in S: continue
         J.append((g['번호'],{**g['사람'],**(W_[P_[k]]['사람'] if k in P_ else {})},g['보기'],big.get(g['번호'],3.)))
     with Pool(7) as p: L=p.map(solve,J,chunksize=2)
     p_=Path('자리39.json'); A=json.loads(p_.read_text(encoding='utf8')) if S and p_.exists() else {}; I=[]

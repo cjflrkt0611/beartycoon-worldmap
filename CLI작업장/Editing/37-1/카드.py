@@ -84,6 +84,7 @@ if _q.exists():
             if _k in _q: _g['사람'][_k]=(*_q[_k][:4],_v[4],_v[5])
 from 새대사 import 입히기 as _입, D as _D
 if len(_D)==len(G): _입(G,M)   # 37-10 새 말투 대사
+from 방랑자 import 더하기 as _더; _더(G,M)   # 37-13 방랑자무리 197~236
 if __name__=='__main__':
     import math
     for g in G:

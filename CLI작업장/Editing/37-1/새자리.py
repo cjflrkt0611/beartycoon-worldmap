@@ -30,7 +30,10 @@ T={
 'dudungsil':('널판 길 옆 물가',2044,4182,1,None,(2062,4176)),
 'ppyongppyong':('섬 물가',2050,4262,1,None,(2060,4268)),
 # 휘파람마을
-'mungmuk':('하늘제단 돌마당',5062,1803,1,None,(5062,1830)),
+# 37-13 하늘 제단 둘은 비움(사용자 "하늘 제단에는 엔피씨가 없었으면")
+'mungmuk':('남동 고원 순례길 어귀',5417,2130,1,None,(5400,2130)),
+'hudeul':('남 고원 별 보는 자리',4985,2284,1,None,(5062,1772)),
+'gojeuneok':('서 고원 천막 앞',4462,1950,1,None,(4470,1975)),
 # 삐거덕마을
 'ppaekkom':('연구소 가는 언덕길',3176,4392,1,None,(3176,4378)),
 'kungkung':('남쪽 숲길',3152,4478,1,None,(3149,4470)),
@@ -90,13 +93,14 @@ def solve(a):
         return m
     best=max(range(0,360,15),key=lambda t:min(ray(math.radians(t+q)) for q in(-15,0,15))+(3.5*math.cos(math.radians(t)-math.atan2(-(look[0]-X),look[1]-Z)) if look else 0))
     return k,[X,Y,Z,(best+180)%360-180],(nr,d,n,nm[V[Y-O[1]-1,int(Z)-O[2],int(X)-O[0]]])
-if __name__=='__main__':
-    import json,math; from multiprocessing import Pool
+if __name__=='__main__':   # python 새자리.py [id…] : id를 주면 그 사람만 다시 풀어 얹음
+    import sys,json,math; from multiprocessing import Pool
     from 카드 import G옛; P={k:v for g in G옛 for k,v in g['사람'].items()}; 
-    J=[(k,v,[p[:3] for q,p in P.items() if q not in T]+[(u[1],u[4] or p_[1],u[2]) for q,u in T.items() if q!=k and u[1] for p_ in [P[q]]]) for k,v in T.items() if v[1]]
+    J=[(k,v,[p[:3] for q,p in P.items() if q not in T]+[(u[1],u[4] or p_[1],u[2]) for q,u in T.items() if q!=k and u[1] for p_ in [P[q]]]) for k,v in T.items() if v[1] and (len(sys.argv)<2 or k in sys.argv[1:])]
     with Pool(7) as p: R=p.map(solve,J,chunksize=1)
     for k,v,i in R: print(k,T[k][0],v,'트임·옮김·이웃·발밑',i)
     Q={k:v for k,v,_ in R}; 
+    if len(sys.argv)>1: O=json.load(open('새자리.json',encoding='utf8')); O.update(Q); json.dump(O,open('새자리.json','w',encoding='utf8'),ensure_ascii=False,indent=0); sys.exit()
     for k,(a,d) in 짝.items():   # 옮긴 짝은 곁에(옆으로 d칸, 조금 앞을 보게)
         if d and a not in Q: g=next(g for g in G옛 if a in g['사람']); x,y,z=P[a][:3]; Q[a]=[x,y,z,math.degrees(math.atan2(-(g['보기'][0]-x),g['보기'][2]-z))]
         if a in Q: x,y,z,t=Q[a]; r=math.radians(t); Q[k]=[x+math.cos(r)*d,y,z+math.sin(r)*d,t+18]; Q[a][3]=t-18

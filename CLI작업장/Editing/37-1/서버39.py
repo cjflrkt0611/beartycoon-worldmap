@@ -77,8 +77,8 @@ for g in G:
         if ST[k]['돌아봄'] and k==list(g['사람'])[0] and len(c)>2: 
             pp=c[-1]; bx=c[0]; want=math.degrees(math.atan2(-(pp[0]-bx[0]),pp[2]-bx[2])); d=abs((c[1][0]-want+180)%360-180)
             if d>8: bad.append(f'{n} {k} 안 돌아봄 {d:.0f}도')
-    tx=[l for i in range(3) for k in g['사람'] for l in sec.get((f'말{i}',k),[]) if 'data:' in l and 'extra' in l]
-    if len(tx)<2: bad.append(f'{n} 대화 {len(tx)}')
+    nt=[l for k in g['사람'] for l in sec.get(('말0',k),[]) if 'data:' in l]
+    if not all(M[k]['이름'] in ''.join(nt) for k in g['사람']): bad.append(f'{n} 이름표 {nt}')
     fs=[int(m[1]) for i in range(3) for k in g['사람'] for l in sec.get((f'말{i}',k),[]) for m in [re.search(r'has (\d+) \[',l)] if m]
     if not any(q>=200 for q in fs): bad.append(f'{n} 말 동작 없음 {fs}')
 err=[l[:220] for l in s if re.search('ERROR|Exception|Failed to load|Unknown|Invalid|Incorrect|overloaded',l)]

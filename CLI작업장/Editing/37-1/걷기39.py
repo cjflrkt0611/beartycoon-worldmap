@@ -49,7 +49,7 @@ if __name__=='__main__':
     from 카드 import G; g={q['번호']:q for q in G}; Z={}
     for n,k,d in((144,'짐매머드',(4.5,-4.5)),(145,'아기매머드',(3,2))):
         p=list(g[n]['사람'].values())[0]; b,sc,_=body(k); _,o,i,_=solve((n,{k:(p[0]+d[0],p[1],p[2]+d[1],p[3])},p[:3],9.)); P=vox(b,sc); Z[k]=o[k]; print(k,o,i,'사람과',round(math.hypot(o[k][0]-p[0],o[k][2]-p[2]),1),'칸 몸 반지름',round(rad(P),1))
-    with Pool(7) as p: L=p.map(path,[(q['번호'],q['사람'],q['보기'],{144:('짐매머드',Z['짐매머드']),145:('아기매머드',Z['아기매머드'])}.get(q['번호'])) for q in G],chunksize=3)
+    with Pool(7) as p: L=p.map(path,[(q['번호'],q['사람'],q['보기'],{144:('짐매머드',Z['짐매머드']),145:('아기매머드',Z['아기매머드'])}.get(q['번호'])) for q in G if not q.get('무리')],chunksize=3)
     ways={n:o['길'] for n,o in L if '길' in o}; views={n:o['보기'] for n,o in L if '보기' in o}
     json.dump(dict(짐승=Z,길=ways,보기=views),open('걷기39.json','w',encoding='utf8'),ensure_ascii=False,indent=0)
     import collections; print('걸을 수 있는 사람',len(ways),collections.Counter(g[n]['마을'] for n in ways)); print('앞에서 못 봄',[(n,g[n]['마을'],o['앞']) for n,o in L if len(g[n]['사람'])==1 and o.get('앞') is not None and o['앞']<.35]); print('볼 자리 다시',len(views),'못 찾음',[n for n,v in views.items() if not v]); print(g[127]['사람'],views.get(127)); None

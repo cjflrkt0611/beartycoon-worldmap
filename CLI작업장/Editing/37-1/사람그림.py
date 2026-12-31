@@ -55,6 +55,9 @@ def prop(p):
             for f in('top','bot','right','left','front','back'):
                 t=np.array(Image.open(_io.BytesIO(Z.read(f"assets/minecraft/textures/block/cauldron_{'top' if f in('top','bot') else 'side'}.png"))).convert('RGB'),float)[:16,:16] if 'cauldron' in n else GT.alb(n,f in('top','bot')); F[f]=np.dstack([t[...,:3],np.full(t.shape[:2],255.)])
             return box(np.eye(3),(x,y,z),np.array(lo)*s,np.array(hi)*s,F)
+        def co(lo,hi,c,R=0): F={f:np.dstack([np.full((2,2,3),[int(c[i:i+2],16) for i in(0,2,4)]).astype(float),np.full((2,2),255.)]) for f in('top','bot','right','left','front','back')}; m=(np.array(lo)+hi)/2; h=(np.array(hi)-lo)/2; return box(Ry(R),np.array((x,y,z))+m*s,-h*s,h*s,F)
+        if n=='torch': return [co((.44,0,.44),(.56,.5,.56),'7a5a34'),co((.43,.5,.43),(.57,.64,.57),'ffd75a')]
+        if n=='campfire': return [co((.06,0,.08),(.31,.25,.92),'6b4a2c'),co((.69,0,.08),(.94,.25,.92),'6b4a2c'),co((.08,.2,.1),(.92,.42,.32),'7a5634'),co((.08,.2,.68),(.92,.42,.9),'7a5634'),co((.3,.4,.3),(.7,.85,.7),'ff9a34',.7),co((.38,.8,.38),(.62,1.2,.62),'ffd25a',.3)]
         if 'stairs' in n: return [bl((0,0,0),(1,.5,1)),bl((0,.5,0),(1,1,.5))]
         if n=='lantern': return [bl((.31,0,.31),(.69,.44,.69)),bl((.38,.44,.38),(.62,.56,.62))]
         return [bl((0,0,0),(1,1,1))]
@@ -66,13 +69,14 @@ def horse(x,y,z,yaw):
     q=lambda lo,hi,col,R=np.eye(3),p=(0,0,0): box(W@R,np.array([x,y,z])+W@(np.array(p,float)*u),np.array(lo,float)*u,np.array(hi,float)*u,c(col))
     return [q((-5,11,-11),(5,21,11),b)]+[q((a,0,e),(a+4,11,e+4),b if h else d) for a in(-5,1) for e in(-11,7) for h in(1,)]+[q((-2,0,-4),(2,13,3),b,Rx(np.radians(35)),(0,17,9)),q((-3,10,-3),(3,15,4),b,Rx(np.radians(35)),(0,17,9)),q((-2,10,4),(2,14,9),b,Rx(np.radians(35)),(0,17,9)),q((-1,1,-6),(1,16,-4),d,Rx(np.radians(35)),(0,17,9)),q((-1.5,-12,-1),(1.5,2,1.5),d,Rx(np.radians(15)),(0,19,-11))]
 FA=[('right',0,-1),('left',0,1),('bot',1,-1),('top',1,1),('back',2,-1),('front',2,1)]
-def draw(V,O,Bs,eye,look,fov,size,title=None,bub=(),feet=(),ss=2):
+def draw(V,O,Bs,eye,look,fov,size,title=None,bub=(),feet=(),ss=2,cut=None):
     sc=GT.Sc(V,O) if V is not None else None; w,h=size[0]*ss,size[1]*ss; e=np.array(eye,float); f=np.array(look,float)-e; f/=np.linalg.norm(f); r=np.cross(f,[0,1,0]); r/=np.linalg.norm(r); u=np.cross(r,f); t=np.tan(np.radians(fov/2))
     px=(np.arange(w)+.5)/w*2-1; py=1-(np.arange(h)+.5)/h*2; D=f+px[None,:,None]*t*r+py[:,None,None]*t*h/w*u; D/=np.linalg.norm(D,axis=2,keepdims=True); d=D.reshape(-1,3); n=len(d)
     if sc is not None:
         im=np.array(GT.pic(sc,eye,look,fov,size=(w,h),ss=1),float).reshape(-1,3); o0=-np.array(O,float); best=np.concatenate([sc.march(np.repeat((e+o0)[None],len(a),0),a,200.)[0] for a in np.array_split(d,6)])
         P=e+d*np.where(np.isfinite(best),best,1e6)[:,None]
         for fx,fy,fz,rad in feet: m=np.hypot(P[:,0]-fx,P[:,2]-fz); k=(m<rad)&(abs(P[:,1]-fy)<.6); im[k]*=(.62+.38*(m[k]/rad)**2)[:,None]
+    elif cut: im=np.tile(np.array(cut,float),(n,1)); best=np.full(n,np.inf)
     else: im=np.repeat(np.linspace(1,0,h)[:,None,None]*np.array([[[36,40,34]]])+np.array([196,204,190]),w,1).reshape(-1,3); best=np.full(n,np.inf)
     sun=np.array((.5,.62,.6)); sun/=np.linalg.norm(sun)
     for b in Bs:
@@ -87,6 +91,7 @@ def draw(V,O,Bs,eye,look,fov,size,title=None,bub=(),feet=(),ss=2):
                 if not k.any(): continue
                 T=b['F'][nm]; a,c2,g=uu[k,0],uu[k,1],uu[k,2]; U,Vv={'front':(a,1-c2),'back':(1-a,1-c2),'right':(g,1-c2),'left':(1-g,1-c2),'top':(a,g),'bot':(a,g)}[nm]
                 tx=T[np.clip((Vv*T.shape[0]).astype(int),0,T.shape[0]-1),np.clip((U*T.shape[1]).astype(int),0,T.shape[1]-1)]; al=tx[:,3]>25; N=b['R'][:,axn]*sg; sh=.62+.12*N[1]+.42*max(0,N@sun); i=q[k][al]; im[i]=np.clip(tx[al,:3]*sh,0,255); best[i]=tt[k][al]
+    if cut: return np.dstack([np.clip(im,0,255).reshape(h,w,3),np.isfinite(best).reshape(h,w)*255.]).astype(np.uint8)
     I=Image.fromarray(np.clip(im,0,255).reshape(h,w,3).astype(np.uint8)).resize(size,Image.LANCZOS); dr=ImageDraw.Draw(I,'RGBA')
     for (bx,by,bz),txt,st in bub:
         v=np.array((bx,by,bz),float)-e; zz=v@f
