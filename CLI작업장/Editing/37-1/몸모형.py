@@ -29,7 +29,10 @@ def convert(b,name):
         e['faces']={FC[f]:dict(uv=[round(v*16/S,5) for v in (P[i,f][0],P[i,f][1],P[i,f][0]+F[i,f].shape[1],P[i,f][1]+F[i,f].shape[0])],texture='#0') for f in FC}; E.append(e)
     M=dict(textures={'0':f'bt_npc:item/{name}','particle':f'bt_npc:item/{name}'},elements=E); return M,A,dict(k=k,배율=.9375/k,올림=(23.9/16)*.9375/k+y0*.9375/16)   # 놓을 때: scale=배율*키, translation y=올림*키
 if __name__=='__main__':
-    from 새종족그림 import R; O=pathlib.Path(sys.argv[1]); O.mkdir(parents=True,exist_ok=True); X={}; n=0; big=0
+    from 새종족그림 import R
+    if '사람' in sys.argv:
+        from 새인물 import C,human; R={u:(0,[(v[1],lambda s,a:human(s,**a),dict(s=v[2][0],a=v[2][1]),v[3]) for v in C.values() if v[0]==u]) for u in dict.fromkeys(v[0] for v in C.values())}
+    O=pathlib.Path(sys.argv[1]); O.mkdir(parents=True,exist_ok=True); X={}; n=0; big=0
     for g,(sp,(_,L)) in enumerate(R.items()):
         for i,(nm,f,kw,s) in enumerate(L):
             b=f(**kw); M,A,q=convert(b,f'm{g}_{i}'); (O/f'm{g}_{i}.json').write_text(json.dumps(M)); Image.fromarray(A,'RGBA').save(O/f'm{g}_{i}.png'); big=max(big,A.shape[0]); n+=1
