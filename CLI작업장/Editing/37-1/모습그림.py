@@ -1,4 +1,4 @@
-"""둘째 묶음 모습 한 장(앞·뒤). python 모습그림.py"""
+"""둘째 묶음 모습(앞·뒤), 한 장에 35명. python 모습그림.py"""
 from 사람그림 import *; from 카드2 import M2; from multiprocessing import Pool
 W,H=190,300
 def one(k): 
@@ -6,5 +6,5 @@ def one(k):
 if __name__=='__main__':
     ks=list(M2)
     with Pool(6) as p: L=p.map(one,ks,chunksize=4)
-    for part in range(2):
+    for part in range(-(-len(L)//35)):
         q=L[part*35:part*35+35]; I=Image.new('RGB',(W*2*7,H*5)); [I.paste(a,((i%7)*W*2,(i//7)*H)) for i,a in enumerate(q)]; I.save(PV/f'모습2_{part+1}.png')

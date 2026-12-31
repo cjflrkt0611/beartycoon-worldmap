@@ -2,7 +2,7 @@
 import glob,os,pathlib,re,shutil,subprocess,sys,time; from 카드 import G,M
 PART,OF=(int(v) for v in (sys.argv[2:4] or (0,1))); GA=G; G=sorted(G,key=lambda g:(list(g['사람'].values())[0][0]//512,list(g['사람'].values())[0][2]//512))[PART*len(GA)//OF:(PART+1)*len(GA)//OF]
 B=pathlib.Path(sys.argv[1]); W=pathlib.Path(os.path.expandvars(r'%APPDATA%\.minecraft\saves\BearTycoon_W07_건축배치')); SRC=pathlib.Path('../09-4b/srv').resolve(); D='dimensions/minecraft/overworld'
-RG={(int(v[0])>>9,int(v[2])>>9) for g in G for v in g['사람'].values()}
+RG={(int(v[0])>>9,int(v[2])>>9) for g in G for v in [*g['사람'].values(),g['보기']]}
 (B/'w').mkdir(parents=True); shutil.copy2(W/'level.dat',B/'w'); shutil.copytree(W/'datapacks',B/'w/datapacks'); shutil.copytree(W/'data',B/'w/data',ignore=shutil.ignore_patterns('bt_place'))
 shutil.rmtree(B/'w/datapacks/bt_npc',ignore_errors=True); shutil.copytree('팩/bt_npc',B/'w/datapacks/bt_npc')
 for s in os.listdir(W/D):

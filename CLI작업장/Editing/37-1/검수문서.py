@@ -23,7 +23,7 @@ def spots(v):
     return o
 B=p('베어타이쿤 NPC 대사 검수',style='Heading1')+p(f'NPC {n}명, 자리 {len(G)}곳의 대사 초안입니다. 고칠 줄만 오른쪽 "고칠 말" 칸에 적어 주세요. 빈칸은 그대로 쓴다는 뜻입니다.')
 B+=p('검수하는 법',style='Heading2')+''.join(p(a,b) for a,b in ((('바꾸기: ',1),'새 대사를 그대로 적거나 "더 짧게"처럼 방향만 적습니다.'),(('빼기: ',1),'"삭제"라고 적습니다.'),(('사람 전체: ',1),'이름이나 성격을 바꾸려면 그 사람의 첫 줄 칸에 적습니다.'),(('게임에서 보기: ',1),'제목 앞 번호로 갑니다. 35번이면 /function bt_npc:go/35 입니다.'),(('언제: ',1),'"처음"은 처음 말을 걸 때, "다시"는 그 뒤에 또 걸 때, "혼잣말"은 가까이 가면 저절로 나오는 말입니다.')))
-for v in nm: m=info[v]; B+=p(v,style='Heading2')+p(('컨셉: ',1),f"{m['컨셉']}. 임시 인원 {m['인원']}명.")+p(('문화: ',1),m['문화'])+p(('숨긴 비유: ',1),m['비유'])+spots(v)
+for v in nm: m=info[v]; B+=p(v,style='Heading2')+p(('컨셉: ',1),f"{m['컨셉']}. NPC {m['인원']}명.")+p(('문화: ',1),m['문화'])+p(('땅과 날씨: ',1),m['환경'])+spots(v)
 B+=p('마을 밖 지역',style='Heading2')
 for v in out: B+=spots(v).replace('<w:pStyle w:val="Heading3"/></w:pPr><w:r><w:t xml:space="preserve">',f'<w:pStyle w:val="Heading3"/></w:pPr><w:r><w:t xml:space="preserve">{escape(v)} · ')
 S=f'<w:styles {W}>'+''.join(f'<w:style w:type="paragraph" w:styleId="Heading{i}"><w:name w:val="heading {i}"/><w:pPr><w:outlineLvl w:val="{i-1}"/></w:pPr><w:rPr><w:b/><w:sz w:val="{s}"/></w:rPr></w:style>' for i,s in ((1,36),(2,28),(3,24)))+'</w:styles>'

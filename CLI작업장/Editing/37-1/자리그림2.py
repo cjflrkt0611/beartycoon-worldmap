@@ -1,4 +1,4 @@
-"""둘째 묶음 자리 그림: 보는 자리에서 본 모습(계산 그림). python 자리그림2.py <묶음 0~5>"""
+"""둘째 묶음 자리 그림: 보는 자리에서 본 모습(계산 그림). python 자리그림2.py <묶음 0~>(한 장에 10곳)"""
 from 사람그림 import *; import math
 def shot(g,size=(480,300)):
     v=g['보기']; L=list(g['사람'].items()); c=np.mean([a[:3] for _,a in L],0); e=(v[0],v[1]+1.62,v[2]); Bs=[]; bub=[]; ft=[]; first=1
