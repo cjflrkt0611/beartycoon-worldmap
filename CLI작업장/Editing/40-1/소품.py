@@ -1,6 +1,6 @@
-"""퍼즐 소품과 곰 열 마리 → 게임 모형(bt_hide). 몸.py 상자를 그대로 씀. 모형들() → {이름:(모형 JSON, 그림, 배율, 올림)}"""
-import sys,os,math; H=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[H+'/../37-1',H+'/../40-0']; os.chdir(H+'/../37-1')
-from 몸 import Body,mix; from 몸모형 import convert; import 곰돌이 as C, numpy as np
+"""퍼즐 소품과 곰 스물두 마리(열 + 땅곰 열둘) → 게임 모형(bt_hide). 몸.py 상자를 그대로 씀. 모형들() → {이름:(모형 JSON, 그림, 배율, 올림)}"""
+import sys,os,math; H=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[H+'/../37-1',H+'/../40-0',H+'/../43-0',H+'/../49-0']; os.chdir(H+'/../37-1')
+from 몸 import Body,mix; from 몸모형 import convert; import 곰돌이 as C, 땅곰 as E, 새소품, numpy as np
 def 도토리():
     b=Body(21); c='c98f52'; b.box((0,-.7,0),(6.4,5.4,6.4),c,'나무'); b.box((0,-.7,0),(5,6.6,5),c,'나무'); b.box((0,-1.2,0),(7.2,3.6,5),c,'나무'); b.box((0,-1.2,0),(5,3.6,7.2),c,'나무'); b.box((0,-4.4,0),(1.6,1.6,1.6),mix(c,.7),'나무'); d='7a5232'; b.box((0,2.4,0),(8,2.2,8),d,'나무'); b.box((0,3.7,0),(5.6,1.6,5.6),mix(d,1.12),'나무'); b.box((0,5.2,0),(1.2,2.2,1.2),mix(d,.75),'나무'); return b
 def 구멍():
@@ -50,8 +50,8 @@ def 모형들():
         assert len(R[n][0]['elements'])<400
         R[n][0]['textures']={k:f'bt_hide:item/{n}' for k in('0','particle')}
         # 기울기 값이 게임 한계 안인지는 시험 서버가 아니라 클라이언트가 봄: 기존 bt_npc 모형과 같은 꼴
-    for i,(no,nm,_,f) in enumerate(C.샘플,1):
+    for i,(no,nm,_,f) in enumerate(C.샘플+E.땅샘플,1):
         for p,t in(('서','a'),('앉','b'),('숨','c')):
             b=f(포즈=p); add(f'bear{i}{t}',b); 곰키[f'bear{i}{t}']=b.height()*.9375/16
-    add('finder',방울(),True); R['finder'][0]['display']=손든꼴(R['finder'][0]); add('acorn',도토리(),True); add('hole',구멍()); [add(f'stone{n}',돌(n)) for n in range(8)]; add('ring',고리('fbfaf6'),True); add('wring',고리('9fd6ea',물=1,두=2.6),True); add('stump',그루터기()); add('lamp0',등(0)); add('lamp1',등(1)); add('spot',빈자리()); add('spark',반짝('ffe08a'),True); add('fly',반짝('d8f07a'),True); add('drop',반짝('7cc7ea',1),True); return R,곰키
+    add('finder',방울(),True); R['finder'][0]['display']=손든꼴(R['finder'][0]); add('acorn',도토리(),True); add('hole',구멍()); [add(f'stone{n}',돌(n)) for n in range(8)]; add('ring',고리('fbfaf6'),True); add('wring',고리('9fd6ea',물=1,두=2.6),True); add('stump',그루터기()); add('lamp0',등(0)); add('lamp1',등(1)); add('spot',빈자리()); add('spark',반짝('ffe08a'),True); add('fly',반짝('d8f07a'),True); add('drop',반짝('7cc7ea',1),True); 새소품.넣기(add,sys.modules[__name__]); return R,곰키
 if __name__=='__main__': R,k=모형들(); print({n:(len(v[0]['elements']),v[1].shape[0],round(v[2],3),round(v[3],3)) for n,v in R.items()}); print({a:round(b,2) for a,b in k.items()})

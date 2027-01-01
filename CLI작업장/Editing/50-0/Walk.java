@@ -1,0 +1,6 @@
+import java.nio.*; import java.nio.file.*; import java.util.*;
+/** 땅 높이 표면을 걸어 봄. args: 높이(short LE 6000x6000, 못 가는 칸 -999) 시작점(x,z;...) 결과 오름한도 내림한도. 결과 바이트: 1 갈 수 있음, 2 돌아올 수 있음 */
+public class Walk{ public static void main(String[] a)throws Exception{ int N=6000; short[] h=new short[N*N]; ByteBuffer.wrap(Files.readAllBytes(Path.of(a[0]))).order(ByteOrder.LITTLE_ENDIAN).asShortBuffer().get(h); int up=Integer.parseInt(a[3]),dn=Integer.parseInt(a[4]); byte[] r=new byte[N*N]; int[] q=new int[N*N]; int[] D={1,-1,N,-N};
+ for(int dir=0;dir<2;dir++){ int n=0,m=0; byte b=(byte)(1<<dir); for(String s:a[1].split(";")){ String[] t=s.split(","); int x=Integer.parseInt(t[0]),z=Integer.parseInt(t[1]); int best=-1; for(int k=0;k<60&&best<0;k++) for(int dz=-k;dz<=k&&best<0;dz++) for(int dx=-k;dx<=k;dx++){ int i=(z+dz)*N+x+dx; if(h[i]>-900){best=i;break;} } if(best>=0&&(r[best]&b)==0){ r[best]|=b; q[n++]=best; } }
+  while(m<n){ int i=q[m++],x=i%N; for(int k=0;k<4;k++){ if(k==0&&x==N-1||k==1&&x==0) continue; int j=i+D[k]; if(j<0||j>=N*N||(r[j]&b)!=0||h[j]<-900) continue; int d=dir==0?h[j]-h[i]:h[i]-h[j]; if(d<=up&&d>=-dn){ r[j]|=b; q[n++]=j; } } } System.out.println((dir==0?"갈 수 있음 ":"돌아올 수 있음 ")+n); }
+ Files.write(Path.of(a[2]),r);}}
