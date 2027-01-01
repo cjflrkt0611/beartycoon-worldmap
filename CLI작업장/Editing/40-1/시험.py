@@ -20,6 +20,9 @@ if LOAD:
     C.clear(); [(c('join',f'p{i}'),go(f'p{i}',자[i]['보기'])) for i in only]; c('wait',300); [(c('cmd',f'function bt_hide:{k}'),c('wait',150),c('mspt',k,400)) for _ in range(3) for k in('remove','on')]; only=[]
 for i in only:
     s=자[i]; t=s['퍼즐']; fresh(i,s); c('mark',i)
+    자리들=[m for m in re.findall(r'^summon \S+ (\S+) (\S+) (\S+) ',(PK/f'data/bt_hide/function/s{i}/on2.mcfunction').read_text('utf8'),re.M)]
+    if 자리들 and t not in('졸졸',): c('pos',f'{i} {t}: 적은 자리 그대로 놓임({len(자리들)}개)',i,';'.join(','.join(m) for m in 자리들))
+    if t=='무늬': c('gap',f'{i} 무늬: 카펫 조각이 서로 안 겹침',i)
     if t=='톡': c('eq',f'{i} 톡: 처음부터 나와 있음',f'#s{i}',1); c('n0','aa'); c('n0','dd'); c('hit','aa',i,0); c('dn',f'{i} 톡: 누르면 +1','aa',1); c('hit','aa',i,0); c('dn',f'{i} 톡: 또 눌러도 그대로','aa',1); c('hit','dd',i,0); c('dn',f'{i} 톡: 다른 사람도 +1','dd',1)
     if t=='졸졸': c('chase','aa',i,1); go('aa',s['보기'],20); c('wait',290); c('eq',f'{i} 졸졸: 안 따라가면 처음으로',f'#k{i}',0); c('chase','aa',i,3); c('wait',20); bearclick(i,s,t)
     if t=='살금':
@@ -54,6 +57,8 @@ body=r'''
    for(String l:Files.readAllLines(Path.of("할일.txt"))){ String[] q=l.split("\t"); try{ switch(q[0]){
     case "join": M.put(q[1],join(q[1])); P=M.get(q[1]); ticks(10); break;
     case "bub": { String[] g={""}; run(()->g[0]=nbt("bt_hide_t"+q[2])); chk(q[1],g[0].contains(q[3]),g[0].replaceAll(".*text:","text:")); break; }
+    case "pos": { int i=Integer.parseInt(q[2]); List<Vec3> ps=new ArrayList<>(); run(()->{ for(Entity e:S.overworld().getAllEntities()) if(e.entityTags().contains("bt_hide_"+i)&&!e.isRemoved()) ps.add(e.position()); }); int bad=0; String f=""; for(String o:q[3].split(";")){ String[] w=o.split(","); Vec3 v=new Vec3(D(w[0]),D(w[1]),D(w[2])); double b=1e9; for(Vec3 x:ps) b=Math.min(b,Math.hypot(x.x-v.x,x.z-v.z)); if(b>.01){ bad++; f+=o+"("+String.format("%.2f",b)+") "; } } chk(q[1],bad==0,bad+"개 어긋남 "+f); break; }
+    case "gap": { int i=Integer.parseInt(q[2]); List<Vec3> ps=new ArrayList<>(); run(()->{ for(Entity e:S.overworld().getAllEntities()) if(e.entityTags().contains("bt_hide_"+i)&&!e.isRemoved()&&e instanceof Display.BlockDisplay) ps.add(e.position()); }); int bad=0; for(int x=0;x<ps.size();x++) for(int y=0;y<x;y++) if(Math.abs(ps.get(x).x-ps.get(y).x)<.56&&Math.abs(ps.get(x).z-ps.get(y).z)<.56) bad++; chk(q[1],ps.size()==18&&bad==0,ps.size()+"조각, 겹친 쌍 "+bad); break; }
     case "look": { int i=Integer.parseInt(q[2]); String t=PT.get(sc("#r"+i)); StringBuilder u=new StringBuilder(),v=new StringBuilder(); run(()->{ for(int j=0;j<9;j++){ u.append(nbt("bt_hide_q"+i+"_"+j).contains("orange_wool")?1:0); v.append(nbt("bt_hide_y"+i+"_"+j).contains("orange_wool")?1:0); } }); chk(q[1],u.toString().equals(t)&&v.toString().equals(q[3].equals("답")?t:"000000000"),u+" "+v+" "+t); break; }
     case "bale": { int i=Integer.parseInt(q[2]); ServerPlayer p=M.get(q[1]); int r=sc("#r"+i),sl=sc("#p"+r+"_"+i); double[] e=pos("bt_hide_o"+i+"_"+r); double cx=D(q[4]); chk(i+" 짚단: 보이는 자리와 셈이 같음",Math.abs(e[0]-(cx+2*(sl-1)))<.01,e[0]+" "+sl); hit(p,i,2+(q[3].equals("1")?(sl+1)%3:sl),null); break; }
     case "cmd": run(()->S.getCommands().performPrefixedCommand(S.createCommandSourceStack(),q[1])); break;

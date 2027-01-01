@@ -1,8 +1,9 @@
 """40-1 숨은 곰돌이 데이터팩 bt_hide + 리소스팩 모형. python 팩.py <데이터팩 폴더> [리소스 zip]
 자리마다 상태 #s(0 퍼즐, 1 곰 나옴)·#t(남은 때)·#k(몇째)·#w(기다림)·#d(가만히 있던 때). 퍼즐을 풀면 곰이 25초 나와 있고, 누른 사람마다 따로 기록. 그 뒤 처음으로 되돌아감.
 사람이 36칸 안에 와야 자리가 켜지고 48칸 밖으로 나가면 몸을 모두 치움"""
-import sys,os,json,math,pathlib,zipfile,io; H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H)
-S='bt_hide'; f=lambda v:('%.3f'%float(v)).rstrip('0').rstrip('.') if '.' in '%.3f'%float(v) else '%d'%v; q=lambda s:json.dumps(s,ensure_ascii=False); BG=0xF2FFF6E1-(1<<32)
+import re,shutil,sys,os,json,math,pathlib,zipfile,io; H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H)
+S='bt_hide'; f=lambda v:(lambda t:t+'0' if t.endswith('.') else t)(('%.3f'%float(v)).rstrip('0'));   # 늘 소수점을 붙임: x·z 가 정수면 게임이 칸 가운데(+0.5)로 옮김
+q=lambda s:json.dumps(s,ensure_ascii=False); BG=0xF2FFF6E1-(1<<32)
 번호={'보따리곰':1,'꾸벅곰':2,'조약곰':3,'도토리곰':4,'뭉게곰':5,'찹쌀곰':6,'등불곰':7,'우비곰':8,'밀짚곰':9,'헝겊곰':10}
 힌트={'졸졸':'달아나는 곰돌이를 끝까지 따라가세요','살금':'웅크리고(Shift) 살금살금 다가가세요','돌':'떨어진 돌을 눌러 들고, 동그라미의 빈자리로 가져가세요','짚단':'곰돌이를 누르면 짚단 하나에 숨습니다. 섞인 뒤 곰돌이가 든 짚단을 누르세요','도토리':'도토리를 누르면 바라보는 쪽으로 구릅니다. 깃발 옆 구멍에 넣으세요','고리':'그루터기를 밟고, 10초 안에 구름 고리를 차례로 지나가세요','톡':'숨어 있는 곰돌이를 찾아 누르세요','등불':'등불을 모두 눌러 시간 안에 켜세요','풍덩':'물가에서 뛰어 물 위 고리 한가운데로 풍덩 빠지세요','꽃':'반짝이는 것을 따라 차례로 건드리세요','무늬':'민무늬 조각을 눌러 옆 무늬와 똑같이 만드세요'}
 무늬=['101010101','010111010','111101111','100010001','110011110','001111100']; A_,B_='orange_wool','light_blue_wool'
@@ -165,6 +166,7 @@ def 리소스(모형):
     return R
 def 자리읽기(): return {int(k):v for k,v in json.load(open(H+'/자리.json',encoding='utf8')).items()}
 if __name__=='__main__':
-    out=pathlib.Path(sys.argv[1]).resolve(); 자=자리읽기(); from 소품 import 모형들; M,K=모형들(); n=만들기(out/'bt_hide',자,M,K); R=리소스(M)
+    out=pathlib.Path(sys.argv[1]).resolve(); 자=자리읽기(); from 소품 import 모형들; M,K=모형들(); shutil.rmtree(out/'bt_hide',ignore_errors=True); n=만들기(out/'bt_hide',자,M,K); R=리소스(M)
+    나쁨=[(p.parent.name,l[:120]) for p in (out/'bt_hide').rglob('*.mcfunction') for l in p.read_text('utf8').splitlines() for m in re.finditer(r'(?:summon \S+|positioned|facing|tp @\S+|particle \S+(?: \{[^}]*\})?) (-?[\d.]+) -?[\d.]+ (-?[\d.]+)',l) if '.' not in m[1] or '.' not in m[2]]; assert not 나쁨,나쁨[:5]   # x·z 정수 좌표가 남으면 멈춤
     with zipfile.ZipFile(out/'bt_hide_res.zip','w',zipfile.ZIP_DEFLATED) as z: [z.writestr(k,v) for k,v in R.items()]
     print('자리',len(자),'소품',n,'함수',sum(1 for _ in (out/'bt_hide').rglob('*.mcfunction')),'리소스',len(R),(out/'bt_hide_res.zip').stat().st_size)
