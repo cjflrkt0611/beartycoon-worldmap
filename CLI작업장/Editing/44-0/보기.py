@@ -15,7 +15,7 @@ def 자리찾기(k,V,O,고정=False,A=None):
     for dx in range(-5,6):
         for dz in range(-5,6):
             x,z=x0+dx,z0+dz; c=V[:,z-O[2],x-O[0]]; so=~(TT['air'][c]|TT['plant'][c]|TT['tree'][c]); y=int(np.nonzero(so)[0].max())+1
-            if y+O[1]>9 or 낮(x,z,y) or TT['fluid'][c[y-1]] or TT['tree'][c[y:y+3]].any(): continue
+            if (y+O[1]>9 and 어디.get(k) in('불탄숲','묻힌집','돌기둥')) or 낮(x,z,y) or TT['fluid'][c[y-1]] or TT['tree'][c[y:y+3]].any(): continue
             e=np.array([x-O[0]+.5,y+1.62,z-O[2]+.5]); d=np.array([L[0]-O[0],L[1]-O[1],L[2]-O[2]])+.5-e; d/=np.linalg.norm(d); r=np.array([-d[2],0,d[0]]); r/=np.linalg.norm(r); n=0
             for a,b in J:
                 v=d+a*r+np.array([0,b*.6,0])
@@ -25,14 +25,17 @@ def 자리찾기(k,V,O,고정=False,A=None):
             w=n+.5*math.hypot(dx,dz)
             if best is None or w<best[0]: best=(w,x,z)
     return best[1:]
-땅색={'불탄숲':'pale_garden','묻힌집':'meadow','돌기둥':'pale_garden'}
+N3['개울목']={'개1':((2936,2192),(2962,1,2168),75),'개2':((2972,2200),(2952,-2,2176),75),'개3':((2962,2160),(2952,-3,2184),75),'개4':((3000,2196),(2975,0,2180),70)}
+N3['금빛나무']={'금1':((3552,2096),(3564,42,2042),72),'금2':((3600,2070),(3566,40,2044),75),'금3':((3546,2048),(3580,24,2062),80),'금4':((3520,2120),(3562,36,2046),62),'금5':((3538,2010),(3566,37,2044),78)}
+N3['나무꾼']={'꾼1':((2590,2206),(2588,2,2172),75),'꾼2':((2584,2182),(2573,2,2168),72),'꾼3':((2604,2182),(2603,2,2171),75),'꾼4':((2622,2196),(2590,1,2172),75),'꾼5':((2560,2160),(2592,1,2180),78)}
+땅색={'개울목':'칸','금빛나무':'칸','나무꾼':'칸','불탄숲':'pale_garden','묻힌집':'meadow','돌기둥':'pale_garden'}
 어디={k:n for n,v in N3.items() for k in v}; [자리.update(v) for v in N3.values()]
 def one(a):
     k,how=a; d=np.load(H44+f'/본/_{어디.get(k,"꾸밈")}.npz',allow_pickle=True); V=GD.ids([str(q) for q in d['keys']])[d['V' if how=='후' else 'A']]; O=[int(v) for v in d['O']]; (x,z),L,f=자리[k]
     if k in 어디: x,z=자리찾기(k,GD.ids([str(q) for q in d['keys']])[d['V']],O,A=GD.ids([str(q) for q in d['keys']])[d['A']] if 어디[k] in 땅색 else None)
     from 공용 import TT
     c=V[:,z-O[2],x-O[0]]; so=~(TT['air'][c]|TT['plant'][c]|TT['tree'][c]); y=int(np.nonzero(so)[0].max())+O[1]+1+1.62+(26 if k=='새' else 0); m=110; cz,cx=z-O[2],x-O[0]
-    return 그림(V,O,(x+.5,y,z+.5),(L[0]+.5,L[1],L[2]+.5),f,(900,560),2,*([땅색[어디[k]]] if 어디.get(k) in 땅색 else []),sun=(-.45,.62,.6))
+    return 그림(V,O,(x+.5,y,z+.5),(L[0]+.5,L[1],L[2]+.5),f,(900,560),2,*([바이옴판(O,V.shape) if 땅색[어디[k]]=='칸' else 땅색[어디[k]]] if 어디.get(k) in 땅색 else []),sun=(-.45,.62,.6))
 if __name__=='__main__':
     ks=sys.argv[3:] or list(자리)
     with Pool(4) as p: R=p.map(one,[(k,sys.argv[2]) for k in ks],chunksize=1)

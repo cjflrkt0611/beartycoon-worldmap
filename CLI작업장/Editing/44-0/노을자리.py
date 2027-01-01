@@ -1,0 +1,6 @@
+import numpy as np, scipy.ndimage as ND, collections
+d=np.load('../35-0/판독_전체_20261229.npz',allow_pickle=True); S=np.s_[850:2450,1950:3850]; g=d['ground'][S].astype(float); art=d['art'][S]; lava=d['lava'][S]; wet=(d['fluid'][S]>d['ground'][S]); gn=d['gname'][S]; nm=d['names']; bi=d['biome'][S]; nb=d['biomes']
+f=ND.uniform_filter; sm=ND.gaussian_filter(g,6); gy,gx=np.gradient(sm); sl=np.hypot(gy,gx); a=f(art.astype(float),121); l=f(lava.astype(float),161); w=f(wet.astype(float),121); m=f(sl,121); step=f((np.abs(np.diff(g,axis=0,append=g[-1:]))>=2).astype(float),121); sc=m*3+step*4+a*300+l*200+w*5+ND.uniform_filter(d['tree'][S].astype(float),121)*3; aut=np.isin(bi,[i for i,n in enumerate(nb) if str(n) in('olive','copper','amber','maple','russet')]); sc+=(1-f(aut.astype(float),121))*1.2; sc[:110]=9;sc[-90:]=9;sc[:,:90]=9;sc[:,-90:]=9; out=[]
+while len(out)<16:
+    j,i=np.unravel_index(sc.argmin(),sc.shape); z,x=j+850,i+1950; q=np.s_[max(j-60,0):j+60,max(i-60,0):i+60]; c=collections.Counter(nm[gn[q]].ravel()); print(x,z,'점',round(sc[j,i],2),'기울기',round(m[j,i],2),'두칸턱',round(step[j,i],2),'높이',int(g[q].min()),int(g[q].max()),'지은',int(art[q].sum()),c.most_common(5),collections.Counter(nb[bi[q]].ravel()).most_common(2)); out.append((x,z)); yy,xx=np.ogrid[:sc.shape[0],:sc.shape[1]]; sc[np.hypot(yy-j,xx-i)<200]=9
+print(' '.join(f'{x},{z}' for x,z in out))
