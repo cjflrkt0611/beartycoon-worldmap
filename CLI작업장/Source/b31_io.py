@@ -91,7 +91,7 @@ def build_region(raw, patches):
             comp = zlib.compress(patches[i], 6)
             rec = struct.pack('>IB', 1+len(comp), 2)+comp; rec += bytes(-len(rec) % 4096)
         else:
-            start = (oldloc >> 8)*4096; rec = raw[start:start+(oldloc & 255)*4096]
+            start = (oldloc >> 8)*4096; rec = raw[start:start+(oldloc & 255)*4096]; rec += bytes(-len(rec) % 4096)
         data[i*4:i*4+4] = struct.pack('>I', (len(data)//4096 << 8)+len(rec)//4096); data.extend(rec)
     return bytes(data)
 
@@ -105,7 +105,7 @@ def write_region(path, raw, patches):
             comp = zlib.compress(patches[i], 6)
             rec = struct.pack('>IB', 1+len(comp), 2)+comp; rec += bytes(-len(rec) % 4096)
         else:
-            start = (oldloc >> 8)*4096; rec = raw[start:start+(oldloc & 255)*4096]
+            start = (oldloc >> 8)*4096; rec = raw[start:start+(oldloc & 255)*4096]; rec += bytes(-len(rec) % 4096)
         assert len(rec)//4096 < 256
         data[i*4:i*4+4] = struct.pack('>I', (len(data)//4096 << 8)+len(rec)//4096); data.extend(rec)
     tmp = path.with_suffix('.b31tmp'); tmp.write_bytes(bytes(data)); check = tmp.read_bytes()
