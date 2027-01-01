@@ -48,6 +48,9 @@ def 하나(a):
                 if not(G.W[y-oy,z-oz,x-ox] and G.fre[y-oy,z-oz,x-ox]): E.append(('밭',x,z,G.nm[G.V[y-oy,z-oz,x-ox]]))
     if s['퍼즐']=='돌':
         for k in range(8): x,z=s['가운데'][0]+2.35*math.cos(k*math.pi/4),s['가운데'][2]+2.35*math.sin(k*math.pi/4); Y((x,s['가운데'][1],z),'원')
+    if s['퍼즐']=='짚단':
+        for dx in(-2.5,-2,0,2,2.5):
+            for dz in(-1.1,0,1.1,2): x,y,z=s['가운데']; Y((x+dx,y,z+dz),'짚단 자리')
     if s['퍼즐']=='무늬':
         for k in('본','판'):
             for u in(-1,0,1):

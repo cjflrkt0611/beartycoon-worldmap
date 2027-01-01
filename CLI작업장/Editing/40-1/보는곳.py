@@ -3,7 +3,6 @@ import sys,os; H=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[H]; o
 def props(s):
     P=[(*s['곰자리'][:3],.5)]; t=s['퍼즐']
     if t=='돌': P+=[(s['가운데'][0]+2.35*math.cos(k*math.pi/4),s['가운데'][1],s['가운데'][2]+2.35*math.sin(k*math.pi/4),.4) for k in range(8)]+[(*s['돌'],.4)]
-    if t=='배달': P+=[(*s['물건'],.4)]
     if t=='등불': P+=[(*p[:3],.5) for p in s['등']]
     if t=='꽃': P+=[(*p[:3],1.) for p in s['꽃'][:2]]
     if t=='무늬': P+=[(*s[k][:3],.1) for k in('본','판') for _ in(0,1)]

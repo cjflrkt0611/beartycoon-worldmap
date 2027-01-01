@@ -27,8 +27,6 @@ def 반짝(c,두=0):   # 떠 있는 작은 빛. 두=1이면 물방울
     if 두: b.box((0,0,0),(5.4,3,3),c,'빛'); b.box((0,0,0),(3,3,5.4),c,'빛'); b.box((0,-.6,0),(3,5,3),c,'빛'); b.box((0,3.4,0),(1.6,3,1.6),c,'빛')
     else: b.box((0,0,0),(9.5,1.7,1.7),c,'빛'); b.box((0,0,0),(1.7,11,1.7),c,'빛'); b.box((0,0,0),(1.7,1.7,9.5),c,'빛')
     return b
-def 사과바구니():
-    b=Body(28); c='a87a48'; b.box((0,2,0),(9,4,7),c,'짚'); b.box((0,4.1,0),(10,1,8),mix(c,1.15),'짚'); [b.box((x,5.2,z),(3.4,3.2,3.4),'c23b32','',(0,q,0)) for x,z,q in((-2.4,-1,10),(1.6,1.2,30),(2.2,-1.8,55),(-1.4,1.9,70))]; [b.box((x,7,z),(.6,1.2,.6),'5a3d24','나무') for x,z in((-2.4,-1),(1.6,1.2),(2.2,-1.8))]; b.box((0,8,0),(1.2,7.6,1.2),mix(c,.85),'나무',(0,0,0)) if 0 else None; return b
 def 가운데(b,name):   # 몸의 원점이 모형 가운데(8,8,8)에 오게: 굴리거나 돌릴 것
     M,A,q=convert(b,name); k=q['k']; y0=(q['올림']-(23.9/16)*q['배율'])/(.9375/16); d=23.9+k*y0
     for e in M['elements']:
@@ -46,5 +44,5 @@ def 모형들():
     for i,(no,nm,_,f) in enumerate(C.샘플,1):
         for p,t in(('서','a'),('앉','b'),('숨','c')):
             b=f(포즈=p); add(f'bear{i}{t}',b); 곰키[f'bear{i}{t}']=b.height()*.9375/16
-    add('acorn',도토리(),True); add('hole',구멍()); [add(f'stone{n}',돌(n)) for n in range(8)]; add('ring',고리('fbfaf6'),True); add('wring',고리('9fd6ea',물=1,두=2.6),True); add('stump',그루터기()); add('lamp0',등(0)); add('lamp1',등(1)); add('spot',빈자리()); add('spark',반짝('ffe08a'),True); add('fly',반짝('d8f07a'),True); add('drop',반짝('7cc7ea',1),True); add('apples',사과바구니()); return R,곰키
+    add('acorn',도토리(),True); add('hole',구멍()); [add(f'stone{n}',돌(n)) for n in range(8)]; add('ring',고리('fbfaf6'),True); add('wring',고리('9fd6ea',물=1,두=2.6),True); add('stump',그루터기()); add('lamp0',등(0)); add('lamp1',등(1)); add('spot',빈자리()); add('spark',반짝('ffe08a'),True); add('fly',반짝('d8f07a'),True); add('drop',반짝('7cc7ea',1),True); return R,곰키
 if __name__=='__main__': R,k=모형들(); print({n:(len(v[0]['elements']),v[1].shape[0],round(v[2],3),round(v[3],3)) for n,v in R.items()}); print({a:round(b,2) for a,b in k.items()})
