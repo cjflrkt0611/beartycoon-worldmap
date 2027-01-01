@@ -136,9 +136,10 @@ def 집터(ox,oz,Y):
             if P.g(ox+x,Y,oz+z)=='bricks': continue
             n='spruce_planks' if x<5 and R.random()<.8 else 'coarse_dirt' if R.random()<.25 and x<8 else 'grass_block'; q(x,0,z,n); n=='grass_block' and LOCK.__setitem__((oz+z-P.O[2],ox+x-P.O[0]),False); n=='grass_block' and R.random()<.5 and 발치.append((ox+x,oz+z))
     for i,(a,b) in enumerate(((6,3),(7,4),(8,4),(9,5))): q(a,1,b,'stripped_spruce_log',axis='x'); lock(ox+a,oz+b)   # 떨어진 들보
-    q(1,1,1,'barrel',facing='up'); q(2,1,1,'decorated_pot') if 0 else None; q(1,1,6,'moss_carpet'); q(3,1,5,'moss_carpet'); q(2,1,6,'spruce_stairs',facing='west')
+    q(1,1,1,'barrel',facing='up'); q(2,1,1,'decorated_pot') if 0 else None; q(1,8,4,'lantern',hanging=True); q(1,1,6,'moss_carpet'); q(3,1,5,'moss_carpet'); q(2,1,6,'spruce_stairs',facing='west')
     for a,b,c in((12,2,1),(13,3,1),(12,4,2),(13,4,1),(12,5,1),(14,5,1),(10,9,1),(9,9,1),(10,7,1),(13,7,1),(11,10,1),(8,10,1)):   # 동남쪽으로 무너진 돌
         X,Z=ox+a,oz+b; g=h(X,Z); [P.put(X,g+e,Z,M()) for e in range(1,c+1)]; R.random()<.5 and P.put(X,g+c+1,Z,'mossy_cobblestone_slab'); P.g(X,g,Z)=='grass_block' and P.put(X,g,Z,'dirt'); lock(X,Z)
+    X,Z=ox+12,oz+3; P.put(X,h(X,Z),Z,'dirt'); P.put(X,h(X,Z)+1,Z,'mossy_cobblestone'); lock(X,Z)   # 돌 틈 한 칸 구덩이 막음
     for a,b in((4,9),(4,10),(5,11),(5,12),(4,13),(6,14)):   # 문 앞 디딤돌 흔적
         X,Z=ox+a,oz+b; P.put(X,h(X,Z),Z,['cobblestone','mossy_cobblestone','gravel'][int(R.integers(3))]); P.put(X,h(X,Z)+1,Z,'air'); lock(X,Z)
 def 돌담(pts,틈):
@@ -206,5 +207,16 @@ for z in range(CZ-95,CZ+96):
         elif G4[i,j]>1.7: u<.28*w and 심기(x,z,'poppy')
         elif G5[i,j]>1.75: u<.3*w and 심기(x,z,'azure_bluet')
         if not LOCK[i,j] and G1[i,j]>.25: R.random()<(.14+.22*min(G1[i,j],2))*w and (심기(x,z,'tall_grass',True) if G1[i,j]>1.5 and R.random()<.4 else 심기(x,z,'short_grass'))
-print('풀',cnt); so=~TT['air'][P.V]&~TT['plant'][P.V]&~TT['fluid'][P.V]; L_,c_=ND.label(so,np.ones((3,3,3))); g_=np.isin(L_,np.unique(L_[0])); f_=so&~g_&(P.V!=P.A); P.V[f_]=AIR; print('뜬 잎 걷음',int(f_.sum()))
+print('풀',cnt)
+# 마무리(독립 검토): 따로 만든 난수라 풀·꽃 자리는 그대로
+r9=np.random.default_rng(4401); nn=lambda M:np.array([k in M for k in io.REG.names+['?']])
+J=np.argwhere(nn({'leaf_litter'})[P.V]&(P.V!=P.A))
+for y,z,x in J: P.V[y,z,x]=bid('leaf_litter',dict(facing=돌[int(r9.integers(4))],segment_amount=int(r9.integers(1,5))))
+for y in(3,4,5): P.put(2303,y,3436,'air')   # 쓰러진 줄기가 부러진 틈
+for y,z,x in np.argwhere(nn({'tall_grass','large_fern','sunflower','rose_bush','peony','lilac'})[P.V]):   # 짝 잃은 두 칸 식물
+    k=io.REG.keys[int(P.V[y,z,x])]; up='half=upper' in k; o=io.REG.names[int(P.V[y-1 if up else y+1,z,x])]
+    if o!=io.REG.names[int(P.V[y,z,x])]: P.V[y,z,x]=AIR; print('짝 잃은 풀 걷음',x+P.O[0],y+P.O[1],z+P.O[2])
+hard=np.array([k.endswith(('_log','_wood','_planks','bricks','cobblestone')) or k in('stone','andesite','tuff','barrel','moss_block') for k in io.REG.names+['?']])
+for y,z,x in np.argwhere(nn({'grass_block'})[P.V[:-1]]&hard[P.V[1:]]&(P.V[1:]!=P.A[1:])): P.V[y,z,x]=bid('dirt')
+so=~TT['air'][P.V]&~TT['plant'][P.V]&~TT['fluid'][P.V]; L_,c_=ND.label(so,np.ones((3,3,3))); g_=np.isin(L_,np.unique(L_[0])); f_=so&~g_&(P.V!=P.A); P.V[f_]=AIR; print('뜬 잎 걷음',int(f_.sum()))
 P.말.append(dict(것='들판 시범',집='꾸밈',x=CX,y=h(CX,CZ)+1,z=CZ,돌림=0)); P.저장('꾸밈')
