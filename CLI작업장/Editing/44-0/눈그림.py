@@ -65,7 +65,23 @@ def 가는것(V,얇,e,f,r,u,t,R,Z,im,s,S,WW,HH,far):
             if not ok.any(): continue
             P=rr[ok]*T[ok][:,None]+e; a=ax[ok]; pf=P-np.floor(P); uu=np.where(a==0,pf[:,2],pf[:,0]); vv=np.where(a==1,pf[:,2],1-pf[:,1]); N=-np.sign(rr[ok][np.arange(len(a)),a])*S[a]; li=.5+(0 if sd else .75*np.clip(N,0,1))+.1*(a==1); c=(tx[(vv*16).astype(int).clip(0,15),(uu*16).astype(int).clip(0,15)]**2*li[:,None]*1.15).clip(0,1)**.5*255
             Z[y0:y1,x0:x1][ok]=T[ok]; im[y0:y1,x0:x1][ok]=c
-def 그림(V,O,eye,look,fov=70,size=(960,600),ss=2,bio='plains',far=72,sun=(.5,.62,.6),sc=None):
+def 몸그림(Bs,O,e,R,Z,im,sun):
+    """돌려 놓은 상자(곰·소품)를 깊이 견줘 그림. 상자 자리는 세계 좌표"""
+    H_,W_=Z.shape; d=R.reshape(-1,3); z=Z.reshape(-1); I=im.reshape(-1,3); S=np.array(sun,float); S/=np.linalg.norm(S); FA=(('front',2,1),('back',2,-1),('right',0,1),('left',0,-1),('top',1,1),('bot',1,-1))
+    import 사람그림 as SG; FA=SG.FA
+    for b in Bs:
+        T_=b['t']-np.array(O,float); c=T_+b['R']@((b['lo']+b['hi'])/2)-e; rad=np.linalg.norm(b['hi']-b['lo'])/2; L=np.linalg.norm(c); q=np.nonzero(d@(c/L)>np.cos(np.arcsin(min(1,rad/L))+.002))[0] if L>rad else np.arange(len(d))
+        if not len(q): continue
+        o=b['R'].T@(e-T_); dl=d[q]@b['R']; dl=np.where(abs(dl)<1e-9,1e-9,dl); t0=(b['lo']-o)/dl; t1=(b['hi']-o)/dl; n_=np.minimum(t0,t1); x_=np.maximum(t0,t1); a0=n_.max(1); a1=x_.min(1); ok=a1>np.maximum(a0,0)
+        for tt,ax,ent in ((a1,x_.argmin(1),0),(a0,n_.argmax(1),1)):
+            uu=(o+dl*tt[:,None]-b['lo'])/(b['hi']-b['lo'])
+            for nm,axn,sg in FA:
+                if nm not in b['F']: continue
+                k=ok&(ax==axn)&(((dl[:,axn]<0)==(sg>0))==bool(ent))&(tt>0)&(tt<z[q]+1e-4)
+                if not k.any(): continue
+                T=b['F'][nm]; a,c2,g=uu[k,0],uu[k,1],uu[k,2]; U,Vv={'front':(a,1-c2),'back':(1-a,1-c2),'right':(g,1-c2),'left':(1-g,1-c2),'top':(a,g),'bot':(a,g)}[nm]
+                tx=T[np.clip((Vv*T.shape[0]).astype(int),0,T.shape[0]-1),np.clip((U*T.shape[1]).astype(int),0,T.shape[1]-1)]; al=tx[:,3]>25; N=b['R'][:,axn]*sg; sh=.66+.12*N[1]+.40*max(0,N@S); i=q[k][al]; I[i]=np.clip(tx[al,:3]*sh,0,255); z[i]=tt[k][al]
+def 그림(V,O,eye,look,fov=70,size=(960,600),ss=2,bio='plains',far=72,sun=(.5,.62,.6),sc=None,몸=()):
     GD.io=type('q',(),{'REG':type('r',(),{'names':[(n+'|') if n.endswith(('_log','_wood')) and ('axis=x' in q or 'axis=z' in q) else n for n,q in zip(io.REG.names,io.REG.keys)],'keys':io.REG.keys,'get':io.REG.get})}); 판=None if isinstance(bio,str) else bio; 바[0]=bio if 판 is None else 'plains'; 얇=np.array([n.endswith(('_fence','_wall')) or n in('iron_chain','snow') for n in io.REG.names]); V0=V; 밀=np.array([n=='wheat' for n in io.REG.names]); V1=V; V=np.where(얇[V]|밀[V],GD.AIR,V); s=sc or GD.Sc(V,tuple(O)); 
     if 판 is not None:
         nm0=list(GD.io.REG.names)+['?']*3; UB=sorted(set(판.ravel())); 지=np.isin(np.array([q.split('|')[0] for q in nm0]),('grass_block',)+물든); bi=np.searchsorted(UB,판)[None]; GD.io.REG.names=nm0+[q+'@'+b for b in UB for q in nm0]; s.V=np.where(지[V],(bi+1)*len(nm0)+V,V)
@@ -81,6 +97,7 @@ def 그림(V,O,eye,look,fov=70,size=(960,600),ss=2,bio='plains',far=72,sun=(.5,.
     px=(np.arange(WW)+.5)/WW*2-1; py=1-(np.arange(HH)+.5)/HH*2; R=f+px[None,:,None]*t*r+py[:,None,None]*t*HH/WW*u; Rn=np.linalg.norm(R,axis=2); R=(R/Rn[...,None]).reshape(-1,3); Z=np.empty(len(R),np.float32)
     for q in range(0,len(R),400000): Z[q:q+400000]=s.march(np.repeat(e[None],len(R[q:q+400000]),0),R[q:q+400000],far+2.)[0]
     Z=Z.reshape(HH,WW); R=R.reshape(HH,WW,3); 가는것(V0,얇,e,f,r,u,t,R,Z,im,s,S,WW,HH,far)
+    if 몸: 몸그림(몸,O,e,R,Z,im,sun)
     PB={}
     def 칸판(i,zz,x):
         b=str(판[zz,x])
