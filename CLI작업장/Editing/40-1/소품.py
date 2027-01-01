@@ -27,12 +27,21 @@ def 반짝(c,두=0):   # 떠 있는 작은 빛. 두=1이면 물방울
     if 두: b.box((0,0,0),(5.4,3,3),c,'빛'); b.box((0,0,0),(3,3,5.4),c,'빛'); b.box((0,-.6,0),(3,5,3),c,'빛'); b.box((0,3.4,0),(1.6,3,1.6),c,'빛')
     else: b.box((0,0,0),(9.5,1.7,1.7),c,'빛'); b.box((0,0,0),(1.7,11,1.7),c,'빛'); b.box((0,0,0),(1.7,1.7,9.5),c,'빛')
     return b
+def 방울():   # 찾기 도우미: 귀 달린 동그란 방울(아래에 틈)
+    b=Body(28); c='f2c24e'; [b.box((0,3.6,0),q,c,'쇠') for q in((9.6,7,7),(7,7,9.6),(9,9,5.4),(5.4,9,9),(7,8.2,7),(8.6,5.6,8.6))]
+    b.box((0,2.9,0),(10.1,1.1,7.2),mix(c,.8),'쇠'); b.box((0,2.9,0),(7.2,1.1,10.1),mix(c,.8),'쇠'); b.box((0,2.9,0),(9,1.1,9),mix(c,.8),'쇠')   # 허리띠
+    b.box((0,.5,4.1),(1.1,2.6,1.4),'4a3626'); b.box((0,-.4,3.9),(4.2,1.1,1.6),'4a3626')   # 울리는 틈
+    for x in(-1,1): b.box((x*3.5,8.2,0),(3.1,3.,1.8),mix(c,.96),'쇠'); b.box((x*3.5,8.1,1.),(1.6,1.6,.4),'f6d9c0','털'); b.box((x*1.9,5.1,4.9),(1.1,1.5,.5),'33291c'); b.box((x*3.1,4.1,4.6),(1.4,.8,.6),'e88d6c')
+    b.box((0,8.9,0),(1.6,2.,1.6),'5f8f8a','천'); [b.box((x*1.9,9.9,0),(2.8,1.9,1.2),'5f8f8a','천',(0,0,x*20)) for x in(-1,1)]; return b
 def 가운데(b,name):   # 몸의 원점이 모형 가운데(8,8,8)에 오게: 굴리거나 돌릴 것
     M,A,q=convert(b,name); k=q['k']; y0=(q['올림']-(23.9/16)*q['배율'])/(.9375/16); d=23.9+k*y0
     for e in M['elements']:
         for w in('from','to'): e[w][1]=round(e[w][1]+d,4)
         if 'rotation' in e: e['rotation']['origin'][1]=round(e['rotation']['origin'][1]+d,4)
     assert all(-16<=v<=32 for e in M['elements'] for w in('from','to') for v in e[w]),name; return M,A,q['배율'],0.
+def 손든꼴(M):
+    V=[v for e in M['elements'] for w in('from','to') for v in e[w]]; r=max(abs(v-8) for v in V); g=round(7.2/r,3); t=lambda s,ro=(0,0,0),tr=(0,0,0):{'rotation':list(ro),'translation':list(tr),'scale':[round(g*s,3)]*3}
+    return dict(gui=t(1.,(18,200,0)),ground=t(.5,(0,0,0),(0,2,0)),fixed=t(.9,(0,180,0)),firstperson_righthand=t(.62,(0,190,0),(1,4,0)),firstperson_lefthand=t(.62,(0,190,0),(1,4,0)),thirdperson_righthand=t(.5,(70,0,0),(0,2.5,1)),thirdperson_lefthand=t(.5,(70,0,0),(0,2.5,1)),head=t(.9,(0,0,0),(0,12,0)))
 def 모형들():
     R={}; 곰키={}
     def add(n,b,mid=False):
@@ -44,5 +53,5 @@ def 모형들():
     for i,(no,nm,_,f) in enumerate(C.샘플,1):
         for p,t in(('서','a'),('앉','b'),('숨','c')):
             b=f(포즈=p); add(f'bear{i}{t}',b); 곰키[f'bear{i}{t}']=b.height()*.9375/16
-    add('acorn',도토리(),True); add('hole',구멍()); [add(f'stone{n}',돌(n)) for n in range(8)]; add('ring',고리('fbfaf6'),True); add('wring',고리('9fd6ea',물=1,두=2.6),True); add('stump',그루터기()); add('lamp0',등(0)); add('lamp1',등(1)); add('spot',빈자리()); add('spark',반짝('ffe08a'),True); add('fly',반짝('d8f07a'),True); add('drop',반짝('7cc7ea',1),True); return R,곰키
+    add('finder',방울(),True); R['finder'][0]['display']=손든꼴(R['finder'][0]); add('acorn',도토리(),True); add('hole',구멍()); [add(f'stone{n}',돌(n)) for n in range(8)]; add('ring',고리('fbfaf6'),True); add('wring',고리('9fd6ea',물=1,두=2.6),True); add('stump',그루터기()); add('lamp0',등(0)); add('lamp1',등(1)); add('spot',빈자리()); add('spark',반짝('ffe08a'),True); add('fly',반짝('d8f07a'),True); add('drop',반짝('7cc7ea',1),True); return R,곰키
 if __name__=='__main__': R,k=모형들(); print({n:(len(v[0]['elements']),v[1].shape[0],round(v[2],3),round(v[3],3)) for n,v in R.items()}); print({a:round(b,2) for a,b in k.items()})

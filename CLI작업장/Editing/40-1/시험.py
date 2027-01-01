@@ -18,8 +18,15 @@ def bearclick(i,s,t):   # 나온 곰 누르기: 처음/또/다른 사람
     if t!='톡': go('aa',(s['보기'][0],s['보기'][1]+30,s['보기'][2])); go('dd',(s['보기'][0],s['보기'][1]+30,s['보기'][2])); c('until',f'#s{i}',0,560); c('eq',f'{i} {t}: 처음으로 되돌아감',f'#s{i}',0); c('count',f'{i} {t}: 되돌아간 뒤 소품 수가 처음과 같음',i)
 if LOAD:
     C.clear(); [(c('join',f'p{i}'),go(f'p{i}',자[i]['보기'])) for i in only]; c('wait',300); [(c('cmd',f'function bt_hide:{k}'),c('wait',150),c('mspt',k,400)) for _ in range(3) for k in('remove','on')]; only=[]
+찾음=set()
+def 울림(p): return max([0]+[3 if d<14 else 2 if d<32 else 1 if d<56 else 0 for k,v in 자.items() if k not in 찾음 for d in[math.dist(p,v['곰자리'][:3])]])
+def 방울(i,hs,끝=''):
+    for h in hs: x,y,z=자[i]['곰자리'][:3]; p=(x,y+h,z); go('aa',p); go('dd',p); c('wait',24); c('bell',f'{i} 방울{끝}: {h}칸 떨어져 울림 {울림(p)}단계','aa',울림(p))
+    c('tag',f'{i} 방울{끝}: 안 지닌 사람은 안 울림','dd',0)
 for i in only:
-    s=자[i]; t=s['퍼즐']; fresh(i,s); c('mark',i)
+    s=자[i]; t=s['퍼즐']
+    if 'finder' in {q.stem for q in (PK/'data/bt_hide/function').glob('*')}: c('cmd','execute as aa run function bt_hide:finder'); c('wait',12); 방울(i,(75,50,25,9)); c('cmd','clear aa'); c('wait',22); c('tag',f'{i} 방울: 내려놓으면 멈춤','aa',0)
+    fresh(i,s); c('mark',i)
     자리들=[m for m in re.findall(r'^summon \S+ (\S+) (\S+) (\S+) ',(PK/f'data/bt_hide/function/s{i}/on2.mcfunction').read_text('utf8'),re.M)]
     if 자리들 and t not in('졸졸',): c('pos',f'{i} {t}: 적은 자리 그대로 놓임({len(자리들)}개)',i,';'.join(','.join(m) for m in 자리들))
     if t=='무늬': c('gap',f'{i} 무늬: 카펫 조각이 서로 안 겹침',i)
@@ -49,6 +56,8 @@ for i in only:
         bearclick(i,s,t)
     if t=='무늬': c('look',f'{i} 무늬: 본은 무늬, 판은 민무늬로 보임',i,'빈'); c('hit','aa',i,5); c('eq',f'{i} 무늬: 누르고 있어도 한 번만 뒤집힘',f'#b4_{i}',1); c('hit','aa',i,5); c('eq',f'{i} 무늬: 다시 누르면 되돌아감',f'#b4_{i}',0); c('tiles','aa',i,1); c('eq',f'{i} 무늬: 하나 틀리면 안 풀림',f'#s{i}',0); c('tiles','aa',i,0); c('look',f'{i} 무늬: 맞춘 색이 눈에도 같음',i,'답'); bearclick(i,s,t)
     if i==20: c('tiles','aa',20,1); c('tiles','aa',20,0); c('eq','20 다시 풀림','#s20',1); go('dd',자[11]['보기']); c('wait',80); c('eq','20번 곰이 나온 동안 11번 자리가 켜짐','#on11',1); c('eq','20번 곰은 아직 나와 있음','#s20',1); c('tp','dd',*far)
+    찾음.add(i)
+    if 'finder' in {q.stem for q in (PK/'data/bt_hide/function').glob('*')}: c('cmd','execute as aa run function bt_hide:finder'); c('wait',12); 방울(i,(9,),' 찾은 뒤'); c('cmd','clear aa')
     c('tp','aa',*far); c('tp','dd',*far); c('wait',45); c('eq',f'{i} 아무도 없으면 꺼짐',f'#on{i}',0); c('none',f'{i} 아무도 없으면 몸이 치워짐',i)
 [(go('aa',자[i]['보기']),c('wait',110),c('once',f'{i} 떠났다 다시 와도 몸이 한 벌',i)) for i in only]; c('tp','aa',*far); c('wait',60); c('ents','남은 것'); (B/'할일.txt').write_text('\n'.join(C),encoding='utf8'); (B/'무늬.txt').write_text('\n'.join(무늬))
 L=open('말풍선시험.java',encoding='utf8').read().split('\n'); k=next(k for k,l in enumerate(L) if 'static ServerPlayer join' in l); h='\n'.join(L[:k+2]+[l for l in L[k+2:] if 'static double[] mspt' in l]).replace('public class 말풍선시험','public class 곰시험'); m0=next(k for k,l in enumerate(L) if 'public static void main' in l); m='\n'.join(L[m0:m0+5])
@@ -61,6 +70,8 @@ body=r'''
     case "gap": { int i=Integer.parseInt(q[2]); List<Vec3> ps=new ArrayList<>(); run(()->{ for(Entity e:S.overworld().getAllEntities()) if(e.entityTags().contains("bt_hide_"+i)&&!e.isRemoved()&&e instanceof Display.BlockDisplay) ps.add(e.position()); }); int bad=0; for(int x=0;x<ps.size();x++) for(int y=0;y<x;y++) if(Math.abs(ps.get(x).x-ps.get(y).x)<.56&&Math.abs(ps.get(x).z-ps.get(y).z)<.56) bad++; chk(q[1],ps.size()==18&&bad==0,ps.size()+"조각, 겹친 쌍 "+bad); break; }
     case "look": { int i=Integer.parseInt(q[2]); String t=PT.get(sc("#r"+i)); StringBuilder u=new StringBuilder(),v=new StringBuilder(); run(()->{ for(int j=0;j<9;j++){ u.append(nbt("bt_hide_q"+i+"_"+j).contains("orange_wool")?1:0); v.append(nbt("bt_hide_y"+i+"_"+j).contains("orange_wool")?1:0); } }); chk(q[1],u.toString().equals(t)&&v.toString().equals(q[3].equals("답")?t:"000000000"),u+" "+v+" "+t); break; }
     case "bale": { int i=Integer.parseInt(q[2]); ServerPlayer p=M.get(q[1]); int r=sc("#r"+i),sl=sc("#p"+r+"_"+i); double[] e=pos("bt_hide_o"+i+"_"+r); double cx=D(q[4]); chk(i+" 짚단: 보이는 자리와 셈이 같음",Math.abs(e[0]-(cx+2*(sl-1)))<.01,e[0]+" "+sl); hit(p,i,2+(q[3].equals("1")?(sl+1)%3:sl),null); break; }
+    case "bell": { ServerPlayer p=M.get(q[2]); int g=ps(p,"bt_hide_g"),h=ps(p,"bt_hide_h"),e=Integer.parseInt(q[3]); chk(q[1],g==e&&(e==0||h>=1)&&p.entityTags().contains("bt_hide_fd"),g+" "+h+" "+p.entityTags()); break; }
+    case "tag": { ServerPlayer p=M.get(q[2]); chk(q[1],p.entityTags().contains("bt_hide_fd")==q[3].equals("1"),""+p.entityTags()); break; }
     case "cmd": run(()->S.getCommands().performPrefixedCommand(S.createCommandSourceStack(),q[1])); break;
     case "mspt": { double[] r=mspt(Integer.parseInt(q[2])); OUT.add(String.format("   %s 평균 %.2f 가운데 %.2f 95%% %.2f ms",q[1],r[0],r[1],r[2])); break; }
     case "quit": { ServerPlayer p=M.get(q[1]); run(()->S.getPlayerList().remove(p)); break; }
@@ -91,6 +102,7 @@ body=r'''
  static void chk(String s,boolean b,String v){ OUT.add((b?"맞음 ":"틀림 ")+s+(b?"":" ["+v+"]")); }
  static int sc(String k) throws Exception { int[] r={-999}; run(()->{ var sb=S.getScoreboard(); var o=sb.getObjective("bt_hide"); var s=sb.getPlayerScoreInfo(net.minecraft.world.scores.ScoreHolder.forNameOnly(k),o); r[0]=s==null?-999:s.value(); }); return r[0]; }
  static int n(ServerPlayer p) throws Exception { int[] r={0}; run(()->{ var sb=S.getScoreboard(); var o=sb.getObjective("bt_hide_n"); var s=sb.getPlayerScoreInfo(p,o); r[0]=s==null?0:s.value(); }); return r[0]; }
+ static int ps(ServerPlayer p,String k) throws Exception { int[] r={-999}; run(()->{ var sb=S.getScoreboard(); var s=sb.getPlayerScoreInfo(p,sb.getObjective(k)); r[0]=s==null?-999:s.value(); }); return r[0]; }
  static int cnt(int i) throws Exception { int[] c={0}; run(()->{ for(Entity e:S.overworld().getAllEntities()) if(e.entityTags().contains("bt_hide_"+i)&&!e.isRemoved()) c[0]++; }); return c[0]; }
  static double[] pos(String t) throws Exception { double[] r=new double[3]; run(()->{ Entity e=find(t); if(e!=null){ r[0]=e.getX(); r[1]=e.getY(); r[2]=e.getZ(); } }); return r; }
  static void hit(ServerPlayer p,int i,int j,Float yaw) throws Exception { boolean[] ok={false}; LAST=null; run(()->{ var sb=S.getScoreboard(); var oj=sb.getObjective("bt_hide_j"); for(Entity e:S.overworld().getAllEntities()) if(e instanceof Interaction&&e.entityTags().contains("bt_hide_"+i)&&!e.isRemoved()&&!ok[0]){ var s=sb.getPlayerScoreInfo(e,oj); if(s==null||s.value()!=j) continue; ok[0]=true; LAST=e; } if(ok[0]){ Entity e=LAST; Vec3 v=e.position(); goP(p,v.x+(j==0?1.3:0),v.y+(j==0?.2:.9),v.z+(j==0?.8:1.4)); if(yaw!=null) p.setYRot(yaw); if(p==P2()&&j==0) p.attack(e); else p.connection.handleInteract(new ServerboundInteractPacket(e.getId(),InteractionHand.MAIN_HAND,new Vec3(0,1,0),false)); } T0=S.getTickCount(); }); if(!ok[0]) OUT.add("   누를 것이 없음 "+i+"/"+j); if(p!=P2()) run(()->S.tickRateManager().setTickRate(40)); for(int r=0;r<3&&p!=P2();r++){ until(4+GAP); run(()->{ int g=S.getTickCount()-T0; T0=S.getTickCount(); MAXG=Math.max(MAXG,g); if(LAST!=null&&!LAST.isRemoved()) p.connection.handleInteract(new ServerboundInteractPacket(LAST.getId(),InteractionHand.MAIN_HAND,new Vec3(0,1,0),false)); }); } run(()->S.tickRateManager().setTickRate(100)); ticks(13); }
