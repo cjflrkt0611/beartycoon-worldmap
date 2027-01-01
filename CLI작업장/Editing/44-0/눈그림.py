@@ -1,0 +1,59 @@
+"""눈높이 그림: 풀·꽃은 엇갈린 판으로, 잔디 옆면은 게임처럼(28-0 그림도구 위에). 그림(V,O,눈,볼곳,화각,바이옴)"""
+import sys,os; H=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[H+'/../28-0',H+'/../39-0',H+'/../37-1']; sys.argv=sys.argv[:1]+sys.argv[1:]
+import numpy as np; import 그림도구 as GD; from 그림도구 import io,Image,ND; import zipfile,glob
+J=next(p for p in sorted(glob.glob(os.path.expanduser('~/AppData/Roaming/.minecraft/versions/26.2*/*.jar')))+sorted(glob.glob(os.path.expanduser('~/AppData/Roaming/.minecraft/versions/1.21*/*.jar')))[::-1]); ZF=zipfile.ZipFile(J); _c={}
+def rgba(n):
+    if n not in _c:
+        try: _c[n]=np.array(Image.open(ZF.open(f'assets/minecraft/textures/block/{n}.png')).convert('RGBA'))[:16,:16].astype(np.float32)
+        except KeyError: _c[n]=None
+    return _c[n]
+색=dict(plains=('91bd59','77ab2f'),forest=('79c05a','59ae30'),sunflower_plains=('91bd59','77ab2f'),meadow=('83bb6d','63a948')); hx=lambda c:np.array([int(c[k:k+2],16) for k in(0,2,4)],np.float32)/255
+바=['plains']; 옛=GD.alb; 물든=('oak_leaves','jungle_leaves','acacia_leaves','dark_oak_leaves','mangrove_leaves','vine'); 풀=('short_grass','tall_grass','fern','large_fern','bush')
+def alb(nm,top):
+    g,l=map(hx,색.get(바[0],색['plains']))
+    if nm.endswith('|'): return np.rot90(옛(nm[:-1],False)).copy()
+    if nm=='grass_block':
+        if top: return rgba('grass_block_top')[...,:3]*g
+        b=rgba('grass_block_side')[...,:3]; o=rgba('grass_block_side_overlay'); a=o[...,3:]/255; return b*(1-a)+o[...,:3]*g*a
+    if nm.endswith('_leaves') and rgba(nm) is not None:
+        t=rgba(nm); c=t[...,:3]*(l if nm in 물든 else hx('619961') if nm=='spruce_leaves' else hx('80a755') if nm=='birch_leaves' else 1); a=t[...,3:]/255; return c*a+c[t[...,3]>0].mean(0)*.42*(1-a)
+    return 옛(nm,top)
+GD.alb=alb
+def 잎판(nm,key):
+    """풀·꽃 질감 이름과 물들임"""
+    up='half=upper' in key; g=hx(색.get(바[0],색['plains'])[0])
+    if nm in('tall_grass','large_fern','rose_bush','peony','lilac'): t=rgba(nm+('_top' if up else '_bottom'))
+    elif nm=='sunflower': t=rgba('sunflower_top' if up else 'sunflower_bottom')
+    elif nm=='sweet_berry_bush': t=rgba('sweet_berry_bush_stage3')
+    else: t=rgba(nm)
+    if t is None: return None
+    t=t.copy(); 
+    if nm in 풀: t[...,:3]*=g
+    return t
+def 그림(V,O,eye,look,fov=70,size=(960,600),ss=2,bio='plains',far=72,sun=(.5,.62,.6),sc=None):
+    GD.io=type('q',(),{'REG':type('r',(),{'names':[(n+'|') if n.endswith(('_log','_wood')) and ('axis=x' in q or 'axis=z' in q) else n for n,q in zip(io.REG.names,io.REG.keys)],'keys':io.REG.keys,'get':io.REG.get})}); 바[0]=bio; s=sc or GD.Sc(V,tuple(O)); im=np.asarray(GD.pic(s,eye,look,fov,size=(size[0]*ss,size[1]*ss),ss=1,sun=sun)).astype(np.float32); WW,HH=size[0]*ss,size[1]*ss
+    o0=-np.array(O,float)+[.5,0,.5]; e=np.array(eye,float)+o0; f=np.array(look,float)+o0-e; f/=np.linalg.norm(f); r=np.cross(f,[0,1,0]); r/=np.linalg.norm(r); u=np.cross(r,f); t=np.tan(np.radians(fov/2)); S=np.array(sun,float); S/=np.linalg.norm(S)
+    names=np.array(io.REG.names).astype(str); ui=np.unique(V); P={i:잎판(names[i],io.REG.keys[i]) for i in ui if (GD.TT['plant'][i] if hasattr(GD,'TT') else True) and names[i] not in('vine','moss_carpet','pale_moss_carpet','leaf_litter','wildflowers','pink_petals') and not names[i].endswith(('_leaves','_log','_planks'))} if 1 else {}
+    from 공용 import TT
+    P={i:잎판(names[i],io.REG.keys[i]) for i in ui if TT['plant'][i] and names[i] not in('vine','moss_carpet','pale_moss_carpet','leaf_litter','wildflowers','pink_petals','glow_lichen','lily_pad','seagrass','tall_seagrass')}; P={i:v for i,v in P.items() if v is not None}
+    Flat={i:hx({'lily_pad':'3f8a2c','leaf_litter':'8a5a30','wildflowers':'f0dc6a','pink_petals':'f2b6d6'}[names[i]]) for i in ui if names[i] in('leaf_litter','wildflowers','pink_petals','lily_pad')}
+    C=np.argwhere(np.isin(V,list(P)+list(Flat))); c=C[:,[2,0,1]]+.5; d=c-e; D=np.linalg.norm(d,axis=1); z=d@f; k=(D<far)&(z>.3); k&=(abs(d@r)<z*t+1.5)&(abs(d@u)<z*t*HH/WW+1.5); C=C[k]; D=D[k]; o=D.argsort()[::-1]; C=C[o]; D=D[o]
+    # 단단한 것 깊이
+    px=(np.arange(WW)+.5)/WW*2-1; py=1-(np.arange(HH)+.5)/HH*2; R=f+px[None,:,None]*t*r+py[:,None,None]*t*HH/WW*u; Rn=np.linalg.norm(R,axis=2); R=(R/Rn[...,None]).reshape(-1,3); Z=np.empty(len(R),np.float32)
+    for q in range(0,len(R),400000): Z[q:q+400000]=s.march(np.repeat(e[None],len(R[q:q+400000]),0),R[q:q+400000],far+2.)[0]
+    Z=Z.reshape(HH,WW); R=R.reshape(HH,WW,3); rng=np.random.default_rng(5); sh=np.isfinite(s.march(C[:,[2,0,1]]+np.array([.5,.9,.5]),np.repeat(S[None],len(C),0),120.)[0]) if len(C) else []
+    for (y,zz,x),dd,sd in zip(C,D,sh):
+        i=V[y,zz,x]; li=.62 if sd else 1.12; fl=i in Flat; n=names[i]; off=(np.array([((x*73856093)^(zz*19349663))%97/97-.5,((x*83492791)^(zz*29986577))%89/89-.5])*.5 if n in('short_grass','tall_grass','fern','large_fern') else (0,0)) if not fl else (0,0)
+        cs=np.array([[x+a,y+b,zz+g] for a in(0,1) for b in(0,1) for g in(0,1)],float)-e; q=cs@f
+        if q.min()<.15: continue
+        sx=(cs@r/q/t+1)/2*WW; sy=(1-cs@u/q/t*WW/HH)/2*HH; x0,x1=max(int(sx.min())-4,0),min(int(sx.max())+5,WW); y0,y1=max(int(sy.min())-4,0),min(int(sy.max())+5,HH)
+        if x0>=x1 or y0>=y1: continue
+        rr=R[y0:y1,x0:x1]; zb=Z[y0:y1,x0:x1]; cx,cz=x+.5+off[0]-e[0],zz+.5+off[1]-e[2]
+        if fl:
+            T=(y+.03-e[1])/np.where(abs(rr[...,1])<1e-6,1e-6,rr[...,1]); X=rr[...,0]*T+e[0]-x; W=rr[...,2]*T+e[2]-zz; ok=(T>0)&(T<zb+.12)&(X>=0)&(X<1)&(W>=0)&(W<1); ok&=((np.floor(X*8).astype(int)*5+np.floor(W*8).astype(int)*3+x+zz*3)%7<(9 if n=='lily_pad' else 4 if n=='leaf_litter' else 3)); im[y0:y1,x0:x1][ok]=np.clip((Flat[i]*li*.82),0,1)*255; continue
+        tx=P[i]
+        for sg in(1,-1):   # 두 판: (X)=sg*(Z)
+            den=rr[...,0]-sg*rr[...,2]; T=(cx-sg*cz)/np.where(abs(den)<1e-6,1e-6,den); X=rr[...,0]*T-cx; Y=rr[...,1]*T+e[1]-y; ok=(T>.1)&(T<zb)&(abs(X)<.45)&(Y>=0)&(Y<1)
+            if not ok.any(): continue
+            uu=((X[ok]/.9+.5)*16).astype(int).clip(0,15); vv=((1-Y[ok])*16).astype(int).clip(0,15); q4=tx[vv,uu]; a=q4[:,3]>100; J=np.argwhere(ok)[a]; fg=np.clip(dd/far-.75,0,1)*2; col=((q4[a,:3]/255)**2*li*1.12).clip(0,1)**.5*255; B=im[y0:y1,x0:x1]; B[J[:,0],J[:,1]]=col*(1-fg)+B[J[:,0],J[:,1]]*fg
+    im=im.reshape(size[1],ss,size[0],ss,3).mean((1,3)); return Image.fromarray(im.clip(0,255).astype(np.uint8))
