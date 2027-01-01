@@ -7,7 +7,7 @@ if sys.argv[1]=='지도':
     I=Image.open(H44+'/../../../output/월드맵_전체지도/전체지도_20270101.png').convert('RGB').resize((2400,2400),Image.LANCZOS); d=ImageDraw.Draw(I)
     for x,z in 옛: x,z=x*.4,z*.4; d.ellipse((x-9,z-9,x+9,z+9),fill=(120,120,120),outline=(255,255,255),width=2)
     for n,k,x,z,t in T: x,z=x*.4,z*.4; c=(222,110,30) if n>26 else (200,40,50); d.ellipse((x-20,z-20,x+20,z+20),fill=c,outline=(255,255,255),width=3); d.text((x,z),str(n),font=f(24),fill=(255,255,255),anchor='mm')
-    d.rectangle((10,2270,800,2390),fill=(250,250,250)); d.text((22,2276),'빨강 1~26 새 시안   주황 27~29 바스락노을숲 시안',font=f(26),fill=(30,30,30)); d.text((22,2312),'회색 이미 정본에 넣은 일곱 곳   (위가 북쪽)',font=f(26),fill=(30,30,30)); d.text((22,2348),'2027-01-01 지금 정본을 읽어 그린 지도',font=f(26),fill=(30,30,30)); I.save(D+'/00_전체지도.jpg',quality=88)
+    d.rectangle((10,2270,800,2390),fill=(250,250,250)); d.text((22,2276),'번호 1~29 이번에 정본에 넣은 곳(주황은 바스락노을숲)',font=f(26),fill=(30,30,30)); d.text((22,2312),'회색 먼저 넣은 일곱 곳   (위가 북쪽)',font=f(26),fill=(30,30,30)); d.text((22,2348),'2027-01-01 밤, 29곳을 넣은 뒤의 정본',font=f(26),fill=(30,30,30)); I.save(D+'/00_전체지도.jpg',quality=88)
 else:
     import subprocess; ns=[int(a) for a in sys.argv[2:]]; Q=[t for t in T if t[0] in ns]; tmp=f'{H44}/본/_위_{os.getpid()}.png'; subprocess.run([sys.executable,'-W','ignore','-X','utf8',H44+'/위그림.py',tmp]+[q[1] for q in Q],check=True); W=Image.open(tmp).convert('RGB')
     for i,(n,k,x,z,t) in enumerate(Q):

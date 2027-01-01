@@ -3,9 +3,10 @@ import glob,os,pathlib,re,shutil,subprocess,sys,time,json,collections,importlib.
 H=pathlib.Path(__file__).resolve().parent; B=pathlib.Path(sys.argv[1]).resolve(); FN=sys.argv[2]; PT=sys.argv[3]; W=pathlib.Path(os.path.expandvars(r'%APPDATA%\.minecraft\saves\BearTycoon_W07_건축배치')); D='dimensions/minecraft/overworld'; os.chdir(H)
 sys.argv=['x']; SRCP=H.parents[1]/'Source'; sys.path.insert(0,str(SRCP)); import numpy as np
 sp=importlib.util.spec_from_file_location('bw',SRCP/'22-7_배열쓰기.py'); M=importlib.util.module_from_spec(sp); sp.loader.exec_module(M)
-d0=np.load(FN); RG=sorted({(int(a),int(b)) for a,b in np.unique(d0['c'][:,[0,2]]>>9,axis=0)}); (B/'w').mkdir(parents=True); shutil.copy2(W/'level.dat',B/'w'); shutil.copytree(W/'data',B/'w/data',ignore=shutil.ignore_patterns('bt_place'))
+d0=np.load(FN); RG=sorted({(int(a),int(b)) for a,b in np.unique(d0['c'][:,[0,2]]>>9,axis=0)}); RC=sorted({(int(a+i)>>9,int(b+j)>>9) for a,b in np.unique(d0['c'][:,[0,2]]>>4<<4,axis=0) for i in(-112,0,127) for j in(-112,0,127)}); (B/'w').mkdir(parents=True);   # RC: 옆 리전도(없으면 게임이 딴 땅을 만들어 물이 들이침)
+shutil.copy2(W/'level.dat',B/'w'); shutil.copytree(W/'data',B/'w/data',ignore=shutil.ignore_patterns('bt_place'))
 for s in('region','entities','poi'):
-    (B/'w'/D/s).mkdir(parents=True); [shutil.copy2(f,B/'w'/D/s) for f in [W/D/s/f'r.{a}.{b}.mca' for a,b in RG] if f.exists()]
+    (B/'w'/D/s).mkdir(parents=True); [shutil.copy2(f,B/'w'/D/s) for f in [W/D/s/f'r.{a}.{b}.mca' for a,b in RC] if f.exists()]
 for s in os.listdir(W/D):
     if (W/D/s).is_dir() and s not in('region','entities','poi'): shutil.copytree(W/D/s,B/'w'/D/s)
 M.L.AR=B/'w'/D/'region'; assert str(W) not in str(M.L.AR); print('복사본에 씀',[M.work(('write','시험',[FN],a,b)) for a,b in RG],flush=True)
@@ -42,6 +43,6 @@ for a_,b_,i,v,q in OUTQ:
     v0=io.chunk_volume(io.parse(io.payload(rb(a_,b_),i))[1]); wn=np.array([n=='water' for n in io.REG.names]); n_=wn[v]&~wn[v0]; n_[q[:,1]+64,q[:,2]&15,q[:,0]&15]=0
     L0=np.array([io.REG.keys[j].startswith('minecraft:water[level=') and not io.REG.keys[j].endswith('level=0]') for j in range(len(io.REG.keys))]); am=np.array([n in('air','cave_air') for n in io.REG.names]); des=v0.copy(); mm=(d0['c'][:,0]>>4==a_*32+i%32)&(d0['c'][:,2]>>4==b_*32+i//32); qq=d0['c'][mm]; des[qq[:,1]+64,qq[:,2]&15,qq[:,0]&15]=A[mm]; fz=np.argwhere(L0[v]&am[des]); [SET.append((int(e[2])+(i%32)*16+a_*512,int(e[0])-64,int(e[1])+(i//32)*16+b_*512,io.REG.keys[v[tuple(e)]],io.REG.keys[v0[tuple(e)]])) for e in fz]
     if n_.any(): sp_+=int(n_.sum()); p=np.argwhere(n_)[0]; sx.append((int(p[2])+(i%32)*16+a_*512,int(p[0])-64,int(p[1])+(i//32)*16+b_*512))
-json.dump(SET,open('_자리잡은물_'+FN[1:-4]+'.json','w')); print('자리 잡은 흐르는 물',len(SET))
+json.dump(SET,open('_자리잡은물_'+os.path.basename(FN)[1:-4]+'.json','w')); print('자리 잡은 흐르는 물',len(SET))
 print('목록 밖 새 물',sp_,sx[:10])
 print('대조',len(c),'달라짐',sum(bad.values()),[(k_,n,ex[k_]) for k_,n in bad.most_common(14)],'초',round(time.time()-t0))
