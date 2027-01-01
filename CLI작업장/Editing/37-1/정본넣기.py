@@ -9,6 +9,8 @@ L.write_bytes(raw.rstrip()+f"\n| BearTycoon_W07_건축배치 | Max | {datetime.d
 try:
     a=st(); B.mkdir(parents=True); shutil.copytree(D,B/'bt_npc'); shutil.copy2(Z,B/'resources.zip'); assert H(D)==H(B/'bt_npc')
     shutil.rmtree(D); shutil.copytree('팩/bt_npc',D); shutil.copy2('팩/resources.zip',Z)
-    assert H(D)==H(pathlib.Path('팩/bt_npc')) and Z.read_bytes()==pathlib.Path('팩/resources.zip').read_bytes()
+    import zipfile   # 숨은 곰돌이(40-1)가 같은 zip에 넣어 둔 assets/bt_hide 를 새 zip에도 옮겨 담음
+    with zipfile.ZipFile(B/'resources.zip') as o,zipfile.ZipFile(Z,'a',zipfile.ZIP_DEFLATED) as n: [n.writestr(i,o.read(i)) for i in o.infolist() if i.filename.startswith('assets/bt_hide/') and i.filename not in n.namelist()]
+    assert H(D)==H(pathlib.Path('팩/bt_npc')) and all(zipfile.ZipFile(Z).read(i)==zipfile.ZipFile('팩/resources.zip').read(i) for i in zipfile.ZipFile('팩/resources.zip').namelist())
     b=st(); print('넣음',len(H(D)),'파일, 리소스팩',Z.stat().st_size,'바이트, 다른 파일 바뀜',sum(a.get(k)!=b.get(k) for k in a|b),'/',len(a))
 finally: L.write_bytes(raw)
