@@ -7,7 +7,7 @@ def rgba(n):
         try: _c[n]=np.array(Image.open(ZF.open(f'assets/minecraft/textures/block/{n}.png')).convert('RGBA'))[:16,:16].astype(np.float32)
         except KeyError: _c[n]=None
     return _c[n]
-색=dict(plains=('91bd59','77ab2f'),forest=('79c05a','59ae30'),sunflower_plains=('91bd59','77ab2f'),meadow=('83bb6d','63a948')); hx=lambda c:np.array([int(c[k:k+2],16) for k in(0,2,4)],np.float32)/255
+색=dict(pale_garden=('778272','878d76'),windswept_hills=('8ab689','6da36b'),plains=('91bd59','77ab2f'),forest=('79c05a','59ae30'),sunflower_plains=('91bd59','77ab2f'),meadow=('83bb6d','63a948')); hx=lambda c:np.array([int(c[k:k+2],16) for k in(0,2,4)],np.float32)/255
 바=['plains']; 옛=GD.alb; 물든=('oak_leaves','jungle_leaves','acacia_leaves','dark_oak_leaves','mangrove_leaves','vine'); 풀=('short_grass','tall_grass','fern','large_fern','bush')
 def alb(nm,top):
     g,l=map(hx,색.get(바[0],색['plains']))

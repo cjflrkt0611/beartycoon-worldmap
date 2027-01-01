@@ -133,7 +133,7 @@ def 끝(이름,것):
     for y,z,x in np.argwhere(nn({'tall_grass','large_fern','sunflower','rose_bush','peony','lilac'})[P.V[1:-1]]):
         y+=1; k=io.REG.keys[int(P.V[y,z,x])]; o=io.REG.names[int(P.V[y-1 if 'half=upper' in k else y+1,z,x])]
         if o!=io.REG.names[int(P.V[y,z,x])]: P.V[y,z,x]=AIR
-    hard=np.array([k.endswith(('_log','_wood','_planks','bricks','cobblestone')) or k in('stone','andesite','tuff','barrel','moss_block','hay_block') for k in io.REG.names+['?']])
+    hard=np.array([k.endswith(('_log','_wood','_planks','bricks','cobblestone')) or k in('basalt','smooth_basalt','blackstone','stone','andesite','tuff','barrel','moss_block','hay_block') for k in io.REG.names+['?']])
     for y,z,x in np.argwhere(nn({'grass_block'})[P.V[:-1]]&hard[P.V[1:]]&(P.V[1:]!=P.A[1:])): P.V[y,z,x]=bid('dirt')
     물_=nn({'water','seagrass','tall_seagrass','kelp','kelp_plant'}); 반=np.array([k.endswith(('_slab','_wall','_stairs','_fence')) for k in io.REG.names+['?']])
     for y,z,x in np.argwhere(물_[P.A]&(P.V!=P.A)):   # 물이던 칸: 빈칸은 되돌리고 반블록은 물에 잠기게, 물 밑 잔디는 흙으로
