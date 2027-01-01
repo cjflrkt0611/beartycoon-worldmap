@@ -7,11 +7,13 @@ def rgba(n):
         try: _c[n]=np.array(Image.open(ZF.open(f'assets/minecraft/textures/block/{n}.png')).convert('RGBA'))[:16,:16].astype(np.float32)
         except KeyError: _c[n]=None
     return _c[n]
-색=dict(amber=('ac9957','e8ae43'),copper=('a48a4c','c15d32'),maple=('a68d54','de792c'),old_lakebed=('bc9c55','ce9148'),olive=('95975a','9b993d'),russet=('8d844d','a54836'),pale_garden=('778272','878d76'),windswept_hills=('8ab689','6da36b'),plains=('91bd59','77ab2f'),forest=('79c05a','59ae30'),sunflower_plains=('91bd59','77ab2f'),meadow=('83bb6d','63a948')); hx=lambda c:np.array([int(c[k:k+2],16) for k in(0,2,4)],np.float32)/255
+색=dict(desert=('bfb755', 'aea42a'),savanna=('bfb755', 'aea42a'),badlands=('90814d', '9e814d'),wooded_badlands=('90814d', '9e814d'),swamp=('6a7039', '6a7039'),snowy_plains=('80b497', '60a17b'),snowy_taiga=('80b497', '60a17b'),snowy_slopes=('80b497', '60a17b'),frozen_peaks=('80b497', '60a17b'),taiga=('86b783', '68a464'),dark_forest=('507a32', '59ae30'),flower_forest=('79c05a', '59ae30'),stony_peaks=('9abe4b', '82ac1e'),sparse_jungle=('64c73f', '3eb80f'),cherry_grove=('b6db61', 'b6db61'),beach=('91bd59', '77ab2f'),amber=('ac9957','e8ae43'),copper=('a48a4c','c15d32'),maple=('a68d54','de792c'),old_lakebed=('bc9c55','ce9148'),olive=('95975a','9b993d'),russet=('8d844d','a54836'),pale_garden=('778272','878d76'),windswept_hills=('8ab689','6da36b'),plains=('91bd59','77ab2f'),forest=('79c05a','59ae30'),sunflower_plains=('91bd59','77ab2f'),meadow=('83bb6d','63a948')); hx=lambda c:np.array([int(c[k:k+2],16) for k in(0,2,4)],np.float32)/255
 바=['plains']; 옛=GD.alb; 물든=('oak_leaves','jungle_leaves','acacia_leaves','dark_oak_leaves','mangrove_leaves','vine'); 풀=('short_grass','tall_grass','fern','large_fern','bush')
 def 바이옴판(O,n):
     """칸마다 바이옴 이름 [z,x] (35-0 판독). O=(x0,y0,z0), n=(높이,z,x)"""
-    d=np.load(H+'/../35-0/판독_전체_20261229.npz',allow_pickle=True); return np.array([str(q) for q in d['biomes']])[d['biome'][O[2]:O[2]+n[1],O[0]:O[0]+n[2]]]
+    f=H+'/본/_바이옴칸.npy'
+    if not os.path.exists(f): d=np.load(H+'/../35-0/판독_전체_20261229.npz',allow_pickle=True); np.save(f,d['biome'].astype(np.uint8)); np.save(H+'/본/_바이옴이름.npy',np.array([str(q) for q in d['biomes']]))
+    return np.load(H+'/본/_바이옴이름.npy')[np.load(f,mmap_mode='r')[O[2]:O[2]+n[1],O[0]:O[0]+n[2]]]
 def alb(nm,top):
     if '@' in nm: nm,바[0]=nm.split('@')
     g,l=map(hx,색.get(바[0],색['plains']))
@@ -21,6 +23,7 @@ def alb(nm,top):
         b=rgba('grass_block_side')[...,:3]; o=rgba('grass_block_side_overlay'); a=o[...,3:]/255; return b*(1-a)+o[...,:3]*g*a
     if nm.endswith('_leaves') and rgba(nm) is not None:
         t=rgba(nm); c=t[...,:3]*(l if nm in 물든 else hx('619961') if nm=='spruce_leaves' else hx('80a755') if nm=='birch_leaves' else 1); a=t[...,3:]/255; return c*a+c[t[...,3]>0].mean(0)*.42*(1-a)
+    if nm in('snow','snow_block','powder_snow'): return 옛(nm,top)*np.array([.80,.84,.90],np.float32)   # 하얗게 날아가지 않게
     return 옛(nm,top)
 GD.alb=alb
 def 잎판(nm,key):
@@ -28,6 +31,8 @@ def 잎판(nm,key):
     up='half=upper' in key; g=hx(색.get(바[0],색['plains'])[0])
     if nm in('tall_grass','large_fern','rose_bush','peony','lilac'): t=rgba(nm+('_top' if up else '_bottom'))
     elif nm=='sunflower': t=rgba('sunflower_top' if up else 'sunflower_bottom')
+    elif nm=='wheat': t=rgba('wheat_stage7')
+    elif nm=='firefly_bush': t=rgba('firefly_bush')
     elif nm=='sweet_berry_bush': t=rgba('sweet_berry_bush_stage3')
     else: t=rgba(nm)
     if t is None: return None
@@ -44,11 +49,13 @@ def 가는것(V,얇,e,f,r,u,t,R,Z,im,s,S,WW,HH,far):
     for (y,zz,x),sd in zip(C,sh):
         n=io.REG.names[V[y,zz,x]]; k=io.REG.keys[V[y,zz,x]]; F=n.endswith('_fence'); W=n.endswith('_wall'); w=.125 if F else .25 if W else .06; B=[(.5-w,0,.5-w,.5+w,1,.5+w)]; 팔=dict(east=(.5,1,.5,.5),west=(0,.5,.5,.5),south=(.5,.5,.5,1),north=(.5,.5,0,.5))
         if W and 'up=false' in k: B=[]
+        if n=='snow': B=[(0,0,0,1,int(k.split('layers=')[1][0])/8 if 'layers=' in k else .125,1)]
         for q,(a0,a1,c0,c1) in 팔.items():
             if f'{q}=true' in k or f'{q}=low' in k or f'{q}=tall' in k:
                 v=.0625 if F else .1875
                 for lo,hi in (((.375,.5625),(.75,.9375)) if F else ((0,.875),)): B.append((a0-(v if a0==a1 else 0),lo,c0-(v if c0==c1 else 0),a1+(v if a0==a1 else 0),hi,c1+(v if c0==c1 else 0)))
         tx=옛(n.replace('_fence','_planks').replace('_wall','s') if F or W else 'stone',False); tx=옛(n.replace('_brick_wall','_bricks').replace('cobblestone_wall','cobblestone'),False) if W else tx; tx=tx[...,:3]/255
+        if n=='snow': tx=alb('snow',True)[...,:3]/255
         for b in B:
             lo=np.array([x+b[0],y+b[1],zz+b[2]])-e; hi=np.array([x+b[3],y+b[4],zz+b[5]])-e; cs=np.array([[(lo,hi)[i][0],(lo,hi)[j][1],(lo,hi)[m][2]] for i in(0,1) for j in(0,1) for m in(0,1)]); q=cs@f
             if q.min()<.1: continue
@@ -59,14 +66,15 @@ def 가는것(V,얇,e,f,r,u,t,R,Z,im,s,S,WW,HH,far):
             P=rr[ok]*T[ok][:,None]+e; a=ax[ok]; pf=P-np.floor(P); uu=np.where(a==0,pf[:,2],pf[:,0]); vv=np.where(a==1,pf[:,2],1-pf[:,1]); N=-np.sign(rr[ok][np.arange(len(a)),a])*S[a]; li=.5+(0 if sd else .75*np.clip(N,0,1))+.1*(a==1); c=(tx[(vv*16).astype(int).clip(0,15),(uu*16).astype(int).clip(0,15)]**2*li[:,None]*1.15).clip(0,1)**.5*255
             Z[y0:y1,x0:x1][ok]=T[ok]; im[y0:y1,x0:x1][ok]=c
 def 그림(V,O,eye,look,fov=70,size=(960,600),ss=2,bio='plains',far=72,sun=(.5,.62,.6),sc=None):
-    GD.io=type('q',(),{'REG':type('r',(),{'names':[(n+'|') if n.endswith(('_log','_wood')) and ('axis=x' in q or 'axis=z' in q) else n for n,q in zip(io.REG.names,io.REG.keys)],'keys':io.REG.keys,'get':io.REG.get})}); 판=None if isinstance(bio,str) else bio; 바[0]=bio if 판 is None else 'plains'; 얇=np.array([n.endswith(('_fence','_wall')) or n=='iron_chain' for n in io.REG.names]); V0=V; V=np.where(얇[V],GD.AIR,V); s=sc or GD.Sc(V,tuple(O)); 
+    GD.io=type('q',(),{'REG':type('r',(),{'names':[(n+'|') if n.endswith(('_log','_wood')) and ('axis=x' in q or 'axis=z' in q) else n for n,q in zip(io.REG.names,io.REG.keys)],'keys':io.REG.keys,'get':io.REG.get})}); 판=None if isinstance(bio,str) else bio; 바[0]=bio if 판 is None else 'plains'; 얇=np.array([n.endswith(('_fence','_wall')) or n in('iron_chain','snow') for n in io.REG.names]); V0=V; 밀=np.array([n=='wheat' for n in io.REG.names]); V1=V; V=np.where(얇[V]|밀[V],GD.AIR,V); s=sc or GD.Sc(V,tuple(O)); 
     if 판 is not None:
         nm0=list(GD.io.REG.names)+['?']*3; UB=sorted(set(판.ravel())); 지=np.isin(np.array([q.split('|')[0] for q in nm0]),('grass_block',)+물든); bi=np.searchsorted(UB,판)[None]; GD.io.REG.names=nm0+[q+'@'+b for b in UB for q in nm0]; s.V=np.where(지[V],(bi+1)*len(nm0)+V,V)
     im=np.asarray(GD.pic(s,eye,look,fov,size=(size[0]*ss,size[1]*ss),ss=1,sun=sun)).astype(np.float32); WW,HH=size[0]*ss,size[1]*ss
+    V=np.where(밀[V1],V1,V)
     o0=-np.array(O,float)+[.5,0,.5]; e=np.array(eye,float)+o0; f=np.array(look,float)+o0-e; f/=np.linalg.norm(f); r=np.cross(f,[0,1,0]); r/=np.linalg.norm(r); u=np.cross(r,f); t=np.tan(np.radians(fov/2)); S=np.array(sun,float); S/=np.linalg.norm(S)
     names=np.array(io.REG.names).astype(str); ui=np.unique(V); P={i:잎판(names[i],io.REG.keys[i]) for i in ui if (GD.TT['plant'][i] if hasattr(GD,'TT') else True) and names[i] not in('vine','moss_carpet','pale_moss_carpet','leaf_litter','wildflowers','pink_petals') and not names[i].endswith(('_leaves','_log','_planks'))} if 1 else {}
     from 공용 import TT
-    P={i:잎판(names[i],io.REG.keys[i]) for i in ui if TT['plant'][i] and names[i] not in('vine','moss_carpet','pale_moss_carpet','leaf_litter','wildflowers','pink_petals','glow_lichen','lily_pad','seagrass','tall_seagrass')}; P={i:v for i,v in P.items() if v is not None}
+    P={i:잎판(names[i],io.REG.keys[i]) for i in ui if (TT['plant'][i] or 밀[i]) and names[i] not in('vine','moss_carpet','pale_moss_carpet','leaf_litter','wildflowers','pink_petals','glow_lichen','lily_pad','seagrass','tall_seagrass')}; P={i:v for i,v in P.items() if v is not None}
     Flat={i:hx({'lily_pad':'3f8a2c','leaf_litter':'8a5a30','wildflowers':'f0dc6a','pink_petals':'f2b6d6'}[names[i]]) for i in ui if names[i] in('leaf_litter','wildflowers','pink_petals','lily_pad')}
     C=np.argwhere(np.isin(V,list(P)+list(Flat))); c=C[:,[2,0,1]]+.5; d=c-e; D=np.linalg.norm(d,axis=1); z=d@f; k=(D<far)&(z>.3); k&=(abs(d@r)<z*t+1.5)&(abs(d@u)<z*t*HH/WW+1.5); C=C[k]; D=D[k]; o=D.argsort()[::-1]; C=C[o]; D=D[o]
     # 단단한 것 깊이

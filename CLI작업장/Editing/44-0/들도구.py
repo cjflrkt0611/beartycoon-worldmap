@@ -15,6 +15,7 @@ def 재질(x,y,z,땅):
     a,b,c=n1[(z+y*3)%300,(x+y)%300],n2[(z-y*2)%300,(x+y*2)%300],n3[z%300,x%300]
     if y-땅<=2 and b>.05: return 'mossy_cobblestone'
     return 'andesite' if a>.12 else 'tuff' if a<-.34 else 'cobblestone' if b<-.38 else 'stone'
+바위풀=[1]   # 0이면 바위 윗면에 풀·이끼·반블록을 두지 않음(사막·설원)
 def 바위(x,z,sx,sy,sz,도,기울=12,묻힘=.35,seed=0,이끼=.5):
     """가운데 (x,z), 반지름 sx·sz, 높이 sy. 결 방향 도(도), 윗면은 한쪽으로 기움"""
     r=np.random.default_rng(seed+77); t=math.radians(도); u=np.array([math.cos(t),math.sin(t)]); v=np.array([-u[1],u[0]]); base=h(x,z); cy=base+1-sy*묻힘
@@ -41,6 +42,7 @@ def 바위(x,z,sx,sy,sz,도,기울=12,묻힘=.35,seed=0,이끼=.5):
         for y in range(g0,yt+1):
             P.put(X,y,Z,재질(X,y,Z,g0))
         q=[top.get((X+a,Z+b),h(X+a,Z+b)) for a,b in((1,0),(-1,0),(0,1),(0,-1))]; lo=min(q); 평=sum(w==yt for w in q)
+        if not 바위풀[0]: P.h[Z-P.O[2],X-P.O[0]]=yt-P.O[1]; lock(X,Z); continue
         if yt-g0<=1 and 평>=2 and r.random()<.75: P.put(X,yt,Z,'grass_block'); P.h[Z-P.O[2],X-P.O[0]]=yt-P.O[1]; r.random()<.4 and 발치.append((X,Z)); continue
         if 평>=3 and r.random()<이끼: P.put(X,yt,Z,'moss_block' if r.random()<.55 or yt-g0<2 else 'mossy_cobblestone'); r.random()<.35 and P.put(X,yt+1,Z,'short_grass' if P.g(X,yt,Z)=='moss_block' else 'air')
         elif lo<yt-0 and 평<=1 and r.random()<.3: P.put(X,yt+1,Z,['stone_slab','andesite_slab','mossy_cobblestone_slab'][int(r.integers(3))])
@@ -50,15 +52,16 @@ def 바위(x,z,sx,sy,sz,도,기울=12,묻힘=.35,seed=0,이끼=.5):
                 if (X+a,Z+b) not in top and not LOCK[Z+b-P.O[2],X+a-P.O[0]] and r.random()<.16: 발치.append((X+a,Z+b))
 # ── 나무(사용자 샘플) ──
 WOODS=('oak','spruce','birch','jungle','acacia','dark_oak','mangrove','cherry','pale_oak'); 
-def 나무(t,x,z,k,내림=0,목='oak',꽃=0):
+def 나무(t,x,z,k,내림=0,목='oak',꽃=0,잎종=None):
     d=np.load(TD/f'{t}.npz',allow_pickle=True); v=d['v']; C=[]
     for i,q in enumerate(d['pal']):
         q=str(q); s=q.split('[')[0].replace('minecraft:',''); p=dict(w.split('=') for w in q[:-1].split('[')[1].split(',')) if '[' in q else {}
-        if s=='air' or s.endswith(('_wool','_sign')): continue
+        if s=='air' or s.endswith(('_wool','_sign')) or s=='cocoa': continue
         for w in WOODS:
             if s.startswith(w+'_') and not s.endswith('_leaves'): s=목+s[len(w):]; break
         if s=='birch_leaves': s='oak_leaves'   # 자작 금지
         if 꽃 and s.endswith('_leaves'): s='oak_leaves'
+        if 잎종 and s.endswith('_leaves'): s=잎종
         if s.endswith('_leaves'): p={'persistent':'true','distance':p.get('distance','7')}
         ys,zs,xs=np.nonzero(v==i); C+=[(int(a),int(y)-75,int(b),s,p) for y,b,a in zip(ys,zs,xs) if y>=75]
     lo=[(a,b) for a,y,b,s,p in C if y==0 and s.endswith(('_log','_wood'))] or [(a,b) for a,y,b,s,p in C if y==0]; mx,mz=(int(round(np.mean(q))) for q in zip(*lo)); B=[rot(a-mx,b-mz,k) for a,b in lo]; Y=min(h(x+a,z+b) for a,b in B)+1-내림
@@ -103,8 +106,8 @@ def 심기(x,z,n,키큰=False):
     lock(x,z); cnt[n]=cnt.get(n,0)+1
 
 def 땅바꿈(x,z,v,겉=None):
-    g=h(x,z); t=P.g(x,g,z)
-    for y in range(min(g,v),max(g,v)+3): P.put(x,y,z,'air') if y>v else P.put(x,y,z,'dirt')
+    g=h(x,z); t=P.g(x,g,z); 속='sandstone' if t=='sand' else 'red_sandstone' if t=='red_sand' else t if t=='snow_block' or t.endswith('terracotta') else 'dirt'
+    for y in range(min(g,v),max(g,v)+3): P.put(x,y,z,'air') if y>v else P.put(x,y,z,속)
     P.put(x,v,z,겉 or (t if P.nat[z-P.O[2],x-P.O[0]] else 'grass_block')); seth(x,z,v)
 def 비탈(반=92):
     """두 칸 넘는 흙턱의 아래를 한 칸씩 돋움"""
