@@ -30,8 +30,32 @@ def 잎판(nm,key):
     t=t.copy(); 
     if nm in 풀: t[...,:3]*=g
     return t
+def 가는것(V,얇,e,f,r,u,t,R,Z,im,s,S,WW,HH,far):
+    """울타리·돌난간·사슬을 가는 기둥과 가로대로(깊이 견줌)"""
+    C=np.argwhere(얇[V])
+    if not len(C): return
+    d=C[:,[2,0,1]]+.5-e; D=np.linalg.norm(d,axis=1); C=C[(D<far)&(d@f>.2)]
+    if not len(C): return
+    sh=np.isfinite(s.march(C[:,[2,0,1]]+np.array([.5,.9,.5]),np.repeat(S[None],len(C),0),120.)[0])
+    for (y,zz,x),sd in zip(C,sh):
+        n=io.REG.names[V[y,zz,x]]; k=io.REG.keys[V[y,zz,x]]; F=n.endswith('_fence'); W=n.endswith('_wall'); w=.125 if F else .25 if W else .06; B=[(.5-w,0,.5-w,.5+w,1,.5+w)]; 팔=dict(east=(.5,1,.5,.5),west=(0,.5,.5,.5),south=(.5,.5,.5,1),north=(.5,.5,0,.5))
+        if W and 'up=false' in k: B=[]
+        for q,(a0,a1,c0,c1) in 팔.items():
+            if f'{q}=true' in k or f'{q}=low' in k or f'{q}=tall' in k:
+                v=.0625 if F else .1875
+                for lo,hi in (((.375,.5625),(.75,.9375)) if F else ((0,.875),)): B.append((a0-(v if a0==a1 else 0),lo,c0-(v if c0==c1 else 0),a1+(v if a0==a1 else 0),hi,c1+(v if c0==c1 else 0)))
+        tx=옛(n.replace('_fence','_planks').replace('_wall','s') if F or W else 'stone',False); tx=옛(n.replace('_brick_wall','_bricks').replace('cobblestone_wall','cobblestone'),False) if W else tx; tx=tx[...,:3]/255
+        for b in B:
+            lo=np.array([x+b[0],y+b[1],zz+b[2]])-e; hi=np.array([x+b[3],y+b[4],zz+b[5]])-e; cs=np.array([[(lo,hi)[i][0],(lo,hi)[j][1],(lo,hi)[m][2]] for i in(0,1) for j in(0,1) for m in(0,1)]); q=cs@f
+            if q.min()<.1: continue
+            sx=(cs@r/q/t+1)/2*WW; sy=(1-cs@u/q/t*WW/HH)/2*HH; x0,x1=max(int(sx.min())-1,0),min(int(sx.max())+2,WW); y0,y1=max(int(sy.min())-1,0),min(int(sy.max())+2,HH)
+            if x0>=x1 or y0>=y1: continue
+            rr=R[y0:y1,x0:x1]; iv=1/np.where(abs(rr)<1e-7,1e-7,rr); A=lo*iv; G=hi*iv; mn=np.minimum(A,G); T=mn.max(-1); T2=np.maximum(A,G).min(-1); ax=mn.argmax(-1); ok=(T<T2)&(T>.1)&(T<Z[y0:y1,x0:x1])
+            if not ok.any(): continue
+            P=rr[ok]*T[ok][:,None]+e; a=ax[ok]; pf=P-np.floor(P); uu=np.where(a==0,pf[:,2],pf[:,0]); vv=np.where(a==1,pf[:,2],1-pf[:,1]); N=-np.sign(rr[ok][np.arange(len(a)),a])*S[a]; li=.5+(0 if sd else .75*np.clip(N,0,1))+.1*(a==1); c=(tx[(vv*16).astype(int).clip(0,15),(uu*16).astype(int).clip(0,15)]**2*li[:,None]*1.15).clip(0,1)**.5*255
+            Z[y0:y1,x0:x1][ok]=T[ok]; im[y0:y1,x0:x1][ok]=c
 def 그림(V,O,eye,look,fov=70,size=(960,600),ss=2,bio='plains',far=72,sun=(.5,.62,.6),sc=None):
-    GD.io=type('q',(),{'REG':type('r',(),{'names':[(n+'|') if n.endswith(('_log','_wood')) and ('axis=x' in q or 'axis=z' in q) else n for n,q in zip(io.REG.names,io.REG.keys)],'keys':io.REG.keys,'get':io.REG.get})}); 바[0]=bio; s=sc or GD.Sc(V,tuple(O)); im=np.asarray(GD.pic(s,eye,look,fov,size=(size[0]*ss,size[1]*ss),ss=1,sun=sun)).astype(np.float32); WW,HH=size[0]*ss,size[1]*ss
+    GD.io=type('q',(),{'REG':type('r',(),{'names':[(n+'|') if n.endswith(('_log','_wood')) and ('axis=x' in q or 'axis=z' in q) else n for n,q in zip(io.REG.names,io.REG.keys)],'keys':io.REG.keys,'get':io.REG.get})}); 바[0]=bio; 얇=np.array([n.endswith(('_fence','_wall')) or n=='iron_chain' for n in io.REG.names]); V0=V; V=np.where(얇[V],GD.AIR,V); s=sc or GD.Sc(V,tuple(O)); im=np.asarray(GD.pic(s,eye,look,fov,size=(size[0]*ss,size[1]*ss),ss=1,sun=sun)).astype(np.float32); WW,HH=size[0]*ss,size[1]*ss
     o0=-np.array(O,float)+[.5,0,.5]; e=np.array(eye,float)+o0; f=np.array(look,float)+o0-e; f/=np.linalg.norm(f); r=np.cross(f,[0,1,0]); r/=np.linalg.norm(r); u=np.cross(r,f); t=np.tan(np.radians(fov/2)); S=np.array(sun,float); S/=np.linalg.norm(S)
     names=np.array(io.REG.names).astype(str); ui=np.unique(V); P={i:잎판(names[i],io.REG.keys[i]) for i in ui if (GD.TT['plant'][i] if hasattr(GD,'TT') else True) and names[i] not in('vine','moss_carpet','pale_moss_carpet','leaf_litter','wildflowers','pink_petals') and not names[i].endswith(('_leaves','_log','_planks'))} if 1 else {}
     from 공용 import TT
@@ -41,7 +65,8 @@ def 그림(V,O,eye,look,fov=70,size=(960,600),ss=2,bio='plains',far=72,sun=(.5,.
     # 단단한 것 깊이
     px=(np.arange(WW)+.5)/WW*2-1; py=1-(np.arange(HH)+.5)/HH*2; R=f+px[None,:,None]*t*r+py[:,None,None]*t*HH/WW*u; Rn=np.linalg.norm(R,axis=2); R=(R/Rn[...,None]).reshape(-1,3); Z=np.empty(len(R),np.float32)
     for q in range(0,len(R),400000): Z[q:q+400000]=s.march(np.repeat(e[None],len(R[q:q+400000]),0),R[q:q+400000],far+2.)[0]
-    Z=Z.reshape(HH,WW); R=R.reshape(HH,WW,3); rng=np.random.default_rng(5); sh=np.isfinite(s.march(C[:,[2,0,1]]+np.array([.5,.9,.5]),np.repeat(S[None],len(C),0),120.)[0]) if len(C) else []
+    Z=Z.reshape(HH,WW); R=R.reshape(HH,WW,3); 가는것(V0,얇,e,f,r,u,t,R,Z,im,s,S,WW,HH,far)
+    rng=np.random.default_rng(5); sh=np.isfinite(s.march(C[:,[2,0,1]]+np.array([.5,.9,.5]),np.repeat(S[None],len(C),0),120.)[0]) if len(C) else []
     for (y,zz,x),dd,sd in zip(C,D,sh):
         i=V[y,zz,x]; li=.62 if sd else 1.12; fl=i in Flat; n=names[i]; off=(np.array([((x*73856093)^(zz*19349663))%97/97-.5,((x*83492791)^(zz*29986577))%89/89-.5])*.5 if n in('short_grass','tall_grass','fern','large_fern') else (0,0)) if not fl else (0,0)
         cs=np.array([[x+a,y+b,zz+g] for a in(0,1) for b in(0,1) for g in(0,1)],float)-e; q=cs@f
