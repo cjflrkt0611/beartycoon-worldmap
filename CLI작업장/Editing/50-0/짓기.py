@@ -1,7 +1,7 @@
-"""될것 → 퍼즐·곰 짝짓기(이웃끼리 안 겹치게, 땅에 어울리게, 고르게) → 자리.json(57~240번). python 짓기.py"""
+"""될것 → 퍼즐·곰 짝짓기(이웃끼리 안 겹치게, 땅에 어울리게, 고르게) → 자리.json(57번부터). python 짓기.py <모두 몇 마리>"""
 import sys,os; H0=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[H0,H0+'/../49-0']
-from 자리만들기 import *; from 말 import 말 as 대사; import collections; H=H0; 모두=240
-A=json.load(open(H+'/본/될것_0.json',encoding='utf8')); 닻들=json.load(open(H+'/본/닻.json',encoding='utf8')); G0=[(v['곰자리'],v['퍼즐'],v['곰']) for p in('40-1','49-0') for v in json.load(open(f'{H}/../{p}/자리.json',encoding='utf8')).values()]; S_=json.load(open(H+'/../43-0/본/끌림_있는것.json',encoding='utf8')); 뺄=set(json.load(open(H+'/본/뺄것.json',encoding='utf8'))) if os.path.exists(H+'/본/뺄것.json') else set()   # "닻번호:퍼즐"
+from 자리만들기 import *; from 말 import 말 as 대사; import collections; H=H0; 모두=int(sys.argv[1]); from 있는것 import 있는
+A=json.load(open(H+'/본/될것_0.json',encoding='utf8')); 닻들=json.load(open(H+'/본/닻.json',encoding='utf8')); G0=[(v['곰자리'],v['퍼즐'],v['곰']) for v in 있는().values()]; S_=json.load(open(H+'/../43-0/본/끌림_있는것.json',encoding='utf8')); 뺄=set(json.load(open(H+'/본/뺄것.json',encoding='utf8'))) if os.path.exists(H+'/본/뺄것.json') else set()   # "닻번호:퍼즐"
 땅곰들=('눈뭉치곰','잿불곰','모래곰','항아리곰','낙엽곰','버섯곰','연잎곰','바람개비곰','소라곰','꽃잎곰','톱니곰','홀씨곰')
 어울림={'드르렁들판':'홀씨곰 밀짚곰 보따리곰 뭉게곰 도토리곰 우비곰 항아리곰 꽃잎곰 헝겊곰 찹쌀곰','화끈화끈마운틴':'잿불곰 톱니곰 조약곰 찹쌀곰 등불곰 항아리곰 소라곰','꾸벅나른숲':'버섯곰 꾸벅곰 도토리곰 등불곰 헝겊곰 조약곰','바스락노을숲':'낙엽곰 도토리곰 보따리곰 헝겊곰 꾸벅곰 버섯곰','겨울잠설원':'눈뭉치곰 찹쌀곰 조약곰 뭉게곰 등불곰','둥실구름고원':'바람개비곰 뭉게곰 홀씨곰 보따리곰','텁터비사막':'모래곰 항아리곰 보따리곰 헝겊곰 톱니곰 밀짚곰 우비곰','쌍둥이 산':'조약곰 바람개비곰','그믐달 늪지대':'연잎곰 우비곰 등불곰 버섯곰 꾸벅곰','녹슨파도섬':'톱니곰 소라곰','참방대는물가':'소라곰 우비곰 뭉게곰 꽃잎곰','울긋불긋협곡':'톱니곰 조약곰','살랑꽃 화원':'꽃잎곰 밀짚곰 홀씨곰'}; 어울림={k:v.split() for k,v in 어울림.items()}
 변장곰={'드르렁들판':'홀씨곰 항아리곰 조약곰 꽃잎곰','화끈화끈마운틴':'잿불곰 조약곰 항아리곰','꾸벅나른숲':'버섯곰 조약곰','바스락노을숲':'낙엽곰 버섯곰','겨울잠설원':'눈뭉치곰','둥실구름고원':'바람개비곰 홀씨곰 조약곰','텁터비사막':'모래곰 항아리곰','쌍둥이 산':'조약곰','그믐달 늪지대':'버섯곰 조약곰 연잎곰','녹슨파도섬':'톱니곰','참방대는물가':'소라곰 꽃잎곰','울긋불긋협곡':'톱니곰 조약곰','살랑꽃 화원':'꽃잎곰 홀씨곰'}; 변장곰={k:v.split() for k,v in 변장곰.items()}
@@ -31,6 +31,7 @@ for 바퀴 in range(30):
     for k in rng.permutation(ks):
         if k in 곰_: 새수[곰_[k]]-=1
         b=min(후보(k),key=lambda g:sum((1-d/620)*3*(곰_.get(o)==g) for o,d in 이웃[k])+sum((1-d/620)*3*(q==g) for _,q,d in 옛[k])+(9 if 새수[g]>=10 else 0)+.45*(새수[g]+.5*곰수[g])); 곰_[k]=b; 새수[b]+=1
+바꿈=json.load(open(H+'/본/바꿈.json',encoding='utf8')) if os.path.exists(H+'/본/바꿈.json') else {}; [고.__setitem__(k,p) for k,p in 바꿈.items()]   # 살펴본 뒤 그 자리만 다른 퍼즐로(나머지 자리는 그대로)
 print('퍼즐',n.most_common()); print('곰',len(새수),새수.most_common()); assert max(새수.values())<=10,새수.most_common(3)
 print('이웃 같은 퍼즐',sum(같(고[k],고[min(이웃[k],key=lambda a:a[1])[0]]) for k in ks if 이웃[k]),'이웃 같은 곰',sum(곰_[k]==곰_[min(이웃[k],key=lambda a:a[1])[0]] for k in ks if 이웃[k]))
 def 지을(k):
@@ -42,7 +43,8 @@ def 지을(k):
     if p=='졸졸': s['길']=[한(a) for a in q['길']]
     if p=='찌': w=q['찌']; s['찌']=(w[0]+.5,w[1]-.11,w[2]+.5); s['키']=1.; s['앉는곳']=한(q['앉는곳'])
     if p in('다른하나','연잎'): s['더미']=[(*한(a)[:3],j*50) for j,a in enumerate(q['더미'])]; s['모형']=('weed' if 바다(k) else 'lily') if p=='연잎' else 더미꼴(v)
-    if p=='맞춤': a=한(q['서는자리']); N,F=q['조각']; y=math.degrees(math.atan2(-(a[0]-F[0]),a[2]-F[2])); s['서는자리']=a; s['조각']=[(*c[:3],y,c[4]) for c in(N,F)]; s['보기']=s['곰자리'][:3]
+    # 겹쳐 보기: 눈·양탄자 위면 실제 눈높이로 다시 맞춤
+    if p=='맞춤': a=한(q['서는자리']); N,F=q['조각']; e=np.array((a[0],a[1]+1.62,a[2])); d0=np.array(F[:3])-e; l=np.linalg.norm(d0); D1=np.linalg.norm(np.array(N[:3])-(q['서는자리'][0]+.5,q['서는자리'][1]+1.62,q['서는자리'][2]+.5)); N=[*map(float,e+d0/l*D1),0,N[4]]; F=[*F[:4],float(N[4]*l/D1)]; y=math.degrees(math.atan2(-(a[0]-F[0]),a[2]-F[2])); s['서는자리']=a; s['조각']=[(*c[:3],y,c[4]) for c in(N,F)]; s['보기']=s['곰자리'][:3]
     if p=='등불': s['등']=[한(a) for a in q['등']]; s['시간']=q['시간']
     if p=='따라':
         s['북']=[한(a) for a in q['북']]; t='shroom' if r in('꾸벅나른숲','그믐달 늪지대','바스락노을숲') else 'pot' if r in('드르렁들판','살랑꽃 화원','참방대는물가') else 'chime'; s['모형']=t; s['악기']=dict(shroom='xylophone',chime='chime',pot='cow_bell')[t]
@@ -55,7 +57,12 @@ def 지을(k):
     if p=='돌': s['가운데']=한(q['가운데']); s['돌']=한(q['돌']); s['꼴']='탑'
     return s
 순=sorted(ks,key=lambda k:(list(어울림).index(A[k]['지역']),A[k]['z']//400,A[k]['x'])); cn=collections.Counter(); R={}
-for i,k in enumerate(순,len(G0)+1): s=지을(k); s['첫'],s['또']=대사[s['곰']][cn[s['곰']]]; cn[s['곰']]+=1; R[i]=s
+for i,k in enumerate(순,57): s=지을(k); s['첫'],s['또']=대사[s['곰']][cn[s['곰']]]; cn[s['곰']]+=1; R[i]=s
+손=json.load(open(H+'/본/손질.json',encoding='utf8')) if os.path.exists(H+'/본/손질.json') else dict(자리={},말={})   # 살펴본 뒤 손질: 몇 번을 다른 닻으로(고원 위), 땅과 어긋난 말
+if 손['자리']: A.update(json.load(open(H+'/본/될것_손질.json',encoding='utf8')))
+for i,(k,p,g,첫,또) in 손['자리'].items(): 고[k]=p; 곰_[k]=g; R[int(i)]={**지을(k),'첫':첫,'또':또}
+for i,(첫,또) in 손['말'].items(): R[int(i)].update(첫=첫,또=또)
+for i,v in 손.get('헛',{}).items(): R[int(i)]['헛']=v   # 시험에서 밖으로 굴릴 쪽(턱이 없는 쪽)
 fix=lambda v:[fix(q) for q in v] if isinstance(v,(list,tuple)) else v.item() if isinstance(v,np.generic) else v
 json.dump({i:{k:fix(v) for k,v in s.items()} for i,s in R.items()},open(H+'/자리.json','w',encoding='utf8',newline='\n'),ensure_ascii=False,indent=0)
 모=[g[0] for g in G0]+[s['곰자리'] for s in R.values()]; nn=sorted(min(D(a,b) for j,b in enumerate(모) if j!=i) for i,a in enumerate(모)); print('가장 가까운 이웃: 최소',round(nn[0]),'가운데',round(nn[len(nn)//2]),'최대',round(nn[-1])); print('지역',collections.Counter(s['지역'] for s in R.values()))

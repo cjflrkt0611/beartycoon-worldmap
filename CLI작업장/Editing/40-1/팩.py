@@ -199,7 +199,7 @@ def 만들기(O,자리,모형,키):
     fn('press',f'scoreboard players operation #z {S} = #tk {S}',f'scoreboard players operation #z {S} -= @s bt_hide_l',f'scoreboard players operation @s bt_hide_l = #tk {S}',f'execute if score #z {S} matches 0..9 if score @s bt_hide_o = #x {S} run return 0',f'scoreboard players operation @s bt_hide_o = #x {S}','function bt_hide:run with storage bt_hide:h'); fn('run','$function bt_hide:s$(i)/a$(j)')
     fn('remove','# 곰돌이와 소품을 모두 치우고 끔(기록은 남음)',f'scoreboard players set #off {S} 1','kill @e[tag=bt_hide]',*[f'scoreboard players set #on{i} {S} 0' for i in 자리]); fn('on',f'scoreboard players set #off {S} 0')
     fn('reset','# 내 찾은 기록을 지움','scoreboard players set @s bt_hide_n 0',*[f'advancement revoke @s only bt_hide:s{i}' for i in 자리])
-    fn('next','# 다음 자리로 이동','scoreboard players add @s bt_hide_v 1',f'execute if score @s bt_hide_v matches {N+1}.. run scoreboard players set @s bt_hide_v 1',*[f'execute if score @s bt_hide_v matches {i} run return run function bt_hide:go/{i}' for i in 자리])
+    fn('next','# 다음 자리로 이동','scoreboard players add @s bt_hide_v 0',*[f'execute if score @s bt_hide_v matches ..{b-1} run return run function bt_hide:go/{b}' for b in sorted(자리)],f'function bt_hide:go/{min(자리)}')
     return 셈
 def 리소스(모형):
     from PIL import Image; R={}
@@ -207,7 +207,7 @@ def 리소스(모형):
         o=io.BytesIO(); Image.fromarray(A,'RGBA').save(o,'PNG',optimize=True); a='assets/bt_hide/'; R[a+f'textures/item/{n}.png']=o.getvalue(); R[a+f'models/item/{n}.json']=json.dumps(M,separators=(',',':')).encode(); R[a+f'items/{n}.json']=json.dumps({'model':{'type':'minecraft:model','model':f'bt_hide:item/{n}'}}).encode()
     return R
 
-def 자리읽기(): return {int(k):v for p in([os.environ['BT_JSON']] if 'BT_JSON' in os.environ else [H+'/자리.json',H+'/../49-0/자리.json']+([] if os.environ.get('BT_56') else [H+'/../50-0/자리.json'])) if os.path.exists(p) for k,v in json.load(open(p,encoding='utf8')).items()}   # 언덕 24 + 꾸민 곳 32 + 나머지 땅(BT_56=1 이면 뺌)
+def 자리읽기(): return {int(k):v for p in([os.environ['BT_JSON']] if 'BT_JSON' in os.environ else [H+'/자리.json',H+'/../49-0/자리.json']+([] if os.environ.get('BT_56') else [H+'/../50-0/자리.json'])) if os.path.exists(p) for k,v in json.load(open(p,encoding='utf8')).items() if 'BT_JSON' in os.environ or int(k)>24 or int(k) in json.load(open(H+'/../50-0/언덕남김.json'))}   # 언덕 12(24에서 줄임) + 꾸민 곳 32 + 나머지 땅(BT_56=1 이면 뺌)
 if __name__=='__main__':
     out=pathlib.Path(sys.argv[1]).resolve(); 자=자리읽기(); from 소품 import 모형들; M,K=모형들(); shutil.rmtree(out/'bt_hide',ignore_errors=True); n=만들기(out/'bt_hide',자,M,K); R=리소스(M)
     나쁨=[(p.parent.name,l[:120]) for p in (out/'bt_hide').rglob('*.mcfunction') for l in p.read_text('utf8').splitlines() for m in re.finditer(r'(?:summon \S+|positioned|facing|tp @\S+|particle \S+(?: \{[^}]*\})?) (-?[\d.]+) -?[\d.]+ (-?[\d.]+)',l) if '.' not in m[1] or '.' not in m[2]]; assert not 나쁨,나쁨[:5]   # x·z 정수 좌표가 남으면 멈춤

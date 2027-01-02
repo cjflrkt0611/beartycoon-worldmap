@@ -170,7 +170,7 @@ def 찾기(a):
     return k,dict(x=cx,z=cz,지역=d['지역'],둘=sorted(s.둘.items(),key=lambda a:-a[1])[:14],물=float((s.dep>0).mean()),될={p:{q:j(w) for q,w in v.items()} for p,v in O.items() if v.get('보기')})
 def 준비(): global GR,AR,GS; GS=np.load(H+'/본/가파름.npy',mmap_mode='r'); Z=np.load(H+'/../35-0/판독_전체_20261229.npz',allow_pickle=True); GR=Z['ground'].astype(np.int32); AR=Z['art']
 if __name__=='__main__':
-    import time; t0=time.time(); k,n=map(int,sys.argv[1].split('/')); D=json.load(open(H+'/본/닻.json',encoding='utf8')); J=[(i,d) for i,d in enumerate(D) if i%n==k]
+    import time; t0=time.time(); 손=sys.argv[1]=='손질'; k,n=('손질',1) if 손 else map(int,sys.argv[1].split('/')); D=json.load(open(H+('/본/닻_손질.json' if 손 else '/본/닻.json'),encoding='utf8')); J=[(900+i,d) for i,d in enumerate(D)] if 손 else [(i,d) for i,d in enumerate(D) if i%n==k]   # 손질: 살펴본 뒤 더한 닻(900번대)
     if len(sys.argv)>2: J=J[:int(sys.argv[2])]
     with Pool(5,준비) as p: R=dict(p.imap_unordered(찾기,J,1))
     json.dump(R,open(f'{H}/본/될것_{k}.json','w',encoding='utf8'),ensure_ascii=False); import collections; print(len(R),round(time.time()-t0),'초',collections.Counter(p for v in R.values() for p in v['될']).most_common(),'적은 곳',sorted((len(v['될']),i) for i,v in R.items())[:8])

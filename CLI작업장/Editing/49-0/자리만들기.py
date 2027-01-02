@@ -16,7 +16,7 @@ def 높이(p):   # 발이 닿는 높이(소수). 밑이 반 블록이면 -0.5, �
     if na=='water': return y-.11,na   # 48-0 자리는 물 바로 위 칸
     assert nb!='water',p
     if nb.endswith('carpet') or nb=='leaf_litter': d=.0625
-    elif nb=='snow': d=.125*(int(re_(r"layers\W+(?:String\(\W*)?(\d)",꼴(b)))-1) or .06
+    elif nb=='snow': d=.125*(int(re_(r"'layers': \(8, '(\d)'\)",꼴(b)))-1) or .06
     elif na.endswith('slab') and 'bottom' in 꼴(a): d=-.5
     elif na in('mud','soul_sand'): d=-.125
     elif na in('dirt_path','farmland'): d=-.0625
