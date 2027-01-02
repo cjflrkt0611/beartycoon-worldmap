@@ -1,4 +1,4 @@
-import json,random,collections,sys; D=sys.argv[1]; J=json.load(open('자리표.json',encoding='utf8')); import glob,os
+import json,random,collections,sys; from 곰이름 import 이름; D=sys.argv[1]; J=json.load(open('자리표.json',encoding='utf8')); import glob,os
 종=[os.path.basename(f).split('_')[1] for f in sorted(glob.glob('곰/*_서.png'))]; g=collections.Counter(v['지역'] for v in J.values()); N=list(J); random.seed(2); pts=[1,5,10,30,50,100,170]; T=3000; r=dict.fromkeys(pts,0); gp=0
 for t in range(T):
     random.shuffle(N); c=collections.Counter(); k=0; L=0; G=0
@@ -8,7 +8,7 @@ for t in range(T):
         if i in r: r[i]+=k
     gp+=G
 print('라',{k:round(v/T,1) for k,v in r.items()},gp/T)
-json.dump([dict(no=int(n),key=f'bt-hide-{n}',advancement=f'bt_hide:s{n}',kind=종.index(v['곰'])+1,kindName=v['곰'],region=v['지역'],place=v.get('꾸민곳') or v['곳'] or None,puzzle=v['퍼즐'],stand=[float(a) if '.' in a else int(a) for a in v['자리'].split()],solve=v['법'],state='on') for n,v in sorted(J.items(),key=lambda a:int(a[0]))],open(D+'/data/허버리_170.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
+json.dump([dict(no=int(n),key=f'bt-hide-{n}',advancement=f'bt_hide:s{n}',kind=종.index(v['곰'])+1,kindName=이름[v['곰']],region=v['지역'],place=v.get('꾸민곳') or v['곳'] or None,puzzle=v['퍼즐'],stand=[float(a) if '.' in a else int(a) for a in v['자리'].split()],solve=v['법'],state='on') for n,v in sorted(J.items(),key=lambda a:int(a[0]))],open(D+'/data/허버리_170.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
 # 나안(2027-01-02 사용자 선택): 찾은 수마다 정해진 선물 12. 모두 수첩에서 받음(같은 날 '큰형 없이 가자')
 단=[(1,'첫 친구','칭호'),(5,'허버리 귀 머리띠','모자'),(12,'귀 밝은 여행자','칭호'),(20,'도토리 모자','모자'),(30,'등에 메는 봇짐','등 장식'),(40,'따라다니는 친구','따라다니는 친구'),(50,'수첩 표지 바꾸기','수첩 꾸밈'),(65,'곰 발자국','걸음 꾸밈'),(80,'따라다니는 친구 고르기','따라다니는 친구'),(115,'꼬마 방울','찾기 도우미'),(150,'허버리들의 비밀 친구','칭호')]
 비={40:'가장 먼저 만난 종류가 따라옴. 만나지 않은 종류를 보여 주지 않으려는 것',80:'그때까지 만난 종류 가운데서만 고름. 뒤에 만난 종류도 더해짐',115:'못 찾은 허버리가 가까우면 딸랑거림. 모두 찾으려는 사람을 돕는 것이라 초반에 주지 않음'}

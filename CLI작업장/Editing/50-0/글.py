@@ -1,4 +1,5 @@
 """170곳 자리 표와 푸는 법 → review/claude/50-0_맵전체곰돌이_자리표.md. python 글.py"""
+import sys,os; sys.path.append(os.path.dirname(os.path.abspath(__file__))+'/../51-0'); from 곰이름 import 이름 as 새이름
 import json,os; H=os.path.dirname(os.path.abspath(__file__)); import sys; sys.path.insert(0,H+'/../40-1'); from 팩 import 자리읽기; os.chdir(H); A={i:{**v,'지역':'산들바람언덕' if int(i)<25 else '꾸민 곳' if int(i)<57 else v['지역']} for i,v in 자리읽기().items()}; O=list(dict.fromkeys(v['지역'] for v in A.values())); A=dict(sorted(A.items(),key=lambda q:(O.index(q[1]['지역']),int(q[0])))); r=lambda v:round(v,1)
 이름={'톡':'숨은 곰 찾기','풍덩':'뛰어들기','찌':'찌 낚기','다른하나':'숨 쉬는 하나 찾기','꽃':'반짝이 따라가기','무늬':'무늬 맞추기','짚단':'짚단 섞기','맞춤':'겹쳐 보기','등불':'등불 켜기','따라':'소리 따라 치기','졸졸':'쫓아가기','변장':'숨은 곰 찾기','살금':'살금살금','돌':'돌 얹기','도토리':'도토리 굴리기','고리':'고리 지나기'}
 것={'leaf':'낙엽 더미','lily':'연잎','weed':'해초 뭉치','sandp':'모래 더미','snowp':'눈 더미','ashp':'재 더미'}; 북={'shroom':'버섯','pot':'솥','chime':'울림돌'}
@@ -11,5 +12,5 @@ def 법(s):
 L=['# 50-0 맵 전체 곰돌이 자리표와 푸는 법(170곳)','','`/tp` 자리는 퍼즐 앞에 서는 곳입니다. 번호는 `output/50-0_맵전체곰돌이/지도.jpg`와 같습니다.','']; 앞=None
 for i,s in A.items():
     if s['지역']!=앞: 앞=s['지역']; n=sum(v['지역']==앞 for v in A.values()); L+=['',f'## {앞} ({n}곳)','','| 번호 | 곰(곳) | 퍼즐 | 서는 자리 | 푸는 법 |','|---|---|---|---|---|']
-    L.append(f"| {i} | {s['곰']}{'(' + s['곳'] + ')' if int(i)<57 else ''} | {이름[s['퍼즐']]} | `/tp @s {pt([s['보기'][0],-(-s['보기'][1]//1),s['보기'][2]])}` | {언[str(i)] if int(i)<25 else 법(s)} |")
+    L.append(f"| {i} | {새이름[s['곰']]}{'(' + s['곳'] + ')' if int(i)<57 else ''} | {이름[s['퍼즐']]} | `/tp @s {pt([s['보기'][0],-(-s['보기'][1]//1),s['보기'][2]])}` | {언[str(i)] if int(i)<25 else 법(s)} |")
 open(H+'/../../../review/claude/50-0_맵전체곰돌이_자리표.md','w',encoding='utf8',newline='\n').write('\n'.join(L)+'\n'); print(len(A))
