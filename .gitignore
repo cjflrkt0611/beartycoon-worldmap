@@ -56,3 +56,8 @@ CLI작업장/Editing/37-1/서버UI/
 CLI작업장/Editing/37-1/팩/resources.zip
 # 서버 화면 규칙을 옮긴 코드라 팀 확인 전에는 공개하지 않음
 CLI작업장/Editing/37-1/대화창.py
+# 허버리 UI 인계본: 팀 비공개 화면 틀·서버 구조가 들어 있어 공개 저장소에 올리지 않음
+handoff/인계_허버리UI_*/
+handoff/인계_허버리UI_*.zip
+CLI작업장/Editing/51-0/화면.py
+CLI작업장/Editing/51-0/화면배치.json
